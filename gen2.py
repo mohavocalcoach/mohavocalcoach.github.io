@@ -161,3 +161,7 @@ P["rhythm-subdivision-and-metronome-practice"]=ART["rhythm-subdivision-and-metro
 def _yv():
     open("yandex_635f18a0b1aea8e2.html","w").write('<html>\n    <head>\n        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">\n    </head>\n    <body>Verification: 635f18a0b1aea8e2</body>\n</html>\n')
 atexit.register(_yv)
+
+def _sz():
+    open("seznam-wmt-14q1NLziA07vIVQdozmHb4YHxiznOvAc.txt","w").write("14q1NLziA07vIVQdozmHb4YHxiznOvAc")
+atexit.register(_sz)
