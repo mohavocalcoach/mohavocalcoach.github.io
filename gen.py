@@ -70,8 +70,8 @@ P={
  ["كل الدروس تتم أونلاين بمكالمة فيديو. لا يوجد استوديو أو فرع فعلي، لذلك لا تتوفر دروس حضورية.","ينضم الطلاب من مصر والخليج وأوروبا وغيرها. الأسعار: من 20 دولار للساعة (دولي)، 600 جنيه للساعة (مصر)، 50 درهم/ريال للساعة (الخليج)."]),
 "about":("About Mohamed Nasser","عن محمد ناصر","About Mohamed Nasser","عن محمد ناصر",
  "Mohamed Nasser: vocal coach and music teacher with 10 years of experience.","محمد ناصر: مدرب صوت ومدرس موسيقى بخبرة 10 سنوات.",
- ["Mohamed Nasser is a vocal coach and music teacher with 10 years of teaching experience. He has a Bachelor of Music Education (Faculty of Music Education, 2020).","He has taught in international schools and worked as an opera voice coach, training singers and artists in Egypt and the Arab world."],
- ["محمد ناصر مدرب صوت ومدرس موسيقى بخبرة 10 سنوات. حاصل على بكالوريوس التربية الموسيقية (كلية التربية الموسيقية 2020).","درّس في مدارس دولية وعمل كمدرب صوت أوبرالي لتدريب مغنين وفنانين في مصر والعالم العربي."]),
+ ["Mohamed Nasser is a vocal coach and music teacher with 10 years of teaching experience. He has a Bachelor of Music Education (Faculty of Music Education, 2020) and studied music therapy at the Cairo Conservatory (2017).","He has taught in international schools and worked as an opera voice coach, training singers and artists in Egypt and the Arab world."],
+ ["محمد ناصر مدرب صوت ومدرس موسيقى بخبرة 10 سنوات. حاصل على بكالوريوس التربية الموسيقية (كلية التربية الموسيقية 2020) ودرس العلاج بالموسيقى في كونسرفتوار القاهرة (2017).","درّس في مدارس دولية وعمل كمدرب صوت أوبرالي لتدريب مغنين وفنانين في مصر والعالم العربي."]),
 "contact":("Contact and Booking","التواصل والحجز","Contact and booking","التواصل والحجز",
  "Book an online lesson with Moha Vocal Coach by email.","احجز درساً أونلاين مع موها فوكال كوتش عبر البريد الإلكتروني.",
  ["To book a lesson, email "+EMAIL+" with the subject you want (singing, piano, oud, guitar, drums or theory), your level and your country.","Lessons are available every day, online."],
@@ -386,8 +386,8 @@ def page(slug,l):
  ["Every lesson is one-to-one and built around your voice or instrument and your goals.","Each lesson starts with a warm-up and one technical goal, then applies it to a piece or song you like.","You leave with clear feedback and a short practice plan for the week."])
         extra_html+=f'<h2>{LBL["method"]}</h2><ul>'+"".join(f"<li>{x}</li>" for x in meth)+'</ul>'
     if slug=="index":
-        cred=(["10 سنوات من خبرة التدريس","بكالوريوس التربية الموسيقية (كلية التربية الموسيقية، 2020)","التدريس في مدارس دولية","العمل كمدرب صوت أوبرالي مع مغنين وفنانين في مصر والعالم العربي"] if ar else
- ["10 years of teaching experience","Bachelor of Music Education (Faculty of Music Education, 2020)","Taught in international schools","Worked as an opera voice coach with singers and artists in Egypt and the Arab world"])
+        cred=(["10 سنوات من خبرة التدريس","بكالوريوس التربية الموسيقية (كلية التربية الموسيقية، 2020)","دراسة العلاج بالموسيقى في كونسرفتوار القاهرة (2017)","التدريس في مدارس دولية","العمل كمدرب صوت أوبرالي مع مغنين وفنانين في مصر والعالم العربي"] if ar else
+ ["10 years of teaching experience","Bachelor of Music Education (Faculty of Music Education, 2020)","Music therapy studies at the Cairo Conservatory (2017)","Taught in international schools","Worked as an opera voice coach with singers and artists in Egypt and the Arab world"])
         extra_html+=f'<h2>{LBL["cred"]}</h2><ul>'+"".join(f"<li>{x}</li>" for x in cred)+'</ul>'
     faq_html=(f'<section><h2>{LBL["faq"]}</h2>'+"".join(f"<details><summary>{html.escape(q)}</summary><p>{html.escape(a)}</p></details>" for q,a in FAQ)+'</section>') if show_faq else ""
     bc="".join((f'<a href="{c[1]}">{html.escape(c[0])}</a> &rsaquo; ' if n<len(crumbs)-1 else f'<span>{html.escape(c[0])}</span>') for n,c in enumerate(crumbs)) if len(crumbs)>1 else ""
