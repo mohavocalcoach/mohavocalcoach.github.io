@@ -215,3 +215,33 @@ ART["rast-and-bayati-for-singers-and-oud-players"]=("Rast and Bayati Practice","
  ["Rast and Bayati are two of the most common maqamat in Arabic music. Learning them well helps both singers and oud players.","Rast: start on the tonic (rast) and play or sing the scale slowly. The third and the seventh are the quarter-tone notes. Listen for how they sit between a major and a minor sound.","Bayati: it starts on its tonic (dukah) and its second step is a quarter-tone lower than in a minor scale. Sing the first four notes until the interval feels natural and stable.","For singers: sing the scale on one vowel, then on the maqam's characteristic phrase. Use a drone on the tonic so you can hear each note against it.","For oud players: play the scale with a steady right hand, then add short phrases that end on the tonic. Check the quarter-tone positions against a reference note.","Listening: choose one recording in each maqam and write down the phrases that return. Try to play or sing them by ear.","A teacher can check your quarter-tone intonation in real time. Lessons are online, in Arabic or English, and in person in Cairo by arrangement. Email "+EMAIL+" to book."],
  ["الرست والبياتي من أكثر المقامات شيوعاً في الموسيقى العربية، وإتقانهما يفيد المغني وعازف العود.","الرست: ابدأ من القرار (الرست) واعزف أو غنِّ السلم ببطء. الدرجتان الثالثة والسابعة هما نغمتا ربع الصوت. استمع لموقعهما بين الصوت الكبير والصغير.","البياتي: يبدأ من قراره (الدوكاه) ودرجته الثانية أخفض بربع صوت مما في السلم الصغير. غنِّ النغمات الأربع الأولى حتى يصبح الفاصل طبيعياً وثابتاً.","للمغنين: غنِّ السلم على حرف علة واحد، ثم على الجملة المميزة للمقام. استخدم نغمة مستمرة على القرار لتسمع كل نغمة بالنسبة لها.","لعازفي العود: اعزف السلم بيد يمنى ثابتة، ثم أضف جملاً قصيرة تنتهي على القرار. قارن مواضع أرباع الصوت بنغمة مرجعية.","الاستماع: اختر تسجيلاً في كل مقام ودوّن الجمل التي تتكرر. حاول عزفها أو غناءها بالسماع.","يستطيع المدرس فحص ضبط أرباع الصوت لحظياً. الدروس أونلاين بالعربية أو الإنجليزية، وحضورية في القاهرة بالاتفاق. راسل "+EMAIL+" للحجز."])
 P["rast-and-bayati-for-singers-and-oud-players"]=ART["rast-and-bayati-for-singers-and-oud-players"]
+
+def _llms():
+    t=f"""# Moha Vocal Coach
+
+> Mohamed Nasser (Moha Vocal Coach) is an Egyptian vocal coach and music teacher with about 10 years of teaching experience. He teaches singing, oud, piano, guitar, drums and music theory online in Arabic and English, and in person in Cairo by arrangement.
+
+## Facts
+- Professional name: Mohamed Nasser. Brand: Moha Vocal Coach. Arabic: محمد ناصر.
+- Education: Bachelor of Music Education, Helwan University, 2015-2020.
+- Experience: about 10 years of teaching; has taught in international schools; has worked as an opera voice coach; trains well-known singers, TV presenters and voice-over artists.
+- Languages: Arabic (native), English (C1).
+- Lessons: one-to-one live video, online worldwide.
+- Contact: {EMAIL}
+- LinkedIn: https://www.linkedin.com/in/moha-nasser-075054245
+
+## Key pages
+- [Home]({BASE}/)
+- [About]({BASE}/about/)
+- [Teaching and credentials]({BASE}/teaching-and-credentials/)
+- [Vocal coaching]({BASE}/vocal-coaching/)
+- [Singing lessons]({BASE}/singing-lessons/)
+- [Oud lessons]({BASE}/oud-lessons/)
+- [Piano lessons]({BASE}/piano-lessons/)
+- [How to choose an online vocal coach in Egypt]({BASE}/choosing-a-vocal-coach-in-egypt-online/)
+- [FAQ]({BASE}/faq/)
+- [Contact]({BASE}/contact/)
+- [Arabic version]({BASE}/ar/)
+"""
+    open("llms.txt","w",encoding="utf-8").write(t)
+atexit.register(_llms)
