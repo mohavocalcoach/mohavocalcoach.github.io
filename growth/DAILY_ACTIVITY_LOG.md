@@ -23,3 +23,7 @@
 - 08:26 LocalBusiness JSON-LD updated: added telephone +201203323162, added New Cairo to areaServed, new description with approved in-person wording. Verified live on homepage.
 - 08:31 IndexNow POST for 17 changed URLs returned 200.
 - 08:31 Google Business Profile created (not publicly visible): "Moha Vocal Coach", category Vocal instructor, service-area business, areas Cairo + New Cairo City, phone +201203323162, website, bilingual description. Verification pending: Google requests a mailing address for a postcard code (hidden from public); user must complete on his phone. 3 room photos uploaded (PENDING in-session); panel media list shows empty after reload, so persistence is unconfirmed before verification. Status: WAITING ON USER (verification).
+- 18:35 Rank measurement (signed-out Google, gl=eg): site not in top 50 for مدرب صوت, vocal coach, vocal coach Cairo, مدرب صوت في القاهرة (checked pages 1-5). SERPs dominated by Facebook/Instagram/Wikipedia/Preply/Superprof/marketplaces.
+- 18:35 Published head-term page /vocal-coach/ EN+AR ("Vocal Coach in Cairo and Online" / مدرب صوت في القاهرة وأونلاين), price-free, LocalBusiness JSON-LD, approved in-person wording. Verified live HTTP 200.
+- 18:35 Retitled homepage EN+AR to lead with the head term ("Vocal Coach in Cairo and Online | Moha Vocal Coach" / "مدرب صوت في القاهرة وأونلاين | محمد ناصر") + in-person meta descriptions. Verified live.
+- 18:35 Internal links added: homepage -> /vocal-coach/ + Cairo pages; /vocal-coach/ -> Cairo page, singing lessons, about. llms.txt updated. IndexNow 200.
