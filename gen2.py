@@ -251,6 +251,8 @@ def _llms():
 - [About]({BASE}/about/)
 - [Teaching and credentials]({BASE}/teaching-and-credentials/)
 - [Vocal coaching]({BASE}/vocal-coaching/)
+- [Vocal coach in Cairo and online]({BASE}/vocal-coach/)
+- [Vocal coach in Cairo]({BASE}/vocal-coach-cairo/)
 - [Singing lessons]({BASE}/singing-lessons/)
 - [Oud lessons]({BASE}/oud-lessons/)
 - [Piano lessons]({BASE}/piano-lessons/)
@@ -273,8 +275,14 @@ P["oud-teacher-cairo"]=("Oud Teacher in Cairo: In-Person and Online Oud Lessons"
  ["يدرّس محمد ناصر العود في القاهرة حضورياً بالاتفاق، وأونلاين لطلاب في أي مكان. الدروس فردية بالعربية أو الإنجليزية. يدرّب حضورياً في القاهرة في أكاديميات موسيقى كبرى وأماكن متخصصة في مصر، ويعمل كمدرب صوت في الأوبرا.","تُرتَّب الدروس الحضورية مباشرة مع كل طالب: يُتفق على المكان والوقت معاً. لا يعمل من استوديو عام.","يبدأ المبتدئون بطريقة مسك العود والريشة والضبط ووضع اليد اليسرى بالسمع، لأن العود بدون دساتين، ثم ينتقلون إلى ألحان عربية بسيطة وأنماط إيقاعية، وبعدها إلى أساسيات المقامات مثل راست وبياتي وحجاز ونهاوند.","يمكن للمتوسطين العمل على التقاسيم والزخارف وتقنية اليد اليمنى، وإحضار مقطوعات يريدون تعلمها. لديه 10 سنوات من خبرة التدريس وبكالوريوس التربية الموسيقية (2020).","لحجز درس عود حضوري في القاهرة، راسلنا على واتساب أو بالبريد "+EMAIL+"."])
 SLUGIMG["oud-teacher-cairo"]="oud"
 
+# --- Head-term page for "vocal coach" / "مدرب صوت" (user direction, 2026-12-01 evening) ---
+P["vocal-coach"]=("Vocal Coach in Cairo and Online","مدرب صوت في القاهرة وأونلاين","Vocal coach, in person in Cairo and online","مدرب صوت، حضوري في القاهرة وأونلاين",
+ "Vocal coach Mohamed Nasser (Moha Vocal Coach): singing lessons and vocal coaching in person in Cairo and online worldwide, in Arabic or English, with 10 years of teaching experience.","المدرب الصوتي محمد ناصر: دروس غناء وتدريب صوتي حضورياً في القاهرة وأونلاين لكل مكان، بالعربية أو الإنجليزية، بخبرة 10 سنوات في التدريس.",
+ ["Moha is a vocal coach based in Cairo, Egypt. He teaches in person in Cairo at leading music academies and specialised venues across Egypt, and works as a voice coach at the opera. He also teaches online for students in Egypt, the Gulf, Europe and beyond.","He has 10 years of teaching experience, a Bachelor of Music Education from Helwan University (2020), and has taught in international schools. He trains well-known singers, TV presenters and voice-over artists.","Lessons are one-to-one, in Arabic or English, for children and adults, from beginner to advanced. Work covers breathing, pitch, tone, mixed voice, vocal health, and songs the student chooses, including Arabic vocal style and maqam.","He also teaches piano, oud, guitar, drums and music theory, and prepares students for auditions, performances and exams.","To book a lesson with a vocal coach in Cairo or online, send a message on WhatsApp or email "+EMAIL+"."],
+ ["محمد ناصر مدرب صوت مقيم في القاهرة، مصر. يدرّب حضورياً في القاهرة في أكاديميات موسيقى كبرى وأماكن متخصصة في مصر، ويعمل كمدرب صوت في الأوبرا. ويدرّس أيضاً أونلاين لطلاب في مصر والخليج وأوروبا وغيرها.","لديه 10 سنوات من خبرة التدريس، وبكالوريوس التربية الموسيقية من جامعة حلوان (2020)، ودرّس في مدارس دولية. ويدرّب مطربين معروفين ومقدمي برامج تلفزيونية وفناني تعليق صوتي.","الدروس فردية بالعربية أو الإنجليزية، للأطفال والكبار، من المبتدئ إلى المتقدم. يشمل العمل التنفس ودقة النغمة وجودة الصوت والميكسد فويس وصحة الصوت، والعمل على أغنيات يختارها الطالب، بما فيها الأسلوب الصوتي العربي والمقامات.","يدرّس أيضاً البيانو والعود والجيتار والدرامز والنظرية الموسيقية، ويُعدّ الطلاب لاختبارات الأداء والعروض والامتحانات.","لحجز درس مع مدرب صوت في القاهرة أو أونلاين، راسلنا على واتساب أو بالبريد "+EMAIL+"."])
+
 # --- LocalBusiness structured data for local Cairo search (no street address, no phone: locality only) ---
-_LB_SLUGS={"index","vocal-coach-cairo","oud-teacher-cairo","contact"}
+_LB_SLUGS={"index","vocal-coach","vocal-coach-cairo","oud-teacher-cairo","contact"}
 _LBC=[None]
 def _lb_tag():
     if _LBC[0] is None:
@@ -286,14 +294,29 @@ class _HW2(_HW):
     def write(s,t):
         if isinstance(t,str) and "#business" not in t:
             _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
-            if _pth.startswith("ar/"): _pth=_pth[3:]
+            _isar=_pth.startswith("ar/")
+            if _isar: _pth=_pth[3:]
             if _pth=="index.html": _sl="index"
             elif _pth.endswith("/index.html"): _sl=_pth[:-11]
             else: _sl=""
             if _sl in _LB_SLUGS: t=t.replace("</head>",_lb_tag(),1)
-            if _sl in ("vocal-coach-cairo","oud-teacher-cairo"):
+            if _sl in ("vocal-coach","vocal-coach-cairo","oud-teacher-cairo"):
                 t=t.replace("From $20 per hour internationally, 600 EGP per hour in Egypt and 50 AED or SAR per hour in the Gulf.","Ask for the current rate when you book.")
                 t=t.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
+            if _sl=="index":
+                if _isar:
+                    t=t.replace("موها فوكال كوتش | دروس غناء وبيانو وعود وجيتار أونلاين","مدرب صوت في القاهرة وأونلاين | محمد ناصر")
+                    t=t.replace("مدرب صوت ومدرس موسيقى أونلاين: غناء وبيانو وعود وجيتار ودرامز ونظرية موسيقية بخبرة 10 سنوات.","مدرب صوت ومدرس موسيقى في القاهرة: غناء وبيانو وعود وجيتار ودرامز ونظرية موسيقية، حضوري في القاهرة وأونلاين، بخبرة 10 سنوات.")
+                    t=t.replace("</main>",'<p>اطلع أيضاً على: <a href="/ar/vocal-coach/">مدرب صوت في القاهرة وأونلاين</a> · <a href="/ar/vocal-coach-cairo/">مدرب صوت في القاهرة</a> · <a href="/ar/vocal-coaching/">التدريب الصوتي</a></p></main>',1)
+                else:
+                    t=t.replace("Moha Vocal Coach | Online Singing, Piano, Oud, Guitar","Vocal Coach in Cairo and Online | Moha Vocal Coach")
+                    t=t.replace("Online vocal coach and music teacher: singing, piano, oud, guitar, drums and music theory, with 10 years of teaching experience.","Vocal coach and music teacher in Cairo: singing, piano, oud, guitar, drums and music theory. In person in Cairo and online worldwide, with 10 years of experience.")
+                    t=t.replace("</main>",'<p>Also see: <a href="/vocal-coach/">Vocal coach in Cairo and online</a> · <a href="/vocal-coach-cairo/">Vocal coach in Cairo</a> · <a href="/vocal-coaching/">Vocal coaching</a></p></main>',1)
+            if _sl=="vocal-coach":
+                if _isar:
+                    t=t.replace("</main>",'<p>صفحات ذات صلة: <a href="/ar/vocal-coach-cairo/">مدرب صوت في القاهرة</a> · <a href="/ar/singing-lessons/">دروس الغناء</a> · <a href="/ar/about/">عن محمد ناصر</a></p></main>',1)
+                else:
+                    t=t.replace("</main>",'<p>Related: <a href="/vocal-coach-cairo/">Vocal coach in Cairo</a> · <a href="/singing-lessons/">Singing lessons</a> · <a href="/about/">About Mohamed Nasser</a></p></main>',1)
         return super().write(t)
 def _open2(p,m="r",*a,**k):
     f=_oo(p,m,*a,**k)
