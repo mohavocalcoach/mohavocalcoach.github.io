@@ -251,3 +251,40 @@ def _llms():
 """
     open("llms.txt","w",encoding="utf-8").write(t)
 atexit.register(_llms)
+
+# --- Cairo local pages: in-person lessons in Cairo by arrangement (user direction, 2026-12-01) ---
+P["vocal-coach-cairo"]=("Vocal Coach in Cairo: In-Person and Online Singing Lessons","مدرب صوت في القاهرة: دروس غناء حضورية وأونلاين","Vocal coach in Cairo, in person and online","مدرب صوت في القاهرة، حضوري وأونلاين",
+ "Singing lessons and vocal coaching in Cairo with Mohamed Nasser: in-person lessons by arrangement and online lessons, in Arabic or English. 600 EGP per hour.","دروس غناء وتدريب صوتي في القاهرة مع محمد ناصر: دروس حضورية بالاتفاق ودروس أونلاين بالعربية أو الإنجليزية. 600 جنيه للساعة.",
+ ["Mohamed Nasser is a vocal coach based in Cairo. He teaches singing in person in Cairo by arrangement, and online for students anywhere. Lessons are one-to-one, in Arabic or English.","In-person lessons: the place and time are agreed with each student directly. He does not work from a public studio, so every lesson is arranged one-to-one. This suits students who want face-to-face work on breathing, pitch, tone and confidence.","He has 10 years of teaching experience, has taught in international schools and has worked as an opera voice coach. His students include beginners, children, students preparing for auditions, and working singers.","A typical lesson starts with a short warm-up and breathing work, then exercises for pitch and tone, then work on a song the student chooses: Arabic songs, international songs, or Arabic vocal style and maqam.","The lesson rate in Egypt is 600 EGP per hour. To book an in-person lesson in Cairo, send a message on WhatsApp or email "+EMAIL+" with your area, your level and what you want to work on."],
+ ["محمد ناصر مدرب صوت مقيم في القاهرة. يدرّس الغناء حضورياً في القاهرة بالاتفاق، وأونلاين لطلاب في أي مكان. الدروس فردية بالعربية أو الإنجليزية.","الدروس الحضورية: يُتفق على المكان والوقت مع كل طالب مباشرة. لا يعمل من استوديو عام، لذلك يُرتَّب كل درس بشكل فردي. هذا يناسب من يريد العمل وجهاً لوجه على التنفس ودقة النغمة وجودة الصوت والثقة.","لديه 10 سنوات من خبرة التدريس، ودرّس في مدارس دولية، وعمل كمدرب صوت أوبرالي. طلابه مبتدئون وأطفال ومستعدون لاختبارات أداء ومغنون محترفون.","يبدأ الدرس عادة بإحماء قصير وتمارين تنفس، ثم تمارين للنغمة وجودة الصوت، ثم العمل على أغنية يختارها الطالب: أغانٍ عربية أو عالمية، أو الأسلوب الصوتي العربي والمقامات.","سعر الدرس في مصر 600 جنيه للساعة. لحجز درس حضوري في القاهرة، راسلنا على واتساب أو بالبريد "+EMAIL+" واذكر منطقتك ومستواك وما تريد العمل عليه."])
+P["oud-teacher-cairo"]=("Oud Teacher in Cairo: In-Person and Online Oud Lessons","مدرس عود في القاهرة: دروس عود حضورية وأونلاين","Oud teacher in Cairo, in person and online","مدرس عود في القاهرة، حضوري وأونلاين",
+ "Oud lessons in Cairo with Mohamed Nasser: in-person lessons by arrangement and online lessons, in Arabic or English, for beginners and intermediate players. 600 EGP per hour.","دروس عود في القاهرة مع محمد ناصر: دروس حضورية بالاتفاق وأونلاين بالعربية أو الإنجليزية للمبتدئين والمتوسطين. 600 جنيه للساعة.",
+ ["Mohamed Nasser teaches oud in Cairo, in person by arrangement, and online for students anywhere. Lessons are one-to-one, in Arabic or English.","In-person lessons are arranged directly with each student: the place and time are agreed together. He does not work from a public studio.","Beginners start with how to hold the oud and the plectrum, how to tune, and how to place the left hand by ear, because the oud has no frets. Students then move to simple Arabic melodies and rhythm patterns, and later to maqam basics such as Rast, Bayati, Hijaz and Nahawand.","Intermediate players can work on taqasim, ornamentation and right-hand technique, and can bring pieces they want to learn. He has 10 years of teaching experience and a Bachelor of Music Education (2020).","The lesson rate in Egypt is 600 EGP per hour. To book an in-person oud lesson in Cairo, send a message on WhatsApp or email "+EMAIL+"."],
+ ["يدرّس محمد ناصر العود في القاهرة حضورياً بالاتفاق، وأونلاين لطلاب في أي مكان. الدروس فردية بالعربية أو الإنجليزية.","تُرتَّب الدروس الحضورية مباشرة مع كل طالب: يُتفق على المكان والوقت معاً. لا يعمل من استوديو عام.","يبدأ المبتدئون بطريقة مسك العود والريشة والضبط ووضع اليد اليسرى بالسمع، لأن العود بدون دساتين، ثم ينتقلون إلى ألحان عربية بسيطة وأنماط إيقاعية، وبعدها إلى أساسيات المقامات مثل راست وبياتي وحجاز ونهاوند.","يمكن للمتوسطين العمل على التقاسيم والزخارف وتقنية اليد اليمنى، وإحضار مقطوعات يريدون تعلمها. لديه 10 سنوات من خبرة التدريس وبكالوريوس التربية الموسيقية (2020).","سعر الدرس في مصر 600 جنيه للساعة. لحجز درس عود حضوري في القاهرة، راسلنا على واتساب أو بالبريد "+EMAIL+"."])
+SLUGIMG["oud-teacher-cairo"]="oud"
+
+# --- LocalBusiness structured data for local Cairo search (no street address, no phone: locality only) ---
+_LB_SLUGS={"index","vocal-coach-cairo","oud-teacher-cairo","contact"}
+_LBC=[None]
+def _lb_tag():
+    if _LBC[0] is None:
+        _LB={"@context":"https://schema.org","@type":"ProfessionalService","@id":BASE+"/#business","name":"Moha Vocal Coach","alternateName":["Mohamed Nasser","محمد ناصر"],"description":"Vocal coaching and music lessons (singing, oud, piano, guitar) in person in Cairo by arrangement, and online worldwide.","url":BASE+"/","email":EMAIL,"address":{"@type":"PostalAddress","addressLocality":"Cairo","addressCountry":"EG"},"areaServed":[{"@type":"City","name":"Cairo"},{"@type":"Country","name":"Egypt"}],"knowsAbout":["vocal coaching","singing lessons","oud lessons","piano lessons","guitar lessons","music theory"],"founder":{"@id":BASE+"/#person"},"sameAs":SAME}
+        _LBC[0]='<script type="application/ld+json">'+json.dumps(_LB,ensure_ascii=False)+'</script></head>'
+    return _LBC[0]
+import os as _os
+class _HW2(_HW):
+    def write(s,t):
+        if isinstance(t,str) and "#business" not in t:
+            _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+            if _pth.startswith("ar/"): _pth=_pth[3:]
+            if _pth=="index.html": _sl="index"
+            elif _pth.endswith("/index.html"): _sl=_pth[:-11]
+            else: _sl=""
+            if _sl in _LB_SLUGS: t=t.replace("</head>",_lb_tag(),1)
+        return super().write(t)
+def _open2(p,m="r",*a,**k):
+    f=_oo(p,m,*a,**k)
+    if ("w" in m and str(p).endswith("index.html")):
+        _h=_HW2(f); _h._p=str(p); return _h
+    return f
+_bi.open=_open2
