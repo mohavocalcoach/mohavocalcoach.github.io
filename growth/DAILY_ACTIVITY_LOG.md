@@ -15,3 +15,6 @@
 - 07:00 Yandex Webmaster sitemap tool: still read-only outage. Status: OPEN.
 - 07:00 Bing Webmaster: 2 known sitemaps, 0 errors, 108 URLs discovered, sitemap.xml Success, last crawl 11/25. No change.
 - 07:02 Published guide "Hijaz and Nahawand Practice" EN+AR at /hijaz-and-nahawand-for-singers-and-oud-players/. Verified live HTTP 200. Status: DONE.
+- 08:15 User direction (Dec 1): be findable for in-person voice coaching in Cairo, not only online. Published 2 Cairo local pages EN+AR: /vocal-coach-cairo/ and /oud-teacher-cairo/ (in-person by arrangement, no address, no studio names). Verified live HTTP 200. Status: DONE.
+- 08:15 Added LocalBusiness (ProfessionalService) JSON-LD with addressLocality Cairo only (no street, no phone, no geo) on homepage, contact and the Cairo pages, EN+AR. Verified live. Status: DONE.
+- 08:16 Google Maps check: no existing "Moha Vocal Coach" profile in Cairo. Status: CONFIRMED (ready for a new Google Business Profile once the user approves and verifies).
