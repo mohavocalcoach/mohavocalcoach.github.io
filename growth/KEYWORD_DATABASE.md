@@ -1,8 +1,8 @@
 # Keyword database
 
-Updated: 2026-11-26 12:10 Cairo. Search volume is not measured yet: there is no Search Console data. Volume and ranking columns stay "unknown" until real data exists. No ranking is promised.
+Updated: 2026-12-01 07:05 Cairo. Search Console now reports totals (last 7 days, checked 2026-12-01): 3 clicks, 39 impressions, CTR 7.7%, average position 10.1. Per-query rows are not shown yet, so volume and ranking columns stay "unknown". No ranking is promised.
 
-Status key: LIVE = page published. INDEXED = shown as "URL is on Google" in Search Console URL Inspection. Only home and /ar/ are INDEXED so far.
+Status key: LIVE = page published. INDEXED = in the Search Console Pages report. As of 2026-12-01, 9 pages are INDEXED: /, /ar/, /singing-lessons/, /vocal-coaching/, /intervals-and-chord-function-for-intermediate-musicians/, /guitar-clean-chord-changes-and-barre-chords/, /piano-hand-independence-and-voicing/, /oud-right-hand-technique-for-intermediate-players/, /mixed-voice-and-register-transitions/.
 
 | Keyword (target) | Intent | Page (EN) | Status | Volume | Rank |
 |---|---|---|---|---|---|
