@@ -27,3 +27,11 @@
 - 18:35 Published head-term page /vocal-coach/ EN+AR ("Vocal Coach in Cairo and Online" / مدرب صوت في القاهرة وأونلاين), price-free, LocalBusiness JSON-LD, approved in-person wording. Verified live HTTP 200.
 - 18:35 Retitled homepage EN+AR to lead with the head term ("Vocal Coach in Cairo and Online | Moha Vocal Coach" / "مدرب صوت في القاهرة وأونلاين | محمد ناصر") + in-person meta descriptions. Verified live.
 - 18:35 Internal links added: homepage -> /vocal-coach/ + Cairo pages; /vocal-coach/ -> Cairo page, singing lessons, about. llms.txt updated. IndexNow 200.
+## 2026-12-02
+- 07:11 Rank re-measurement (signed-out Google, gl=eg, pages 1-5): "moha vocal coach" #1 (homepage, /vocal-coaching/ also page 1); "محمد ناصر مدرب صوت" /ar/ mid-page-1; "online vocal coach Egypt" #5 (/vocal-coaching/, /ar/ ~#41); "مدرب صوت اونلاين مصر" #19 (/ar/). Not in top 50: مدرب صوت, vocal coach (EG+US), مدرب صوت مصر, vocal coach Egypt, مدرب صوت في القاهرة, vocal coach Cairo, مدرب صوت اونلاين, online vocal coach.
+- 07:18 Competitor teardown (Sherif El Dabaa and Cairo SERP leaders) reported to main; directory targets flagged for marketing (serviceorca, nalx.app, apprentus, myprivatetutor, Lessonface).
+- 07:18 GBP services list saved: Vocal coaching, Singing lessons, Oud lessons, Piano lessons, Guitar lessons, Music theory lessons.
+- 07:24 GBP checks answered to main: profile name kept exactly "Moha Vocal Coach" (keyword phrases only in services/titles/bios); service-area eligibility for in-person lessons still unsettled (one question sent); instagram.com/mohavocalcoach (no underscore) NOT confirmed as his - recorded handle is instagram.com/moha_vocal_coach; facebook.com/mohavocalcoach confirmed his.
+- 07:48 Published /pop-vocal-coach/ EN+AR ("Pop Vocal Coach in Cairo and Online" / "مدرب صوت بوب في القاهرة وأونلاين"), price-free, approved facts only (pop style from confirmed styles, in-person wording, opera line, no names/clients/reviews). Internal links: homepage EN+AR, /vocal-coach/ related links, llms.txt. Verified live HTTP 200, titles correct, no price strings. Status: DONE.
+- 07:49 IndexNow POST for /pop-vocal-coach/ EN+AR returned 200.
+- 07:49 GBP description updated: appended "ويدرّس البوب والغناء التجاري أيضاً." (now 729/750 chars), saved and verified in panel. Status: DONE.
