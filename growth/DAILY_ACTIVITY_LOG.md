@@ -35,3 +35,5 @@
 - 07:48 Published /pop-vocal-coach/ EN+AR ("Pop Vocal Coach in Cairo and Online" / "مدرب صوت بوب في القاهرة وأونلاين"), price-free, approved facts only (pop style from confirmed styles, in-person wording, opera line, no names/clients/reviews). Internal links: homepage EN+AR, /vocal-coach/ related links, llms.txt. Verified live HTTP 200, titles correct, no price strings. Status: DONE.
 - 07:49 IndexNow POST for /pop-vocal-coach/ EN+AR returned 200.
 - 07:49 GBP description updated: appended "ويدرّس البوب والغناء التجاري أيضاً." (now 729/750 chars), saved and verified in panel. Status: DONE.
+- 07:56 Published guide "Pop Singing Technique for Beginners" EN+AR at /pop-singing-technique-for-beginners/ (supports pop positioning cluster). Price-free, confirmed facts only. Internal links: pop-vocal-coach <-> guide both ways; auto-listed on /blog/ and in sitemap.xml. Verified live HTTP 200. IndexNow 200. Status: DONE.
+- 07:54 Console checks: GSC sitemaps still "Couldn't fetch" (no change); Yandex sitemap tool still read-only outage; Bing unchanged (2 sitemaps, 0 errors, 108 URLs discovered). No action needed.
