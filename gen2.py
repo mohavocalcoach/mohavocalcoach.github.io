@@ -254,6 +254,7 @@ def _llms():
 - [Vocal coach in Cairo and online]({BASE}/vocal-coach/)
 - [Pop vocal coach]({BASE}/pop-vocal-coach/)
 - [Vocal coach in Cairo]({BASE}/vocal-coach-cairo/)
+- [Singing lessons in Cairo]({BASE}/singing-lessons-cairo/)
 - [Singing lessons]({BASE}/singing-lessons/)
 - [Oud lessons]({BASE}/oud-lessons/)
 - [Piano lessons]({BASE}/piano-lessons/)
@@ -295,8 +296,23 @@ ART["pop-singing-technique-for-beginners"]=("Pop Singing Technique for Beginners
  ["الغناء البوب قريب من الكلام، ولهذا يغنيه المبتدئون أحياناً بضغط زائد. التقنية الصحيحة تحافظ على صوت مرتخٍ وقريب من الكلام، لتغني حفلة كاملة دون تعب.","الوقفة والتنفس: قف مستقيماً وكتفاك مرتخيان. خذ نفساً منخفضاً تتسع معه الأضلاع السفلية، وأخرج الهواء بثبات. جُمل البوب طويلة غالباً، فخطط أين تأخذ النفس في كل أغنية قبل أن تغنيها كاملة.","الميكسد فويس: معظم لازمات البوب أعلى من مساحة الكلام. المزج المتوازن يتيح لك غناءها بقوة دون صراخ. تدرب على انزلاقات على \"نغ\" أو رعشة الشفاه عبر وسط مساحتك الصوتية قبل العمل على الأغنية نفسها.","الزخارف الصوتية السريعة: مجموعات سريعة من النغمات. تعلمها ببطء على حرف علة واحد أولاً، نغمة نغمة، ثم سرّع فقط عندما تصبح كل نغمة واضحة ومضبوطة.","الفرازة والأسلوب: البوب في طريقة إلقاء الكلمات. استمع لمغنيك المفضلين وقلّد التفاصيل الصغيرة: أين يكبحون الصوت، وأين يدفعونه، وكيف ينهون الجملة. ثم غنِّ الجملة نفسها بطريقتك.","أساسيات الميكروفون: حافظ على مسافة ثابتة، وأدر وجهك قليلاً في النغمات العالية، ولا تُجبر الصوت أمام الميكروفون. يستطيع المدرس أن يريك كيف يتصرف صوتك مع الميكروفون في الدرس.","اجعل جلسات التدريب قصيرة وتوقف إذا شعرت بتعب أو بحة في صوتك. الدروس أونلاين، وحضورية في القاهرة بالاتفاق. راسل "+EMAIL+" للحجز."])
 P["pop-singing-technique-for-beginners"]=ART["pop-singing-technique-for-beginners"]
 
+
+# --- Batch: Cairo singing-lessons page + style pages (user: full pace, 2026-12-02 PM) ---
+P["singing-lessons-cairo"]=("Singing Lessons in Cairo: In-Person and Online","دروس غناء في القاهرة: حضورية وأونلاين","Singing lessons in Cairo, in person and online","دروس غناء في القاهرة، حضوري وأونلاين",
+ "Singing lessons in Cairo with Mohamed Nasser (Moha Vocal Coach): in-person lessons by arrangement and online lessons, in Arabic or English, for children and adults.","دروس غناء في القاهرة مع محمد ناصر: دروس حضورية بالاتفاق ودروس أونلاين بالعربية أو الإنجليزية للأطفال والكبار.",
+ ["Moha is a vocal coach and singing teacher based in Cairo. He gives singing lessons in person in Cairo by arrangement, and online for students anywhere. He teaches in person in Cairo at leading music academies and specialised venues across Egypt, and works as a voice coach at the opera.","In-person lessons: the place and time are agreed directly with each student. He does not work from a public studio, so every lesson is arranged one-to-one.","Lessons cover breathing, pitch, tone, mixed voice, vocal health and songs the student chooses: Arabic songs, international songs, pop, jazz, musical theatre or soul, including Arabic vocal style and maqam.","He has 10 years of teaching experience, a Bachelor of Music Education from Helwan University (2020), and has taught in international schools. His students include children, beginners, and working singers.","To book a singing lesson in Cairo or online, send a message on WhatsApp or email "+EMAIL+" with your area, your level and what you want to work on."],
+ ["محمد ناصر مدرب صوت ومدرس غناء مقيم في القاهرة. يقدّم دروس غناء حضورية في القاهرة بالاتفاق، وأونلاين لطلاب في أي مكان. يدرّب حضورياً في القاهرة في أكاديميات موسيقى كبرى وأماكن متخصصة في مصر، ويعمل كمدرب صوت في الأوبرا.","الدروس الحضورية: يُتفق على المكان والوقت مباشرة مع كل طالب. لا يعمل من استوديو عام، لذلك يُرتَّب كل درس بشكل فردي.","تشمل الدروس التنفس ودقة النغمة وجودة الصوت والميكسد فويس وصحة الصوت، والعمل على أغنيات يختارها الطالب: أغانٍ عربية أو عالمية، بوب أو جاز أو مسرح غنائي أو سول، بما فيها الأسلوب الصوتي العربي والمقامات.","لديه 10 سنوات من خبرة التدريس، وبكالوريوس التربية الموسيقية من جامعة حلوان (2020)، ودرّس في مدارس دولية. طلابه أطفال ومبتدئون ومغنون محترفون.","لحجز درس غناء في القاهرة أو أونلاين، راسلنا على واتساب أو بالبريد "+EMAIL+" واذكر منطقتك ومستواك وما تريد العمل عليه."])
+P["musical-theatre-vocal-coach"]=("Musical Theatre Vocal Coach in Cairo and Online","مدرب صوت مسرح غنائي في القاهرة وأونلاين","Musical theatre vocal coaching","تدريب صوتي للمسرح الغنائي",
+ "Musical theatre vocal coaching with Moha: acting through song, healthy belt and mix, and audition preparation. In person in Cairo and online worldwide.","تدريب صوتي للمسرح الغنائي مع محمد ناصر: الأداء التمثيلي عبر الأغنية، والبيلت والمزج الصحي، والتحضير لاختبارات الأداء. حضوري في القاهرة وأونلاين.",
+ ["Moha is a vocal coach for musical theatre, based in Cairo. Musical theatre is one of the styles he teaches, alongside pop, jazz and soul. He teaches in person in Cairo at leading music academies and specialised venues across Egypt, and online for students worldwide, and works as a voice coach at the opera.","Musical theatre singing asks for clear words, acting through song, and a voice that stays healthy through repeated performances. Lessons work on all three together.","Technique work covers breath support, mixed voice, and a healthy approach to belt, so high, strong notes stay free and repeatable.","Repertoire and auditions: students bring the songs they are working on, and lessons prepare them for auditions and performances, including choosing cuts and building confidence on stage.","He has 10 years of teaching experience and a Bachelor of Music Education from Helwan University (2020). Lessons are one-to-one, in Arabic or English, for teens and adults. To book, send a message on WhatsApp or email "+EMAIL+"."],
+ ["محمد ناصر مدرب صوت للمسرح الغنائي، مقيم في القاهرة. المسرح الغنائي أحد الأساليب التي يدرّسها إلى جانب البوب والجاز والسول. يدرّب حضورياً في القاهرة في أكاديميات موسيقى كبرى وأماكن متخصصة في مصر، وأونلاين لطلاب في كل مكان، ويعمل كمدرب صوت في الأوبرا.","الغناء في المسرح الغنائي يتطلب كلمات واضحة وأداءً تمثيلياً عبر الأغنية وصوتاً يبقى سليماً عبر عروض متكررة. تعمل الدروس على الثلاثة معاً.","يغطي العمل التقني دعم النفس والميكسد فويس وطريقة صحية للبيلت، حتى تبقى النغمات العالية القوية حرة وقابلة للتكرار.","الريبيرتوار واختبارات الأداء: يحضر الطالب الأغنيات التي يعمل عليها، وتُعدّه الدروس لاختبارات الأداء والعروض، بما فيها اختيار المقاطع وبناء الثقة على المسرح.","لديه 10 سنوات من خبرة التدريس وبكالوريوس التربية الموسيقية من جامعة حلوان (2020). الدروس فردية بالعربية أو الإنجليزية للشباب والكبار. للحجز، راسلنا على واتساب أو بالبريد "+EMAIL+"."])
+P["jazz-vocal-coach"]=("Jazz Vocal Coach in Cairo and Online","مدرب صوت جاز في القاهرة وأونلاين","Jazz vocal coaching","تدريب صوتي للجاز",
+ "Jazz vocal coaching with Moha: swing feel, phrasing, scat and improvisation basics, and microphone style. In person in Cairo and online worldwide.","تدريب صوتي للجاز مع محمد ناصر: الإحساس المتأرجح والفرازة والسكات وأساسيات الارتجال وأسلوب الميكروفون. حضوري في القاهرة وأونلاين.",
+ ["Moha is a vocal coach for jazz singing, based in Cairo. Jazz is one of the styles he teaches, alongside pop, musical theatre and soul. He teaches in person in Cairo at leading music academies and specialised venues across Egypt, and online for students worldwide, and works as a voice coach at the opera.","Jazz singing is built on rhythm and phrasing: singing behind or ahead of the beat on purpose, and shaping a melody so it sounds personal.","Lessons cover swing feel, phrasing, clear diction, microphone style, and first steps in scat and improvisation, always on real songs the student chooses.","Ear and theory support: basic chord awareness and hearing guide tones help a jazz singer improvise. Simple exercises build this step by step.","He has 10 years of teaching experience and a Bachelor of Music Education from Helwan University (2020). Lessons are one-to-one, in Arabic or English. To book, send a message on WhatsApp or email "+EMAIL+"."],
+ ["محمد ناصر مدرب صوت للجاز، مقيم في القاهرة. الجاز أحد الأساليب التي يدرّسها إلى جانب البوب والمسرح الغنائي والسول. يدرّب حضورياً في القاهرة في أكاديميات موسيقى كبرى وأماكن متخصصة في مصر، وأونلاين لطلاب في كل مكان، ويعمل كمدرب صوت في الأوبرا.","يُبنى غناء الجاز على الإيقاع والفرازة: الغناء قبل النبضة أو بعدها عن قصد، وتشكيل اللحن ليبدو شخصياً.","تشمل الدروس الإحساس المتأرجح والفرازة ووضوح النطق وأسلوب الميكروفون، والخطوات الأولى في السكات والارتجال، دائماً على أغنيات حقيقية يختارها الطالب.","دعم الأذن والنظرية: الوعي الأساسي بالتآلفات وسماع النغمات المحورية يساعد مغني الجاز على الارتجال. تمارين بسيطة تبني هذا تدريجياً.","لديه 10 سنوات من خبرة التدريس وبكالوريوس التربية الموسيقية من جامعة حلوان (2020). الدروس فردية بالعربية أو الإنجليزية. للحجز، راسلنا على واتساب أو بالبريد "+EMAIL+"."])
+
 # --- LocalBusiness structured data for local Cairo search (no street address, no phone: locality only) ---
-_LB_SLUGS={"index","vocal-coach","pop-vocal-coach","vocal-coach-cairo","oud-teacher-cairo","contact"}
+_LB_SLUGS={"index","vocal-coach","pop-vocal-coach","vocal-coach-cairo","oud-teacher-cairo","contact","singing-lessons-cairo"}
 _LBC=[None]
 def _lb_tag():
     if _LBC[0] is None:
@@ -314,7 +330,7 @@ class _HW2(_HW):
             elif _pth.endswith("/index.html"): _sl=_pth[:-11]
             else: _sl=""
             if _sl in _LB_SLUGS: t=t.replace("</head>",_lb_tag(),1)
-            if _sl in ("vocal-coach","pop-vocal-coach","vocal-coach-cairo","oud-teacher-cairo"):
+            if _sl in ("vocal-coach","pop-vocal-coach","vocal-coach-cairo","oud-teacher-cairo","singing-lessons-cairo","musical-theatre-vocal-coach","jazz-vocal-coach"):
                 t=t.replace("From $20 per hour internationally, 600 EGP per hour in Egypt and 50 AED or SAR per hour in the Gulf.","Ask for the current rate when you book.")
                 t=t.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
             if _sl=="index":
@@ -336,6 +352,31 @@ class _HW2(_HW):
                     t=t.replace("</main>",'<p>صفحات ذات صلة: <a href="/ar/pop-singing-technique-for-beginners/">تقنية الغناء البوب للمبتدئين</a> · <a href="/ar/vocal-coach/">مدرب صوت في القاهرة وأونلاين</a></p></main>',1)
                 else:
                     t=t.replace("</main>",'<p>Related: <a href="/pop-singing-technique-for-beginners/">Pop singing technique for beginners</a> · <a href="/vocal-coach/">Vocal coach in Cairo and online</a></p></main>',1)
+            if _sl=="singing-lessons-cairo":
+                if _isar:
+                    t=t.replace("</main>",'<p>صفحات ذات صلة: <a href="/ar/vocal-coach-cairo/">مدرب صوت في القاهرة</a> · <a href="/ar/singing-lessons/">دروس الغناء</a> · <a href="/ar/pop-vocal-coach/">مدرب صوت بوب</a></p></main>',1)
+                else:
+                    t=t.replace("</main>",'<p>Related: <a href="/vocal-coach-cairo/">Vocal coach in Cairo</a> · <a href="/singing-lessons/">Singing lessons</a> · <a href="/pop-vocal-coach/">Pop vocal coach</a></p></main>',1)
+            if _sl=="vocal-coach-cairo":
+                if _isar:
+                    t=t.replace("</main>",'<p>صفحات ذات صلة: <a href="/ar/singing-lessons-cairo/">دروس غناء في القاهرة</a> · <a href="/ar/vocal-coach/">مدرب صوت في القاهرة وأونلاين</a> · <a href="/ar/oud-teacher-cairo/">مدرس عود في القاهرة</a></p></main>',1)
+                else:
+                    t=t.replace("</main>",'<p>Related: <a href="/singing-lessons-cairo/">Singing lessons in Cairo</a> · <a href="/vocal-coach/">Vocal coach in Cairo and online</a> · <a href="/oud-teacher-cairo/">Oud teacher in Cairo</a></p></main>',1)
+            if _sl=="singing-lessons":
+                if _isar:
+                    t=t.replace("</main>",'<p>صفحات ذات صلة: <a href="/ar/singing-lessons-cairo/">دروس غناء في القاهرة</a> · <a href="/ar/vocal-coach/">مدرب صوت في القاهرة وأونلاين</a> · <a href="/ar/pop-vocal-coach/">مدرب صوت بوب</a></p></main>',1)
+                else:
+                    t=t.replace("</main>",'<p>Related: <a href="/singing-lessons-cairo/">Singing lessons in Cairo</a> · <a href="/vocal-coach/">Vocal coach in Cairo and online</a> · <a href="/pop-vocal-coach/">Pop vocal coach</a></p></main>',1)
+            if _sl=="musical-theatre-vocal-coach":
+                if _isar:
+                    t=t.replace("</main>",'<p>صفحات ذات صلة: <a href="/ar/jazz-vocal-coach/">مدرب صوت جاز</a> · <a href="/ar/pop-vocal-coach/">مدرب صوت بوب</a> · <a href="/ar/vocal-coach/">مدرب صوت في القاهرة وأونلاين</a></p></main>',1)
+                else:
+                    t=t.replace("</main>",'<p>Related: <a href="/jazz-vocal-coach/">Jazz vocal coach</a> · <a href="/pop-vocal-coach/">Pop vocal coach</a> · <a href="/vocal-coach/">Vocal coach in Cairo and online</a></p></main>',1)
+            if _sl=="jazz-vocal-coach":
+                if _isar:
+                    t=t.replace("</main>",'<p>صفحات ذات صلة: <a href="/ar/musical-theatre-vocal-coach/">مدرب صوت مسرح غنائي</a> · <a href="/ar/pop-vocal-coach/">مدرب صوت بوب</a> · <a href="/ar/vocal-coach/">مدرب صوت في القاهرة وأونلاين</a></p></main>',1)
+                else:
+                    t=t.replace("</main>",'<p>Related: <a href="/musical-theatre-vocal-coach/">Musical theatre vocal coach</a> · <a href="/pop-vocal-coach/">Pop vocal coach</a> · <a href="/vocal-coach/">Vocal coach in Cairo and online</a></p></main>',1)
             if _sl=="pop-singing-technique-for-beginners":
                 if _isar:
                     t=t.replace("</main>",'<p>صفحات ذات صلة: <a href="/ar/pop-vocal-coach/">مدرب صوت بوب</a> · <a href="/ar/vocal-coach/">مدرب صوت في القاهرة وأونلاين</a> · <a href="/ar/blog/">كل المقالات</a></p></main>',1)
