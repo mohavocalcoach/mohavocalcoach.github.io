@@ -312,6 +312,10 @@ P["jazz-vocal-coach"]=("Jazz Vocal Coach in Cairo and Online","مدرب صوت �
  ["محمد ناصر مدرب صوت للجاز، مقيم في القاهرة. الجاز أحد الأساليب التي يدرّسها إلى جانب البوب والمسرح الغنائي والسول. يدرّب حضورياً في القاهرة في أكاديميات موسيقى كبرى وأماكن متخصصة في مصر، وأونلاين لطلاب في كل مكان، ويعمل كمدرب صوت في الأوبرا.","يُبنى غناء الجاز على الإيقاع والفرازة: الغناء قبل النبضة أو بعدها عن قصد، وتشكيل اللحن ليبدو شخصياً.","تشمل الدروس الإحساس المتأرجح والفرازة ووضوح النطق وأسلوب الميكروفون، والخطوات الأولى في السكات والارتجال، دائماً على أغنيات حقيقية يختارها الطالب.","دعم الأذن والنظرية: الوعي الأساسي بالتآلفات وسماع النغمات المحورية يساعد مغني الجاز على الارتجال. تمارين بسيطة تبني هذا تدريجياً.","لديه 10 سنوات من خبرة التدريس وبكالوريوس التربية الموسيقية من جامعة حلوان (2020). الدروس فردية بالعربية أو الإنجليزية. للحجز، راسلنا على واتساب أو بالبريد "+EMAIL+"."])
 
 # --- LocalBusiness structured data for local Cairo search (no street address, no phone: locality only) ---
+P["soul-vocal-coach"]=("Soul Vocal Coach in Cairo and Online","مدرب صوت سول في القاهرة وأونلاين","Soul vocal coaching","تدريب صوتي للسول",
+ "Soul vocal coaching with Moha: groove, melisma and riffs, tone, and emotional delivery. In person in Cairo and online worldwide.","تدريب صوتي للسول مع محمد ناصر: الجروف والميليزما والزخارف الصوتية وجودة الصوت والإحساس في الأداء. حضوري في القاهرة وأونلاين.",
+ ["Moha is a vocal coach for soul singing, based in Cairo. Soul is one of the styles he teaches, alongside pop, jazz and musical theatre. He teaches in person in Cairo at leading music academies and specialised venues across Egypt, and online for students worldwide, and works as a voice coach at the opera.","Soul singing asks for a warm, full tone and an honest, emotional delivery. Lessons build both, starting from songs the student loves.","Technique work covers breath support, mixed voice, and control of dynamics, so soft lines and powerful climaxes both stay free and in tune.","Style work covers groove, phrasing behind the beat, and melisma and riffs, learned slowly first and then at tempo.","He has 10 years of teaching experience and a Bachelor of Music Education from Helwan University (2020). Lessons are one-to-one, in Arabic or English. To book, send a message on WhatsApp or email "+EMAIL+"."],
+ ["محمد ناصر مدرب صوت للسول، مقيم في القاهرة. السول أحد الأساليب التي يدرّسها إلى جانب البوب والجاز والمسرح الغنائي. يدرّب حضورياً في القاهرة في أكاديميات موسيقى كبرى وأماكن متخصصة في مصر، وأونلاين لطلاب في كل مكان، ويعمل كمدرب صوت في الأوبرا.","غناء السول يتطلب صوتاً دافئاً ممتلئاً وأداءً صادقاً مليئاً بالإحساس. تبني الدروس الاثنين معاً بدءاً من أغنيات يحبها الطالب.","يغطي العمل التقني دعم النفس والميكسد فويس والتحكم في الشدة، حتى تبقى الجُمل الهادئة والذروات القوية حرة ومضبوطة.","يغطي عمل الأسلوب الجروف والفرازة خلف النبضة والميليزما والزخارف الصوتية، وتُتعلم ببطء أولاً ثم بالإيقاع الكامل.","لديه 10 سنوات من خبرة التدريس وبكالوريوس التربية الموسيقية من جامعة حلوان (2020). الدروس فردية بالعربية أو الإنجليزية. للحجز، راسلنا على واتساب أو بالبريد "+EMAIL+"."])
 _LB_SLUGS={"index","vocal-coach","pop-vocal-coach","vocal-coach-cairo","oud-teacher-cairo","contact","singing-lessons-cairo"}
 _LBC=[None]
 def _lb_tag():
@@ -330,7 +334,7 @@ class _HW2(_HW):
             elif _pth.endswith("/index.html"): _sl=_pth[:-11]
             else: _sl=""
             if _sl in _LB_SLUGS: t=t.replace("</head>",_lb_tag(),1)
-            if _sl in ("vocal-coach","pop-vocal-coach","vocal-coach-cairo","oud-teacher-cairo","singing-lessons-cairo","musical-theatre-vocal-coach","jazz-vocal-coach"):
+            if _sl in ("vocal-coach","pop-vocal-coach","vocal-coach-cairo","oud-teacher-cairo","singing-lessons-cairo","musical-theatre-vocal-coach","jazz-vocal-coach","soul-vocal-coach"):
                 t=t.replace("From $20 per hour internationally, 600 EGP per hour in Egypt and 50 AED or SAR per hour in the Gulf.","Ask for the current rate when you book.")
                 t=t.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
             if _sl=="index":
@@ -377,6 +381,11 @@ class _HW2(_HW):
                     t=t.replace("</main>",'<p>صفحات ذات صلة: <a href="/ar/musical-theatre-vocal-coach/">مدرب صوت مسرح غنائي</a> · <a href="/ar/pop-vocal-coach/">مدرب صوت بوب</a> · <a href="/ar/vocal-coach/">مدرب صوت في القاهرة وأونلاين</a></p></main>',1)
                 else:
                     t=t.replace("</main>",'<p>Related: <a href="/musical-theatre-vocal-coach/">Musical theatre vocal coach</a> · <a href="/pop-vocal-coach/">Pop vocal coach</a> · <a href="/vocal-coach/">Vocal coach in Cairo and online</a></p></main>',1)
+            if _sl=="soul-vocal-coach":
+                if _isar:
+                    t=t.replace("</main>",'<p>صفحات ذات صلة: <a href="/ar/jazz-vocal-coach/">مدرب صوت جاز</a> · <a href="/ar/pop-vocal-coach/">مدرب صوت بوب</a> · <a href="/ar/vocal-coach/">مدرب صوت في القاهرة وأونلاين</a></p></main>',1)
+                else:
+                    t=t.replace("</main>",'<p>Related: <a href="/jazz-vocal-coach/">Jazz vocal coach</a> · <a href="/pop-vocal-coach/">Pop vocal coach</a> · <a href="/vocal-coach/">Vocal coach in Cairo and online</a></p></main>',1)
             if _sl=="pop-singing-technique-for-beginners":
                 if _isar:
                     t=t.replace("</main>",'<p>صفحات ذات صلة: <a href="/ar/pop-vocal-coach/">مدرب صوت بوب</a> · <a href="/ar/vocal-coach/">مدرب صوت في القاهرة وأونلاين</a> · <a href="/ar/blog/">كل المقالات</a></p></main>',1)
