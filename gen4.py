@@ -203,3 +203,97 @@ def _write34(s,t):
         out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
     return s.f.write(out)
 _HW2.write=_write34
+
+
+# --- Batch 35: arabic singing lessons + oud lessons for adults + how to sing with a microphone guide (2026-12-03) ---
+P["arabic-singing-lessons"]=("Arabic Singing Lessons","دروس الغناء العربي","Arabic singing lessons online and in Cairo","دروس غناء عربي أونلاين وفي القاهرة",
+ "Arabic singing lessons: classical Arabic song, tarab, maqam and diction, for Arabic speakers and for singers learning the style.",
+ "دروس غناء عربي: الأغنية العربية الكلاسيكية والطرب والمقام والإلقاء، للناطقين بالعربية ولمن يتعلم الأسلوب.",
+ ["Arabic singing is a repertoire and a set of habits, not only a language. A singer can be fluent in Arabic and still sing an Arabic song like a Western ballad, because the style asks for things that pop singing does not: a phrase that lands on a specific note rather than a general area, ornament that belongs to the maqam, and words that are understood before they are decorated.",
+  "The work starts with the maqam. Rast, Bayati, Hijaz and Nahawand carry most of the repertoire, and a singer who can hear where the phrase must end can learn a song from a recording in an evening instead of a month.",
+  "Then diction, which in Arabic is most of the style. Long vowels held on the note, consonants placed clearly without breaking the line, and the difference between the way a word is spoken and the way it is sung. Colloquial and formal Arabic behave differently, and the choice is part of the interpretation rather than a detail.",
+  "Repertoire is chosen by voice, not by fame. A song recorded by a large voice can be transposed, simplified at the ornament, and sung by a smaller one, and it will still sound like the song. Singing it in the recorded key and copying every ornament is how a singer loses their own voice while learning someone else's.",
+  "For singers who do not speak Arabic, the order is different: the sounds first, then the meaning, then the ornament. A non-Arab singer who learns the ornament before the words sings something that sounds approximately Arabic and means nothing, and audiences hear the difference immediately.",
+  "Lessons work on one phrase at a time: hear it, sing it plainly, fix the vowels, then add ornament. Reading the transliteration is allowed for the first weeks and discouraged after that, because the words have to arrive from meaning rather than from letters.",
+  "Moha is a native Arabic speaker who teaches in Arabic or English, online or in person in Cairo by arrangement, and has 10 years of teaching experience with a Bachelor of Music Education from Helwan University (2020)."],
+ ["الغناء العربي ريبرتوار وعادات، لا لغة فقط. قد يكون المغني فصيحاً في العربية ويغني أغنية عربية كأنها أغنية غربية، لأن الأسلوب يطلب ما لا يطلبه البوب: جملة تنتهي على نغمة محددة لا على منطقة عامة، وزخرفة تنتمي إلى المقام، وكلمات تُفهم قبل أن تُزخرف.",
+  "العمل يبدأ بالمقام. الراست والبياتي والحجاز والنهاوند تحمل معظم الريبرتوار، ومن يسمع أين يجب أن تنتهي الجملة يتعلم أغنية من تسجيل في ليلة لا في شهر.",
+  "ثم الإلقاء، وهو في العربية معظم الأسلوب. الحروف الممدودة تُمسك على النغمة، والحروف الساكنة تُوضع بوضوح دون كسر الخط، وهناك فرق بين نطق الكلمة في الكلام ونطقها في الغناء. والعامية والفصحى تتصرفان بشكل مختلف، والاختيار جزء من التفسير لا تفصيل.",
+  "الريبرتوار يُختار بحسب الصوت لا بحسب الشهرة. أغنية سُجلت بصوت كبير يمكن نقلها وتبسيط زخرفتها وغناءها بصوت أصغر، وستبقى تبدو الأغنية نفسها. غناؤها في المقام المسجل وتقليد كل زخرفة هو كيف يفقد المغني صوته وهو يتعلم صوت غيره.",
+  "ولمن لا يتحدث العربية، الترتيب مختلف: الأصوات أولاً، ثم المعنى، ثم الزخرفة. ومن يتعلم الزخرفة قبل الكلمات يغني شيئاً يشبه العربية تقريباً ولا يعني شيئاً، والجمهور يسمع الفرق فوراً.",
+  "الدروس تعمل على جملة واحدة في المرة: اسمعها، وغنِّها بسيطة، وأصلح الحروف الممدودة، ثم أضف الزخرفة. القراءة من النقل الحرفي مسموحة في الأسابيع الأولى ومشجعة على تركها بعدها، لأن الكلمات يجب أن تأتي من المعنى لا من الحروف.",
+  "محمد ناصر متحدث أصلي بالعربية ويدرّس بالعربية أو الإنجليزية، أونلاين أو حضورياً في القاهرة بالاتفاق، ولديه 10 سنوات من خبرة التدريس وبكالوريوس التربية الموسيقية من جامعة حلوان (2020)."])
+P["oud-lessons-for-adults"]=("Oud Lessons for Adults","دروس العود للكبار","Oud lessons for adults: starting as a grown beginner","دروس العود للكبار: البداية في سن الرشد",
+ "Oud lessons for adults: choosing an instrument that fits your hands, the first maqam, practice that fits a working week, and why adults move fast on oud.",
+ "دروس العود للكبار: اختيار آلة تناسب يدك، وأول مقام، وتدريب يناسب أسبوعاً مليئاً بالعمل، ولماذا يتقدم الكبار بسرعة على العود.",
+ ["Adults start the oud for a specific reason, usually a song they want to be able to accompany, and that reason is worth building the first months around. An adult with a goal learns faster than a child with a timetable, because the practice has somewhere to go.",
+  "The instrument has to fit the player. An oud with a very large body and a long scale is hard work for smaller hands, and a beginner does not need the most expensive instrument in the shop: a well set up oud that stays in tune and has a comfortable neck is what makes the first year possible.",
+  "The first month is one maqam, one position and one phrase. Rast is the usual starting point because it is close to a major scale and forgiving of small tuning errors. The right hand learns a single stroke pattern, and the left hand learns where the notes live in first position before it is asked to move.",
+  "Adults usually move faster than they expect. The ear is already full of Arabic music, the fingers are stronger than a child's, and the analytical side of an adult can understand why a phrase works rather than only copying it. What adults lack is time, and that is a scheduling problem rather than a talent problem.",
+  "Practice fits in twenty minutes: five minutes of open strings and strokes, ten on the phrase being learned, five playing something that is already enjoyable. Daily is better than long, and an oud left in its case for a week costs more than a week of progress.",
+  "Sore fingertips are normal for the first two weeks and pass. So does the wrist ache that comes from holding the neck too tightly; both are technique signals rather than reasons to stop.",
+  "Lessons cover the strokes, the maqamat that the repertoire actually uses, taqsim as a way of learning to move between phrases, and accompanying a singer if that is the goal. Moha teaches oud online or in person in Cairo by arrangement, in Arabic or English, and has 10 years of teaching experience."],
+ ["يبدأ الكبار العود لسبب محدد، عادةً أغنية يريدون أن يستطيعوا مصاحبتها، وهذا السبب يستحق أن تُبنى عليه الشهور الأولى. الكبير الذي لديه هدف يتعلم أسرع من طفل لديه جدول، لأن التدريب له وجهة.",
+  "الآلة يجب أن تناسب العازف. العود ذو الجسم الكبير جداً والمقاس الطويل متعب لليدين الصغيرتين، والمبتدئ لا يحتاج أغلى آلة في المحل: عود مضبوط جيداً يبقى في الضبط ورقبته مريحة هو ما يجعل السنة الأولى ممكنة.",
+  "الشهر الأول مقام واحد ووضع واحد وجملة واحدة. والراست هو نقطة البداية المعتادة لأنه قريب من سلم كبير ومتسامح مع أخطاء الضبط الصغيرة. اليد اليمنى تتعلم نمط ضربة واحداً، واليد اليسرى تتعلم أين تسكن النغمات في الوضع الأول قبل أن يُطلب منها الحركة.",
+  "الكبار عادةً يتقدمون أسرع مما يتوقعون. الأذن ممتلئة بالموسيقى العربية أصلاً، والأصابع أقوى من أصابع طفل، والجانب التحليلي عند الكبير يستطيع فهم لماذا تعمل الجملة لا تقليدها فقط. ما يفتقده الكبار هو الوقت، وهذه مشكلة تنظيم لا مشكلة موهبة.",
+  "التدريب يدخل في عشرين دقيقة: خمس دقائق أوتار مفتوحة وضربات، وعشر على الجملة التي تُتعلم، وخمس على شيء ممتع أصلاً. اليومي أفضل من الطويل، وعود يبقى في حقيبته أسبوعاً يكلف أكثر من أسبوع من التقدم.",
+  "ألم أطراف الأصابع طبيعي في الأسبوعين الأولين ويزول. وكذلك وجع الرسغ الذي يأتي من الإمساك بالرقبة بشدة؛ وكلاهما إشارة تقنية لا سبب للتوقف.",
+  "تشمل الدروس الضربات، والمقامات التي يستخدمها الريبرتوار فعلاً، والتقسيم كطريق لتعلم الانتقال بين الجمل، ومصاحبة المغني إن كان ذلك الهدف. ويدرّس محمد ناصر العود أونلاين أو حضورياً في القاهرة بالاتفاق، بالعربية أو الإنجليزية، ولديه 10 سنوات من خبرة التدريس."])
+ART["how-to-sing-with-a-microphone"]=("How to Sing With a Microphone","كيف تغني بالميكروفون","How to sing with a microphone","كيف تغني بالميكروفون",
+ "How to sing with a microphone: distance, plosives, monitoring, feedback, and why a mic changes how you should sing.",
+ "كيف تغني بالميكروفون: المسافة، والحروف المتفجرة، والمراقبة، والصدى، ولماذا يغيّر الميكروفون طريقة غنائك.",
+ ["A microphone is not a louder version of your voice. It hears the close sound, the breath, the consonants and the room, and it rewards a different technique from the one that works in a lesson with no amplification.",
+  "Distance is the first control. Close enough to hear the chest in the tone, far enough that consonants do not explode. Most singers work at a hand's width, and move in for quiet passages rather than getting louder.",
+  "Plosives are the commonest problem: p, b and t push a burst of air straight into the capsule and produce a thump. The fix is angle and distance, not less diction. Sing slightly across the mic rather than straight into it, and back off a few centimetres on the letters that pop.",
+  "Proximity effect is the useful side of being close: the low end gets fuller as you approach. That is why a singer can sound warm on a ballad by staying close and thinner on an upbeat song by stepping back, without changing anything about the voice itself.",
+  "Monitoring changes everything. If you cannot hear yourself, you will push, and pushing is what makes singers lose pitch and run out of breath in the second half of a set. Ask for the voice in the monitor before the first song, and ask for it again if the room changes.",
+  "Feedback is a technical problem, not a vocal one: the mic is hearing the speaker. Step behind the speaker rather than in front of it, and never point the mic at a monitor. No amount of technique fixes a mic that is aimed at its own output.",
+  "Handheld or stand: a stand lets the breath and the body work properly and is the better choice for anything demanding. A handheld gives freedom and lets a singer control distance with the hand, which is worth having for a wedding or a front-of-band set, but the hand has to stay steady and the mic has to stay off the mouth.",
+  "Practise with a mic before you need one: record yourself close and at a distance, listen for the pops and the breath noise, and find the distance where your voice sounds like you rather than like a louder version of you. Moha teaches this as part of performance preparation, online or in person in Cairo by arrangement."],
+ ["الميكروفون ليس نسخة أعلى من صوتك. هو يسمع الصوت القريب والنفس والحروف الساكنة والغرفة، ويكافئ تقنية مختلفة عن التي تنجح في درس بلا تضخيم.",
+  "المسافة هي التحكم الأول. قريب بما يكفي لتُسمع الصدر في النبرة، وبعيد بما يكفي ألا تنفجر الحروف الساكنة. ومعظم المغنين يعملون على مسافة كف، ويقتربون في المقاطع الهادئة بدل أن يعلوا.",
+  "الحروف المتفجرة هي المشكلة الأشهر: الباء والتاء والپاء تدفع دفعة هواء مباشرة إلى الكبسولة فتُنتج طرقعة. والحل هو الزاوية والمسافة لا تقليل الإلقاء. غنِّ عبر الميكروفون قليلاً لا فيه مباشرة، وابتعد سنتيمترات عند الحروف التي تفرقع.",
+  "تأثير القرب هو الوجه المفيد للاقتراب: الطرف المنخفض يصبح أمتلأ كلما اقتربت. ولهذا يستطيع المغني أن يبدو دافئاً في أغنية هادئة بالبقاء قريباً، وأن يبدو أخف في أغنية سريعة بالتراجع خطوة، دون تغيير شيء في الصوت نفسه.",
+  "المراقبة تغيّر كل شيء. إن لم تسمع نفسك ستدفع، والدفع هو ما يجعل المغنين يفقدون الضبط وينفد نفسهم في النصف الثاني من الوصلة. اطلب الصوت في المونيتور قبل الأغنية الأولى، واطلبه مرة أخرى إن تغيّرت الغرفة.",
+  "الصدى مشكلة تقنية لا صوتية: الميكروفون يسمع السماعة. قف خلف السماعة لا أمامها، ولا توجّه الميكروفون نحو مونيتور أبداً. ولا تقنية تصلح ميكروفوناً موجهاً إلى مخرجه.",
+  "محمول أم على حامل: الحامل يترك النفس والجسم يعملان بشكل صحيح وهو الخيار الأفضل لكل ما يحتاج جهداً. والمحمول يعطي حرية ويترك للمغني التحكم في المسافة بيده، وهو مفيد في فرح أو حفلة أمام فرقة، لكن اليد يجب أن تبقى ثابتة والميكروفون بعيداً عن الفم.",
+  "تدرّب بالميكروفون قبل أن تحتاجه: سجّل نفسك قريباً وعلى مسافة، واستمع إلى الطرقعة وضجيج النفس، وجد المسافة التي يبدو فيها صوتك صوتك لا نسخة أعلى منه. ويدرّس محمد ناصر ذلك ضمن التحضير للأداء، أونلاين أو حضورياً في القاهرة بالاتفاق."])
+P["how-to-sing-with-a-microphone"]=ART["how-to-sing-with-a-microphone"]
+_LB_SLUGS|={"arabic-singing-lessons","oud-lessons-for-adults"}
+_REL35={
+"arabic-singing-lessons":('<p>Related: <a href="/arabic-diction-for-singers/">Arabic diction for singers</a> · <a href="/tarab-and-mawwal-singing/">Tarab and mawwal singing</a> · <a href="/arabic-vocal-coach/">Arabic vocal coach</a></p>','<p>صفحات ذات صلة: <a href="/ar/arabic-diction-for-singers/">الإلقاء العربي للمغنين</a> · <a href="/ar/tarab-and-mawwal-singing/">الغناء بالطرب والموال</a> · <a href="/ar/arabic-vocal-coach/">مدرب صوت عربي</a></p>'),
+"oud-lessons-for-adults":('<p>Related: <a href="/oud-lessons/">Oud lessons</a> · <a href="/oud-for-beginners/">Oud for beginners</a> · <a href="/how-to-tune-an-oud/">How to tune an oud</a></p>','<p>صفحات ذات صلة: <a href="/ar/oud-lessons/">دروس العود</a> · <a href="/ar/oud-for-beginners/">العود للمبتدئين</a> · <a href="/ar/how-to-tune-an-oud/">كيف تضبط العود</a></p>'),
+"how-to-sing-with-a-microphone":('<p>Related: <a href="/performance-preparation-for-singers/">Performance preparation</a> · <a href="/singing-for-weddings-and-events/">Singing for weddings and events</a> · <a href="/recording-your-singing-at-home/">Recording your singing</a></p>','<p>صفحات ذات صلة: <a href="/ar/performance-preparation-for-singers/">التحضير للأداء</a> · <a href="/ar/singing-for-weddings-and-events/">الغناء في الأعراس والمناسبات</a> · <a href="/ar/recording-your-singing-at-home/">تسجيل غنائك في البيت</a></p>'),
+"oud-lessons":('<p>Related: <a href="/oud-lessons-for-adults/">Oud lessons for adults</a> · <a href="/oud-for-beginners/">Oud for beginners</a> · <a href="/oud-teacher-cairo/">Oud teacher in Cairo</a></p>','<p>صفحات ذات صلة: <a href="/ar/oud-lessons-for-adults/">دروس العود للكبار</a> · <a href="/ar/oud-for-beginners/">العود للمبتدئين</a> · <a href="/ar/oud-teacher-cairo/">مدرّس عود في القاهرة</a></p>'),
+"arabic-vocal-coach":('<p>Related: <a href="/arabic-singing-lessons/">Arabic singing lessons</a> · <a href="/arabic-diction-for-singers/">Arabic diction</a> · <a href="/tarab-and-mawwal-singing/">Tarab and mawwal</a></p>','<p>صفحات ذات صلة: <a href="/ar/arabic-singing-lessons/">دروس الغناء العربي</a> · <a href="/ar/arabic-diction-for-singers/">الإلقاء العربي</a> · <a href="/ar/tarab-and-mawwal-singing/">الطرب والموال</a></p>'),
+"performance-preparation-for-singers":('<p>Related: <a href="/how-to-sing-with-a-microphone/">Singing with a microphone</a> · <a href="/stage-fright-and-performance-anxiety-for-singers/">Stage fright</a> · <a href="/how-to-memorise-lyrics/">Memorising lyrics</a></p>','<p>صفحات ذات صلة: <a href="/ar/how-to-sing-with-a-microphone/">الغناء بالميكروفون</a> · <a href="/ar/stage-fright-and-performance-anxiety-for-singers/">رهبة المسرح</a> · <a href="/ar/how-to-memorise-lyrics/">حفظ الكلمات</a></p>'),
+"singing-for-weddings-and-events":('<p>Related: <a href="/how-to-sing-with-a-microphone/">Singing with a microphone</a> · <a href="/arabic-singing-lessons/">Arabic singing lessons</a> · <a href="/performance-preparation-for-singers/">Performance preparation</a></p>','<p>صفحات ذات صلة: <a href="/ar/how-to-sing-with-a-microphone/">الغناء بالميكروفون</a> · <a href="/ar/arabic-singing-lessons/">دروس الغناء العربي</a> · <a href="/ar/performance-preparation-for-singers/">التحضير للأداء</a></p>')}
+_pw35=_HW2.write
+class _Cap35:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write35(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw35(s,t)
+    cap=_Cap35(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw35(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s23=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s23 in _REL35 and "Related:" not in out and "صفحات ذات صلة" not in out:
+        _en,_ar=_REL35[_s23]
+        out=out.replace("</main>",(_ar if _a else _en)+"</main>",1)
+    if _s23 in ("arabic-singing-lessons","oud-lessons-for-adults"):
+        out=out.replace("From $20 per hour internationally, 600 EGP per hour in Egypt and 50 AED or SAR per hour in the Gulf.","Ask for the current rate when you book.")
+        out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
+    return s.f.write(out)
+_HW2.write=_write35
