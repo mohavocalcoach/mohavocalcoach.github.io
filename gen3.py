@@ -239,3 +239,73 @@ def _write17(s,t):
             out=out.replace('<a href="/vocal-coach/">Vocal coach in Cairo and online</a>','<a href="/singing-lessons-for-teens/">Singing lessons for teens</a>')
     return s.f.write(out)
 _HW2.write=_write17
+
+# --- Depth edit 18: singing-lessons + online-lessons get real sections (2026-12-03) ---
+_DEEP18={
+"singing-lessons":{
+ "en":[("h2","What private singing lessons are for"),
+  ("p","People come for three different reasons, and the lessons look different for each. Some want to sing the songs they love without feeling embarrassed. Some want range, control and a tone they can rely on. Some have a date: an audition, a wedding, a recording or a first gig."),
+  ("p","The first lesson is used to find out which of those you are, and to hear what the voice is doing now. Nothing is promised in advance, because the voice in the room sets the plan."),
+  ("h2","What a lesson contains"),
+  ("p","Every lesson has the same shape: a short warm-up, one piece of technique, and then songs. The technique is chosen for what you need that week, not from a fixed curriculum."),
+  ("p","The song is where the technique has to survive. If a phrase collapses in the song, the lesson goes back to that phrase, not back to the exercise."),
+  ("p","Lessons are one-to-one, in Arabic or English, online or in person in Cairo by arrangement, and they run every day of the week."),
+  ("h2","Practice between lessons"),
+  ("p","The most useful thing you can do between lessons is short and daily: ten to twenty minutes with one specific aim, rather than an hour of singing along to recordings."),
+  ("p","If you only have five minutes, warm up and work on the phrase you cannot sing yet. Leave the songs you already sing well for the days when you have more time.")],
+ "ar":[("h2","لماذا تُؤخذ دروس الغناء الخاصة"),
+  ("p","يأتي الناس لثلاثة أسباب مختلفة، ويختلف شكل الدرس مع كل سبب. بعضهم يريد أن يغنّي الأغاني التي يحبها دون إحراج. وبعضهم يريد مساحة وتحكماً ونبرة يمكن الاعتماد عليها. وبعضهم لديه موعد: اختبار أداء أو فرح أو تسجيل أو أول حفلة."),
+  ("p","يُستخدم الدرس الأول لمعرفة أي هؤلاء أنت، ولسماع ما يفعله الصوت الآن. لا شيء يُوعَد به مسبقاً، لأن الصوت الحاضر هو الذي يحدد الخطة."),
+  ("h2","ماذا يحتوي الدرس"),
+  ("p","كل درس له الشكل نفسه: إحماء قصير، ثم فكرة تقنية واحدة، ثم أغانٍ. والفكرة تُختار لما تحتاجه هذا الأسبوع، لا من منهج ثابت."),
+  ("p","الأغنية هي المكان الذي يجب أن تصمد فيه التقنية. وإذا انهارت جملة في الأغنية، يعود الدرس إلى تلك الجملة، لا إلى التمرين."),
+  ("p","الدروس فردية، بالعربية أو الإنجليزية، أونلاين أو حضورياً في القاهرة بالاتفاق، وتُقدَّم طوال أيام الأسبوع."),
+  ("h2","التدريب بين الدروس"),
+  ("p","أنفع ما تفعله بين الدروس قصير ويومي: من عشر إلى عشرين دقيقة بهدف واحد محدد، لا ساعة من الغناء مع التسجيلات."),
+  ("p","إذا كان لديك خمس دقائق فقط، فأحمِ صوتك واعمل على الجملة التي لا تستطيع غناءها بعد. واترك الأغاني التي تجيدها بالفعل للأيام التي فيها وقت أطول.")]},
+"online-lessons":{
+ "en":[("h2","How online lessons work"),
+  ("p","A lesson is a video call, one-to-one, with nothing recorded unless you record it yourself. You need a phone or a laptop with a camera, headphones, and a room where you can be heard without an audience."),
+  ("p","For instrument lessons the camera has to see your hands; for singing it has to see your posture and your mouth. Setting that up takes a minute and is worth doing once, properly."),
+  ("h2","What to have ready before the first lesson"),
+  ("p","For singing: a song you want to work on, and water. For piano or guitar: the instrument in tune. For oud: the oud tuned and the plectrum to hand. For theory: a notebook."),
+  ("p","Tell him your level and what you want to be able to do at the end. A lesson built on a real goal moves faster than one built on a general wish to improve."),
+  ("h2","Scheduling and time zones"),
+  ("p","Lessons are scheduled in Cairo time and run every day of the week, so students in the Gulf, Europe and further east can be placed at an hour that works for them."),
+  ("p","If a lesson has to move, a message on WhatsApp is enough; there is no booking system to fight with.")],
+ "ar":[("h2","كيف تسير الدروس أونلاين"),
+  ("p","الدرس مكالمة فيديو فردية، ولا يُسجَّل شيء إلا إذا سجّلته أنت بنفسك. تحتاج هاتفاً أو لابتوب بكاميرا وسماعات وغرفة يمكنك أن تُسمَع فيها دون جمهور."),
+  ("p","في دروس الآلات يجب أن ترى الكاميرا يديك، وفي الغناء يجب أن ترى وضعية جسمك وفمك. ضبط ذلك يأخذ دقيقة ويستحق أن يُفعل مرة واحدة بشكل صحيح."),
+  ("h2","ماذا تجهّز قبل الدرس الأول"),
+  ("p","للغناء: أغنية تريد العمل عليها وماء. للبيانو أو الجيتار: آلة مضبوطة. للعود: عود مضبوط وريشة في متناول اليد. للنظريات: دفتر."),
+  ("p","اذكر مستواك وما تريد أن تكون قادراً عليه في النهاية. الدرس المبني على هدف حقيقي يتقدم أسرع من درس مبني على رغبة عامة في التحسن."),
+  ("h2","المواعيد وفروق التوقيت"),
+  ("p","تُحدد المواعيد بتوقيت القاهرة وتُقدَّم طوال أيام الأسبوع، فيمكن وضع موعد مناسب للطلاب في الخليج وأوروبا وما هو أبعد شرقاً."),
+  ("p","وإذا لزم تغيير موعد، فرسالة على واتساب تكفي؛ لا يوجد نظام حجز معقّد.")]}}
+_pw18=_HW2.write
+class _Cap18:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write18(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw18(s,t)
+    cap=_Cap18(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw18(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s6=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s6 in _DEEP18 and '<p class="cta">' in out:
+        parts=[]
+        for tag,txt in _DEEP18[_s6]["ar" if _a else "en"]:
+            parts.append("<%s>%s</%s>"%(tag,txt,tag))
+        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+    return s.f.write(out)
+_HW2.write=_write18
