@@ -768,3 +768,4 @@ def _deepwrite(s,t):
             t=t.replace('<p class="cta">',_deepsec(_s2,_a)+'<p class="cta">',1)
     return _prevwrite(s,t)
 _HW2.write=_deepwrite
+exec(open("gen3.py",encoding="utf-8").read())
