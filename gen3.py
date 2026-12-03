@@ -396,3 +396,71 @@ def _write19(s,t):
         out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
     return s.f.write(out)
 _HW2.write=_write19
+
+# --- Depth edit 20: oud-lessons + music-theory get real sections (2026-12-03) ---
+_DEEP20={
+"oud-lessons":{
+ "en":[("h2","Starting the oud"),
+  ("p","The oud has no frets, so the first job is not speed but finding a note reliably. Beginners learn to tune by ear against a reference, to hold the instrument without clamping the soundboard, and to place the left hand by listening rather than by looking."),
+  ("p","The risha comes next: how it is held, how much of it touches the strings, and how the same note changes when the angle of the pick changes. Most of what sounds unpolished in a beginner's playing is in the right hand, not the left."),
+  ("h2","Maqam on the oud"),
+  ("p","Arabic repertoire is built on maqam rather than on a Western scale, and the oud is where that becomes physical. The quarter-tone positions are found by ear and by muscle memory, and they are learned inside phrases rather than as isolated intervals."),
+  ("p","Work usually starts with Rast, Bayati and Hijaz, then moves to Nahawand and Kurd, and to the modulations between them that make a taqsim sound like Arabic music rather than a scale study."),
+  ("h2","Playing with other people"),
+  ("p","Once a few pieces are steady, the oud is used for what it does best: accompanying a singer, following a maqam, and filling the space between phrases. That is a separate skill from playing solo, and it is practised against a singer's line rather than alone."),
+  ("p","Lessons are one-to-one, online or in person in Cairo by arrangement, in Arabic or English, for children and adults.")],
+ "ar":[("h2","البداية على العود"),
+  ("p","العود بلا دساتين، لذلك المهمة الأولى ليست السرعة بل الوصول إلى النغمة بثقة. يتعلم المبتدئ ضبط العود بالسمع على نغمة مرجعية، ومسك الآلة دون كتم صندوق الصوت، ووضع اليد اليسرى بالسماع لا بالنظر."),
+  ("p","تأتي الريشة بعد ذلك: كيف تُمسك، وكم تلامس من الأوتار، وكيف تتغير النغمة نفسها عندما تتغير زاوية الريشة. معظم ما يبدو غير مصقول في عزف المبتدئ في اليد اليمنى لا اليسرى."),
+  ("h2","المقام على العود"),
+  ("p","الريبرتوار العربي مبني على المقام لا على السلّم الغربي، والعود هو المكان الذي يصبح فيه ذلك جسدياً. مواضع ربع التون تُوجد بالسمع وبالذاكرة العضلية، وتُتعلَّم داخل الجُمل لا كمسافات منفصلة."),
+  ("p","يبدأ العمل عادة براست وبياتي وحجاز، ثم ينتقل إلى نهاوند وكرد، وإلى التحويل بينها وهو ما يجعل التقاسيم تبدو موسيقى عربية لا دراسة سلالم."),
+  ("h2","العزف مع الآخرين"),
+  ("p","بعد أن تستقر بعض المقطوعات، يُستخدم العود لما يجيده: مصاحبة مغنٍّ، واتباع مقام، وملء المسافة بين الجُمل. وهذه مهارة منفصلة عن العزف المنفرد، وتُتدرَّب على خط غناء لا وحدها."),
+  ("p","الدروس فردية، أونلاين أو حضورياً في القاهرة بالاتفاق، بالعربية أو الإنجليزية، للأطفال والكبار.")]},
+"music-theory":{
+ "en":[("h2","What theory is for"),
+  ("p","Theory is not a separate subject from playing. It is the naming system that lets you hear a chord change, recognise why a phrase sounds finished, and talk to other musicians without pointing at the keyboard."),
+  ("p","It is also what makes learning by ear faster: once you can name what you are hearing, you can remember it and find it again."),
+  ("h2","Where lessons start"),
+  ("p","The starting point is your instrument, not a textbook page. A pianist usually starts from intervals and chord function, a guitarist from the same intervals laid out on the neck, a singer from scales and key and where the voice sits, and an oud player from maqam and the ajnas inside it."),
+  ("p","Reading is taught when it is needed for what you actually want to do: a school exam, a choir, a band, or a piece you cannot learn by ear."),
+  ("h2","How it connects to the other lessons"),
+  ("p","Students who take theory alongside instrument or singing lessons usually move faster, because the same idea is met twice in one week, once at the instrument and once on paper."),
+  ("p","Theory lessons are one-to-one, online, in Arabic or English, and they can be short: twenty to thirty minutes is enough for one clear idea and its exercise.")],
+ "ar":[("h2","لماذا تُدرس النظرية"),
+  ("p","النظرية ليست مادة منفصلة عن العزف. هي نظام التسمية الذي يتيح لك أن تسمع تغيّر الكورد، وتعرف لماذا تبدو الجملة منتهية، وتتكلم مع موسيقيين آخرين دون أن تشير إلى الكيبورد."),
+  ("p","وهي أيضاً ما يجعل التعلم بالسمع أسرع: عندما تستطيع تسمية ما تسمعه تستطيع تذكّره وإيجاده مرة أخرى."),
+  ("h2","من أين تبدأ الدروس"),
+  ("p","نقطة البداية آلتك لا صفحة في كتاب. عازف البيانو يبدأ عادة من المسافات ووظيفة الكورد، وعازف الجيتار من المسافات نفسها موزعة على الرقبة، والمغني من السلالم والمقام وأين يجلس صوته، وعازف العود من المقام والأجناس داخله."),
+  ("p","تُدرّس القراءة عندما تحتاجها لما تريد فعله فعلاً: امتحان مدرسي أو كورال أو فرقة أو مقطوعة لا تستطيع تعلمها بالسمع."),
+  ("h2","كيف تتصل ببقية الدروس"),
+  ("p","الطلاب الذين يأخذون النظرية مع دروس الآلة أو الغناء يتقدمون أسرع عادة، لأن الفكرة نفسها تُقابَل مرتين في الأسبوع: مرة على الآلة ومرة على الورق."),
+  ("p","دروس النظرية فردية وأونلاين بالعربية أو الإنجليزية، ويمكن أن تكون قصيرة: من عشرين إلى ثلاثين دقيقة تكفي لفكرة واحدة واضحة وتمرينها.")]}}
+_pw20=_HW2.write
+class _Cap20:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write20(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw20(s,t)
+    cap=_Cap20(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw20(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s8=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s8 in _DEEP20 and '<p class="cta">' in out:
+        parts=[]
+        for tag,txt in _DEEP20[_s8]["ar" if _a else "en"]:
+            parts.append("<%s>%s</%s>"%(tag,txt,tag))
+        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+    return s.f.write(out)
+_HW2.write=_write20
