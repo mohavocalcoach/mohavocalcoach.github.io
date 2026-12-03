@@ -406,3 +406,94 @@ def _write36(s,t):
         out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
     return s.f.write(out)
 _HW2.write=_write36
+
+
+# --- Batch 37: guitar lessons for adults + online sight-singing lessons + how to read a chord chart guide (2026-12-03) ---
+P["guitar-lessons-for-adults"]=("Guitar Lessons for Adults","دروس الجيتار للكبار","Guitar lessons for adults: starting late, playing soon","دروس جيتار للكبار: البداية متأخراً والعزف سريعاً",
+ "Guitar lessons for adults: the first chords, why barre chords come later, acoustic or electric, and practice that fits a working week.",
+ "دروس جيتار للكبار: أول الكوردات، ولماذا تأتي كوردات البار لاحقاً، وأكوستيك أم كهربائي، وتدريب يناسب أسبوع العمل.",
+ ["Adults come to the guitar with a song in mind, and the fastest route to that song is not the one in a beginner book. Three or four open chords in one key, one strumming pattern, and a song that uses them will teach more in a month than a page of exercises.",
+  "Fingertips hurt for the first ten days and then stop. That is normal, it is the reason short daily practice beats one long session, and it is worth telling a beginner before it happens rather than after, because most adults who quit in the first month quit over pain they thought meant something was wrong.",
+  "Barre chords are a milestone, not a starting point. They need hand strength that arrives through months of open chords, and an adult who is handed an F barre in week two usually concludes their hands are too small. They are not: the guitar's action is usually too high, or the string gauge is too heavy.",
+  "Acoustic or electric is a practical question rather than an artistic one. Electric guitars are easier on the fingers and quieter unplugged, which matters in a flat; acoustics reward strumming and singing. A beginner who wants to accompany themselves should start acoustic, and a beginner who wants to play lead lines should start electric.",
+  "Strumming and fingerstyle are two different right hands. Strumming comes first for most adults because it gets a song happening quickly. Fingerstyle suits anyone who wants to accompany quiet singing or play Arabic and classical repertoire, and it is easier to learn after a few months of strumming than instead of it.",
+  "Practice fits in twenty minutes: five on chord changes with a metronome, ten on the song, five on whatever is hard in it. Changing between two chords in time is the skill that unlocks everything, and it is trained by changing between them slowly and in rhythm, not by playing them one at a time.",
+  "Moha teaches guitar online or in person in Cairo by arrangement, in Arabic or English, for children and adults, and has 10 years of teaching experience with a Bachelor of Music Education from Helwan University (2020)."],
+ ["يأتي الكبار إلى الجيتار ولديهم أغنية في ذهنهم، وأسرع طريق إليها ليس الطريق الذي في كتاب المبتدئين. ثلاثة أو أربعة كوردات مفتوحة في مقام واحد، ونمط ضرب واحد، وأغنية تستخدمها، تعلّم في شهر أكثر من صفحة تمارين.",
+  "أطراف الأصابع تؤلم في الأيام العشرة الأولى ثم يتوقف الألم. هذا طبيعي، وهو سبب تفوق التدريب اليومي القصير على جلسة طويلة، ويستحق أن يُقال للمبتدئ قبل أن يحدث لا بعده، لأن معظم من يتوقفون في الشهر الأول يتوقفون بسبب ألم ظنوا أنه يعني خطأً ما.",
+  "كوردات البار محطة لا نقطة بداية. تحتاج قوة يد تأتي بعد شهور من الكوردات المفتوحة، والكبير الذي يُعطى بار فا في الأسبوع الثاني يستنتج عادةً أن يديه صغيرتان. وليستا كذلك: المسافة في الجيتار عالية عادةً، أو الأوتار ثقيلة.",
+  "أكوستيك أم كهربائي سؤال عملي لا فني. الكهربائي أسهل على الأصابع وأهدأ دون تضخيم، وهذا يهم في شقة؛ والأكوستيك يكافئ الضرب والغناء. ومن يريد مصاحبة نفسه يبدأ أكوستيك، ومن يريد عزف الخطوط يبدأ كهربائي.",
+  "الضرب والأصابع يدان يمينان مختلفتان. الضرب أولاً لمعظم الكبار لأنه يجعل أغنية تحدث سريعاً. والأصابع تناسب من يريد مصاحبة غناء هادئ أو عزف ريبرتوار عربي وكلاسيكي، وهي أسهل تعلماً بعد شهور من الضرب لا بدلاً منه.",
+  "التدريب يدخل في عشرين دقيقة: خمس على تغييرات الكوردات مع المترونوم، وعشر على الأغنية، وخمس على الصعب فيها. والانتقال بين كوردين في الوقت هو المهارة التي تفتح كل شيء، وتُدرَّب بالانتقال بينهما ببطء وفي إيقاع، لا بعزف كل منهما منفرداً.",
+  "ويدرّس محمد ناصر الجيتار أونلاين أو حضورياً في القاهرة بالاتفاق، بالعربية أو الإنجليزية، للأطفال والكبار، ولديه 10 سنوات من خبرة التدريس وبكالوريوس التربية الموسيقية من جامعة حلوان (2020)."])
+P["online-sight-singing-lessons"]=("Online Sight-Singing Lessons","دروس الغناء من النوتة أونلاين","Online sight-singing lessons: read music with your voice","دروس الغناء من النوتة أونلاين: اقرأ الموسيقى بصوتك",
+ "Online sight-singing lessons: rhythm first, intervals by name, solfege or numbers, and reading new material every session.",
+ "دروس الغناء من النوتة أونلاين: الإيقاع أولاً، والمسافات بالاسم، والسولفيج أو الأرقام، وقراءة مادة جديدة في كل جلسة.",
+ ["Sight-singing is the skill that makes a singer independent of recordings. A singer who reads can learn a song from a page in an evening, join a choir or a studio session without being taught every line by ear, and hear what a melody does before singing it.",
+  "Lessons start with rhythm, not pitch. The rhythm is clapped and counted out loud, then sung on a single note, before any melody is read. Most beginners who think they cannot sight-sing are reading rhythm badly, and pitch is not the problem at all.",
+  "Then intervals, named and measured. A singer who can hear a third, a fifth and an octave and say which is which can find a melody line from a reference note instead of hunting for it. That is the whole mechanism of reading at sight, and it is trainable in a few months of short sessions.",
+  "Solfege or numbers, but one of them. Movable-do solfege sings better because vowels carry pitch; numbers transpose more easily because 1 to 7 do not move with the key. The choice matters less than staying with it long enough to become fluent.",
+  "Material is new every session. Reading is trained by reading unfamiliar lines, not by repeating the same one until it is memorised, and a lesson that only uses new material is the reason progress is visible from week to week.",
+  "Lessons also cover the practical habits: scanning a line before starting for the biggest leap and the accidentals, keeping the eyes a beat ahead of the voice, and continuing through a wrong note instead of stopping, which is the habit that separates a reader from a student.",
+  "It is taught alongside ear training and theory, because the three reinforce each other: the ear names what the eye reads, and the theory explains why the line goes where it goes. Moha teaches online, or in person in Cairo by arrangement, in Arabic or English."],
+ ["الغناء من النوتة هو المهارة التي تجعل المغني مستقلاً عن التسجيلات. من يقرأ يستطيع تعلم أغنية من صفحة في ليلة، والانضمام إلى كورال أو جلسة تسجيل دون أن يُلقَّن كل سطر بالسمع، وسماع ما يفعله اللحن قبل غنائه.",
+  "الدروس تبدأ بالإيقاع لا بالنغمة. الإيقاع يُصفَّق ويُعدّ بصوت عالٍ، ثم يُغنى على نغمة واحدة، قبل قراءة أي لحن. ومعظم المبتدئين الذين يظنون أنهم لا يستطيعون الغناء من النوتة يقرأون الإيقاع بشكل سيئ، والنغمة ليست المشكلة إطلاقاً.",
+  "ثم المسافات، مسمّاة ومقيسة. من يسمع الثالثة والخامسة والأوكتاف ويقول أيها أي، يجد سطر اللحن من نغمة مرجعية بدل البحث عنه. وهذا هو أساس القراءة من النظرة الأولى كله، وهو قابل للتدريب في شهور من جلسات قصيرة.",
+  "السولفيج أو الأرقام، لكن واحداً منهما. السولفيج المتحرك أسهل في الغناء لأن الحروف الممدودة تحمل النغمة؛ والأرقام أسهل في النقل لأن 1 إلى 7 لا تتحرك مع المقام. والاختيار أقل أهمية من البقاء عليه حتى يصبح تلقائياً.",
+  "المادة جديدة في كل جلسة. القراءة تُدرَّب بقراءة أسطر غير مألوفة، لا بتكرار السطر نفسه حتى يُحفظ، والدرس الذي يستخدم مادة جديدة فقط هو سبب أن التقدم مرئي من أسبوع لآخر.",
+  "تشمل الدروس العادات العملية أيضاً: مسح السطر قبل البدء بحثاً عن أكبر قفزة وعلامات التحويل، وإبقاء العينين نبضة قبل الصوت، والاستمرار بعد نغمة خاطئة بدل التوقف، وهي العادة التي تفصل القارئ عن الطالب.",
+  "تُدرَّس مع التدريب السمعي والنظرية، لأن الثلاثة تعزز بعضها: الأذن تسمي ما تقرأه العين، والنظرية تفسر لماذا يذهب السطر حيث يذهب. ويدرّس محمد ناصر أونلاين أو حضورياً في القاهرة بالاتفاق، بالعربية أو الإنجليزية."])
+ART["how-to-read-a-chord-chart"]=("How to Read a Chord Chart","كيف تقرأ ورقة الكوردات","How to read a chord chart","كيف تقرأ ورقة الكوردات",
+ "How to read a chord chart: what the symbols mean, slash chords, repeats, and how a singer or guitarist uses one in a rehearsal.",
+ "كيف تقرأ ورقة الكوردات: ماذا تعني الرموز، وكوردات الشرطة المائلة، والتكرارات، وكيف يستخدمها المغني أو العازف في بروفة.",
+ ["A chord chart is not sheet music and it is not meant to be complete. It gives the harmony and the shape of a song, and expects the player to supply the rhythm, the voicing and the accompaniment. That is why two musicians can follow the same chart and sound completely different.",
+  "The letter is the chord, the small letters are its quality: C is major, Cm is minor, C7 adds a seventh, Cmaj7 is a different seventh, Csus4 replaces the third. Diminished and half-diminished chords appear mostly in jazz and in Arabic-influenced arrangements, and they are worth learning last rather than first.",
+  "A slash is not division. C/G means a C chord with G in the bass, and it is there because the bass note matters to the harmony. Singers should read them, because the bass note is often the note a melody leans on at the end of a phrase.",
+  "Repeats and structure are written in words rather than bars: intro, verse, chorus, bridge, tag, and a repeat sign meaning play that section again. A chart that says 4x means four times, and a chart with no structure marks at all is a chart someone wrote for themselves.",
+  "The key signature tells you more than the chords do. In G major, G is home and D is the chord that wants to resolve back to it. Knowing which chord is home is what lets a singer find an ending, and what lets a guitarist hear when a substitution will work.",
+  "Numbers are the faster language. If a chart is written in Nashville numbers (1 4 5 6m), the song can be moved to any key without rewriting it, which is exactly what a singer needs when the recorded key does not fit. Many players write numbers over the letters for that reason.",
+  "In a rehearsal, the useful skill is reading ahead and marking. Find the chord that changes unexpectedly, write the count over it, and note where the song goes to the chorus. A chart marked up in pencil is worth more than a clean one, and a singer who can follow one can rehearse with a band on the first attempt."],
+ ["ورقة الكوردات ليست نوتة موسيقية وليست كاملة. تعطي الهارموني وشكل الأغنية، وتتوقع من العازف أن يوفر الإيقاع والتوزيع الصوتي والمصاحبة. ولهذا يستطيع موسيقيان اتباع الورقة نفسها ويبدو كل منهما مختلفاً تماماً.",
+  "الحرف هو الكورد، والحروف الصغيرة هي نوعه: C كبير، وCm صغير، وC7 يضيف سابعة، وCmaj7 سابعة مختلفة، وCsus4 يستبدل الثالثة. والكوردات الناقصة والنصف ناقصة تظهر غالباً في الجاز وفي التوزيعات المتأثرة بالموسيقى العربية، وتستحق التعلم أخيراً لا أولاً.",
+  "الشرطة المائلة ليست قسماً. C/G تعني كورد C مع G في الباس، وهي موجودة لأن نغمة الباس تهم الهارموني. والمغني يجب أن يقرأها، لأن نغمة الباس هي غالباً النغمة التي تتكئ عليها الجملة في نهاية المقطع.",
+  "التكرارات والبنية تُكتب بالكلمات لا بالمازورات: مقدمة، مقطع، كورس، جسر، ختام، وعلامة تكرار تعني أعِد ذلك القسم. والورقة التي تقول 4x تعني أربع مرات، والورقة الخالية من علامات البنية ورقة كتبها صاحبها لنفسه.",
+  "علامة المقام تخبرك أكثر من الكوردات. في مقام صول الكبير، صول هي البيت وري هي الكورد الذي يريد العودة إليها. ومعرفة أي كورد هو البيت هي ما يتيح للمغني إيجاد نهاية، وللعازف سماع متى ينجح البديل.",
+  "الأرقام لغة أسرع. فإن كانت الورقة بأرقام ناشفيل (1 4 5 6m)، يمكن نقل الأغنية إلى أي مقام دون إعادة كتابتها، وهذا بالضبط ما يحتاجه المغني حين لا يناسب المقام المسجل صوته. وكثير من العازفين يكتبون الأرقام فوق الحروف لهذا السبب.",
+  "في البروفة، المهارة المفيدة هي القراءة المسبقة والتعليم. جد الكورد الذي يتغير بشكل غير متوقع، واكتب العدّ فوقه، وسجّل أين تنتقل الأغنية إلى الكورس. والورقة المعلّمة بالقلم أنفع من النظيفة، والمغني الذي يتابع واحدة يستطيع التمرين مع فرقة من المحاولة الأولى."])
+P["how-to-read-a-chord-chart"]=ART["how-to-read-a-chord-chart"]
+_LB_SLUGS|={"guitar-lessons-for-adults","online-sight-singing-lessons"}
+_REL37={
+"guitar-lessons-for-adults":('<p>Related: <a href="/guitar-lessons/">Guitar lessons</a> · <a href="/guitar-for-beginners/">Guitar for beginners</a> · <a href="/how-to-read-a-chord-chart/">How to read a chord chart</a></p>','<p>صفحات ذات صلة: <a href="/ar/guitar-lessons/">دروس الجيتار</a> · <a href="/ar/guitar-for-beginners/">الجيتار للمبتدئين</a> · <a href="/ar/how-to-read-a-chord-chart/">كيف تقرأ ورقة الكوردات</a></p>'),
+"online-sight-singing-lessons":('<p>Related: <a href="/sight-singing-for-beginners/">Sight-singing for beginners</a> · <a href="/online-ear-training-lessons/">Online ear training</a> · <a href="/music-theory-for-singers/">Music theory for singers</a></p>','<p>صفحات ذات صلة: <a href="/ar/sight-singing-for-beginners/">الغناء من النوتة للمبتدئين</a> · <a href="/ar/online-ear-training-lessons/">التدريب السمعي أونلاين</a> · <a href="/ar/music-theory-for-singers/">النظرية الموسيقية للمغنين</a></p>'),
+"how-to-read-a-chord-chart":('<p>Related: <a href="/music-theory-for-singers/">Music theory for singers</a> · <a href="/guitar-lessons-for-adults/">Guitar lessons for adults</a> · <a href="/blog/">All guides</a></p>','<p>صفحات ذات صلة: <a href="/ar/music-theory-for-singers/">النظرية الموسيقية للمغنين</a> · <a href="/ar/guitar-lessons-for-adults/">دروس الجيتار للكبار</a> · <a href="/ar/blog/">كل المقالات</a></p>'),
+"guitar-lessons":('<p>Related: <a href="/guitar-lessons-for-adults/">Guitar lessons for adults</a> · <a href="/guitar-for-beginners/">Guitar for beginners</a> · <a href="/how-to-read-a-chord-chart/">Reading a chord chart</a></p>','<p>صفحات ذات صلة: <a href="/ar/guitar-lessons-for-adults/">دروس الجيتار للكبار</a> · <a href="/ar/guitar-for-beginners/">الجيتار للمبتدئين</a> · <a href="/ar/how-to-read-a-chord-chart/">قراءة ورقة الكوردات</a></p>'),
+"online-ear-training-lessons":('<p>Related: <a href="/online-sight-singing-lessons/">Online sight-singing lessons</a> · <a href="/ear-training-for-singers/">Ear training for singers</a> · <a href="/music-theory-for-singers/">Music theory for singers</a></p>','<p>صفحات ذات صلة: <a href="/ar/online-sight-singing-lessons/">دروس الغناء من النوتة أونلاين</a> · <a href="/ar/ear-training-for-singers/">التدريب السمعي للمغنين</a> · <a href="/ar/music-theory-for-singers/">النظرية الموسيقية للمغنين</a></p>'),
+"music-theory-for-singers":('<p>Related: <a href="/online-sight-singing-lessons/">Online sight-singing lessons</a> · <a href="/how-to-read-a-chord-chart/">How to read a chord chart</a> · <a href="/ear-training-for-singers/">Ear training for singers</a></p>','<p>صفحات ذات صلة: <a href="/ar/online-sight-singing-lessons/">دروس الغناء من النوتة أونلاين</a> · <a href="/ar/how-to-read-a-chord-chart/">كيف تقرأ ورقة الكوردات</a> · <a href="/ar/ear-training-for-singers/">التدريب السمعي للمغنين</a></p>')}
+_pw37=_HW2.write
+class _Cap37:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write37(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw37(s,t)
+    cap=_Cap37(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw37(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s25=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s25 in _REL37 and "Related:" not in out and "صفحات ذات صلة" not in out:
+        _en,_ar=_REL37[_s25]
+        out=out.replace("</main>",(_ar if _a else _en)+"</main>",1)
+    if _s25 in ("guitar-lessons-for-adults","online-sight-singing-lessons"):
+        out=out.replace("From $20 per hour internationally, 600 EGP per hour in Egypt and 50 AED or SAR per hour in the Gulf.","Ask for the current rate when you book.")
+        out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
+    return s.f.write(out)
+_HW2.write=_write37
