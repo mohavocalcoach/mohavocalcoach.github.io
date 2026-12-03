@@ -549,3 +549,71 @@ def _write21(s,t):
         out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
     return s.f.write(out)
 _HW2.write=_write21
+
+# --- Depth edit 22: drums-lessons + guitar-lessons get real sections (2026-12-03) ---
+_DEEP22={
+"drums-lessons":{
+ "en":[("h2","The first things a drummer learns"),
+  ("p","Before any groove: how to hold the stick, where to strike the drum, how to use the wrist rather than the whole arm, and how to keep the hi-hat foot steady while the hands do something else."),
+  ("p","Coordination is the real beginner problem, not speed. Each limb gets one job, then two are joined, then the third, and the tempo stays slow until the movement is automatic."),
+  ("h2","Reading, playing by ear, or both"),
+  ("p","Some students want to read charts and play in a school band or a church group; others want to play along with songs they love. Both are workable, and the choice changes the order of the material, not the standard."),
+  ("p","Rudiments are introduced as tools rather than as homework: a single stroke roll, a double stroke, a paradiddle, each one used inside a groove in the same week it is learned."),
+  ("h2","Practising without a kit"),
+  ("p","Most people practising at home cannot play at full volume. A practice pad covers the hands, and the feet can be trained on the floor with a metronome, so a week without a kit is not a lost week."),
+  ("p","Lessons are one-to-one, online or in person in Cairo by arrangement, in Arabic or English, for children and adults.")],
+ "ar":[("h2","أول ما يتعلمه عازف الدرامز"),
+  ("p","قبل أي جروف: كيف يُمسك العصا، وأين يُضرب الطبل، وكيف تُستخدم الرسغ بدل الذراع كلها، وكيف تبقى قدم الهاي هات ثابتة بينما تفعل اليدان شيئاً آخر."),
+  ("p","التناسق هو مشكلة المبتدئ الحقيقية لا السرعة. كل طرف يأخذ مهمة واحدة، ثم تُجمع اثنتان، ثم الثالثة، ويبقى الإيقاع بطيئاً حتى تصبح الحركة تلقائية."),
+  ("h2","القراءة أم العزف بالسمع"),
+  ("p","بعض الطلاب يريدون قراءة النوتة والعزف في فرقة مدرسية أو مجموعة؛ وآخرون يريدون العزف مع أغانٍ يحبونها. الاثنان ممكنان، والاختيار يغيّر ترتيب المادة لا مستواها."),
+  ("p","تُقدَّم التمارين الأساسية كأدوات لا كواجب: الرول البسيط، والرول المزدوج، والباراديدل، وكل واحد يُستخدم داخل جروف في الأسبوع نفسه الذي يُتعلم فيه."),
+  ("h2","التدريب بلا طقم درامز"),
+  ("p","معظم من يتدربون في البيت لا يستطيعون العزف بالصوت الكامل. الوسادة التدريبية تغطي اليدين، ويمكن تدريب القدمين على الأرض مع مترونوم، فأسبوع بلا طقم ليس أسبوعاً ضائعاً."),
+  ("p","الدروس فردية، أونلاين أو حضورياً في القاهرة بالاتفاق، بالعربية أو الإنجليزية، للأطفال والكبار.")]},
+"guitar-lessons":{
+ "en":[("h2","Where guitar lessons start"),
+  ("p","Beginners start with the two things that make everything else possible: a clean chord, and a change you can land without stopping. Speed and songs come after that, not before."),
+  ("p","The first weeks are deliberately narrow: a few open chords, one strumming pattern, and one song that uses them. A student who can play one song from start to finish keeps going; a student with twenty half-learned songs usually does not."),
+  ("h2","Right hand, left hand"),
+  ("p","Most of what sounds wrong in a beginner's playing is in the right hand: too much attack, uneven strumming, or a pick held so tightly that the strings choke. The left hand usually gets the blame."),
+  ("p","Both hands are trained separately and then together, which is why a practice plan has a strumming exercise and a chord exercise, not only songs."),
+  ("h2","Where it goes next"),
+  ("p","After the open chords come barre chords, which need a different kind of pressure and a guitar that is set up properly; then scales and the first improvisation; then fingerstyle, if that is the direction you want."),
+  ("p","Lessons are one-to-one, online or in person in Cairo by arrangement, in Arabic or English, for children and adults.")],
+ "ar":[("h2","من أين تبدأ دروس الجيتار"),
+  ("p","يبدأ المبتدئ بالأمرين اللذين يجعلان كل شيء آخر ممكناً: كورد نظيف، وتغيير تصل إليه دون توقف. السرعة والأغاني تأتي بعد ذلك لا قبله."),
+  ("p","الأسابيع الأولى ضيقة بقصد: بعض الكوردات المفتوحة، ونمط سترَمينج واحد، وأغنية واحدة تستخدمها. الطالب الذي يعزف أغنية كاملة من أولها إلى آخرها يكمل؛ والطالب الذي لديه عشرون أغنية نصف متعلمة عادة لا يكمل."),
+  ("h2","اليد اليمنى واليد اليسرى"),
+  ("p","معظم ما يبدو خطأً في عزف المبتدئ في اليد اليمنى: هجوم زائد، أو سترَمينج غير منتظم، أو ريشة ممسوكة بشدة تخنق الأوتار. واليد اليسرى هي التي تُلام عادة."),
+  ("p","تُدرَّب اليدان منفصلتين ثم معاً، ولهذا تحتوي خطة التدريب على تمرين سترَمينج وتمرين كوردات لا على أغانٍ فقط."),
+  ("h2","إلى أين يتجه بعد ذلك"),
+  ("p","بعد الكوردات المفتوحة تأتي كوردات البار، وهي تحتاج نوعاً مختلفاً من الضغط وجيتاراً مضبوطاً جيداً؛ ثم السلالم وأول ارتجال؛ ثم أسلوب الأصابع إن كان هذا هو الاتجاه الذي تريده."),
+  ("p","الدروس فردية، أونلاين أو حضورياً في القاهرة بالاتفاق، بالعربية أو الإنجليزية، للأطفال والكبار.")]}}
+_pw22=_HW2.write
+class _Cap22:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write22(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw22(s,t)
+    cap=_Cap22(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw22(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s10=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s10 in _DEEP22 and '<p class="cta">' in out:
+        parts=[]
+        for tag,txt in _DEEP22[_s10]["ar" if _a else "en"]:
+            parts.append("<%s>%s</%s>"%(tag,txt,tag))
+        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+    return s.f.write(out)
+_HW2.write=_write22
