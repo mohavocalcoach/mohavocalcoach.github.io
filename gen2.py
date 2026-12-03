@@ -706,3 +706,65 @@ def _open2(p,m="r",*a,**k):
         _h=_HW2(f); _h._p=str(p); return _h
     return f
 _bi.open=_open2
+
+# --- Depth edit 15: online-vocal-coach + voice-over-training get real sections (2026-12-03) ---
+_DEEP={
+"online-vocal-coach":{
+ "en":[("h2","How an online singing lesson works"),
+  ("p","A lesson is a normal video call, and it takes about five minutes to set up properly: the camera at eye level so your posture and mouth are visible, headphones so the speaker does not feed back into the microphone, and a room with soft surfaces rather than a bathroom or a glass-walled room."),
+  ("p","Most of the work is done by ear. He asks you to sing a phrase, sings it back the way you sang it, then sings it the way it should feel, and you copy. When the difference is hard to hear, he slows the phrase down until it is obvious, then builds it back up to speed."),
+  ("p","Because the lesson is one-to-one, you can stop at any point and ask why. Nothing is performed for a class, and mistakes are the material of the lesson rather than something to hide."),
+  ("h2","What online lessons do well, and what they do not"),
+  ("p","Breathing, pitch, tone, mixed voice, style and repertoire all carry over video without loss, because they are things you can hear. Hearing yourself through headphones is often more honest than hearing yourself in a room with someone sitting beside you."),
+  ("p","What is harder is anything that needs touch or a shared acoustic: feeling where the breath moves, or hearing how a voice fills a hall. For that, in-person lessons in Cairo are available by arrangement."),
+  ("p","Latency is the practical limit. On a slow connection the call delays by a fraction of a second, so he works in short phrases and you sing after him rather than with him."),
+  ("h2","Between lessons"),
+  ("p","Progress comes from short daily practice rather than one long session the night before. Fifteen to twenty minutes is enough when it is specific: a warm-up, one exercise for the thing you are fixing, and one song."),
+  ("p","Recording yourself on your phone and listening back once a week makes the change audible, and it gives the next lesson a starting point.")],
+ "ar":[("h2","كيف يسير درس الغناء أونلاين"),
+  ("p","الدرس مكالمة فيديو عادية، ويحتاج خمس دقائق لضبطه: الكاميرا في مستوى العين حتى تظهر وضعية جسمك وفمك، وسماعات حتى لا يرتد صوت السماعة إلى الميكروفون، وغرفة فيها أسطح طرية لا حمام ولا غرفة جدرانها زجاج."),
+  ("p","معظم العمل بالسمع. يطلب منك أن تغني جملة، ويغنيها كما غنيتها، ثم كما يجب أن تُؤدّى، وتقلّده. وإذا كان الفرق صعب السماع يُبطئ الجملة حتى يصبح واضحاً ثم يعيدها إلى سرعتها."),
+  ("p","ولأن الدرس فردي، يمكنك أن تتوقف في أي لحظة وتسأل عن السبب. لا أحد يؤدّي أمام فصل، والأخطاء هي مادة الدرس لا شيء تخفيه."),
+  ("h2","ما تنجح فيه الدروس أونلاين وما لا تنجح فيه"),
+  ("p","التنفس ودقة النغمة وجودة الصوت والميكسد فويس والأسلوب والريبرتوار كلها تنتقل عبر الفيديو دون فقدان، لأنها أشياء تُسمع. والسماع عبر السماعات غالباً أصدق من السماع في غرفة يجلس فيها مدرّب بجانبك."),
+  ("p","الأصعب هو ما يحتاج لمساً أو صوتاً مشتركاً: أن تشعر أين يتحرك النفس، أو أن تسمع كيف يملأ الصوت قاعة. لهذا تتوفر دروس حضورية في القاهرة بالاتفاق."),
+  ("p","التأخير الزمني هو الحد العملي. على اتصال بطيء يتأخر الصوت بجزء من الثانية، لذلك يعمل بجمل قصيرة وتغني بعده لا معه."),
+  ("h2","بين الدروس"),
+  ("p","التقدم يأتي من تدريب يومي قصير لا من جلسة واحدة طويلة في الليلة السابقة. خمس عشرة إلى عشرين دقيقة تكفي إذا كانت محددة: إحماء، وتمرين واحد للشيء الذي تصلحه، وأغنية واحدة."),
+  ("p","تسجيل صوتك على هاتفك والاستماع إليه مرة في الأسبوع يجعل التغيير مسموعاً، ويعطي الدرس التالي نقطة بداية.")]},
+"voice-over-training":{
+ "en":[("h2","What a recording day asks of the voice"),
+  ("p","Voice-over work is closer to endurance speaking than to singing. A session can run for hours of takes, and the voice has to sound the same in the last one as in the first."),
+  ("p","The practical demands are steady breath through long sentences without audible gasps, clear consonants at speed, a pitch and pace you can hold on purpose, and the ability to reset when a direction changes the whole read."),
+  ("p","Because the microphone sits close, small habits that pass unnoticed in a room become obvious on a recording: jaw tension, a pitch that rises at the end of sentences, breath escaping before the line starts."),
+  ("h2","Warm-up before, recovery after"),
+  ("p","Before a session: five minutes of gentle humming and lip trills, a few sentences read aloud at performance level, and water at room temperature rather than very cold."),
+  ("p","After a long recording day the voice needs less, not more: quiet, water, and no whispering, which strains more than quiet speech does."),
+  ("p","When a singer also works as a speaker, the two have to be trained together, so the speaking work does not eat into the top of the singing range.")],
+ "ar":[("h2","ما يطلبه يوم تسجيل من الصوت"),
+  ("p","العمل في التعليق الصوتي أقرب إلى كلام طويل النفس من الغناء. الجلسة قد تمتد ساعات من التسجيلات، ويجب أن يبدو الصوت في آخر تسجيل كما بدا في أوله."),
+  ("p","المطالب العملية: نفس ثابت عبر جُمل طويلة دون شهيق مسموع، وحروف واضحة بالسرعة، وطبقة وسرعة تُمسك بهما عن قصد، والقدرة على البدء من جديد عندما يغيّر التوجيه القراءة كلها."),
+  ("p","ولأن الميكروفون قريب، تظهر في التسجيل عادات صغيرة لا تُلاحظ في غرفة: شدّ الفك، وصعود الطبقة في آخر الجملة، وهروب النفس قبل بداية السطر."),
+  ("h2","إحماء قبل الجلسة واستشفاء بعدها"),
+  ("p","قبل الجلسة: خمس دقائق من الطنين اللطيف وتمرين الشفاه، وبعض الجُمل تُقرأ بصوت الأداء، وماء بدرجة حرارة الغرفة لا مثلج."),
+  ("p","بعد يوم تسجيل طويل يحتاج الصوت إلى أقل لا أكثر: هدوء، وماء، وتجنّب الهمس لأنه يُجهد أكثر من الكلام الهادئ."),
+  ("p","وعندما يعمل المغني متحدثاً أيضاً، يجب تدريب الاتجاهين معاً حتى لا يأكل عمل الكلام أعلى مساحة الغناء.")]}}
+def _deepsec(sl,ar):
+    d=_DEEP.get(sl)
+    if not d: return ""
+    parts=d["ar" if ar else "en"]
+    out=[]
+    for tag,txt in parts:
+        out.append("<%s>%s</%s>"%(tag,txt,tag))
+    return "".join(out)
+_prevwrite=_HW2.write
+def _deepwrite(s,t):
+    if isinstance(t,str) and "<main" in t:
+        _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+        _a=_pth.startswith("ar/")
+        if _a: _pth=_pth[3:]
+        _s2=_pth[:-11] if _pth.endswith("/index.html") else ""
+        if _s2 in _DEEP and '<p class="cta">' in t:
+            t=t.replace('<p class="cta">',_deepsec(_s2,_a)+'<p class="cta">',1)
+    return _prevwrite(s,t)
+_HW2.write=_deepwrite
