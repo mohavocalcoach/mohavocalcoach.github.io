@@ -965,3 +965,94 @@ def _write26(s,t):
         out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
     return s.f.write(out)
 _HW2.write=_write26
+
+
+# --- Batch 27: online piano + online oud + singing-with-expression guide (2026-12-03) ---
+P["online-piano-lessons"]=("Online Piano Lessons","دروس بيانو أونلاين","Online piano lessons for adults and children","دروس بيانو أونلاين للكبار والأطفال",
+ "Online piano lessons with Moha: how a piano lesson works over video, the camera angle that shows the hands and the seat, and what to prepare before the first one.",
+ "دروس بيانو أونلاين مع محمد ناصر: كيف يعمل درس البيانو بالفيديو، وزاوية الكاميرا التي تُظهر اليدين والكرسي، وما تجهزه قبل الدرس الأول.",
+ ["Moha teaches piano online, one-to-one over video, in Arabic or English, to children and adults.",
+  "Piano works well online because the instrument does not move: the keyboard is in the same place in every room. What has to be solved is the picture, not the sound.",
+  "The camera goes to the side of the player at about the height of the keys, so both the hands and the seat height are in view. Posture and hand shape are most of what a beginner needs corrected, and neither is visible from above.",
+  "The lesson runs by demonstration: the student plays, the teacher listens and plays it back, and the student copies. The small delay in a video call means nobody plays along with anybody, which changes nothing about learning a passage.",
+  "Beginners start with five-finger patterns in both hands, short pieces in two or three keys, and reading from the first weeks. Adults who played years ago start by finding out what survived, which is usually more than they expect.",
+  "What to have ready: a piano or a keyboard with weighted or semi-weighted keys if possible, a stand or table at the right height, a metronome app, and the book or the sheets. A keyboard on a bed or a lap is the one setup that makes online lessons much harder than they need to be.",
+  "He has 10 years of teaching experience and a Bachelor of Music Education from Helwan University (2020), and has taught in international schools. He teaches in person in Cairo at leading music academies and specialised venues across Egypt, and has worked as a voice coach at the opera. To book, send a message on WhatsApp or email mmohanaser@gmail.com with what you play on and what you want to play."],
+ ["يدرّس محمد ناصر البيانو أونلاين، فردياً بالفيديو، بالعربية أو الإنجليزية، للأطفال والكبار.",
+  "البيانو يناسب التدريس أونلاين لأن الآلة لا تتحرك: لوحة المفاتيح في المكان نفسه في كل غرفة. ما يجب حله هو الصورة لا الصوت.",
+  "الكاميرا تُوضع إلى جانب العازف في مستوى المفاتيح تقريباً، فيظهر اليدان وارتفاع الكرسي معاً. الوقفة وشكل اليد هما معظم ما يحتاج المبتدئ تصحيحه، ولا يظهر أي منهما من الأعلى.",
+  "الدرس يعمل بالعرض: يعزف الطالب، ويستمع المدرّب ويعيد، فيقلّد الطالب. التأخير البسيط في مكالمة الفيديو يعني ألا يعزف أحد مع الآخر، وهذا لا يغيّر شيئاً في تعلّم مقطع.",
+  "يبدأ المبتدئ بأنماط الخمسة أصابع في اليدين، وقطع قصيرة في مقامين أو ثلاثة، والقراءة من الأسابيع الأولى. ومن عزف قبل سنوات يبدأ بمعرفة ما بقي، وهو عادة أكثر مما يتوقع.",
+  "ما تجهزه: بيانو أو كيبورد بمفاتيح موزونة أو نصف موزونة إن أمكن، وحامل أو طاولة بالارتفاع الصحيح، وتطبيق مترونوم، والكتاب أو النوتة. الكيبورد على سرير أو على الحِجر هو التجهيز الوحيد الذي يجعل الدروس أونلاين أصعب بكثير مما يجب.",
+  "لديه 10 سنوات من خبرة التدريس وبكالوريوس التربية الموسيقية من جامعة حلوان (2020)، ودرّس في مدارس دولية. ويدرّس حضورياً في القاهرة في أكاديميات موسيقى كبرى وأماكن متخصصة في مصر، وقد عمل كمدرب صوت في الأوبرا. للحجز راسلنا على واتساب أو بالبريد mmohanaser@gmail.com واذكر على ماذا تعزف وما تريد أن تعزفه."])
+P["online-oud-lessons"]=("Online Oud Lessons","دروس عود أونلاين","Online oud lessons: maqam, risha and tuning by ear","دروس عود أونلاين: المقام والريشة والضبط بالسمع",
+ "Online oud lessons with Moha: tuning by ear over video, the risha and pick angle, and maqam learned inside phrases rather than as scales.",
+ "دروس عود أونلاين مع محمد ناصر: الضبط بالسمع عبر الفيديو، والريشة وزاويتها، والمقام داخل الجُمل لا كسلالم.",
+ ["Moha teaches oud online, one-to-one over video, in Arabic or English, to beginners and to players who already play.",
+  "The oud is a quiet instrument, so the microphone matters more than the camera. A phone on a stand close enough to the soundboard, in a room without much echo, is enough to hear a risha and to hear a quarter tone.",
+  "Tuning is taught by ear from the first lesson. Over video the teacher plays the reference pitch and the student tunes to it, which is slower than a tuner and worth it, because the ear is the instrument being trained.",
+  "Maqam is taught inside phrases rather than as a scale to memorise: a taqsim begins, moves and comes back, and the student learns where each maqam wants to settle and which notes it leans on.",
+  "Right-hand work, the risha, its angle and its distance from the bridge, is shown close to the camera and copied back, which is how it is taught in person as well.",
+  "Beginners work from short phrases and a small number of maqamat until the hand knows them. Players who already play bring a taqsim or a song and work on the places that are not landing.",
+  "He has 10 years of teaching experience and a Bachelor of Music Education from Helwan University (2020), and has taught in international schools. He teaches in person in Cairo at leading music academies and specialised venues across Egypt, and has worked as a voice coach at the opera. To book, send a message on WhatsApp or email mmohanaser@gmail.com with your level and what you want to play."],
+ ["يدرّس محمد ناصر العود أونلاين، فردياً بالفيديو، بالعربية أو الإنجليزية، للمبتدئين ولمن يعزف بالفعل.",
+  "العود آلة هادئة، فالميكروفون أهم من الكاميرا. هاتف على حامل قريب بما يكفي من صندوق الصوت، في غرفة بلا صدى كثير، يكفي لسماع ريشة وسماع ربع تون.",
+  "يُدرَّس الضبط بالسمع من الدرس الأول. عبر الفيديو يعزف المدرّب النغمة المرجعية ويضبط الطالب عليها، وهو أبطأ من الضابط الإلكتروني وأفضل، لأن الأذن هي الآلة التي تُدرَّب.",
+  "يُدرَّس المقام داخل الجُمل لا كسلم يُحفظ: التقاسيم تبدأ وتتحرك وتعود، ويتعلم الطالب أين يستقر كل مقام وعلى أي نغمة يتكئ.",
+  "عمل اليد اليمنى، الريشة وزاويتها وبعدها عن الفرس، يُعرض قريباً من الكاميرا ويُقلَّد، وهكذا يُدرَّس حضورياً أيضاً.",
+  "يبدأ المبتدئ بجُمل قصيرة وعدد قليل من المقامات حتى تعرفها اليد. ومن يعزف بالفعل يحضر تقسيماً أو أغنية ويعمل على المواضع التي لا تستقر.",
+  "لديه 10 سنوات من خبرة التدريس وبكالوريوس التربية الموسيقية من جامعة حلوان (2020)، ودرّس في مدارس دولية. ويدرّس حضورياً في القاهرة في أكاديميات موسيقى كبرى وأماكن متخصصة في مصر، وقد عمل كمدرب صوت في الأوبرا. للحجز راسلنا على واتساب أو بالبريد mmohanaser@gmail.com واذكر مستواك وما تريد عزفه."])
+ART["how-to-sing-with-expression"]=("How to Sing With Expression","كيف تغني بتعبير","How to sing with expression","كيف تغني بتعبير",
+ "How to sing with expression: dynamics, consonants, phrasing and the restraint that makes a performance land, practised on one song.",
+ "كيف تغني بتعبير: الديناميكية والحروف والصياغة والضبط الذي يجعل الأداء يصل، على أغنية واحدة.",
+ ["Expression is not a feeling added at the end. It is a set of decisions about volume, timing, diction and where a phrase is going, and decisions can be practised.",
+  "Start with the shape of the whole song: decide where the loudest moment is, and make sure there is only one. A song sung at one level from start to finish has nowhere to go, and listeners stop paying attention at the point where the singer stopped choosing.",
+  "Then work the quiet end. Almost every singer can be loud; being quiet on purpose, with support, is the harder skill, and it is what makes the loud moment mean anything.",
+  "Consonants carry the words and vowels carry the sound. A line with clear consonants and lazy vowels sounds like a beginner; a line with round vowels and crisp consonants sounds like someone who knows what the words say.",
+  "Phrasing is timing: where you breathe, where you wait a fraction longer, where you deliberately do not. Sing the song once with no ornaments at all, straight and in time. If it does not move anyone like that, ornaments will not fix it.",
+  "Do not add everything at once. Take one decision per practice session, such as a quieter second verse or a final line held back half a beat, and keep it the same every time, because an audience has to hear the same shape twice to trust it.",
+  "Record it and note the two or three moments that actually moved you. There will be fewer than you expect, and those are the ones to keep while the rest is simplified."],
+ ["التعبير ليس شعوراً يُضاف في النهاية. هو مجموعة قرارات في الصوت والتوقيت والحروف وإلى أين تمضي الجملة، والقرارات يمكن التدرب عليها.",
+  "ابدأ بشكل الأغنية كلها: قرر أين أعلى لحظة، واحرص أن تكون واحدة فقط. الأغنية التي تُغنى على مستوى واحد من أولها إلى آخرها لا تملك إلى أين تذهب، ويصرف المستمع انتباهه عند النقطة التي توقف فيها المغني عن الاختيار.",
+  "ثم اعمل على الطرف الهادئ. كل المغنين تقريباً يستطيعون أن يكونوا عالين؛ أما الهدوء المقصود مع الإسناد فهو المهارة الأصعب، وهو ما يجعل اللحظة العالية تعني شيئاً.",
+  "الحروف الساكنة تحمل الكلمات، وحروف العلة تحمل الصوت. سطر بحروف ساكنة واضحة وعلل متراخية يبدو كمبتدئ؛ وسطر بعلل مستديرة وحروف ساكنة دقيقة يبدو كمن يعرف ماذا تقول الكلمات.",
+  "الصياغة توقيت: أين تتنفس، وأين تنتظر جزءاً من الثانية أطول، وأين لا تنتظر بقصد. غنِّ الأغنية مرة بلا أي زخرفة، مستقيماً وفي الوقت. إن لم تحرّك أحداً هكذا، فالزخرفة لن تصلحها.",
+  "لا تُضف كل شيء مرة واحدة. خذ قراراً واحداً في كل جلسة تدريب، مثل مقطع ثانٍ أهدأ أو سطر أخير مؤجل نصف نبضة، وحافظ عليه في كل مرة، لأن الجمهور يحتاج أن يسمع الشكل نفسه مرتين ليثق به.",
+  "سجّل واستمع وسجّل اللحظتين أو الثلاث التي حرّكتك فعلاً. ستكون أقل مما تتوقع، وهي التي تُبقى والباقي يُبسَّط."])
+P["how-to-sing-with-expression"]=ART["how-to-sing-with-expression"]
+_LB_SLUGS|={"online-piano-lessons","online-oud-lessons"}
+_REL27={
+"online-piano-lessons":('<p>Related: <a href="/piano-lessons/">Piano lessons</a> · <a href="/piano-for-singers/">Piano for singers</a> · <a href="/piano-teacher-cairo/">Piano teacher in Cairo</a></p>','<p>صفحات ذات صلة: <a href="/ar/piano-lessons/">دروس البيانو</a> · <a href="/ar/piano-for-singers/">البيانو للمغنين</a> · <a href="/ar/piano-teacher-cairo/">مدرّس بيانو في القاهرة</a></p>'),
+"online-oud-lessons":('<p>Related: <a href="/oud-lessons/">Oud lessons</a> · <a href="/oud-for-beginners/">Oud for beginners</a> · <a href="/oud-teacher-cairo/">Oud teacher in Cairo</a></p>','<p>صفحات ذات صلة: <a href="/ar/oud-lessons/">دروس العود</a> · <a href="/ar/oud-for-beginners/">العود للمبتدئين</a> · <a href="/ar/oud-teacher-cairo/">مدرّس عود في القاهرة</a></p>'),
+"how-to-sing-with-expression":('<p>Related: <a href="/performance-preparation-for-singers/">Performance preparation</a> · <a href="/choosing-songs-that-fit-your-voice/">Choosing songs that fit your voice</a> · <a href="/blog/">All guides</a></p>','<p>صفحات ذات صلة: <a href="/ar/performance-preparation-for-singers/">التحضير للأداء</a> · <a href="/ar/choosing-songs-that-fit-your-voice/">اختيار أغانٍ تناسب صوتك</a> · <a href="/ar/blog/">كل المقالات</a></p>'),
+"learn-piano-online-for-beginners":('<p>Related: <a href="/online-piano-lessons/">Online piano lessons</a> · <a href="/piano-lessons/">Piano lessons</a> · <a href="/how-to-practice-piano-for-beginners/">How to practise piano as a beginner</a></p>','<p>صفحات ذات صلة: <a href="/ar/online-piano-lessons/">دروس بيانو أونلاين</a> · <a href="/ar/piano-lessons/">دروس البيانو</a> · <a href="/ar/how-to-practice-piano-for-beginners/">التدريب على البيانو للمبتدئين</a></p>'),
+"oud-for-beginners":('<p>Related: <a href="/online-oud-lessons/">Online oud lessons</a> · <a href="/oud-lessons/">Oud lessons</a> · <a href="/maqam-basics-for-beginners/">Maqam basics</a></p>','<p>صفحات ذات صلة: <a href="/ar/online-oud-lessons/">دروس عود أونلاين</a> · <a href="/ar/oud-lessons/">دروس العود</a> · <a href="/ar/maqam-basics-for-beginners/">أساسيات المقام</a></p>'),
+"vibrato-and-sustained-notes-for-singers":('<p>Related: <a href="/how-to-sing-with-expression/">Singing with expression</a> · <a href="/performance-preparation-for-singers/">Performance preparation</a> · <a href="/singing-lessons/">Singing lessons</a></p>','<p>صفحات ذات صلة: <a href="/ar/how-to-sing-with-expression/">الغناء بتعبير</a> · <a href="/ar/performance-preparation-for-singers/">التحضير للأداء</a> · <a href="/ar/singing-lessons/">دروس الغناء</a></p>')}
+_pw27=_HW2.write
+class _Cap27:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write27(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw27(s,t)
+    cap=_Cap27(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw27(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s15=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s15 in _REL27 and "Related:" not in out and "صفحات ذات صلة" not in out:
+        _en,_ar=_REL27[_s15]
+        out=out.replace("</main>",(_ar if _a else _en)+"</main>",1)
+    if _s15 in ("online-piano-lessons","online-oud-lessons"):
+        out=out.replace("From $20 per hour internationally, 600 EGP per hour in Egypt and 50 AED or SAR per hour in the Gulf.","Ask for the current rate when you book.")
+        out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
+    return s.f.write(out)
+_HW2.write=_write27
