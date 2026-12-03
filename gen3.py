@@ -81,3 +81,75 @@ def _write15(s,t):
             out=out.replace('<a href="/singing-lessons-cairo/">Singing lessons in Cairo</a> · <a href="/vocal-coach/">Vocal coach in Cairo and online</a>','<a href="/singing-lessons-cairo/">Singing lessons in Cairo</a> · <a href="/online-singing-lessons-for-kids/">Online singing lessons for kids</a>')
     return s.f.write(out)
 _HW2.write=_write15
+
+# --- Depth edit 16: vocal-coaching + voice-training get real sections (2026-12-03) ---
+_DEEP16={
+"vocal-coaching":{
+ "en":[("h2","What vocal coaching is, and what it is not"),
+  ("p","Vocal coaching is not the same as a singing lesson that only works on a song. Coaching looks at how the voice is produced: where the breath comes from, whether the throat is free, how the registers join, and what happens to the tone when the pitch rises."),
+  ("p","It is also not a quick fix. Most habits that make a voice sound uneven took years to build, and the work is to replace them with something repeatable, one at a time, at a speed you can keep."),
+  ("h2","What a coaching session looks like"),
+  ("p","A session starts with the voice you brought that day, not with a plan written in advance. Five minutes of gentle warm-up shows where the voice is tight or tired, and the rest of the session follows that."),
+  ("p","Work usually moves between three things: an exercise for the specific habit, the same idea applied to a phrase of a song, and then the phrase back in context. If an exercise works but the song does not change, the exercise is not finished."),
+  ("p","You leave with one or two things to practise, not a list."),
+  ("h2","Who comes for coaching"),
+  ("p","Singers who have sung for years and have hit a ceiling, beginners who want to start without building habits they will have to undo, presenters and voice-over artists who speak for a living, and people coming back to singing after a long break."),
+  ("p","The level does not change the method much. What changes is the material: a working singer brings repertoire and a deadline, and a beginner brings curiosity and a song they love.")],
+ "ar":[("h2","ما هو التدريب الصوتي وما ليس هو"),
+  ("p","التدريب الصوتي ليس درس غناء يعمل على أغنية فقط. التدريب ينظر إلى كيفية إنتاج الصوت: من أين يأتي النفس، وهل الحلق حر، وكيف تتصل المناطق، وماذا يحدث للنبرة عندما ترتفع الطبقة."),
+  ("p","وهو ليس حلاً سريعاً. معظم العادات التي تجعل الصوت غير متساوٍ أخذت سنوات لتُبنى، والعمل هو استبدالها بشيء قابل للتكرار، عادة واحدة في كل مرة، وبسرعة تستطيع الاستمرار عليها."),
+  ("h2","كيف تبدو جلسة التدريب"),
+  ("p","تبدأ الجلسة بالصوت الذي جئت به اليوم، لا بخطة مكتوبة مسبقاً. خمس دقائق من إحماء لطيف تُظهر أين الصوت مشدود أو متعب، وبقية الجلسة تتبع ذلك."),
+  ("p","العمل يتحرك عادة بين ثلاثة أشياء: تمرين للعادة المحددة، ثم الفكرة نفسها على جملة من أغنية، ثم الجملة في سياقها. وإذا نجح التمرين ولم تتغير الأغنية، فالتمرين لم ينته."),
+  ("p","تخرج من الجلسة بشيء أو شيئين للتدريب، لا بقائمة."),
+  ("h2","من يأتي للتدريب"),
+  ("p","مغنون غنّوا سنوات ووصلوا إلى سقف، ومبتدئون يريدون البدء دون بناء عادات سيضطرون لتفكيكها، ومقدمون وفنانو تعليق صوتي يعملون بالكلام، وأشخاص يعودون إلى الغناء بعد انقطاع طويل."),
+  ("p","المستوى لا يغيّر الطريقة كثيراً. الذي يتغيّر هو المادة: مغنٍّ محترف يأتي بريبرتوار وموعد أداء، ومبتدئ يأتي بفضول وأغنية يحبها.")]},
+"voice-training":{
+ "en":[("h2","Technique you can repeat"),
+  ("p","Voice training is the part of singing work that stays with you after the lesson ends: how you stand, how you take the breath, where the sound is placed, and what you do when the voice feels tired."),
+  ("p","The aim is a voice that behaves the same way on a good day and a bad one. That means exercises short enough to do daily, and habits simple enough to remember under pressure."),
+  ("h2","Training the speaking voice and the singing voice"),
+  ("p","Many people use one voice for both and damage one with the other. Presenters, teachers and voice-over artists speak for hours and then wonder where the top of the singing range went."),
+  ("p","Training both together means the speaking habits support the singing instead of competing with it: the same breath support, the same relaxed jaw, and the same pitch placed on purpose rather than by accident."),
+  ("h2","What progress looks like"),
+  ("p","The first change is usually stamina: the voice stops tiring after twenty minutes of singing or an hour of talking."),
+  ("p","The second is control: you can choose a softer or louder version of the same note without the tone breaking."),
+  ("p","The third is that the voice sounds like you on purpose, rather than like whoever you were imitating.")],
+ "ar":[("h2","تقنية تستطيع تكرارها"),
+  ("p","تدريب الصوت هو الجزء من العمل الذي يبقى معك بعد انتهاء الدرس: كيف تقف، وكيف تأخذ النفس، وأين توضع النبرة، وماذا تفعل عندما يتعب الصوت."),
+  ("p","الهدف صوت يتصرف بالطريقة نفسها في اليوم الجيد والسيئ. وهذا يعني تمارين قصيرة بما يكفي لتفعلها يومياً، وعادات بسيطة بما يكفي لتتذكرها تحت الضغط."),
+  ("h2","تدريب صوت الكلام وصوت الغناء"),
+  ("p","كثيرون يستخدمون صوتاً واحداً للاثنين ويضرّون أحدهما بالآخر. المقدمون والمدرسون وفنانو التعليق الصوتي يتكلمون ساعات ثم يتساءلون أين ذهب أعلى مساحة الغناء."),
+  ("p","تدريب الاتجاهين معاً يعني أن عادات الكلام تدعم الغناء بدل أن تنافسه: نفس دعم النفس، ونفس الفك المرتخي، ونفس الطبقة الموضوعة عن قصد لا بالمصادفة."),
+  ("h2","كيف يبدو التقدم"),
+  ("p","التغيير الأول عادة هو التحمّل: يتوقف الصوت عن التعب بعد عشرين دقيقة غناء أو ساعة كلام."),
+  ("p","والثاني هو التحكم: تستطيع اختيار نسخة أهدأ أو أعلى من النغمة نفسها دون أن تنكسر النبرة."),
+  ("p","والثالث أن يبدو الصوت صوتك أنت عن قصد، لا صوت من كنت تقلده.")]}}
+_pw16=_HW2.write
+class _Cap16:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write16(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw16(s,t)
+    cap=_Cap16(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw16(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s4=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s4 in _DEEP16 and '<p class="cta">' in out:
+        parts=[]
+        for tag,txt in _DEEP16[_s4]["ar" if _a else "en"]:
+            parts.append("<%s>%s</%s>"%(tag,txt,tag))
+        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+    return s.f.write(out)
+_HW2.write=_write16
