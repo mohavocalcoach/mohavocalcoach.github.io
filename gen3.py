@@ -1306,3 +1306,95 @@ def _write30(s,t):
         out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
     return s.f.write(out)
 _HW2.write=_write30
+
+
+# --- Batch 31: oud for singers + adults who think they cannot sing + tuning-an-oud guide (2026-12-03) ---
+P["oud-for-singers"]=("Oud for Singers","العود للمغنين","Oud for singers: accompanying yourself in Arabic song","العود للمغنين: مصاحبة صوتك في الأغنية العربية",
+ "Oud lessons for singers: accompanying your own voice, leaving space for the melody, and the patterns that hold a song steady while you sing.",
+ "دروس عود للمغنين: مصاحبة صوتك، وإفساح المجال للحن، وأنماط تحفظ الأغنية ثابتة وأنت تغني.",
+ ["Moha teaches oud to singers who want to accompany themselves, online or in person in Cairo by arrangement, in Arabic or English.",
+  "Accompanying a voice is a different job from playing a solo. The oud has to leave space, follow the singer's breath, and stay out of the way of the melody, which is why a player who sounds beautiful alone can still be difficult to sing with.",
+  "Work starts with the basic patterns: a bass note and a strum, the same rhythm kept steady, and the fills placed where the voice is not. Nothing decorative until the voice can sit on top comfortably.",
+  "Then the maqam. Most singers sing in two or three, so the oud work is to know those well enough to find the home note quickly and to know which notes to lean on when the voice holds a long one.",
+  "Transposing matters more here than it does for a solo player. A key that is comfortable for the voice may sit awkwardly on the oud, and the practical answer is to learn the same song in two positions rather than push the voice somewhere it does not want to go.",
+  "Singing and playing together is trained in order: the pattern first until it needs no attention, then the voice phrase by phrase, starting with the phrase that is easiest to sing rather than the first one in the song.",
+  "He has 10 years of teaching experience and a Bachelor of Music Education from Helwan University (2020), and has taught in international schools. He teaches in person in Cairo at leading music academies and specialised venues across Egypt, and has worked as a voice coach at the opera. To book, send a message on WhatsApp or email mmohanaser@gmail.com with a song you want to accompany yourself on."],
+ ["يدرّس محمد ناصر العود للمغنين الذين يريدون مصاحبة أنفسهم، أونلاين أو حضورياً في القاهرة بالاتفاق، بالعربية أو الإنجليزية.",
+  "مصاحبة الصوت عمل مختلف عن العزف المنفرد. على العود أن يفسح المجال، ويتابع نفس المغني، ويبتعد عن طريق اللحن، ولهذا قد يكون عازف جميل وحده صعباً في الغناء معه.",
+  "يبدأ العمل بالأنماط الأساسية: نغمة باس وضربة، والإيقاع نفسه ثابتاً، والحشو في المواضع التي لا يوجد فيها صوت. ولا زخرفة قبل أن يستقر الصوت فوقها بارتياح.",
+  "ثم المقام. معظم المغنين يغنون في مقامين أو ثلاثة، فعمل العود أن يعرفها جيداً بما يكفي لإيجاد نغمة البيت بسرعة، ولمعرفة النغمات التي يُتكأ عليها حين يمدّ الصوت نغمة طويلة.",
+  "النقل بين المقامات أهم هنا من العزف المنفرد. المقام المريح للصوت قد يكون صعباً على العود، والحل العملي أن تتعلم الأغنية نفسها في وضعين بدل دفع الصوت إلى مكان لا يريده.",
+  "الغناء والعزف معاً يُدرَّبان بالترتيب: النمط أولاً حتى لا يحتاج انتباهاً، ثم الصوت جملة جملة، بدءاً بالجملة الأسهل في الغناء لا الأولى في الأغنية.",
+  "لديه 10 سنوات من خبرة التدريس وبكالوريوس التربية الموسيقية من جامعة حلوان (2020)، ودرّس في مدارس دولية. ويدرّس حضورياً في القاهرة في أكاديميات موسيقى كبرى وأماكن متخصصة في مصر، وقد عمل كمدرب صوت في الأوبرا. للحجز راسلنا على واتساب أو بالبريد mmohanaser@gmail.com واذكر أغنية تريد أن تصاحب نفسك عليها."])
+P["singing-lessons-for-adults-who-cannot-sing"]=("Singing Lessons for Adults Who Think They Cannot Sing","دروس غناء للكبار الذين يظنون أنهم لا يستطيعون الغناء","Singing lessons for adults who think they cannot sing","دروس غناء للكبار الذين يظنون أنهم لا يستطيعون الغناء",
+ "Singing lessons for adults who believe they cannot sing: what being tone deaf usually means, how pitch matching is learned, and what the first lessons actually do.",
+ "دروس غناء للكبار الذين يظنون أنهم لا يستطيعون الغناء: ما يعنيه فقدان السمع الموسيقي عادةً، وكيف تُتعلم مطابقة النغمة، وما تفعله الدروس الأولى فعلاً.",
+ ["Moha teaches adults who have decided they cannot sing, online or in person in Cairo by arrangement, in Arabic or English.",
+  "Most people who call themselves tone deaf are not. Tone deafness in the clinical sense is rare. What is common is never having been taught to match a pitch, and having been told once, usually as a child, to just mouth the words.",
+  "The first skill is matching one note. The teacher plays or sings a note, the student finds it, and the work is noticing whether the note came out above or below before correcting it. That one skill, learned slowly, changes everything after it.",
+  "Then two notes, then a short phrase, then a song. The order is not negotiable, and it is why adults who start with a song they love often stall while adults who spend three weeks on one note usually do not.",
+  "Volume and confidence are separate problems. A quiet voice that is accurate is far easier to work with than a loud one that is not, so nobody is asked to sing loudly in the first lessons, and nobody is asked to perform.",
+  "What lessons cannot do is turn a voice into a different instrument. What they usually do is make a voice usable, in tune, and something the person is willing to be heard doing, which is what most adults actually wanted in the first place.",
+  "He has 10 years of teaching experience and a Bachelor of Music Education from Helwan University (2020), and has taught in international schools. He teaches in person in Cairo at leading music academies and specialised venues across Egypt, and has worked as a voice coach at the opera. To book, send a message on WhatsApp or email mmohanaser@gmail.com with what you would like to be able to sing."],
+ ["يدرّس محمد ناصر الكبار الذين قرروا أنهم لا يستطيعون الغناء، أونلاين أو حضورياً في القاهرة بالاتفاق، بالعربية أو الإنجليزية.",
+  "معظم من يصفون أنفسهم بفقدان السمع الموسيقي ليسوا كذلك. فقدان السمع الموسيقي بالمعنى الطبي نادر. والشائع أن أحداً لم يعلّمهم مطابقة نغمة، وأن أحداً قال لهم مرة، في الطفولة عادة، أن يحركوا شفاههم فقط.",
+  "أول مهارة هي مطابقة نغمة واحدة. يعزف المدرّب نغمة أو يغنيها، ويجدها الطالب، والعمل هو ملاحظة هل خرجت النغمة أعلى أم أقل قبل تصحيحها. هذه المهارة الواحدة، إذا تعلمت ببطء، تغيّر كل ما بعدها.",
+  "ثم نغمتان، ثم جملة قصيرة، ثم أغنية. والترتيب غير قابل للتفاوض، ولهذا يتعثر الكبار الذين يبدأون بأغنية يحبونها، بينما من يقضون ثلاثة أسابيع على نغمة واحدة لا يتعثرون عادة.",
+  "الصوت والثقة مشكلتان منفصلتان. الصوت الهادئ الدقيق أسهل بكثير في العمل من العالي غير الدقيق، فلا يُطلب من أحد أن يغني بصوت عالٍ في الدروس الأولى، ولا أن يؤدي أمام أحد.",
+  "ما لا تفعله الدروس هو تحويل الصوت إلى آلة أخرى. وما تفعله عادةً أن تجعل الصوت صالحاً للاستخدام، ومضبوطاً، وشيئاً يقبل صاحبه أن يُسمع به، وهذا هو ما أراده معظم الكبار من البداية.",
+  "لديه 10 سنوات من خبرة التدريس وبكالوريوس التربية الموسيقية من جامعة حلوان (2020)، ودرّس في مدارس دولية. ويدرّس حضورياً في القاهرة في أكاديميات موسيقى كبرى وأماكن متخصصة في مصر، وقد عمل كمدرب صوت في الأوبرا. للحجز راسلنا على واتساب أو بالبريد mmohanaser@gmail.com واذكر ما تود أن تستطيع غناءه."])
+ART["how-to-tune-an-oud"]=("How to Tune an Oud","كيف تضبط العود","How to tune an oud","كيف تضبط العود",
+ "How to tune an oud: the courses and their intervals, tuning by ear against a reference, and why an oud goes out of tune in a warm room.",
+ "كيف تضبط العود: الأوتار المزدوجة ومسافاتها، والضبط بالسمع على نغمة مرجعية، ولماذا يخرج العود من الضبط في غرفة دافئة.",
+ ["An oud has courses of two strings tuned in unison, and the courses are tuned in fourths with one interval that changes depending on the tuning being used. That is why two oud players can honestly disagree about what standard tuning is.",
+  "Learn to tune against a reference, not only with a tuner. Play the reference note, sing it, then find it on the instrument. The ear that can find a note is the same ear that will later keep a maqam in tune.",
+  "Tune the lowest course first and work upwards, checking each course against the one below by playing the interval between them. Tuning every string to a device separately can leave an oud subtly out of tune with itself.",
+  "New strings stretch and will not hold. Expect to retune constantly for the first week, and change one course at a time so the instrument keeps its shape and its sound.",
+  "Heat and humidity move an oud more than most instruments. A warm room, a car in the sun, or an open window will put it out of tune, and a wooden instrument also shifts with the seasons. That is normal rather than a fault.",
+  "The pegs are friction pegs, so tuning is a small push and a small turn rather than a twist. Pushing the peg in as you turn it is what stops it slipping afterwards.",
+  "A course that will not stay in tune at all usually means a worn string or a slipping peg, not a bad ear. Change the string, seat the peg again, and only then start doubting the tuning."],
+ ["العود أوتاره مزدوجة، كل وترين مضبوطان معاً، والأوتار مضبوطة بالمسافات الرابعة مع مسافة واحدة تتغير حسب الضبط المستخدم. ولهذا قد يختلف عازفان بصدق حول ما هو الضبط القياسي.",
+  "تعلّم الضبط على نغمة مرجعية لا بالضابط الإلكتروني وحده. اعزف النغمة المرجعية، وغنِّها، ثم جدها على الآلة. الأذن التي تجد نغمة هي نفسها التي تحفظ المقام مضبوطاً لاحقاً.",
+  "اضبط أدنى وتر أولاً واصعد، وتحقّق من كل وتر مقابل الذي تحته بعزف المسافة بينهما. ضبط كل وتر على جهاز منفصل قد يترك العود غير مضبوط مع نفسه.",
+  "الأوتار الجديدة تتمدد ولا تثبت. توقّع إعادة الضبط باستمرار في الأسبوع الأول، وغيّر وتراً واحداً في المرة حتى تحفظ الآلة شكلها وصوتها.",
+  "الحرارة والرطوبة تحرّك العود أكثر من معظم الآلات. غرفة دافئة أو سيارة في الشمس أو نافذة مفتوحة تخرجه من الضبط، والآلة الخشبية تتغير أيضاً مع الفصول. وهذا طبيعي لا عيب.",
+  "المفاتيح احتكاكية، فالضبط دفعة صغيرة ولفة صغيرة لا ليّ. ودفع المفتاح إلى الداخل أثناء اللف هو ما يمنعه من الانزلاق بعد ذلك.",
+  "الوتر الذي لا يثبت أبداً يعني عادةً وتراً متآكلاً أو مفتاحاً منزلقاً، لا أذناً سيئة. غيّر الوتر، وأعد تثبيت المفتاح، وبعدها فقط ابدأ بالشك في الضبط."])
+P["how-to-tune-an-oud"]=ART["how-to-tune-an-oud"]
+_LB_SLUGS|={"oud-for-singers","singing-lessons-for-adults-who-cannot-sing"}
+_REL31={
+"oud-for-singers":('<p>Related: <a href="/oud-lessons/">Oud lessons</a> · <a href="/online-oud-lessons/">Online oud lessons</a> · <a href="/oud-teacher-cairo/">Oud teacher in Cairo</a></p>','<p>صفحات ذات صلة: <a href="/ar/oud-lessons/">دروس العود</a> · <a href="/ar/online-oud-lessons/">دروس عود أونلاين</a> · <a href="/ar/oud-teacher-cairo/">مدرّس عود في القاهرة</a></p>'),
+"singing-lessons-for-adults-who-cannot-sing":('<p>Related: <a href="/vocal-coach-for-adults/">Vocal coaching for adults</a> · <a href="/singing-lessons-for-beginners/">Singing lessons for beginners</a> · <a href="/pitch-accuracy-exercises-for-singers/">Pitch accuracy exercises</a></p>','<p>صفحات ذات صلة: <a href="/ar/vocal-coach-for-adults/">تدريب صوتي للكبار</a> · <a href="/ar/singing-lessons-for-beginners/">دروس غناء للمبتدئين</a> · <a href="/ar/pitch-accuracy-exercises-for-singers/">تمارين دقة النغمة</a></p>'),
+"how-to-tune-an-oud":('<p>Related: <a href="/how-to-choose-an-oud-for-beginners/">Choosing an oud</a> · <a href="/oud-for-beginners/">Oud for beginners</a> · <a href="/blog/">All guides</a></p>','<p>صفحات ذات صلة: <a href="/ar/how-to-choose-an-oud-for-beginners/">اختيار العود</a> · <a href="/ar/oud-for-beginners/">العود للمبتدئين</a> · <a href="/ar/blog/">كل المقالات</a></p>'),
+"oud-lessons":('<p>Related: <a href="/oud-for-singers/">Oud for singers</a> · <a href="/online-oud-lessons/">Online oud lessons</a> · <a href="/oud-teacher-cairo/">Oud teacher in Cairo</a></p>','<p>صفحات ذات صلة: <a href="/ar/oud-for-singers/">العود للمغنين</a> · <a href="/ar/online-oud-lessons/">دروس عود أونلاين</a> · <a href="/ar/oud-teacher-cairo/">مدرّس عود في القاهرة</a></p>'),
+"music-lessons-for-adults":('<p>Related: <a href="/singing-lessons-for-adults-who-cannot-sing/">Adults who think they cannot sing</a> · <a href="/vocal-coach-for-adults/">Vocal coaching for adults</a> · <a href="/music-lessons-for-children/">Music lessons for children</a></p>','<p>صفحات ذات صلة: <a href="/ar/singing-lessons-for-adults-who-cannot-sing/">الكبار الذين يظنون أنهم لا يستطيعون الغناء</a> · <a href="/ar/vocal-coach-for-adults/">تدريب صوتي للكبار</a> · <a href="/ar/music-lessons-for-children/">دروس موسيقى للأطفال</a></p>'),
+"how-to-choose-an-oud-for-beginners":('<p>Related: <a href="/how-to-tune-an-oud/">How to tune an oud</a> · <a href="/oud-for-beginners/">Oud for beginners</a> · <a href="/oud-lessons/">Oud lessons</a></p>','<p>صفحات ذات صلة: <a href="/ar/how-to-tune-an-oud/">كيف تضبط العود</a> · <a href="/ar/oud-for-beginners/">العود للمبتدئين</a> · <a href="/ar/oud-lessons/">دروس العود</a></p>'),
+"oud-teacher-cairo":('<p>Related: <a href="/oud-for-singers/">Oud for singers</a> · <a href="/how-to-tune-an-oud/">How to tune an oud</a> · <a href="/oud-lessons/">Oud lessons</a></p>','<p>صفحات ذات صلة: <a href="/ar/oud-for-singers/">العود للمغنين</a> · <a href="/ar/how-to-tune-an-oud/">كيف تضبط العود</a> · <a href="/ar/oud-lessons/">دروس العود</a></p>')}
+_pw31=_HW2.write
+class _Cap31:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write31(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw31(s,t)
+    cap=_Cap31(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw31(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s19=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s19 in _REL31 and "Related:" not in out and "صفحات ذات صلة" not in out:
+        _en,_ar=_REL31[_s19]
+        out=out.replace("</main>",(_ar if _a else _en)+"</main>",1)
+    if _s19 in ("oud-for-singers","singing-lessons-for-adults-who-cannot-sing"):
+        out=out.replace("From $20 per hour internationally, 600 EGP per hour in Egypt and 50 AED or SAR per hour in the Gulf.","Ask for the current rate when you book.")
+        out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
+    return s.f.write(out)
+_HW2.write=_write31
