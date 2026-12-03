@@ -44,4 +44,5 @@
 - 00:40 Published /singing-teacher-cairo/ EN+AR (targets مدرس غناء في القاهرة variant) with LocalBusiness JSON-LD, and guide "Stage Fright and Performance Anxiety for Singers" EN+AR. Price-free, confirmed facts only. Verified live HTTP 200 for all 4 URLs. IndexNow 200. Status: DONE.
 - 01:50 Published /kids-oud-lessons/ EN+AR and guide "Sight-Singing for Beginners" EN+AR. Price-free, confirmed facts only. Verified live HTTP 200 for all 4 URLs. IndexNow 200. Status: DONE.
 - 02:55 Published /online-vocal-coach/ EN+AR (targets "online vocal coach" head term) and guide "Segah and Kurd Practice" EN+AR. Price-free, confirmed facts only. Verified live HTTP 200 for all 4 URLs. IndexNow 200. Status: DONE.
-- 04:05 Published /guitar-teacher-cairo/ and /piano-teacher-cairo/ EN+AR (Cairo instrument cluster, LocalBusiness JSON-LD). Price-free, confirmed facts only. Status: DEPLOYED (live verification follows).
+- 04:05 Published /guitar-teacher-cairo/ and /piano-teacher-cairo/ EN+AR (Cairo instrument cluster, LocalBusiness JSON-LD). Price-free, confirmed facts only. Verified live HTTP 200 for all 4 URLs. IndexNow 200. Status: DONE.
+- 05:15 Published /music-theory-teacher-cairo/ EN+AR (LocalBusiness JSON-LD) and guide "Choosing Songs That Fit Your Voice" EN+AR. Price-free, confirmed facts only. Status: DEPLOYED (live verification follows).
