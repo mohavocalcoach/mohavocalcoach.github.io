@@ -788,3 +788,97 @@ def _write24(s,t):
         out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
     return s.f.write(out)
 _HW2.write=_write24
+
+
+# --- Batch 25: voice coaching for teachers + kids music theory + practice-without-a-teacher guide (2026-12-03) ---
+P["voice-coaching-for-teachers"]=("Voice Coaching for Teachers","تدريب صوتي للمدرّسين","Voice coaching for teachers: keep your voice through the school day","تدريب صوتي للمدرّسين: احفظ صوتك خلال يوم الدراسة",
+ "Voice coaching for teachers with Moha: projection without shouting, recovering between classes, and a voice that survives six hours of talking.",
+ "تدريب صوتي للمدرّسين مع محمد ناصر: إسقاط الصوت دون صراخ، والتعافي بين الحصص، وصوت يصمد لست ساعات من الكلام.",
+ ["Moha coaches teachers on how they use their voice, online or in person in Cairo by arrangement, in Arabic or English. He has taught in international schools himself, so a classroom day is not an abstraction to him.",
+  "Teaching is one of the hardest vocal jobs there is: hours of talking over noise, in rooms with hard walls, with no interval and no microphone. Most teachers who lose their voice every term are not doing anything dramatic. They are pushing from the throat instead of supporting from the breath.",
+  "The work starts with how the voice is produced: breath that carries a sentence without squeezing, resonance in the face rather than pressure in the throat, and a pitch that cuts through a room. A voice placed well reaches the back row without being louder at the front.",
+  "Then the practical parts of the day: how to get a class quiet without raising your voice, how to give instructions across a noisy room, what to do in the ten minutes between lessons, and how to finish the day without the rasp.",
+  "Recovery counts as much as technique. Water, steam, some silence in the break, and not whispering, which strains the voice more than quiet speech does.",
+  "Teachers who already have a voice problem are worked with carefully: the load is reduced while the technique is rebuilt, because a voice used six hours a day cannot recover if it is never given a lighter day.",
+  "He has 10 years of teaching experience and a Bachelor of Music Education from Helwan University (2020), and has taught in international schools. He teaches in person in Cairo at leading music academies and specialised venues across Egypt, and has worked as a voice coach at the opera. To book, send a message on WhatsApp or email mmohanaser@gmail.com with what your teaching day looks like."],
+ ["يدرّب محمد ناصر المدرّسين على طريقة استخدام صوتهم، أونلاين أو حضورياً في القاهرة بالاتفاق، بالعربية أو الإنجليزية. وقد درّس بنفسه في مدارس دولية، فيوم الدراسة ليس شيئاً نظرياً عنده.",
+  "التدريس من أصعب المهن على الصوت: ساعات من الكلام فوق الضجيج، في غرف بجدران صلبة، بلا فاصل وبلا ميكروفون. ومعظم من يفقدون أصواتهم كل فصل لا يفعلون شيئاً عنيفاً، بل يدفعون الصوت من الحلق بدل أن يسندوه بالنفس.",
+  "يبدأ العمل من كيفية إنتاج الصوت: نفس يحمل جملة دون انقباض، ورنين في الوجه لا ضغط في الحلق، وطبقة تنفذ في الغرفة. الصوت الموضوع جيداً يصل إلى الصف الأخير دون أن يكون أعلى في الصف الأول.",
+  "ثم الجوانب العملية في اليوم: كيف تُسكِت فصلاً دون رفع الصوت، وكيف تُعطي تعليمات في غرفة صاخبة، وما تفعله في عشر دقائق بين الحصص، وكيف تنهي اليوم دون بحة.",
+  "التعافي لا يقل أهمية عن التقنية: ماء وبخار وشيء من الصمت في الفاصل، وعدم الهمس، فهو يُجهد الصوت أكثر من الكلام الهادئ.",
+  "ومن لديه مشكلة صوتية بالفعل يُعمل معه بحذر: يُخفَّف الحمل أثناء إعادة بناء التقنية، لأن صوتاً يعمل ست ساعات يومياً لا يتعافى إن لم يحصل على يوم أخف.",
+  "لديه 10 سنوات من خبرة التدريس وبكالوريوس التربية الموسيقية من جامعة حلوان (2020)، ودرّس في مدارس دولية. ويدرّس حضورياً في القاهرة في أكاديميات موسيقى كبرى وأماكن متخصصة في مصر، وقد عمل كمدرب صوت في الأوبرا. للحجز راسلنا على واتساب أو بالبريد mmohanaser@gmail.com واذكر كيف يبدو يوم تدريسك."])
+P["kids-music-theory-lessons"]=("Music Theory for Children","النظريات الموسيقية للأطفال","Music theory lessons for children","دروس نظريات موسيقية للأطفال",
+ "Music theory for children with Moha: rhythm by clapping, notes found on their own instrument, and reading taught only once the sound already makes sense.",
+ "النظريات الموسيقية للأطفال مع محمد ناصر: الإيقاع بالتصفيق، والنغمات على آلتهم نفسها، والقراءة بعد أن يصبح الصوت مفهوماً.",
+ ["Moha teaches music theory to children, online or in person in Cairo by arrangement, in Arabic or English.",
+  "Theory for a child is not a textbook. It starts with rhythm the child can clap and count out loud, moves to notes they can find on their own instrument, and only then goes onto a page.",
+  "The order matters: sound first, name second, symbol third. A child who can clap a rhythm and hear the difference between a major and a minor chord learns to write it down quickly. A child who starts with the symbols is memorising a code with nothing behind it.",
+  "Lessons are short and built around games: clapping a rhythm back, naming an interval by ear, finding a note on the staff, spotting the same chord in two different songs.",
+  "Theory is tied to whatever instrument the child is learning, so a piano student reads treble and bass clefs and a guitar or oud student works from chords as well as notation.",
+  "Parents are told what to do between lessons, and it is small on purpose: five minutes, one game, and no worksheets unless the child asks for them.",
+  "He has 10 years of teaching experience and a Bachelor of Music Education from Helwan University (2020), and has taught in international schools. He teaches in person in Cairo at leading music academies and specialised venues across Egypt, and has worked as a voice coach at the opera. To book, send a message on WhatsApp or email mmohanaser@gmail.com with the child's age and instrument."],
+ ["يدرّس محمد ناصر النظريات الموسيقية للأطفال، أونلاين أو حضورياً في القاهرة بالاتفاق، بالعربية أو الإنجليزية.",
+  "النظريات للطفل ليست كتاباً. تبدأ بإيقاع يستطيع الطفل تصفيقه وعدّه بصوت مسموع، ثم نغمات يجدها على آلته، وبعدها فقط تأتي الصفحة.",
+  "الترتيب مهم: الصوت أولاً، ثم الاسم، ثم الرمز. الطفل الذي يصفّق إيقاعاً ويسمع الفرق بين كورد كبير وآخر صغير يتعلم كتابته بسرعة. أما من يبدأ بالرموز فيحفظ شيفرة لا شيء خلفها.",
+  "الدروس قصيرة ومبنية على الألعاب: تصفيق إيقاع مردود، وتسمية مسافة بالسمع، وإيجاد نغمة على المدرج، واكتشاف الكورد نفسه في أغنيتين مختلفتين.",
+  "تُربط النظريات بالآلة التي يتعلمها الطفل، فيقرأ طالب البيانو مفتاحي الصول والفا، ويعمل طالب الجيتار أو العود من الكوردات ومن التدوين معاً.",
+  "يُقال للأهل ما يفعلونه بين الدروس، وهو صغير بقصد: خمس دقائق، ولعبة واحدة، وبلا أوراق عمل إلا إذا طلبها الطفل.",
+  "لديه 10 سنوات من خبرة التدريس وبكالوريوس التربية الموسيقية من جامعة حلوان (2020)، ودرّس في مدارس دولية. ويدرّس حضورياً في القاهرة في أكاديميات موسيقى كبرى وأماكن متخصصة في مصر، وقد عمل كمدرب صوت في الأوبرا. للحجز راسلنا على واتساب أو بالبريد mmohanaser@gmail.com واذكر عمر الطفل وآلته."])
+ART["how-to-practise-singing-without-a-teacher"]=("How to Practise Singing Without a Teacher","كيف تتدرب على الغناء بلا مدرّب","How to practise singing without a teacher","كيف تتدرب على الغناء بلا مدرّب",
+ "How to practise singing on your own: what to record, what to listen for, and the habits that make practice work when nobody is correcting you.",
+ "كيف تتدرب على الغناء وحدك: ماذا تسجل، وإلى ماذا تستمع، والعادات التي تجعل التدريب مفيداً حين لا يصحح لك أحد.",
+ ["Most singing practice happens without a teacher, and the difference between progress and a year of singing the same three songs is what happens in those sessions.",
+  "Record yourself once a week on the same song. Not to judge how you sound, but to compare: the recording from three weeks ago is the most honest teacher you have, and it does not flatter you.",
+  "Warm up first, briefly. Humming, lip trills, a few slides up and down. Five minutes of warm-up makes the next twenty worth more, and it is the part most people skip when they are in a hurry.",
+  "Practise one thing at a time. If the aim is breath, sing phrases and listen only for whether the phrase ends with air still in reserve. If the aim is pitch, sing slowly against a held note or an instrument and stop at the note that drifts instead of carrying on through it.",
+  "Sing quietly enough to hear yourself, and not so quietly that you stop supporting. A practice volume of about seventy per cent of performance volume is where most work gets done, because it is loud enough to be real and quiet enough to listen to.",
+  "Keep a short list of what you cannot do yet: the phrase that runs out of air, the note that goes thin, the line where the words go. Practise the item at the top of that list for five minutes before you sing anything you enjoy.",
+  "Sing in a room with some soft furnishing rather than a tiled bathroom. The bathroom flatters everything and teaches you nothing about how the voice actually carries.",
+  "Know the limits of working alone. Some things need someone listening in real time: a register break that appears every time you go above a certain note, a strain that comes back in the same place, a voice that goes after twenty minutes. Recordings show you the problem; they do not tell you what is causing it."],
+ ["معظم التدريب على الغناء يحدث بلا مدرّب، والفرق بين التقدم وسنة كاملة في ثلاث أغانٍ هو ما يحدث في تلك الجلسات.",
+  "سجّل نفسك مرة كل أسبوع على الأغنية نفسها. لا لتحكم على صوتك، بل لتقارن: تسجيل ما قبل ثلاثة أسابيع هو أصدق مدرّب لديك، وهو لا يجامل.",
+  "أحمِ صوتك أولاً وباختصار: طنين، وتمرين شفاه، وبعض الانزلاقات صعوداً وهبوطاً. خمس دقائق إحماء تجعل العشرين دقيقة التالية أنفع، وهي الجزء الذي يتخطاه معظم الناس حين يستعجلون.",
+  "تدرّب على شيء واحد في المرة. إن كان الهدف النفس، فغنِّ جملاً واستمع فقط: هل تنتهي الجملة وبقي نفس في الاحتياط؟ وإن كان الهدف النغمة، فغنِّ ببطء مع نغمة ثابتة أو آلة وتوقف عند النغمة التي تنزلق بدل أن تكمل فوقها.",
+  "غنِّ بهدوء يكفي لسماع نفسك، وبلا هدوء يجعلك تتوقف عن الإسناد. مستوى التدريب نحو سبعين في المئة من صوت الأداء هو حيث يحدث معظم العمل، لأنه عالٍ بما يكفي ليكون حقيقياً وهادئ بما يكفي للاستماع.",
+  "احتفظ بقائمة قصيرة لما لا تستطيعه بعد: الجملة التي ينفد منها النفس، والنغمة التي ترقّ، والسطر الذي تضيع فيه الكلمات. تدرّب على أول القائمة خمس دقائق قبل أن تغني أي شيء تحبه.",
+  "غنِّ في غرفة فيها بعض الأثاث الناعم لا في حمام مبلّط. الحمام يجمل كل شيء ولا يعلّمك شيئاً عن كيفية انتقال الصوت فعلاً.",
+  "اعرف حدود العمل وحدك. بعض الأشياء تحتاج من يستمع في اللحظة: انقطاع بين المناطق الصوتية يظهر كلما تجاوزت نغمة معينة، أو شدّ يعود في الموضع نفسه، أو صوت ينتهي بعد عشرين دقيقة. التسجيلات تُظهر المشكلة ولا تقول سببها."])
+P["how-to-practise-singing-without-a-teacher"]=ART["how-to-practise-singing-without-a-teacher"]
+_LB_SLUGS|={"voice-coaching-for-teachers","kids-music-theory-lessons"}
+_REL25={
+"voice-coaching-for-teachers":('<p>Related: <a href="/public-speaking-voice-coach/">Public speaking voice coach</a> · <a href="/voice-care-for-singers/">Voice care</a> · <a href="/vocal-coach/">Vocal coach in Cairo and online</a></p>','<p>صفحات ذات صلة: <a href="/ar/public-speaking-voice-coach/">مدرب صوت للخطابة</a> · <a href="/ar/voice-care-for-singers/">العناية بالصوت</a> · <a href="/ar/vocal-coach/">مدرب صوت في القاهرة وأونلاين</a></p>'),
+"kids-music-theory-lessons":('<p>Related: <a href="/music-theory-basics/">Music theory basics</a> · <a href="/online-music-theory-lessons/">Online music theory lessons</a> · <a href="/music-theory/">Music theory lessons</a></p>','<p>صفحات ذات صلة: <a href="/ar/music-theory-basics/">أساسيات النظريات</a> · <a href="/ar/online-music-theory-lessons/">نظريات أونلاين</a> · <a href="/ar/music-theory/">دروس النظريات</a></p>'),
+"how-to-practise-singing-without-a-teacher":('<p>Related: <a href="/how-to-practice-singing-every-day/">Practising every day</a> · <a href="/how-to-warm-up-your-voice/">How to warm up your voice</a> · <a href="/blog/">All guides</a></p>','<p>صفحات ذات صلة: <a href="/ar/how-to-practice-singing-every-day/">التدريب كل يوم</a> · <a href="/ar/how-to-warm-up-your-voice/">كيف تحمي صوتك</a> · <a href="/ar/blog/">كل المقالات</a></p>'),
+"music-theory-basics":('<p>Related: <a href="/kids-music-theory-lessons/">Music theory for children</a> · <a href="/music-theory/">Music theory lessons</a> · <a href="/online-music-theory-lessons/">Online music theory lessons</a></p>','<p>صفحات ذات صلة: <a href="/ar/kids-music-theory-lessons/">النظريات للأطفال</a> · <a href="/ar/music-theory/">دروس النظريات</a> · <a href="/ar/online-music-theory-lessons/">نظريات أونلاين</a></p>'),
+"international-school-music-teacher":('<p>Related: <a href="/voice-coaching-for-teachers/">Voice coaching for teachers</a> · <a href="/music-education/">Music education</a> · <a href="/teaching-and-credentials/">Teaching and credentials</a></p>','<p>صفحات ذات صلة: <a href="/ar/voice-coaching-for-teachers/">تدريب صوتي للمدرّسين</a> · <a href="/ar/music-education/">التربية الموسيقية</a> · <a href="/ar/teaching-and-credentials/">التدريس والخبرة</a></p>'),
+"teaching-and-credentials":('<p>Related: <a href="/voice-coaching-for-teachers/">Voice coaching for teachers</a> · <a href="/international-school-music-teacher/">International school music teacher</a> · <a href="/about/">About Moha</a></p>','<p>صفحات ذات صلة: <a href="/ar/voice-coaching-for-teachers/">تدريب صوتي للمدرّسين</a> · <a href="/ar/international-school-music-teacher/">مدرّس موسيقى في مدارس دولية</a> · <a href="/ar/about/">عن محمد ناصر</a></p>'),
+"breathing-techniques-for-singers":('<p>Related: <a href="/how-to-practise-singing-without-a-teacher/">Practising without a teacher</a> · <a href="/voice-care-for-singers/">Voice care</a> · <a href="/singing-lessons/">Singing lessons</a></p>','<p>صفحات ذات صلة: <a href="/ar/how-to-practise-singing-without-a-teacher/">التدريب بلا مدرّب</a> · <a href="/ar/voice-care-for-singers/">العناية بالصوت</a> · <a href="/ar/singing-lessons/">دروس الغناء</a></p>')}
+_pw25=_HW2.write
+class _Cap25:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write25(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw25(s,t)
+    cap=_Cap25(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw25(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s13=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s13 in _REL25 and "Related:" not in out and "صفحات ذات صلة" not in out:
+        _en,_ar=_REL25[_s13]
+        out=out.replace("</main>",(_ar if _a else _en)+"</main>",1)
+    if _s13 in ("voice-coaching-for-teachers","kids-music-theory-lessons"):
+        out=out.replace("From $20 per hour internationally, 600 EGP per hour in Egypt and 50 AED or SAR per hour in the Gulf.","Ask for the current rate when you book.")
+        out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
+    return s.f.write(out)
+_HW2.write=_write25
