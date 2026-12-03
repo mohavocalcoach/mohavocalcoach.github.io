@@ -153,3 +153,89 @@ def _write16(s,t):
         out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
     return s.f.write(out)
 _HW2.write=_write16
+
+# --- Batch 17: teens singing + online ear training + quiet-practice guide (2026-12-03) ---
+P["singing-lessons-for-teens"]=("Singing Lessons for Teens: Technique, Songs and Confidence","دروس غناء للمراهقين: تقنية وأغانٍ وثقة","Singing lessons for teens","دروس غناء للمراهقين",
+ "Singing lessons for teenagers with Moha: healthy technique while the voice changes, songs they choose, audition and school-show preparation, online or in person in Cairo.",
+ "دروس غناء للمراهقين مع محمد ناصر: تقنية سليمة والصوت في طور التغيّر، وأغانٍ يختارها الطالب، والتحضير لاختبار أداء أو حفلة مدرسية، أونلاين أو حضورياً في القاهرة.",
+ ["Moha teaches singing to teenagers, online or in person in Cairo by arrangement, in Arabic or English. Lessons are one-to-one, so a shy singer is not asked to perform in front of a group.",
+  "The teenage voice is still changing, and that shapes the work. Technique matters more than range: breathing, a relaxed throat, and singing without pushing, so the voice develops instead of being forced.",
+  "Repertoire is chosen with the student. Pop, musical theatre, soul and jazz are all workable, and songs are transposed into a key that fits the voice rather than copied from the recording.",
+  "Many teenagers come with a specific goal: a school show, an audition, a first open mic, or a video they want to record. When there is a date, the lessons work backwards from it.",
+  "He has 10 years of teaching experience and a Bachelor of Music Education from Helwan University (2020), and has taught in international schools. He teaches in person in Cairo at leading music academies and specialised venues across Egypt, and has worked as a voice coach at the opera. To book, send a message on WhatsApp or email mmohanaser@gmail.com with the singer's age, level and goal."],
+ ["يدرّس محمد ناصر الغناء للمراهقين، أونلاين أو حضورياً في القاهرة بالاتفاق، بالعربية أو الإنجليزية. الدروس فردية، حتى لا يُطلب من المغني الخجول أن يؤدي أمام مجموعة.",
+  "صوت المراهق ما زال في طور التغيّر، وهذا يحدد شكل العمل. التقنية أهم من المساحة: التنفس والحلق المرتخي والغناء دون دفع، حتى يتطور الصوت بدل أن يُجبر.",
+  "يُختار الريبرتوار مع الطالب. البوب والمسرح الغنائي والسول والجاز كلها ممكنة، وتُنقل الأغاني إلى مقام يناسب الصوت بدل نسخها من التسجيل.",
+  "كثير من المراهقين يأتون بهدف محدد: حفلة مدرسية أو اختبار أداء أو أول ظهور على مسرح مفتوح أو فيديو يريدون تسجيله. وعندما يكون هناك موعد، تُبنى الدروس بالعكس منه.",
+  "لديه 10 سنوات من خبرة التدريس وبكالوريوس التربية الموسيقية من جامعة حلوان (2020)، ودرّس في مدارس دولية. ويدرّس حضورياً في القاهرة في أكاديميات موسيقى كبرى وأماكن متخصصة في مصر، وقد عمل كمدرب صوت في الأوبرا. للحجز راسلنا على واتساب أو بالبريد mmohanaser@gmail.com واذكر عمر المغني ومستواه وهدفه."])
+P["online-ear-training-lessons"]=("Online Ear Training Lessons: Sing and Hear in Tune","دروس تدريب الأذن أونلاين: غنِّ واسمع النغمة","Online ear training lessons","دروس تدريب الأذن أونلاين",
+ "Online ear training with Moha: matching pitch, hearing intervals and chords, singing in tune and recognising maqam, one-to-one over video in Arabic or English.",
+ "تدريب الأذن أونلاين مع محمد ناصر: مطابقة النغمة وسماع المسافات والكوردات والغناء بشكل صحيح وتمييز المقامات، فردياً بالفيديو بالعربية أو الإنجليزية.",
+ ["Ear training is the skill behind everything else: knowing whether a note is in tune, hearing when a chord changes, and being able to sing what you hear in your head.",
+  "Moha teaches it online, one-to-one, in Arabic or English, to singers and instrumentalists. It is also useful for oud and guitar players who learn by ear and want names for what they already recognise.",
+  "Work starts with matching a pitch and holding it, then moves to intervals, then to simple chord progressions, then to singing a line back after hearing it once. For Arabic music the same work is applied to maqam, where the intervals are not the same as in a Western scale.",
+  "Everything is done by ear first, with the voice or the instrument, and written down afterwards, so the names attach to sounds you can already produce.",
+  "He has 10 years of teaching experience and a Bachelor of Music Education from Helwan University (2020), and has taught in international schools. He also teaches in person in Cairo at leading music academies and specialised venues across Egypt, and has worked as a voice coach at the opera. To book, send a message on WhatsApp or email mmohanaser@gmail.com with your instrument, your level and what you find hardest to hear."],
+ ["تدريب الأذن هو المهارة التي تقف خلف كل شيء: أن تعرف إن كانت النغمة صحيحة، وتسمع متى يتغير الكورد، وتستطيع أن تغني ما تسمعه في رأسك.",
+  "يدرّسه محمد ناصر أونلاين، فردياً، بالعربية أو الإنجليزية، للمغنين والعازفين. وهو مفيد أيضاً لعازفي العود والجيتار الذين يتعلمون بالسمع ويريدون أسماء لما يميزونه بالفعل.",
+  "يبدأ العمل بمطابقة نغمة والثبات عليها، ثم المسافات، ثم تتابعات كوردات بسيطة، ثم غناء جملة بعد سماعها مرة واحدة. وفي الموسيقى العربية يُطبَّق العمل نفسه على المقام، حيث تختلف المسافات عن السلّم الغربي.",
+  "كل شيء يُؤدّى بالسمع أولاً، بالصوت أو بالآلة، ويُكتب بعد ذلك، حتى ترتبط الأسماء بأصوات تستطيع إنتاجها بالفعل.",
+  "لديه 10 سنوات من خبرة التدريس وبكالوريوس التربية الموسيقية من جامعة حلوان (2020)، ودرّس في مدارس دولية. ويدرّس أيضاً حضورياً في القاهرة في أكاديميات موسيقى كبرى وأماكن متخصصة في مصر، وقد عمل كمدرب صوت في الأوبرا. للحجز راسلنا على واتساب أو بالبريد mmohanaser@gmail.com واذكر آلتك ومستواك وما يصعب عليك سماعه."])
+ART["how-to-practise-singing-quietly-at-home"]=("How to Practise Singing Quietly at Home","كيف تتدرّب على الغناء بهدوء في البيت","How to practise singing quietly at home","كيف تتدرّب على الغناء بهدوء في البيت",
+ "How to practise singing at home without disturbing anyone: sing softly with support rather than whispering, use humming and lip trills, work on rhythm and words, and keep the voice healthy.",
+ "كيف تتدرّب على الغناء في البيت دون إزعاج: غنِّ بهدوء مع دعم النفس لا بالهمس، واستخدم الطنين وتمرين الشفاه، واعمل على الإيقاع والكلمات، وحافظ على صحة صوتك.",
+ ["Practising quietly is a real skill, and it is not the same as whispering. A soft, supported tone keeps the vocal folds together; a whisper leaves them apart and dries them, which is harder on the voice than quiet singing.",
+  "Pick a time and keep it. Twenty minutes at the same hour each day is easier to defend to a household than an hour that keeps moving, and short regular practice works better anyway.",
+  "Use the quiet part of the session for the things that do not need volume: rhythm, words, intervals, breathing, and marking where you breathe in each phrase.",
+  "Start with a closed-mouth hum or lip trills. They are quiet, they warm the voice, and they train the same coordination you need at full volume.",
+  "If you have to sing softly, keep the support the same as at full volume. The most common mistake is dropping the breath support when the volume drops, which moves the strain into the throat.",
+  "Headphones with a backing track let you hear yourself at low volume without pushing to compete with the room.",
+  "Before a performance, do at least one full-volume run somewhere you are allowed to be loud, a few days ahead. A song rehearsed only quietly feels like a different song when it is loud."],
+ ["التدريب الهادئ مهارة حقيقية، وهو ليس همساً. النبرة الهادئة المدعومة تُبقي الحبال الصوتية مغلقة، أما الهمس فيتركها مفتوحة ويجففها، وهو أقسى على الصوت من الغناء الهادئ.",
+  "اختر وقتاً والتزم به. عشرون دقيقة في الساعة نفسها كل يوم أسهل في التبرير لأهل البيت من ساعة يتغيّر موعدها، والتدريب القصير المنتظم أنفع على أي حال.",
+  "استخدم الجزء الهادئ من الجلسة لما لا يحتاج صوتاً عالياً: الإيقاع والكلمات والمسافات والتنفس وتحديد مواضع أخذ النفس في كل جملة.",
+  "ابدأ بالطنين بالفم المغلق أو تمرين الشفاه. فهي هادئة وتُحمّي الصوت وتدرّب التنسيق نفسه الذي تحتاجه بالصوت الكامل.",
+  "إذا اضطررت للغناء بهدوء، أبقِ الدعم كما هو في الصوت العالي. الخطأ الأشهر هو إسقاط دعم النفس عند خفض الصوت، فينتقل الإجهاد إلى الحلق.",
+  "السماعات مع موسيقى مصاحبة تتيح لك سماع نفسك بصوت منخفض دون أن تدفع صوتك لمنافسة الغرفة.",
+  "قبل أي أداء، اعمل مرة واحدة على الأقل بالصوت الكامل في مكان يُسمح فيه بالعلو، قبل أيام. الأغنية التي تدرّبت بهدوء فقط تبدو أغنية أخرى عندما تعلو."])
+P["how-to-practise-singing-quietly-at-home"]=ART["how-to-practise-singing-quietly-at-home"]
+_LB_SLUGS|={"singing-lessons-for-teens","online-ear-training-lessons"}
+_REL17={
+"singing-lessons-for-teens":('<p>Related: <a href="/singing-lessons-for-beginners/">Singing lessons for beginners</a> · <a href="/kids-singing-lessons-cairo/">Kids singing lessons</a> · <a href="/vocal-coach-for-auditions/">Audition preparation</a></p>','<p>صفحات ذات صلة: <a href="/ar/singing-lessons-for-beginners/">دروس غناء للمبتدئين</a> · <a href="/ar/kids-singing-lessons-cairo/">دروس غناء للأطفال</a> · <a href="/ar/vocal-coach-for-auditions/">التحضير لاختبارات الأداء</a></p>'),
+"online-ear-training-lessons":('<p>Related: <a href="/ear-training-for-singers/">Ear training for singers</a> · <a href="/learning-songs-by-ear/">Learning songs by ear</a> · <a href="/maqam-basics-for-beginners/">Maqam basics</a></p>','<p>صفحات ذات صلة: <a href="/ar/ear-training-for-singers/">تدريب الأذن للمغنين</a> · <a href="/ar/learning-songs-by-ear/">تعلّم الأغاني بالسمع</a> · <a href="/ar/maqam-basics-for-beginners/">أساسيات المقام</a></p>'),
+"how-to-practise-singing-quietly-at-home":('<p>Related: <a href="/how-to-practice-singing-every-day/">How to practise singing every day</a> · <a href="/vocal-warm-up-routine-for-intermediate-singers/">Vocal warm-up routine</a> · <a href="/blog/">All guides</a></p>','<p>صفحات ذات صلة: <a href="/ar/how-to-practice-singing-every-day/">كيف تتدرّب على الغناء كل يوم</a> · <a href="/ar/vocal-warm-up-routine-for-intermediate-singers/">روتين إحماء الصوت</a> · <a href="/ar/blog/">كل المقالات</a></p>'),
+"ear-training-for-singers":('<p>Related: <a href="/online-ear-training-lessons/">Online ear training lessons</a> · <a href="/learning-songs-by-ear/">Learning songs by ear</a> · <a href="/sight-singing-for-beginners/">Sight-singing for beginners</a></p>','<p>صفحات ذات صلة: <a href="/ar/online-ear-training-lessons/">دروس تدريب الأذن أونلاين</a> · <a href="/ar/learning-songs-by-ear/">تعلّم الأغاني بالسمع</a> · <a href="/ar/sight-singing-for-beginners/">الغناء من النوتة للمبتدئين</a></p>'),
+"how-to-practice-singing-every-day":('<p>Related: <a href="/how-to-practise-singing-quietly-at-home/">How to practise quietly at home</a> · <a href="/building-a-weekly-practice-plan-for-music-students/">Building a weekly practice plan</a> · <a href="/blog/">All guides</a></p>','<p>صفحات ذات صلة: <a href="/ar/how-to-practise-singing-quietly-at-home/">كيف تتدرّب بهدوء في البيت</a> · <a href="/ar/building-a-weekly-practice-plan-for-music-students/">بناء خطة تدريب أسبوعية</a> · <a href="/ar/blog/">كل المقالات</a></p>')}
+_pw17=_HW2.write
+class _Cap17:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write17(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw17(s,t)
+    cap=_Cap17(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw17(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s5=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s5 in _REL17:
+        _en,_ar=_REL17[_s5]
+        out=out.replace("</main>",(_ar if _a else _en)+"</main>",1)
+    if _s5 in ("singing-lessons-for-teens","online-ear-training-lessons"):
+        out=out.replace("From $20 per hour internationally, 600 EGP per hour in Egypt and 50 AED or SAR per hour in the Gulf.","Ask for the current rate when you book.")
+        out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
+    if _s5=="singing-lessons":
+        if _a:
+            out=out.replace('<a href="/ar/vocal-coach/">مدرب صوت في القاهرة وأونلاين</a>','<a href="/ar/singing-lessons-for-teens/">دروس غناء للمراهقين</a>')
+        else:
+            out=out.replace('<a href="/vocal-coach/">Vocal coach in Cairo and online</a>','<a href="/singing-lessons-for-teens/">Singing lessons for teens</a>')
+    return s.f.write(out)
+_HW2.write=_write17
