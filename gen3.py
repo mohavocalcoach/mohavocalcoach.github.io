@@ -1223,3 +1223,86 @@ def _write29(s,t):
         out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
     return s.f.write(out)
 _HW2.write=_write29
+
+
+# --- Depth edit 30: guitar-for-beginners + maqam-basics get real sections (2026-12-03) ---
+_DEEP30={
+"guitar-for-beginners":{
+ "en":[("h2","The first two weeks"),
+  ("p","The first two weeks are one chord, one strum, and one change. Everything else waits. A beginner who leaves the first fortnight able to move between two chords in time can learn the rest; a beginner who leaves with ten chords half-learned usually stops."),
+  ("p","Sore fingertips are normal and pass in about ten days. They are not a sign of doing it wrong, and they are the reason short daily practice beats one long session a week: the skin adapts to frequency, not to duration."),
+  ("h2","How to press a string"),
+  ("p","Press just behind the fret, not on it and not in the middle of the space, with the fingertip rather than the pad. The thumb sits behind the neck, roughly opposite the second finger, and the wrist stays straight rather than bent up towards the body."),
+  ("p","A note that buzzes is almost always one of three things: the finger is too far from the fret, another finger is touching the string by accident, or the string is being pressed with the flat of the finger."),
+  ("h2","Strum before the chords work"),
+  ("p","The right hand can learn rhythm on muted strings, with the left hand resting lightly across them. That way a beginner can keep time and strum evenly for weeks before the chord changes are fast enough, instead of stopping every bar to move a finger."),
+  ("h2","Choosing the instrument"),
+  ("p","A first guitar has to stay in tune and be comfortable to hold. Action that is too high makes every chord hurt and every barre impossible; strings that are too heavy do the same. A moderately priced guitar with light strings and a setup is a better first instrument than a cheap one that fights back, and a smaller body helps anyone with shorter arms."),
+  ("h2","Practising with a song"),
+  ("p","Pick songs with three or four chords in a key you can sing in, and transpose them if the recorded key does not fit. A song is not a reward for finishing the exercises; it is where the exercises have to survive, and it is what keeps the instrument in someone's hands.")],
+ "ar":[("h2","أول أسبوعين"),
+  ("p","أول أسبوعين: كورد واحد، وضربة واحدة، وتغيير واحد. وكل شيء آخر ينتظر. المبتدئ الذي يخرج من الأسبوعين قادراً على الانتقال بين كوردين في الوقت يتعلم الباقي؛ ومن يخرج بعشرة كوردات نصف متعلمة يتوقف عادة."),
+  ("p","ألم أطراف الأصابع طبيعي ويزول في نحو عشرة أيام. وهو ليس علامة خطأ، وهو سبب تفوق التدريب اليومي القصير على جلسة طويلة أسبوعياً: الجلد يتكيف مع التكرار لا مع المدة."),
+  ("h2","كيف تضغط الوتر"),
+  ("p","اضغط خلف الفريت مباشرة، لا عليه ولا في منتصف المسافة، وبطرف الإصبع لا ببطانته. والإبهام خلف الرقبة في مواجهة الإصبع الثاني تقريباً، والرسغ يبقى مستقيماً لا منحنياً نحو الجسم."),
+  ("p","الوتر الذي يطنّ يكون في ثلاث حالات تقريباً: الإصبع بعيد عن الفريت، أو إصبع آخر يلمس الوتر بالخطأ، أو الوتر يُضغط بباطن الإصبع."),
+  ("h2","اضرب قبل أن تعمل الكوردات"),
+  ("p","تستطيع اليد اليمنى تعلم الإيقاع على أوتار مكتومة، واليد اليسرى مستلقية عليها بخفة. فيحفظ المبتدئ الوقت ويضرب بانتظام أسابيع قبل أن تصبح التغييرات سريعة، بدل أن يتوقف في كل مازورة لتحريك إصبع."),
+  ("h2","اختيار الآلة"),
+  ("p","أول جيتار يجب أن يبقى مضبوطاً وأن يكون مريحاً في الحمل. المسافة العالية تجعل كل كورد مؤلماً وكل بار مستحيلاً؛ والأوتار الثقيلة تفعل الشيء نفسه. جيتار بسعر معقول مع أوتار خفيفة وضبط جيد أفضل من رخيص يقاومك، والجسم الأصغر يساعد من أذرعهم أقصر."),
+  ("h2","التدريب بأغنية"),
+  ("p","اختر أغاني بثلاثة أو أربعة كوردات في مقام تستطيع الغناء فيه، وانقلها إن لم يناسب المقام المسجل. الأغنية ليست مكافأة بعد التمارين؛ بل هي حيث يجب أن تصمد التمارين، وهي ما يبقي الآلة في يد صاحبها.")]},
+"maqam-basics-for-beginners":{
+ "en":[("h2","A maqam is not a scale"),
+  ("p","A scale is a set of notes. A maqam is a set of notes plus a way of behaving: which note is home, which note the phrase settles on at the end of a line, which notes are leaned on, and how the melody is allowed to move between them."),
+  ("p","That is why playing a maqam up and down as an exercise sounds like a scale and not like music. The scale is the raw material; the phrases are the maqam."),
+  ("h2","The intervals that define it"),
+  ("p","What separates one maqam from another is usually one or two intervals, not the whole set of notes. The most distinctive of them are the neutral ones, the seconds and thirds that sit between the small and the large interval of Western music, and which are the reason a maqam can sound neither major nor minor to an ear trained on European music."),
+  ("p","They are not out of tune. A singer or player who flattens a neutral interval towards the nearest Western note removes the thing that identifies the maqam."),
+  ("h2","Four to start with"),
+  ("p","Rast and Bayati are the two most useful starting points for a singer: Rast is close to a major scale with one altered note and is the easier of the two to hold in tune, and Bayati has a distinctive second degree that teaches the ear what a neutral interval feels like."),
+  ("p","Hijaz is the one most people recognise without knowing its name, and Nahawand is the closest to a Western minor. Learning those four gives a singer or an oud player enough to hear the difference between families of maqamat, which is the real beginner goal."),
+  ("h2","How to learn one"),
+  ("p","Listen to a taqsim or a song in the maqam before playing a single note of it. Then sing the home note until it is boring. Then learn one phrase, by ear, and stop. Then move that phrase to another starting note, which is how the ear learns the shape rather than the fingering."),
+  ("h2","The usual beginner mistakes"),
+  ("p","Playing the scale instead of the phrases. Treating the neutral intervals as mistakes and correcting them towards Western notes. Modulating to a second maqam before the first one is secure. And learning maqamat by name on paper without ever hearing one played slowly enough to copy.")],
+ "ar":[("h2","المقام ليس سلماً"),
+  ("p","السلم مجموعة نغمات. والمقام مجموعة نغمات مع سلوك: أي نغمة هي البيت، وعلى أي نغمة تستقر الجملة في نهاية السطر، وأي النغمات يُتكأ عليها، وكيف يُسمح للحن بالتحرك بينها."),
+  ("p","ولهذا يبدو عزف المقام صعوداً وهبوطاً كتمرين سلماً لا موسيقى. السلم هو المادة الخام؛ والجُمل هي المقام."),
+  ("h2","المسافات التي تعرّفه"),
+  ("p","ما يفصل مقاماً عن آخر عادةً مسافة أو مسافتان لا مجموعة النغمات كلها. وأكثرها تمييزاً المسافات المحايدة، الثانية والثالثة التي تقع بين المسافة الصغيرة والكبيرة في الموسيقى الغربية، وهي سبب أن المقام قد يبدو لا كبيراً ولا صغيراً لأذن تعوّدت الموسيقى الأوروبية."),
+  ("p","وهي ليست نشازاً. من يخفض مسافة محايدة نحو أقرب نغمة غربية يزيل ما يعرّف المقام."),
+  ("h2","أربعة للبداية"),
+  ("p","راست وبياتي أنفع بدايتين للمغني: الراست قريب من سلم كبير بنغمة واحدة مغيّرة وهو أسهل في الثبات على النغمة، والبياتي فيه درجة ثانية مميزة تعلّم الأذن كيف يكون الإحساس بالمسافة المحايدة."),
+  ("p","حجاز هو المقام الذي يعرفه معظم الناس دون أن يعرفوا اسمه، ونهاوند أقرب إلى الصغير الغربي. وتعلم هذه الأربعة يعطي المغني أو عازف العود ما يكفي لسماع الفرق بين عائلات المقامات، وهو هدف المبتدئ الحقيقي."),
+  ("h2","كيف تتعلم مقاماً"),
+  ("p","استمع إلى تقاسيم أو أغنية في المقام قبل أن تعزف نغمة واحدة منه. ثم غنِّ نغمة البيت حتى تملّ. ثم تعلّم جملة واحدة بالسمع وتوقف. ثم انقل تلك الجملة إلى نغمة بداية أخرى، وهكذا تتعلم الأذن الشكل لا الأصابع."),
+  ("h2","أخطاء المبتدئ المعتادة"),
+  ("p","عزف السلم بدل الجُمل. ومعاملة المسافات المحايدة كأخطاء وتصحيحها نحو نغمات غربية. والانتقال إلى مقام ثانٍ قبل أن يستقر الأول. وتعلم المقامات بالاسم على الورق دون سماع أحدها معزوفاً ببطء يكفي للتقليد.")]}}
+_pw30=_HW2.write
+class _Cap30:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write30(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw30(s,t)
+    cap=_Cap30(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw30(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s18=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s18 in _DEEP30 and '<p class="cta">' in out:
+        parts=[]
+        for tag,txt in _DEEP30[_s18]["ar" if _a else "en"]:
+            parts.append("<%s>%s</%s>"%(tag,txt,tag))
+        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+    return s.f.write(out)
+_HW2.write=_write30
