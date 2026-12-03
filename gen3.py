@@ -711,3 +711,80 @@ def _write23(s,t):
         out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
     return s.f.write(out)
 _HW2.write=_write23
+
+
+# --- Depth edit 24: piano-for-beginners + reading-sheet-music get real sections (2026-12-03) ---
+_DEEP24={
+"how-to-practice-piano-for-beginners":{
+ "en":[("h2","How long, and how often"),
+  ("p","Fifteen to twenty minutes a day does more than an hour twice a week, because the hands learn between sessions rather than inside them. Two short sessions, one in the morning and one in the evening, work better than one long one for most beginners."),
+  ("p","Hands separately first is not a beginner habit to grow out of; it is how a new piece is read. Right hand alone until the notes and the fingering are settled, then left hand alone, then together at a tempo slow enough that neither hand has to guess."),
+  ("h2","What to do in what order"),
+  ("p","Start with a few minutes of the thing you already find hard, while attention is fresh, not with the piece you enjoy most. Then the new bars. Then play something you know well at the end, because a practice session that ends on a fluent piece is a session you will repeat tomorrow."),
+  ("p","Keep one slow piece and one faster piece going at the same time. The slow one is where the reading and the hand shape are built; the faster one is where the rhythm and the confidence live."),
+  ("h2","The habit that costs the most time"),
+  ("p","Playing from the top and stopping at the same bar every time. The bar is not the problem; the join before it is. Practise the two bars either side of the join on their own, slowly, until the join stops being an event."),
+  ("h2","When a piece is finished"),
+  ("p","A piece is learned when you can start from any bar in it, not only from the beginning, and when you can play it once through without stopping even if a note goes wrong. Stopping to correct every slip trains the stopping, not the piece."),
+  ("p","Beginners are also taught to read from the page rather than from memory, so the reading improves while the pieces do.")],
+ "ar":[("h2","كم من الوقت وكم مرة"),
+  ("p","خمس عشرة إلى عشرين دقيقة يومياً تفعل أكثر من ساعة مرتين في الأسبوع، لأن اليدين تتعلمان بين الجلسات لا داخلها. وجلستان قصيرتان، واحدة صباحاً وأخرى مساءً، أفضل لمعظم المبتدئين من جلسة واحدة طويلة."),
+  ("p","اليدان منفصلتان أولاً ليست عادة مبتدئ يتخلص منها؛ بل هي طريقة قراءة أي قطعة جديدة. اليد اليمنى وحدها حتى تستقر النغمات والأصابع، ثم اليسرى وحدها، ثم معاً على سرعة بطيئة بما يكفي ألا تحتاج أي يد إلى التخمين."),
+  ("h2","ما تفعله وبأي ترتيب"),
+  ("p","ابدأ بدقائق في الشيء الصعب عليك فعلاً وأنت منتبه، لا بالقطعة التي تحبها أكثر. ثم المقاطع الجديدة. ثم اعزف شيئاً تعرفه جيداً في النهاية، لأن جلسة تنتهي بقطعة سلسة جلسة ستكررها غداً."),
+  ("p","أبقِ قطعة بطيئة وقطعة أسرع تعمل عليهما معاً. البطيئة هي حيث تُبنى القراءة وشكل اليد؛ والأسرع هي حيث يعيش الإيقاع والثقة."),
+  ("h2","العادة التي تستهلك أكبر وقت"),
+  ("p","العزف من البداية والتوقف عند المازورة نفسها في كل مرة. المازورة ليست المشكلة؛ الوصلة قبلها هي المشكلة. تدرّب على المازورتين على جانبي الوصلة منفردتين، ببطء، حتى تكف الوصلة عن أن تكون حدثاً."),
+  ("h2","متى تكون القطعة منتهية"),
+  ("p","القطعة تتعلم عندما تستطيع البدء من أي مازورة فيها لا من أولها فقط، وعندما تستطيع عزفها مرة كاملة دون توقف وإن أخطأت نغمة. التوقف لتصحيح كل زلة يدرّب التوقف لا القطعة."),
+  ("p","يتعلم المبتدئ أيضاً القراءة من الصفحة لا من الذاكرة، فتحسّن القراءة مع تحسّن القطع.")]},
+"reading-sheet-music-faster-intermediate":{
+ "en":[("h2","Read the distance, not the letter"),
+  ("p","Slow readers name every note and then find it on the instrument, which is two steps for every note. Faster readers see the distance from the note before it and move by interval: a third, a fifth, an octave. Reading by interval is what makes a line look like a shape instead of a row of letters."),
+  ("p","Landmark notes anchor the rest: the ones you can find without counting, so the eye only has to measure a short distance from the nearest landmark rather than from the start of the staff."),
+  ("h2","Look ahead, not down"),
+  ("p","The eyes have to be a bar ahead of the hands, and the way to get there is to read the rhythm out loud first, tapping, so the rhythm stops needing attention. When the rhythm is settled, the eye has somewhere to go."),
+  ("p","Looking at the hands is the other half of the problem. A player who watches the fingers cannot read ahead, so the difficult jumps are practised with the eyes closed or on the page until the hand knows the distance."),
+  ("h2","See the patterns you already know"),
+  ("p","Most music is made of things already practised: scales, arpeggios, broken chords, cadences, the same three or four shapes in a new order. Reading them as one shape rather than four notes is most of the speed gain at intermediate level."),
+  ("h2","A short daily routine"),
+  ("p","One unfamiliar piece a day, two or three lines only, at a tempo slow enough to keep going. Never stop to fix a wrong note; mark it and come back. The habit being trained is continuity, because stopping to correct is the thing that makes sight-reading feel impossible."),
+  ("p","Count the mistakes instead of avoiding them: a number per session gives something to beat next week, and it makes progress visible when the pieces themselves get harder.")],
+ "ar":[("h2","اقرأ المسافة لا الحرف"),
+  ("p","القارئ البطيء يسمّي كل نغمة ثم يبحث عنها على الآلة، وهما خطوتان لكل نغمة. القارئ الأسرع يرى المسافة من النغمة السابقة وينتقل بالمسافة: ثالثة، خامسة، أوكتاف. القراءة بالمسافات هي ما يجعل السطر يبدو شكلاً لا صفاً من الحروف."),
+  ("p","النغمات العلامات تثبّت الباقي: التي تجدها دون عدّ، فيكتفي العين بقياس مسافة قصيرة من أقرب علامة لا من أول المدرج."),
+  ("h2","انظر إلى الأمام لا إلى الأسفل"),
+  ("p","يجب أن تسبق العين اليدين بمازورة، والطريق إلى ذلك أن تُقرأ الإيقاع بصوت مسموع أولاً مع النقر، حتى يكف الإيقاع عن طلب الانتباه. وعندما يستقر الإيقاع تجد العين مكاناً تذهب إليه."),
+  ("p","النظر إلى اليدين هو النصف الآخر من المشكلة. من يراقب أصابعه لا يستطيع القراءة مسبقاً، فتُدرَّب القفزات الصعبة بالعين مغمضة أو على الصفحة حتى تعرف اليد المسافة."),
+  ("h2","اقرأ الأنماط التي تعرفها بالفعل"),
+  ("p","معظم الموسيقى مبنية من أشياء تدربت عليها: سلالم وأربيجات وكوردات مكسورة وكوادنز، الأشكال نفسها بترتيب جديد. قراءتها كشكل واحد لا كأربع نغمات هي معظم المكسب في السرعة في المستوى المتوسط."),
+  ("h2","روتين يومي قصير"),
+  ("p","قطعة غير مألوفة كل يوم، سطرين أو ثلاثة فقط، على سرعة بطيئة تكفي للمتابعة. لا تتوقف لتصحيح نغمة خاطئة؛ علّمها وعُد إليها. العادة التي تُدرَّب هي الاستمرارية، لأن التوقف للتصحيح هو ما يجعل القراءة من النوتة تبدو مستحيلة."),
+  ("p","عُدّ الأخطاء بدل تجنبها: رقم في كل جلسة يعطيك ما تتغلب عليه الأسبوع القادم، ويجعل التقدم مرئياً حين تصعب القطع نفسها.")]}}
+_pw24=_HW2.write
+class _Cap24:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write24(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw24(s,t)
+    cap=_Cap24(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw24(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s12=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s12 in _DEEP24 and '<p class="cta">' in out:
+        parts=[]
+        for tag,txt in _DEEP24[_s12]["ar" if _a else "en"]:
+            parts.append("<%s>%s</%s>"%(tag,txt,tag))
+        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+    return s.f.write(out)
+_HW2.write=_write24
