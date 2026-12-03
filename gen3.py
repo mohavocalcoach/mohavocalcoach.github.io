@@ -1056,3 +1056,78 @@ def _write27(s,t):
         out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
     return s.f.write(out)
 _HW2.write=_write27
+
+
+# --- Depth edit 28: music-education + international-school-music-teacher get real sections (2026-12-03) ---
+_DEEP28={
+"music-education":{
+ "en":[("h2","What music education trains, beyond the instrument"),
+  ("p","A music education is not only the ability to play pieces. It is an ear that notices when something is out of tune, a sense of rhythm that holds under pressure, the ability to read, and the memory that carries a piece from one week to the next. Those are what stay when the pieces themselves are forgotten."),
+  ("h2","Classroom and one-to-one teach different things"),
+  ("p","A classroom teaches a child to listen in a group, to wait for a beat, and to hold one part while somebody else sings another. A one-to-one lesson can do what a classroom cannot: hear one voice, find the single habit that is in the way, and fix it in ten minutes."),
+  ("p","Moha has taught in both, in international schools and in private lessons, and the two feed each other. Classroom experience is why a lesson has a plan; private experience is why the plan changes when the student in front of you needs something else."),
+  ("h2","The syllabus question"),
+  ("p","Where a school has a curriculum, the work follows it. Where there is no syllabus, the order is built from the student: ear and rhythm first, reading alongside, and repertoire chosen to fit the voice or the hands rather than the page."),
+  ("h2","Children who want to stop"),
+  ("p","Most children ask to stop somewhere between six and eighteen months in, and it is usually a plateau rather than a loss of interest: the easy first progress is over and the work has become work. What helps is different material, a shorter session, or a goal close enough to see. A lecture about commitment does not."),
+  ("h2","What parents can do"),
+  ("p","Keep the instrument in sight and within reach, ask for five minutes rather than thirty, and let the child play the thing they like badly. A child who is allowed to play badly at home keeps playing; a child corrected at home stops.")],
+ "ar":[("h2","ما تدرّبه التربية الموسيقية خارج الآلة"),
+  ("p","التربية الموسيقية ليست القدرة على عزف قطع فقط. هي أذن تلاحظ النشاز، وإحساس إيقاعي يصمد تحت الضغط، وقدرة على القراءة، وذاكرة تحمل القطعة من أسبوع إلى أسبوع. هذه هي ما يبقى حين تُنسى القطع نفسها."),
+  ("h2","الفصل والدرس الفردي يعلّمان شيئين مختلفين"),
+  ("p","الفصل يعلّم الطفل الاستماع داخل مجموعة، وانتظار النبضة، والثبات على صوت بينما يغني غيره صوتاً آخر. والدرس الفردي يفعل ما لا يفعله الفصل: يسمع صوتاً واحداً، ويجد العادة الواحدة التي تعترض الطريق، ويصلحها في عشر دقائق."),
+  ("p","درّس محمد ناصر في الاثنين، في مدارس دولية وفي دروس فردية، وكل منهما يغذي الآخر. خبرة الفصل هي سبب وجود خطة للدرس؛ وخبرة الفردي هي سبب تغيّر الخطة حين يحتاج الطالب أمامك شيئاً آخر."),
+  ("h2","سؤال المنهج"),
+  ("p","حيث يكون للمدرسة منهج، يسير العمل عليه. وحيث لا يوجد منهج، يُبنى الترتيب من الطالب: الأذن والإيقاع أولاً، والقراءة بالتوازي، والمادة المختارة لتناسب الصوت أو اليدين لا الصفحة."),
+  ("h2","الأطفال الذين يريدون التوقف"),
+  ("p","معظم الأطفال يطلبون التوقف بين ستة وثمانية عشر شهراً من البداية، وهو عادةً ثبات لا فقدان اهتمام: التقدم السهل الأول انتهى وصار العمل عملاً. ما يفيد هو مادة مختلفة، أو جلسة أقصر، أو هدف قريب بما يكفي ليراه. أما المحاضرة عن الالتزام فلا تفيد."),
+  ("h2","ما يفعله الأهل"),
+  ("p","أبقِ الآلة مرئية وفي المتناول، واطلب خمس دقائق لا ثلاثين، ودع الطفل يعزف ما يحبه ولو كان سيئاً. الطفل المسموح له بالعزف السيئ في البيت يستمر في العزف؛ والطفل الذي يُصحَّح في البيت يتوقف.")]},
+"international-school-music-teacher":{
+ "en":[("h2","What a school music department actually needs"),
+  ("p","Planning that runs across year groups, resources that work with a mixed class, and reporting to parents in language they can use. A music teacher in an international school is judged on those as much as on the playing."),
+  ("h2","Teaching in a second language"),
+  ("p","Moha teaches in Arabic and in English, and has taught children whose first language is neither. The skill is the same in all three cases: give the instruction in the shortest sentence that works, then demonstrate it, then let the class do it while you watch."),
+  ("h2","Classes with very different levels"),
+  ("p","An international school class can hold a child who has played for four years next to a child who has never held the instrument. The workable answer is one task with different demands: the same rhythm, with the experienced child adding a part while the beginner keeps the pulse."),
+  ("h2","Performances and assemblies"),
+  ("p","A school performance is a different skill from a lesson. It means choosing repertoire a class can actually deliver in the time available, casting so that the strongest player is not carrying everything, and rehearsing the entrances and the ending rather than the middle."),
+  ("h2","What carries into private lessons"),
+  ("p","Structure, a written plan, and progress a parent can see. Parents who have read a school report know what a term of work should look like, and private lessons should be able to show the same thing.")],
+ "ar":[("h2","ما يحتاجه قسم الموسيقى في المدرسة فعلاً"),
+  ("p","تخطيط يعمل عبر الصفوف، وموارد تناسب فصلاً مختلط المستويات، وتقارير للأهل بلغة يفهمونها. مدرّس الموسيقى في مدرسة دولية يُقاس بهذه كما يُقاس بالعزف."),
+  ("h2","التدريس بلغة ثانية"),
+  ("p","يدرّس محمد ناصر بالعربية وبالإنجليزية، ودرّس أطفالاً ليست لغتهم الأولى أياً منهما. والمهارة واحدة في الحالات الثلاث: أعطِ التعليم في أقصر جملة تعمل، ثم اعرضه، ثم دع الفصل ينفذه وأنت تراقب."),
+  ("h2","فصول بمستويات متباعدة جداً"),
+  ("p","قد يضم الفصل في مدرسة دولية طفلاً عزف أربع سنوات بجانب طفل لم يحمل الآلة قط. والحل العملي مهمة واحدة بمطالب مختلفة: الإيقاع نفسه، والطفل الأكثر خبرة يضيف خطاً والمبتدئ يحفظ النبضة."),
+  ("h2","العروض والطابور الصباحي"),
+  ("p","العرض المدرسي مهارة مختلفة عن الدرس. يعني اختيار مادة يستطيع الفصل تقديمها فعلاً في الوقت المتاح، وتوزيع الأدوار بحيث لا يحمل الأقوى كل شيء، والتدريب على الدخولات والنهاية لا على الوسط."),
+  ("h2","ما ينتقل إلى الدروس الفردية"),
+  ("p","البنية، وخطة مكتوبة، وتقدم يراه الأهل. من قرأ تقرير مدرسة يعرف كيف يبدو فصل دراسي من العمل، والدروس الفردية يجب أن تُظهر الشيء نفسه.")]}}
+_pw28=_HW2.write
+class _Cap28:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write28(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw28(s,t)
+    cap=_Cap28(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw28(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s16=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s16 in _DEEP28 and '<p class="cta">' in out:
+        parts=[]
+        for tag,txt in _DEEP28[_s16]["ar" if _a else "en"]:
+            parts.append("<%s>%s</%s>"%(tag,txt,tag))
+        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+    return s.f.write(out)
+_HW2.write=_write28
