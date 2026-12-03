@@ -882,3 +882,86 @@ def _write25(s,t):
         out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
     return s.f.write(out)
 _HW2.write=_write25
+
+
+# --- Depth edit 26: set-up-for-online-music-lessons + breathing-techniques get real sections (2026-12-03) ---
+_DEEP26={
+"set-up-for-online-music-lessons":{
+ "en":[("h2","Sound matters more than picture"),
+  ("p","A lesson lives or dies on what the teacher can hear. Headphones on both ends remove the echo that makes a room sound like a bathroom, and a wired connection is steadier than wifi for the twenty minutes that matter."),
+  ("p","A phone on a stand at chest height is enough to start. A separate microphone helps, but only after the echo is gone; a good microphone in an echoing room is still an echoing room."),
+  ("h2","Camera angle depends on the instrument"),
+  ("p","Singers: stand back far enough that the whole torso is in frame, because posture and breath are most of what is being taught. Piano: a side angle that shows the hands and the seat height. Guitar and oud: the neck and the right hand, which is where most beginner problems are."),
+  ("h2","Delay does not stop a lesson"),
+  ("p","There is always a small delay, so playing together is not the point and never will be. The lesson works by demonstration and answer: the teacher plays or sings a phrase, you play it back, and the correction is spoken rather than played along with."),
+  ("p","A metronome or a backing track runs on your side, not through the call. Send the track to the teacher beforehand so both of you are working from the same recording."),
+  ("h2","What to have ready"),
+  ("p","Instrument tuned before the lesson starts, water within reach, the piece open on the stand, and a notebook for the two or three things to work on during the week. Tuning is not lesson time."),
+  ("h2","The usual problems, and the usual fixes"),
+  ("p","Echo: headphones. Dropouts: sit closer to the router, or use a cable. A picture that is dark or blown out: put the light in front of you, not behind. A lesson that keeps freezing: close everything else on the device, because video calls lose to a background download.")],
+ "ar":[("h2","الصوت أهم من الصورة"),
+  ("p","الدرس يقف أو يسقط على ما يسمعه المدرّب. السماعات على الطرفين تُذهب الصدى الذي يجعل الغرفة تبدو كحمام، والاتصال السلكي أثبت من الواي فاي في العشرين دقيقة المهمة."),
+  ("p","هاتف على حامل في مستوى الصدر يكفي للبداية. والميكروفون المنفصل يفيد، لكن بعد أن يزول الصدى؛ فميكروفون جيد في غرفة ذات صدى يبقى غرفة ذات صدى."),
+  ("h2","زاوية الكاميرا تتبع الآلة"),
+  ("p","للمغنين: قف بعيداً بما يكفي ليظهر الجذع كله، لأن الوقفة والنفس هما معظم ما يُدرَّس. للبيانو: زاوية جانبية تُظهر اليدين وارتفاع الكرسي. للجيتار والعود: الرقبة واليد اليمنى، وهي موضع معظم مشاكل المبتدئين."),
+  ("h2","التأخير لا يوقف الدرس"),
+  ("p","هناك دائماً تأخير بسيط، فالعزف معاً ليس الهدف ولن يكون. الدرس يعمل بالعرض والرد: يعزف المدرّب جملة أو يغنيها، فتعزفها أنت، ويأتي التصحيح كلاماً لا عزفاً مصاحباً."),
+  ("p","المترونوم أو الموسيقى المصاحبة تعمل عندك لا عبر المكالمة. أرسل المقطع للمدرّب قبل الدرس حتى يعمل الاثنان من التسجيل نفسه."),
+  ("h2","ما تجهزه"),
+  ("p","الآلة مضبوطة قبل بدء الدرس، وماء في المتناول، والقطعة مفتوحة على الحامل، ودفتر لتدوين الشيئين أو الثلاثة التي ستعمل عليها خلال الأسبوع. الضبط ليس وقت درس."),
+  ("h2","المشاكل المعتادة وحلولها"),
+  ("p","صدى: سماعات. انقطاع: اقترب من الراوتر أو استخدم كابلاً. صورة معتمة أو محروقة: ضع الإضاءة أمامك لا خلفك. درس يتجمد باستمرار: أغلق كل شيء آخر على الجهاز، لأن مكالمات الفيديو تخسر أمام تنزيل في الخلفية.")]},
+"breathing-techniques-for-singers":{
+ "en":[("h2","Support is not pushing"),
+  ("p","The old instruction to push the belly out teaches the wrong feeling. Support is the ribs staying open while the air leaves slowly, and the sensation sits around the sides and the back rather than at the front. A singer who pushes the stomach usually pushes air out faster, not slower."),
+  ("p","The test is not how much air you can take. It is how little you need for a phrase, and whether the phrase ends with air still in reserve. Singers who run out are usually taking too much air, not too little."),
+  ("h2","Two exercises that show the difference"),
+  ("p","Hiss: take a comfortable breath and hiss on a steady stream for as long as it lasts, keeping the ribs wide. If the hiss starts strong and dies, the air is being pushed. If it stays even, it is being supported."),
+  ("p","Counting: sing one phrase and count the numbers out loud on the same breath, in the same volume. Counting shows whether the breath is being spent evenly, because a pushed breath cannot keep a number steady."),
+  ("h2","Breath and phrase length"),
+  ("p","Mark the breaths in the song before singing it. Decide where you breathe, write it on the page, and keep it the same every time; a singer who breathes wherever the air runs out is improvising the one thing that should be planned."),
+  ("p","Do not top up in the middle of a phrase. A small snatched breath in the middle of a line is audible and breaks the line; a planned breath at a comma is not."),
+  ("h2","What goes wrong under pressure"),
+  ("p","Shoulders lift, the neck tightens, the first note gets pushed, and the breath that was fine in practice becomes shallow on stage. The fix is practising the breath while standing and while nervous, not only lying on the floor in a quiet room."),
+  ("h2","When breath is not the problem"),
+  ("p","A phrase that keeps going thin at the same note, or a break that appears at the same pitch, is usually registration or placement rather than air. More breath makes those worse, not better, which is why the diagnosis matters before the exercise.")],
+ "ar":[("h2","الإسناد ليس الدفع"),
+  ("p","التعليم القديم بدفع البطن إلى الخارج يُعلّم الإحساس الخطأ. الإسناد هو أن تبقى الأضلاع مفتوحة بينما يخرج الهواء ببطء، والإحساس يكون في الجانبين والظهر لا في المقدمة. ومن يدفع معدته يدفع الهواء أسرع لا أبطأ عادة."),
+  ("p","الاختبار ليس كم من الهواء تستطيع أخذه. بل كم تحتاج للجملة، وهل تنتهي الجملة وبقي هواء في الاحتياط. ومن ينفد نفسهم يأخذون هواءً أكثر لا أقل في الغالب."),
+  ("h2","تمرينان يُظهران الفرق"),
+  ("p","الصفير بالهاء: خذ نفساً مريحاً واصفرّ بتيار ثابت أطول مدة ممكنة مع إبقاء الأضلاع مفتوحة. إن بدأ الصفير قوياً ثم مات فالهواء مدفوع. وإن بقي متساوياً فهو مسنود."),
+  ("p","العدّ: غنِّ جملة واعدد الأرقام بصوت مسموع على النفس نفسه وبالصوت نفسه. العدّ يكشف هل يُصرف النفس بالتساوي، لأن نفساً مدفوعاً لا يحفظ رقماً ثابتاً."),
+  ("h2","النفس وطول الجملة"),
+  ("p","علّم مواضع النفس في الأغنية قبل أن تغنيها. قرر أين تتنفس، واكتبه على الصفحة، وحافظ عليه في كل مرة؛ فمن يتنفس حيث ينفد الهواء يرتجل الشيء الذي يجب أن يُخطط له."),
+  ("p","لا تتزود في وسط الجملة. النفس المختلس في منتصف السطر مسموع ويقطع السطر؛ أما النفس المخطط عند فاصلة فليس كذلك."),
+  ("h2","ما يحدث تحت الضغط"),
+  ("p","ترتفع الأكتاف، ويشد العنق، وتُدفع النغمة الأولى، ويصبح النفس الذي كان جيداً في التدريب سطحياً على المسرح. والعلاج تدريب النفس واقفاً وأثناء التوتر، لا مستلقياً في غرفة هادئة فقط."),
+  ("h2","حين لا يكون النفس هو المشكلة"),
+  ("p","جملة تظل ترقّ عند النغمة نفسها، أو انقطاع يظهر عند الطبقة نفسها، هو عادةً تسجيل صوتي أو وضع للصوت لا هواء. والمزيد من الهواء يزيدها سوءاً لا يصلحها، ولذلك يهم التشخيص قبل التمرين.")]}}
+_pw26=_HW2.write
+class _Cap26:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write26(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw26(s,t)
+    cap=_Cap26(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw26(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s14=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s14 in _DEEP26 and '<p class="cta">' in out:
+        parts=[]
+        for tag,txt in _DEEP26[_s14]["ar" if _a else "en"]:
+            parts.append("<%s>%s</%s>"%(tag,txt,tag))
+        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+    return s.f.write(out)
+_HW2.write=_write26
