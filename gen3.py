@@ -1131,3 +1131,95 @@ def _write28(s,t):
         out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
     return s.f.write(out)
 _HW2.write=_write28
+
+
+# --- Batch 29: arabic diction + wedding singing + how-to-sing-high-notes guide (2026-12-03) ---
+P["arabic-diction-for-singers"]=("Arabic Diction for Singers","النطق العربي للمغنين","Arabic diction coaching for singers","تدريب النطق العربي للمغنين",
+ "Arabic diction coaching with Moha: the consonants that give away a non-native singer, the long vowels that carry the melody, and phrasing that sounds sung rather than read.",
+ "تدريب النطق العربي للمغنين مع محمد ناصر: الحروف التي تكشف المغني غير العربي، وحروف العلة الطويلة التي تحمل اللحن، وصياغة تبدو مغنّاة لا مقروءة.",
+ ["Moha coaches singers on Arabic diction, online or in person in Cairo by arrangement. He is a native Arabic speaker and works in Egyptian Arabic and in the formal pronunciation used in classical Arabic song.",
+  "Arabic is hard to sing for two reasons. It has consonants that do not exist in European languages, and it has long vowels that carry the melody while the short ones barely register. A singer who treats both the same way sounds wrong even when every note is right.",
+  "Work starts with the sounds that give a non-native singer away: the ayn and the ha from the throat without pressing, the qaf further back than a k, and the emphatic consonants that colour the vowel next to them.",
+  "Then the vowels. In Arabic song the long vowels carry the note, and the short ones are written but hardly sounded. Giving every short vowel its own length is what makes a sung line sound like reading aloud.",
+  "Then phrasing and the written word: where one word ends and the next begins, which consonant doubles, and where the melody is allowed to stretch a vowel rather than add a syllable.",
+  "For singers whose Arabic is already fluent the work is different. It is usually one regional accent showing through, or a habit of singing the written form when the song wants the spoken one.",
+  "He has 10 years of teaching experience and a Bachelor of Music Education from Helwan University (2020), and has taught in international schools. He teaches in person in Cairo at leading music academies and specialised venues across Egypt, and has worked as a voice coach at the opera. To book, send a message on WhatsApp or email mmohanaser@gmail.com with the song you are working on."],
+ ["يدرّب محمد ناصر المغنين على النطق العربي، أونلاين أو حضورياً في القاهرة بالاتفاق. وهو ناطق أصلي بالعربية، ويعمل بالعامية المصرية وبالنطق الفصيح المستخدم في الأغنية العربية الكلاسيكية.",
+  "العربية صعبة في الغناء لسببين: فيها حروف لا توجد في اللغات الأوروبية، وفيها حروف علة طويلة تحمل اللحن بينما القصيرة تكاد لا تُسمع. ومن يعامل الاثنين بالطريقة نفسها يبدو خطأً وإن كانت كل نغمة صحيحة.",
+  "يبدأ العمل بالحروف التي تكشف المغني غير العربي: العين والحاء من الحلق دون ضغط، والقاف أبعد من الكاف، والحروف المفخمة التي تُلوّن العلة المجاورة لها.",
+  "ثم العلل. في الأغنية العربية تحمل العلة الطويلة النغمة، والقصيرة مكتوبة لكنها لا تُنطق فعلياً. وإعطاء كل علة قصيرة زمنها هو ما يجعل السطر المغنى يبدو قراءة بصوت عالٍ.",
+  "ثم الصياغة والكلمة المكتوبة: أين تنتهي الكلمة وتبدأ التالية، وأي حرف يُشدَّد، وأين يُسمح للحن بمدّ علة بدل إضافة مقطع.",
+  "ولمن لغتهم العربية فصيحة بالفعل يختلف العمل: يكون عادةً لهجة إقليمية تظهر في الغناء، أو عادة نطق الشكل المكتوب حين تطلب الأغنية النطق العامي.",
+  "لديه 10 سنوات من خبرة التدريس وبكالوريوس التربية الموسيقية من جامعة حلوان (2020)، ودرّس في مدارس دولية. ويدرّس حضورياً في القاهرة في أكاديميات موسيقى كبرى وأماكن متخصصة في مصر، وقد عمل كمدرب صوت في الأوبرا. للحجز راسلنا على واتساب أو بالبريد mmohanaser@gmail.com واذكر الأغنية التي تعمل عليها."])
+P["singing-for-weddings-and-events"]=("Singing for Weddings and Events","الغناء في الأعراس والمناسبات","Singing lessons for a wedding or an event","دروس غناء لمناسبة أو عرس",
+ "Preparation for singing at a wedding or an event: a song in a key your voice can carry, the cut that keeps a room listening, and rehearsing the four moments that go wrong in front of people.",
+ "التحضير للغناء في عرس أو مناسبة: أغنية في مقام يحمله صوتك، وقطع يجعل الغرفة تستمع، وتدريب على المواضع الأربعة التي تفسد أمام الناس.",
+ ["Moha works with people preparing to sing at a wedding, an engagement, a graduation or a family event, online or in person in Cairo by arrangement, in Arabic or English.",
+  "Most people arrive with a song chosen because they love it, in the key a professional recorded it in. The first job is usually moving it into a key the voice can carry for the whole song, not just the first verse.",
+  "Then the cut. A three-minute recording is often a minute too long in front of a room, and deciding what to cut at the start is what makes the rehearsals useful.",
+  "The moments that go wrong in front of people are specific and predictable: the first line, the entrance after the instrumental, the high note at the end, and the point where the room starts talking. Those are rehearsed on their own, standing, out loud.",
+  "Rehearsing with the actual backing track, or the actual musician, matters more than rehearsing alone. Singing to a recording in headphones is a different skill from singing with a band in a room that is louder than you expected.",
+  "Nerves are handled by preparation rather than by advice: knowing where you breathe, where you can look up at the room, and what you will do if a line goes missing.",
+  "He has 10 years of teaching experience and a Bachelor of Music Education from Helwan University (2020), and has taught in international schools. He teaches in person in Cairo at leading music academies and specialised venues across Egypt, and has worked as a voice coach at the opera. To book, send a message on WhatsApp or email mmohanaser@gmail.com with the song and the date."],
+ ["يعمل محمد ناصر مع من يستعدون للغناء في عرس أو خطوبة أو تخرج أو مناسبة عائلية، أونلاين أو حضورياً في القاهرة بالاتفاق، بالعربية أو الإنجليزية.",
+  "معظم الناس يأتون بأغنية اختاروها لأنهم يحبونها، في المقام الذي سجّلها به محترف. وأول عمل عادةً نقلها إلى مقام يستطيع الصوت حمله على طول الأغنية لا في المقطع الأول فقط.",
+  "ثم القطع. أغنية مسجلة ثلاث دقائق تكون غالباً أطول بدقيقة مما تحتمله الغرفة، وتحديد ما يُحذف في البداية هو ما يجعل التدريب مفيداً.",
+  "المواضع التي تفسد أمام الناس محددة ويمكن توقعها: السطر الأول، والدخول بعد الموسيقى، والنغمة العالية في النهاية، واللحظة التي تبدأ فيها الغرفة بالكلام. هذه تُدرَّب منفردة، واقفاً، وبصوت مسموع.",
+  "التدريب مع الموسيقى الفعلية أو العازف الفعلي أهم من التدريب وحدك. الغناء على تسجيل في السماعات مهارة مختلفة عن الغناء مع فرقة في غرفة أعلى مما توقعت.",
+  "التوتر يُعالَج بالتحضير لا بالنصيحة: أن تعرف أين تتنفس، وأين يمكنك أن ترفع نظرك إلى الغرفة، وماذا ستفعل إن ضاع سطر.",
+  "لديه 10 سنوات من خبرة التدريس وبكالوريوس التربية الموسيقية من جامعة حلوان (2020)، ودرّس في مدارس دولية. ويدرّس حضورياً في القاهرة في أكاديميات موسيقى كبرى وأماكن متخصصة في مصر، وقد عمل كمدرب صوت في الأوبرا. للحجز راسلنا على واتساب أو بالبريد mmohanaser@gmail.com واذكر الأغنية والتاريخ."])
+ART["how-to-sing-high-notes"]=("How to Sing High Notes","كيف تغني النغمات العالية","How to sing high notes without straining","كيف تغني النغمات العالية دون إجهاد",
+ "How to sing high notes: what actually changes as the voice rises, the vowel adjustments that make the top easier, and practice that builds range without pressing.",
+ "كيف تغني النغمات العالية: ما يتغير فعلاً حين يرتفع الصوت، وتعديلات العلة التي تسهّل الطبقة العالية، وتدريب يبني المساحة دون ضغط.",
+ ["High notes are not made by pushing harder. As the voice rises the folds stretch and thin, and the space above them has to change shape; pushing air at a note that is already thin is exactly what makes it crack or vanish.",
+  "Start from a note you can already sing well. Most singers have a note above their comfortable range that works when they are relaxed and fails when they try. That is the edge of the working range, and it moves up with practice, not with will.",
+  "Change the vowel as you go up. An open ah that is easy in the middle of the voice goes tight at the top, while narrowing towards uh or oo keeps the space without pressing. The word on the page stays the same; the vowel you actually sing does not.",
+  "Keep the volume honest. A high note sung at full volume before the coordination exists is a shout. Practise it at medium volume until it is reliable, and let it grow afterwards.",
+  "Practise in short slides rather than leaps: a five-note scale up and back on a narrow vowel, moved up a semitone at a time. Leaping at the top note from cold teaches fear, not range.",
+  "Do not practise high notes on a tired voice, and stop at the first scratch. Range is built over weeks, and one strained session costs more than a week of good ones gains.",
+  "A note that is always flat, always cracks, or always hurts at the same pitch is a coordination problem that needs someone listening, not more repetitions of the same attempt."],
+ ["النغمات العالية لا تُصنع بدفع أقوى. حين يرتفع الصوت تتمدد الحبال وترقّ، ويجب أن يتغير شكل المساحة فوقها؛ ودفع الهواء في نغمة رقيقة بالفعل هو بالضبط ما يجعلها تنقطع أو تختفي.",
+  "ابدأ من نغمة تغنيها جيداً بالفعل. لمعظم المغنين نغمة فوق مساحتهم المريحة تعمل حين يكونون مرتاحين وتفشل حين يحاولون. تلك هي حافة المساحة العاملة، وترتفع بالتدريب لا بالإرادة.",
+  "غيّر العلة وأنت تصعد. الألف المفتوحة السهلة في وسط الصوت تصبح مشدودة في الأعلى، والتضييق نحو الضمة أو الواو يحفظ المساحة دون ضغط. الكلمة على الصفحة تبقى كما هي؛ والعلة التي تغنيها فعلاً تتغير.",
+  "أبقِ الصوت صادقاً. النغمة العالية بصوت كامل قبل أن يوجد التنسيق هي صياح. تدرّب عليها بصوت متوسط حتى تصبح موثوقة، ثم دعها تكبر بعد ذلك.",
+  "تدرّب بانزلاقات قصيرة لا بقفزات: سلم من خمس نغمات صعوداً وعودة على علة ضيقة، مرفوعاً نصف تون في كل مرة. القفز إلى النغمة العالية من البرد يعلّم الخوف لا المساحة.",
+  "لا تتدرب على النغمات العالية بصوت متعب، وتوقف عند أول حكة. المساحة تُبنى على مدى أسابيع، وجلسة مجهدة واحدة تكلف أكثر مما تكسبه أسبوع من الجلسات الجيدة.",
+  "النغمة التي تكون منخفضة دائماً أو تنقطع دائماً أو تؤلم دائماً عند الطبقة نفسها مشكلة تنسيق تحتاج من يستمع، لا تكراراً للمحاولة نفسها."])
+P["how-to-sing-high-notes"]=ART["how-to-sing-high-notes"]
+_LB_SLUGS|={"arabic-diction-for-singers","singing-for-weddings-and-events"}
+_REL29={
+"arabic-diction-for-singers":('<p>Related: <a href="/arabic-vocal-coach/">Arabic vocal coach</a> · <a href="/vocal-coach-egypt/">Vocal coach in Egypt</a> · <a href="/singing-lessons/">Singing lessons</a></p>','<p>صفحات ذات صلة: <a href="/ar/arabic-vocal-coach/">مدرب صوت عربي</a> · <a href="/ar/vocal-coach-egypt/">مدرب صوت في مصر</a> · <a href="/ar/singing-lessons/">دروس الغناء</a></p>'),
+"singing-for-weddings-and-events":('<p>Related: <a href="/choosing-songs-that-fit-your-voice/">Choosing songs that fit your voice</a> · <a href="/performance-preparation-for-singers/">Performance preparation</a> · <a href="/how-to-sing-with-expression/">Singing with expression</a></p>','<p>صفحات ذات صلة: <a href="/ar/choosing-songs-that-fit-your-voice/">اختيار أغانٍ تناسب صوتك</a> · <a href="/ar/performance-preparation-for-singers/">التحضير للأداء</a> · <a href="/ar/how-to-sing-with-expression/">الغناء بتعبير</a></p>'),
+"how-to-sing-high-notes":('<p>Related: <a href="/vocal-warm-up-routine-for-intermediate-singers/">Warm-up routine</a> · <a href="/pitch-accuracy-exercises-for-singers/">Pitch accuracy exercises</a> · <a href="/blog/">All guides</a></p>','<p>صفحات ذات صلة: <a href="/ar/vocal-warm-up-routine-for-intermediate-singers/">روتين الإحماء</a> · <a href="/ar/pitch-accuracy-exercises-for-singers/">تمارين دقة النغمة</a> · <a href="/ar/blog/">كل المقالات</a></p>'),
+"vocal-coach-egypt":('<p>Related: <a href="/arabic-diction-for-singers/">Arabic diction for singers</a> · <a href="/vocal-coach/">Vocal coach in Cairo and online</a> · <a href="/arabic-vocal-coach/">Arabic vocal coach</a></p>','<p>صفحات ذات صلة: <a href="/ar/arabic-diction-for-singers/">النطق العربي للمغنين</a> · <a href="/ar/vocal-coach/">مدرب صوت في القاهرة وأونلاين</a> · <a href="/ar/arabic-vocal-coach/">مدرب صوت عربي</a></p>'),
+"online-vs-private-singing-lessons":('<p>Related: <a href="/singing-for-weddings-and-events/">Singing for a wedding or event</a> · <a href="/online-singing-lessons/">Online singing lessons</a> · <a href="/singing-lessons/">Singing lessons</a></p>','<p>صفحات ذات صلة: <a href="/ar/singing-for-weddings-and-events/">الغناء في عرس أو مناسبة</a> · <a href="/ar/online-singing-lessons/">دروس غناء أونلاين</a> · <a href="/ar/singing-lessons/">دروس الغناء</a></p>'),
+"how-to-read-music-for-beginners":('<p>Related: <a href="/how-to-sing-high-notes/">How to sing high notes</a> · <a href="/how-to-find-your-vocal-range/">Finding your vocal range</a> · <a href="/singing-lessons/">Singing lessons</a></p>','<p>صفحات ذات صلة: <a href="/ar/how-to-sing-high-notes/">كيف تغني النغمات العالية</a> · <a href="/ar/how-to-find-your-vocal-range/">إيجاد مساحتك الصوتية</a> · <a href="/ar/singing-lessons/">دروس الغناء</a></p>'),
+"vocal-warm-up-routine-for-intermediate-singers":('<p>Related: <a href="/how-to-sing-high-notes/">How to sing high notes</a> · <a href="/pitch-accuracy-exercises-for-singers/">Pitch accuracy exercises</a> · <a href="/how-to-warm-up-your-voice/">How to warm up your voice</a></p>','<p>صفحات ذات صلة: <a href="/ar/how-to-sing-high-notes/">كيف تغني النغمات العالية</a> · <a href="/ar/pitch-accuracy-exercises-for-singers/">تمارين دقة النغمة</a> · <a href="/ar/how-to-warm-up-your-voice/">كيف تحمي صوتك</a></p>')}
+_pw29=_HW2.write
+class _Cap29:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write29(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw29(s,t)
+    cap=_Cap29(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw29(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s17=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s17 in _REL29 and "Related:" not in out and "صفحات ذات صلة" not in out:
+        _en,_ar=_REL29[_s17]
+        out=out.replace("</main>",(_ar if _a else _en)+"</main>",1)
+    if _s17 in ("arabic-diction-for-singers","singing-for-weddings-and-events"):
+        out=out.replace("From $20 per hour internationally, 600 EGP per hour in Egypt and 50 AED or SAR per hour in the Gulf.","Ask for the current rate when you book.")
+        out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
+    return s.f.write(out)
+_HW2.write=_write29
