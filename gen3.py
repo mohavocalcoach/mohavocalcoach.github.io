@@ -1398,3 +1398,137 @@ def _write31(s,t):
         out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
     return s.f.write(out)
 _HW2.write=_write31
+
+
+# --- Depth edit 32: piano-lessons + music-lessons-for-adults + music-lessons-for-children get real sections (2026-12-03) ---
+_DEEP32={
+"piano-lessons":{
+ "en":[("h2","What the first month actually covers"),
+  ("p","Sitting height comes first, because almost every tension problem in a beginner starts there. The bench is high enough that the forearms are level with the keys, the feet reach the floor, and the wrists are not dropped below the hand. Five minutes fixing that saves months of correction."),
+  ("p","Then five notes, one hand at a time, in a fixed position, with a named finger for each note. The first pieces are played from those five notes so that reading and hand shape are learned together rather than separately."),
+  ("p","By the end of a first month most beginners can play a short piece with both hands, name the notes on the staff they have met, and keep a steady pulse with a metronome. That is a real month's work, not a slow one."),
+  ("h2","Reading and playing by ear are not rivals"),
+  ("p","Reading is what lets a pianist learn music without hearing it first, and it is the skill that makes someone independent of a teacher. The ear is what makes the result sound like music instead of a sequence of correct notes. Lessons build both, and a student who only reads tends to play mechanically, while a student who only copies recordings tends to stall at the first unfamiliar page."),
+  ("h2","Online piano lessons: what you need"),
+  ("p","An acoustic piano or a digital piano with weighted keys. A keyboard with unweighted keys will teach the notes but not the touch, and touch is most of what a pianist spends years refining, so it is worth knowing the difference from the start rather than discovering it two years in."),
+  ("p","The camera angle matters more than the camera. A side view that shows the hands, the keys and the student's posture tells a teacher more in ten seconds than a face-on view does in a whole lesson, and it is the setup worth fixing before the first lesson."),
+  ("p","A little latency does not prevent piano lessons. Technique, hand shape, reading and repertoire all work over video, because the work is done slowly and corrected in the moment. Playing duets together is the one thing that suffers, and it is a small part of a beginner's lesson."),
+  ("h2","How practice is set"),
+  ("p","Short and daily beats long and weekly. Fifteen to twenty minutes a day, split between a technique item, a reading item and the piece being learned, does more than two hours on a Saturday, because the hands consolidate overnight and the reading improves through frequency."),
+  ("p","The piece being learned should be the part a student looks forward to, and the exercises should be the smallest part that makes the piece possible. Students who practise only exercises stop, and students who practise only pieces hit a wall in the second year."),
+  ("h2","Adults returning after years away"),
+  ("p","Returning players usually find that reading comes back within weeks and that the hands are less reliable than they remember. The instinct is to restart at the level they left, which is where the frustration comes from. Starting two levels below that for a month, with the old pieces as a reward rather than the main work, gets back to the old level faster."),
+  ("p","Old habits come back with the old pieces, which is why a returning player benefits from a teacher sooner than a complete beginner does: the habits are already there, and some of them are the reason the player stopped.")],
+ "ar":[("h2","ماذا يغطي الشهر الأول فعلاً"),
+  ("p","ارتفاع الجلوس أولاً، لأن معظم مشاكل الشد عند المبتدئ تبدأ من هناك. المقعد عالٍ بما يكفي لتكون الساعدان في مستوى المفاتيح، والقدمان تصلان إلى الأرض، والرسغان لا يهبطان تحت اليد. خمس دقائق في تصحيح ذلك توفر شهوراً من التصحيح لاحقاً."),
+  ("p","ثم خمس نغمات، بيد واحدة في المرة، في وضع ثابت، بإصبع مسمى لكل نغمة. والقطع الأولى تُعزف من تلك النغمات الخمس حتى تُتعلم القراءة وشكل اليد معاً لا منفصلين."),
+  ("p","بنهاية الشهر الأول يستطيع معظم المبتدئين عزف قطعة قصيرة بكلتا اليدين، وتسمية النغمات التي تعرفوها على المدرج، والحفاظ على نبض منتظم مع المترونوم. هذا عمل شهر حقيقي لا شهر بطيء."),
+  ("h2","القراءة والعزف بالسمع ليسا خصمين"),
+  ("p","القراءة هي ما يجعل العازف يتعلم موسيقى دون سماعها أولاً، وهي المهارة التي تجعله مستقلاً عن المدرّس. والأذن هي ما يجعل النتيجة موسيقى لا سلسلة نغمات صحيحة. والدروس تبني الاثنتين، ومن يقرأ فقط يميل إلى العزف الآلي، ومن يقلّد التسجيلات فقط يتوقف عند أول صفحة غير مألوفة."),
+  ("h2","دروس البيانو أونلاين: ما تحتاجه"),
+  ("p","بيانو أكوستيك أو بيانو رقمي بمفاتيح مثقّلة. والكيبورد بمفاتيح غير مثقّلة يعلّم النغمات لا اللمسة، واللمسة معظم ما يصقله العازف سنوات، فالأفضل معرفة الفرق من البداية لا اكتشافه بعد سنتين."),
+  ("p","زاوية الكاميرا أهم من الكاميرا. المنظر الجانبي الذي يُظهر اليدين والمفاتيح ووضع الجسم يعطي المدرّب في عشر ثوانٍ أكثر مما يعطيه منظر الوجه في درس كامل، وهو الوضع الذي يستحق التصحيح قبل الدرس الأول."),
+  ("p","التأخير البسيط لا يمنع دروس البيانو. التقنية وشكل اليد والقراءة والريبرتوار كلها تعمل بالفيديو، لأن العمل يجري ببطء ويُصحح في اللحظة. العزف الثنائي المتزامن هو الشيء الوحيد الذي يتأثر، وهو جزء صغير من درس المبتدئ."),
+  ("h2","كيف يُحدد التدريب"),
+  ("p","القصير اليومي أفضل من الطويل الأسبوعي. خمس عشرة إلى عشرين دقيقة يومياً، موزعة بين بند تقني وبند قراءة والقطعة التي تُتعلم، تفعل أكثر من ساعتين يوم السبت، لأن اليدين تثبّتان ما تعلمتاه ليلاً والقراءة تتحسن بالتكرار."),
+  ("p","القطعة التي تُتعلم يجب أن تكون الجزء الذي ينتظره الطالب، والتمارين أصغر جزء يجعل القطعة ممكنة. من يتدرب على التمارين فقط يتوقف، ومن يتدرب على القطع فقط يصطدم بحائط في السنة الثانية."),
+  ("h2","الكبار العائدون بعد سنوات"),
+  ("p","من يعود بعد انقطاع يجد عادةً أن القراءة تعود في أسابيع وأن اليدين أقل ثباتاً مما يتذكر. والغريزة أن يبدأ من المستوى الذي تركه، ومن هنا يأتي الإحباط. البدء بمستويين أقل لشهر، مع القطع القديمة كمكافأة لا كعمل أساسي، يوصل إلى المستوى القديم أسرع."),
+  ("p","العادات القديمة تعود مع القطع القديمة، ولهذا يستفيد العائد من مدرّب أسرع مما يستفيد المبتدئ التام: العادات موجودة بالفعل، وبعضها هو سبب التوقف.")]},
+"music-lessons-for-adults":{
+ "en":[("h2","Choosing an instrument as an adult"),
+  ("p","Voice and piano are the two easiest places for an adult to start, for opposite reasons. The voice needs no instrument and no practice space, and the piano shows the student exactly what is happening, which suits adults who like to understand the theory behind what they are doing."),
+  ("p","Oud and guitar reward adults who want to accompany songs, and both are quicker to a first recognisable tune than piano. Drums are the one instrument adults most often assume they are too late for and are usually wrong about: coordination is learned, and adult beginners tend to keep time better than children because they count."),
+  ("p","The instrument worth choosing is the one the student will actually touch on a Tuesday evening when nobody is watching. That is a better guide than which instrument is easiest."),
+  ("h2","What adults worry about, and what is actually true"),
+  ("p","The first worry is being judged. Lessons are private, nobody performs, and nobody is asked to sing or play in front of anyone else until they want to."),
+  ("p","The second is being too old. There is no age at which a person cannot learn to read music, keep time, or sing in tune. What changes with age is speed of habit formation, not capacity, and adults usually compensate with better concentration and clearer goals."),
+  ("p","The third is time. Adult progress comes from frequency rather than length, so twenty minutes four times a week works, and it fits around a job in a way that a two-hour weekly session does not."),
+  ("h2","Working around a job and a family"),
+  ("p","Lessons run in the evening and at weekends, in Cairo time, and online means no travel on either side. A lesson that requires a commute is the lesson that gets cancelled, which is why online suits working adults more than it suits anyone else."),
+  ("p","Practice fits into gaps: ten minutes before work on the technique item, ten minutes after dinner on the piece. The mistake is planning a practice session that needs a free hour, then skipping it for a week and concluding there was no time."),
+  ("h2","What progress looks like at adult pace"),
+  ("p","In three months, an adult beginner on piano or guitar can usually play a simple piece or song in time, read the notes they have met, and hear when something is wrong. On voice, three months is usually enough to sing in tune more reliably, breathe better, and stop straining on high notes."),
+  ("p","The milestones that matter are not exams. They are: playing or singing something all the way through without stopping, hearing a mistake and fixing it without being told, and being willing to be heard. Those are the three that change how someone feels about their own musicianship."),
+  ("h2","Returning to music after a long break"),
+  ("p","Adults who played as children are the largest group of adult beginners, and they arrive with a mixture of useful reflexes and habits worth losing. The first weeks are spent finding out which is which, and the pace is set by the hands rather than by memory."),
+  ("p","Nothing learned as a child is wasted. Reading, pulse and the feel of an instrument all come back, usually faster than the student expects, once the repertoire is set at the right level.")],
+ "ar":[("h2","اختيار آلة في سن الرشد"),
+  ("p","الصوت والبيانو أسهل بدايتين للكبار لسببين متعاكسين. الصوت لا يحتاج آلة ولا مساحة تدريب، والبيانو يُظهر للطالب ما يحدث بالضبط، وهذا يناسب الكبار الذين يحبون فهم النظرية خلف ما يفعلونه."),
+  ("p","العود والجيتار يكافئان من يريد مصاحبة الأغاني، وكلاهما أسرع إلى أول لحن يُعرف من البيانو. والدرامز هي الآلة التي يفترض الكبار أكثر من غيرها أنهم تأخروا عنها، ويخطئون عادةً: التنسيق يُتعلم، والمبتدئ الكبير يحفظ الوقت أفضل من الطفل لأنه يعدّ."),
+  ("p","الآلة التي تستحق الاختيار هي التي سيلمسها الطالب فعلاً في مساء ثلاثاء حين لا يراه أحد. وهذا دليل أفضل من أي آلة هي الأسهل."),
+  ("h2","ما يقلق الكبار، وما هو صحيح فعلاً"),
+  ("p","القلق الأول أن يُحكم عليهم. الدروس خاصة، ولا أحد يؤدي أمام أحد، ولا يُطلب من أحد أن يغني أو يعزف أمام غيره حتى يريد هو."),
+  ("p","الثاني أنهم كبار جداً. لا يوجد سن لا يستطيع فيه الإنسان تعلم قراءة الموسيقى أو حفظ الوقت أو الغناء المضبوط. ما يتغير مع السن سرعة تكوين العادة لا القدرة، والكبار يعوضون عادةً بتركيز أفضل وأهداف أوضح."),
+  ("p","الثالث الوقت. تقدم الكبار يأتي من التكرار لا من الطول، فعشرون دقيقة أربع مرات أسبوعياً تكفي، وتناسب العمل بطريقة لا تناسبها جلسة ساعتين أسبوعياً."),
+  ("h2","التوفيق بين العمل والأسرة"),
+  ("p","الدروس تُعطى مساءً وفي نهاية الأسبوع بتوقيت القاهرة، والأونلاين يعني لا تنقلاً من أي طرف. والدرس الذي يحتاج مواصلات هو الذي يُلغى، ولهذا يناسب الأونلاين الموظفين أكثر من أي فئة."),
+  ("p","التدريب يدخل في الفراغات: عشر دقائق قبل العمل للبند التقني، وعشر بعد العشاء للقطعة. والخطأ أن يخطط المرء لجلسة تحتاج ساعة فارغة، ثم يتخطاها أسبوعاً ويستنتج أنه لم يكن هناك وقت."),
+  ("h2","كيف يبدو التقدم بوتيرة الكبار"),
+  ("p","في ثلاثة أشهر يستطيع المبتدئ الكبير على البيانو أو الجيتار عادةً عزف قطعة أو أغنية بسيطة في الوقت، وقراءة النغمات التي تعرفها، وسماع الخطأ حين يحدث. وفي الغناء، ثلاثة أشهر تكفي عادةً للغناء المضبوط بثبات أكبر، وتنفس أفضل، والتوقف عن الشد في النغمات العالية."),
+  ("p","المحطات المهمة ليست الامتحانات. هي: أن تغني أو تعزف شيئاً كاملاً دون توقف، وأن تسمع الخطأ وتصححه دون أن يُقال لك، وأن تقبل أن تُسمع. هذه الثلاث هي التي تغيّر إحساس الإنسان بموسيقاه."),
+  ("h2","العودة إلى الموسيقى بعد انقطاع طويل"),
+  ("p","من عزفوا في الطفولة هم أكبر مجموعة بين الكبار المبتدئين، ويصلون بخليط من ردود الفعل المفيدة وعادات تستحق التخلي عنها. والأسابيع الأولى تُقضى في معرفة أيها أي، والوتيرة تحددها اليدان لا الذاكرة."),
+  ("p","لا شيء تعلمته في الطفولة يضيع. القراءة والنبض وإحساس الآلة كلها تعود، وأسرع مما يتوقع الطالب عادةً، حين يوضع الريبرتوار في المستوى الصحيح.")]},
+"music-lessons-for-children":{
+ "en":[("h2","Starting an instrument: what to look for"),
+  ("p","The question worth asking is not which age a child should start, but whether the child can sit with one thing for fifteen minutes and whether the hands are big enough for the instrument. Attention span and hand size predict more than birthdays do."),
+  ("p","Piano is the easiest first instrument for most children, because the notes are laid out in front of them and the connection between reading and sound is visible. Guitar and oud need more hand strength and a little more patience with sore fingertips. Drums need coordination and somewhere the noise is welcome."),
+  ("p","Voice is different. Children's voices are still developing, so the work is pitch matching, breathing and singing in tune rather than range or volume, and it is the one instrument every child already owns."),
+  ("h2","What a lesson looks like for a child"),
+  ("p","Short, structured and ending while it is still going well. A lesson built around songs, clapping, copying and a game or two teaches pulse and pitch before notation, and a child who leaves a lesson humming something has had a good lesson."),
+  ("p","Notation comes in gradually, usually as a game first: finding a note on the staff, naming it, playing it. Reading is a skill children take to well when it arrives as a small part of something they already enjoy, and badly when it arrives as the whole lesson."),
+  ("h2","Practising at home with a child"),
+  ("p","Five to ten minutes a day, at the same time of day, is the version that works. A parent sitting nearby for the first months helps more than a parent supervising, because the habit is being built rather than the notes being checked."),
+  ("p","The reward for practising should be playing, not a screen or a treat. A child who is paid in stickers for practice learns that practice is the unpleasant part, which is the opposite of what will keep them playing at fifteen."),
+  ("h2","Online lessons for children"),
+  ("p","They work well when the setup is right: a device at the instrument, a parent within earshot for younger children, and a camera angle that shows the hands. The teacher needs to see the hands and hear the instrument, and a child needs someone nearby to help with the mute button and the connection."),
+  ("p","A child on a video call will lose attention faster than an adult, which is why children's lessons are paced with changes of activity and why the teacher watches for the moment attention goes rather than pushing through it."),
+  ("h2","When a child wants to stop"),
+  ("p","There is a difference between frustration and disinterest. Frustration usually appears at a specific piece or skill and disappears when the work is made easier for a week; disinterest appears everywhere and survives easier work."),
+  ("p","The first deserves a change of approach, not a decision to quit. The second is worth listening to. Neither is settled in one bad week, and neither is solved by forcing a child to finish a term they hate."),
+  ("p","What is worth protecting is the child's belief that they are musical. A child who stops at eight but still sings is in a better place than a child who continues to fourteen and concludes they were never any good.")],
+ "ar":[("h2","البدء بآلة: ما يجب النظر إليه"),
+  ("p","السؤال الذي يستحق الطرح ليس في أي سن يبدأ الطفل، بل هل يستطيع الجلوس مع شيء واحد خمس عشرة دقيقة، وهل يداه كبيرتان بما يكفي للآلة. مدى الانتباه وحجم اليد يتوقعان أكثر من تاريخ الميلاد."),
+  ("p","البيانو أسهل آلة أولى لمعظم الأطفال، لأن النغمات أمامهم والعلاقة بين القراءة والصوت مرئية. والجيتار والعود يحتاجان قوة يد أكبر وقليلاً من الصبر مع ألم أطراف الأصابع. والدرامز تحتاج تنسيقاً ومكاناً يرحّب بالصوت."),
+  ("p","الصوت مختلف. أصوات الأطفال في طور النمو، فالعمل مطابقة النغمة والتنفس والغناء المضبوط لا المدى ولا الحجم، وهو الآلة الوحيدة التي يملكها كل طفل بالفعل."),
+  ("h2","كيف يبدو الدرس للطفل"),
+  ("p","قصير ومنظم وينتهي والعمل لا يزال جيداً. درس مبني على الأغاني والتصفيق والتقليد ولعبة أو لعبتين يعلّم النبض والنغمة قبل التدوين، والطفل الذي يخرج من الدرس يدندن شيئاً قد أخذ درساً جيداً."),
+  ("p","التدوين يأتي تدريجياً، كلعبة أولاً عادةً: إيجاد نغمة على المدرج وتسميتها وعزفها. والقراءة يأخذها الأطفال جيداً حين تصل جزءاً صغيراً من شيء يستمتعون به، وسيئاً حين تصل الدرس كله."),
+  ("h2","التدريب في البيت مع طفل"),
+  ("p","خمس إلى عشر دقائق يومياً، في الوقت نفسه من اليوم، هي النسخة التي تنجح. جلوس أحد الوالدين قريباً في الشهور الأولى يساعد أكثر من الإشراف، لأن العادة هي التي تُبنى لا النغمات هي التي تُفحص."),
+  ("p","مكافأة التدريب يجب أن تكون العزف نفسه، لا شاشة ولا حلوى. الطفل الذي يُكافأ بالملصقات على تدريبه يتعلم أن التدريب هو الجزء غير المحبوب، وهذا عكس ما يبقيه عازفاً في الخامسة عشرة."),
+  ("h2","الدروس أونلاين للأطفال"),
+  ("p","تنجح حين يكون الإعداد صحيحاً: جهاز عند الآلة، ووالد في مدى السمع للأطفال الأصغر، وزاوية كاميرا تُظهر اليدين. المدرّب يحتاج رؤية اليدين وسماع الآلة، والطفل يحتاج من يساعده في زر الكتم والاتصال."),
+  ("p","الطفل في مكالمة فيديو يفقد انتباهه أسرع من الكبير، ولهذا تُبنى دروس الأطفال على تغيير النشاط، ولهذا يراقب المدرّب لحظة ذهاب الانتباه بدل المضي فيها."),
+  ("h2","حين يريد الطفل التوقف"),
+  ("p","هناك فرق بين الإحباط وعدم الاهتمام. الإحباط يظهر عند قطعة أو مهارة معينة ويزول حين يُسهّل العمل أسبوعاً؛ وعدم الاهتمام يظهر في كل شيء ويبقى بعد التسهيل."),
+  ("p","الأول يستحق تغيير الطريقة لا قراراً بالتوقف. والثاني يستحق الإصغاء. ولا يُحسم أي منهما في أسبوع سيئ، ولا يُحل بإجبار طفل على إكمال فصل يكرهه."),
+  ("p","ما يستحق الحماية هو إيمان الطفل بأنه موسيقي. طفل يتوقف في الثامنة لكنه ما زال يغني في مكان أفضل من طفل يستمر إلى الرابعة عشرة ويستنتج أنه لم يكن جيداً قط.")]}}
+_pw32=_HW2.write
+class _Cap32:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write32(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw32(s,t)
+    cap=_Cap32(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw32(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s20=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s20 in _DEEP32 and '<p class="cta">' in out:
+        parts=[]
+        for tag,txt in _DEEP32[_s20]["ar" if _a else "en"]:
+            parts.append("<%s>%s</%s>"%(tag,txt,tag))
+        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+    return s.f.write(out)
+_HW2.write=_write32
