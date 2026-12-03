@@ -309,3 +309,90 @@ def _write18(s,t):
         out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
     return s.f.write(out)
 _HW2.write=_write18
+
+# --- Batch 19: online kids piano + online maqam lessons + voice-cracking guide (2026-12-03) ---
+P["online-piano-lessons-for-kids"]=("Online Piano Lessons for Kids: First Notes at Home","دروس بيانو أونلاين للأطفال: أولى النغمات في البيت","Online piano lessons for kids","دروس بيانو أونلاين للأطفال",
+ "Online piano lessons for children with Moha: the first notes, hand position, counting rhythm and short songs, one-to-one over video in Arabic or English.",
+ "دروس بيانو أونلاين للأطفال مع محمد ناصر: النغمات الأولى ووضع اليد وعدّ الإيقاع وأغانٍ قصيرة، فردياً بالفيديو بالعربية أو الإنجليزية.",
+ ["Moha teaches piano to children online, one-to-one over video, in Arabic or English, and in person in Cairo by arrangement.",
+  "Young beginners start with the keyboard itself: where middle C is, how to sit at the right height, how to curve the hand without gripping, and how to press a key without locking the wrist.",
+  "Reading comes alongside playing rather than before it. A child learns a note, plays it, and then sees it on the page, so the symbol attaches to a sound and a finger instead of a memorised letter.",
+  "Lessons are short and built on songs the child recognises. Rhythm is counted out loud and clapped before it is played, which is the step children skip and the reason playing can sound unsure.",
+  "For an online lesson you need a keyboard or piano, a seat at the right height, and a camera angle that shows both the keys and the child's hands. A parent nearby for the first lesson helps with the set-up.",
+  "He has 10 years of teaching experience and a Bachelor of Music Education from Helwan University (2020), and has taught in international schools. He teaches in person in Cairo at leading music academies and specialised venues across Egypt, and has worked as a voice coach at the opera. To book, send a message on WhatsApp or email mmohanaser@gmail.com with the child's age and whether they have played before."],
+ ["يدرّس محمد ناصر البيانو للأطفال أونلاين، فردياً بالفيديو، بالعربية أو الإنجليزية، وحضورياً في القاهرة بالاتفاق.",
+  "المبتدئون الصغار يبدأون من الكيبورد نفسه: أين دو الوسطى، وكيف تجلس على الارتفاع المناسب، وكيف تقوّس اليد دون قبض، وكيف تضغط المفتاح دون أن يقفل الرسغ.",
+  "تُؤخذ القراءة مع العزف لا قبله. يتعلم الطفل النغمة ويعزفها ثم يراها على الورقة، فيرتبط الرمز بصوت وأصبع بدل حرف محفوظ.",
+  "الدروس قصيرة ومبنية على أغانٍ يعرفها الطفل. يُعدّ الإيقاع بصوت عالٍ ويُصفَّق قبل أن يُعزف، وهذه هي الخطوة التي يتخطاها الأطفال والسبب في أن العزف قد يبدو غير واثق.",
+  "للدرس أونلاين تحتاج كيبورداً أو بيانو ومقعداً بالارتفاع المناسب وزاوية كاميرا تُظهر المفاتيح ويدَي الطفل. ووجود أحد الوالدين في الدرس الأول يساعد في التجهيز.",
+  "لديه 10 سنوات من خبرة التدريس وبكالوريوس التربية الموسيقية من جامعة حلوان (2020)، ودرّس في مدارس دولية. ويدرّس حضورياً في القاهرة في أكاديميات موسيقى كبرى وأماكن متخصصة في مصر، وقد عمل كمدرب صوت في الأوبرا. للحجز راسلنا على واتساب أو بالبريد mmohanaser@gmail.com واذكر عمر الطفل وهل عزف من قبل."])
+P["online-maqam-lessons"]=("Online Maqam Lessons: Learn Arabic Maqam by Ear","دروس مقامات أونلاين: تعلّم المقام العربي بالسمع","Online maqam lessons","دروس مقامات أونلاين",
+ "Online maqam lessons with Moha: Rast, Bayati, Hijaz, Nahawand and Kurd learned by ear, then used in phrases and taqsim, one-to-one in Arabic or English.",
+ "دروس مقامات أونلاين مع محمد ناصر: راست وبياتي وحجاز ونهاوند وكرد بالسمع، ثم استخدامها في جُمل وتقاسيم، فردياً بالعربية أو الإنجليزية.",
+ ["Maqam is not a scale played up and down. It is a set of intervals with a character, a habitual path and a way of coming to rest, and that is what the lessons work on.",
+  "Moha teaches maqam online, one-to-one, in Arabic or English, to singers and to players of melodic instruments such as oud or violin, and to anyone who wants to improvise in Arabic music instead of copying a recording note for note.",
+  "Work usually begins with the maqamat that carry most of the repertoire: Rast, Bayati, Hijaz, Nahawand and Kurd. Each one is learned by ear first, sung or played slowly, and then used in a short phrase.",
+  "Taqsim comes once the intervals are in the ear: a short improvisation that visits the notes of the maqam in an order that sounds like the maqam rather than like a scale.",
+  "Everything is done with the voice or the instrument and the theory follows the sound. Students who already read Western notation learn where the two systems meet and where they genuinely do not.",
+  "He has 10 years of teaching experience and a Bachelor of Music Education from Helwan University (2020), and has taught in international schools. He also teaches in person in Cairo at leading music academies and specialised venues across Egypt, and has worked as a voice coach at the opera. To book, send a message on WhatsApp or email mmohanaser@gmail.com with your instrument, your level and the maqamat you already recognise."],
+ ["المقام ليس سلّماً يُعزف صعوداً ونزولاً. هو مجموعة مسافات لها طابع ومسار معتاد وطريقة في الوصول إلى القرار، وهذا ما تعمل عليه الدروس.",
+  "يدرّس محمد ناصر المقامات أونلاين، فردياً، بالعربية أو الإنجليزية، للمغنين وعازفي الآلات اللحنية مثل العود أو الكمان، ولكل من يريد أن يرتجل في الموسيقى العربية بدل نسخ تسجيل نغمة بنغمة.",
+  "يبدأ العمل عادة بالمقامات التي تحمل معظم الريبرتوار: راست وبياتي وحجاز ونهاوند وكرد. كل مقام يُتعلَّم بالسمع أولاً، غناءً أو عزفاً بطيئاً، ثم يُستخدم في جملة قصيرة.",
+  "يأتي التقاسيم بعد أن تستقر المسافات في الأذن: ارتجال قصير يزور نغمات المقام بترتيب يشبه المقام لا السلّم.",
+  "كل شيء يُؤدّى بالصوت أو بالآلة والنظرية تتبع الصوت. والطلاب الذين يقرأون النوتة الغربية يتعلمون أين تلتقي المنظومتان وأين لا تلتقيان فعلاً.",
+  "لديه 10 سنوات من خبرة التدريس وبكالوريوس التربية الموسيقية من جامعة حلوان (2020)، ودرّس في مدارس دولية. ويدرّس أيضاً حضورياً في القاهرة في أكاديميات موسيقى كبرى وأماكن متخصصة في مصر، وقد عمل كمدرب صوت في الأوبرا. للحجز راسلنا على واتساب أو بالبريد mmohanaser@gmail.com واذكر آلتك ومستواك والمقامات التي تميزها بالفعل."])
+ART["how-to-deal-with-a-cracking-voice-while-singing"]=("Why Your Voice Cracks When You Sing","لماذا ينكسر الصوت أثناء الغناء","Why your voice cracks when you sing","لماذا ينكسر الصوت أثناء الغناء",
+ "Why the voice cracks on a high note or a leap: what happens at the register change, why pushing makes it worse, and the exercises that smooth it out.",
+ "لماذا ينكسر الصوت عند النغمة العالية أو القفزة: ماذا يحدث عند تغيّر المنطقة، ولماذا يزيد الدفع الأمر سوءاً، والتمارين التي تُنعّم الانتقال.",
+ ["A crack is not a sign that the voice is broken. It is what happens when breath pressure and the adjustment of the vocal folds disagree at the moment of a register change, usually on a leap or on the note just above a comfortable range.",
+  "The usual cause is pushing. The note sits above where the voice wants to change gear, and instead of letting it shift, the singer keeps the same weight and adds air. The folds cannot hold it, and the note breaks.",
+  "The fix is to practise the change quietly. Sing the two notes either side of the break on a soft, connected tone, slowly, and let the voice shift where it wants to rather than where you have decided it should.",
+  "Descending exercises work better than ascending ones here. Start above the break, come down through it on a hum or a lip trill, and repeat until the change stops feeling like an event.",
+  "Vowel choice matters too. A wide-open vowel at the top pulls weight into the throat; narrowing the vowel slightly as you rise keeps the note lighter and easier to connect.",
+  "If the crack only appears when you are tired, nervous, or after a long day of talking, the cause is usually fatigue or tension rather than technique, and the answer is rest and a proper warm-up rather than more practice.",
+  "If the voice cracks constantly, hurts, or has been hoarse for more than two weeks, that is a reason to see a doctor rather than a singing teacher."],
+ ["الانكسار ليس دليلاً على أن الصوت تالف. هو ما يحدث عندما يختلف ضغط النفس مع تعديل الحبال الصوتية في لحظة تغيّر المنطقة، وغالباً عند قفزة أو عند النغمة التي تعلو المساحة المريحة مباشرة.",
+  "السبب المعتاد هو الدفع. تكون النغمة أعلى من الموضع الذي يريد الصوت أن يغيّر فيه سرعته، وبدل أن يدعه ينتقل يحتفظ المغني بالثقل نفسه ويزيد الهواء، فلا تستطيع الحبال ثباته فينكسر الصوت.",
+  "الحل أن تتدرّب على الانتقال بهدوء. غنِّ النغمتين على جانبي موضع الانكسار بنبرة ناعمة متصلة، ببطء، ودع الصوت ينتقل حيث يريد لا حيث قررت أنت.",
+  "التمارين الهابطة أنفع هنا من الصاعدة. ابدأ أعلى من موضع الانكسار وانزل عبره بالطنين أو بتمرين الشفاه، وكرّر حتى يتوقف الانتقال عن أن يكون حدثاً.",
+  "اختيار حرف العلة مهم أيضاً. حرف العلة المفتوح في الأعلى يسحب ثقلاً إلى الحلق، وتضييق الحرف قليلاً مع الصعود يُبقي النغمة أخف وأسهل في الوصل.",
+  "إذا كان الانكسار يظهر فقط عند التعب أو التوتر أو بعد يوم طويل من الكلام، فالسبب عادة إجهاد أو شدّ لا تقنية، والحل راحة وإحماء صحيح لا مزيد من التدريب.",
+  "وإذا كان الصوت ينكسر باستمرار أو يؤلم أو بقي أجش أكثر من أسبوعين، فهذا سبب لزيارة طبيب لا مدرّس غناء."])
+P["how-to-deal-with-a-cracking-voice-while-singing"]=ART["how-to-deal-with-a-cracking-voice-while-singing"]
+_LB_SLUGS|={"online-piano-lessons-for-kids","online-maqam-lessons"}
+_REL19={
+"online-piano-lessons-for-kids":('<p>Related: <a href="/piano-lessons/">Piano lessons</a> · <a href="/kids-piano-lessons-cairo/">Kids piano lessons in Cairo</a> · <a href="/piano-hand-independence-and-voicing/">Hand independence on piano</a></p>','<p>صفحات ذات صلة: <a href="/ar/piano-lessons/">دروس البيانو</a> · <a href="/ar/kids-piano-lessons-cairo/">دروس بيانو للأطفال في القاهرة</a> · <a href="/ar/piano-hand-independence-and-voicing/">استقلال اليدين على البيانو</a></p>'),
+"online-maqam-lessons":('<p>Related: <a href="/maqam-basics-for-beginners/">Maqam basics</a> · <a href="/arabic-vocal-coach/">Arabic vocal coach</a> · <a href="/rast-and-bayati-for-singers-and-oud-players/">Rast and Bayati</a></p>','<p>صفحات ذات صلة: <a href="/ar/maqam-basics-for-beginners/">أساسيات المقام</a> · <a href="/ar/arabic-vocal-coach/">مدرب صوت عربي</a> · <a href="/ar/rast-and-bayati-for-singers-and-oud-players/">راست وبياتي</a></p>'),
+"how-to-deal-with-a-cracking-voice-while-singing":('<p>Related: <a href="/mixed-voice-and-register-transitions/">Register transitions</a> · <a href="/pitch-accuracy-exercises-for-singers/">Pitch accuracy exercises</a> · <a href="/blog/">All guides</a></p>','<p>صفحات ذات صلة: <a href="/ar/mixed-voice-and-register-transitions/">الانتقال بين مناطق الصوت</a> · <a href="/ar/pitch-accuracy-exercises-for-singers/">تمارين دقة النغمة</a> · <a href="/ar/blog/">كل المقالات</a></p>'),
+"piano-lessons":('<p>Related: <a href="/online-piano-lessons-for-kids/">Online piano lessons for kids</a> · <a href="/piano-lessons-for-adults/">Piano lessons for adults</a> · <a href="/piano-teacher-cairo/">Piano teacher in Cairo</a></p>','<p>صفحات ذات صلة: <a href="/ar/online-piano-lessons-for-kids/">دروس بيانو أونلاين للأطفال</a> · <a href="/ar/piano-lessons-for-adults/">دروس بيانو للكبار</a> · <a href="/ar/piano-teacher-cairo/">مدرس بيانو في القاهرة</a></p>'),
+"maqam-basics-for-beginners":('<p>Related: <a href="/online-maqam-lessons/">Online maqam lessons</a> · <a href="/rast-and-bayati-for-singers-and-oud-players/">Rast and Bayati</a> · <a href="/arabic-vocal-coach/">Arabic vocal coach</a></p>','<p>صفحات ذات صلة: <a href="/ar/online-maqam-lessons/">دروس مقامات أونلاين</a> · <a href="/ar/rast-and-bayati-for-singers-and-oud-players/">راست وبياتي</a> · <a href="/ar/arabic-vocal-coach/">مدرب صوت عربي</a></p>'),
+"mixed-voice-and-register-transitions":('<p>Related: <a href="/how-to-deal-with-a-cracking-voice-while-singing/">Why the voice cracks</a> · <a href="/vocal-warm-up-routine-for-intermediate-singers/">Vocal warm-up routine</a> · <a href="/blog/">All guides</a></p>','<p>صفحات ذات صلة: <a href="/ar/how-to-deal-with-a-cracking-voice-while-singing/">لماذا ينكسر الصوت</a> · <a href="/ar/vocal-warm-up-routine-for-intermediate-singers/">روتين إحماء الصوت</a> · <a href="/ar/blog/">كل المقالات</a></p>'),
+"pitch-accuracy-exercises-for-singers":('<p>Related: <a href="/how-to-deal-with-a-cracking-voice-while-singing/">Why the voice cracks</a> · <a href="/online-ear-training-lessons/">Online ear training lessons</a> · <a href="/blog/">All guides</a></p>','<p>صفحات ذات صلة: <a href="/ar/how-to-deal-with-a-cracking-voice-while-singing/">لماذا ينكسر الصوت</a> · <a href="/ar/online-ear-training-lessons/">دروس تدريب الأذن أونلاين</a> · <a href="/ar/blog/">كل المقالات</a></p>')}
+_pw19=_HW2.write
+class _Cap19:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write19(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw19(s,t)
+    cap=_Cap19(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw19(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s7=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s7 in _REL19:
+        _en,_ar=_REL19[_s7]
+        out=out.replace("</main>",(_ar if _a else _en)+"</main>",1)
+    if _s7 in ("online-piano-lessons-for-kids","online-maqam-lessons"):
+        out=out.replace("From $20 per hour internationally, 600 EGP per hour in Egypt and 50 AED or SAR per hour in the Gulf.","Ask for the current rate when you book.")
+        out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
+    return s.f.write(out)
+_HW2.write=_write19
