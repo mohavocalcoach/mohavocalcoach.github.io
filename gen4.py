@@ -94,3 +94,112 @@ def _write33(s,t):
         out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
     return s.f.write(out)
 _HW2.write=_write33
+
+
+# --- Depth edit 34: stage-fright guide + sight-singing guide get real sections (2026-12-03) ---
+_DEEP34={
+"stage-fright-and-performance-anxiety-for-singers":{
+ "en":[("h2","What nerves actually do to the voice"),
+  ("p","Nerves are a physical event before they are a feeling. The breath goes shallow and high in the chest, the throat dries, the muscles around the larynx tighten, and the hands shake. The voice follows: pitch drifts sharp, the top of the range feels further away than it did in the lesson, and a sustained note starts to wobble."),
+  ("p","None of that is a sign of poor training. It is the same response that makes a person faster and stronger in danger, applied to a situation where fine control is what is needed. Knowing the list is half the work, because a singer who recognises a dry mouth as physiology stops treating it as evidence that they cannot sing."),
+  ("h2","The first line is the whole problem"),
+  ("p","Almost all performance panic happens in the eight seconds before the first note. Once the song has started, attention has somewhere to go. So the first line deserves more preparation than any other part of the song: the exact starting note, the exact first word, and the breath taken before it."),
+  ("p","Count in at the tempo you can actually manage, which is usually a little slower than rehearsal, and let the first phrase be plain. Singers who start with an ornament are gambling on the first note; singers who start plainly are settling into it."),
+  ("h2","The shaky note"),
+  ("p","A sustained note shakes when the airflow is held rather than kept moving. The instinct is to grip and hold the note still, which makes it worse. Keep the breath moving, let the note sit on the airstream rather than on the throat, and the tremor usually settles within a bar or two."),
+  ("p","The same applies to a note that comes out thin. It is usually a breath that was taken too high and too short, not a loss of range."),
+  ("h2","When the words go"),
+  ("p","Memory slips are common and almost never noticed. The useful preparation is a restart point: one line in each verse that the singer knows cold and can jump to from anywhere. Words come back when the melody is allowed to continue, so humming to the next line and rejoining is a technique, not a failure."),
+  ("p","Stopping is the only mistake an audience registers. Everything else is recoverable inside two seconds."),
+  ("h2","Practice that transfers to a performance"),
+  ("p","Rehearse the song once, standing, from beginning to end, with no stopping and no correcting. That single rule is what separates practice from performance, because most singers never once sing a song whole before they have to."),
+  ("p","Then add small pressures in order: record it, sing it to one person, sing it in a different room, sing it after a break without warming up fully. Each one is a little exposure, and the point is not comfort but familiarity with the discomfort."),
+  ("h2","On the day"),
+  ("p","Arrive early enough to stop rushing, warm up gently rather than fully (a full warm-up an hour before is wasted, and over-singing before a performance is worse than a short one), keep water nearby, and go easy on coffee, which tightens a dry throat further."),
+  ("p","Check the practical things that cause avoidable panic: where the monitor or the backing track comes from, whether the key is the one rehearsed, and where to stand. Most of what singers call stage fright on the day is one of those three being wrong."),
+  ("h2","When it is more than nerves"),
+  ("p","There is a line between performance nerves and something that needs more than a singing lesson. If the fear stops someone singing in front of anyone at all, if it comes with panic symptoms well before the event, or if it is part of a wider pattern of anxiety, a singing teacher is the wrong professional to rely on alone, and saying so is part of teaching honestly.")],
+ "ar":[("h2","ما تفعله الرهبة بالصوت فعلاً"),
+  ("p","الرهبة حدث جسدي قبل أن تكون شعوراً. النفس يصبح سطحياً وعالياً في الصدر، والحلق يجف، والعضلات حول الحنجرة تتشنج، واليدان ترتجفان. والصوت يتبع: النغمة تميل إلى الحدة، وأعلى المدى يبدو أبعد مما كان في الدرس، والنغمة الممتدة تبدأ في الاهتزاز."),
+  ("p","لا شيء من ذلك علامة على تدريب ضعيف. إنه الاستجابة نفسها التي تجعل الإنسان أسرع وأقوى في الخطر، مطبقة على موقف يحتاج فيه التحكم الدقيق. ومعرفة القائمة نصف العمل، لأن المغني الذي يعرف أن جفاف الفم فسيولوجيا يتوقف عن اعتباره دليلاً على أنه لا يستطيع الغناء."),
+  ("h2","السطر الأول هو المشكلة كلها"),
+  ("p","معظم ذعر الأداء يحدث في الثواني الثماني قبل النغمة الأولى. وحين تبدأ الأغنية يكون للانتباه مكان يذهب إليه. فالسطر الأول يستحق تحضيراً أكثر من أي جزء آخر: النغمة الأولى بالضبط، والكلمة الأولى بالضبط، والنفس المأخوذ قبلها."),
+  ("p","عدّ الإيقاع بالسرعة التي تستطيعها فعلاً، وهي عادةً أبطأ قليلاً من البروفة، واترك الجملة الأولى بسيطة. من يبدأ بزخرفة يقامر على النغمة الأولى؛ ومن يبدأ بسيطاً يستقر عليها."),
+  ("h2","النغمة المرتجفة"),
+  ("p","النغمة الممتدة ترتجف حين يُمسك النفس بدل أن يبقى متحركاً. والغريزة أن تُقبض النغمة وتُثبَّت، وهذا يزيدها سوءاً. أبقِ النفس متحركاً، ودع النغمة تستند إلى الهواء لا إلى الحلق، ويهدأ الارتجاف عادةً في مازورة أو مازورتين."),
+  ("p","والشيء نفسه ينطبق على نغمة تخرج رقيقة. السبب عادةً نفسٌ أُخذ عالياً وقصيراً، لا فقدان مدى."),
+  ("h2","حين تذهب الكلمات"),
+  ("p","نسيان الكلمات شائع ولا يلاحظه أحد تقريباً. والتحضير المفيد هو نقطة عودة: سطر واحد في كل مقطع يعرفه المغني جيداً ويستطيع القفز إليه من أي موضع. والكلمات تعود حين يُسمح للحن بالاستمرار، فالدندنة حتى السطر التالي والعودة معه تقنية لا فشل."),
+  ("p","التوقف هو الخطأ الوحيد الذي يلاحظه الجمهور. وما عداه يُستدرك في ثانيتين."),
+  ("h2","تدريب ينتقل إلى الأداء"),
+  ("p","تدرّب على الأغنية مرة واحدة، واقفاً، من البداية إلى النهاية، دون توقف ودون تصحيح. هذه القاعدة وحدها هي ما يفصل التدريب عن الأداء، لأن معظم المغنين لا يغنون أغنية كاملة مرة واحدة قبل أن يضطروا."),
+  ("p","ثم أضف ضغوطاً صغيرة بالترتيب: سجّلها، وغنِّها لشخص واحد، وغنِّها في غرفة مختلفة، وغنِّها بعد استراحة دون إحماء كامل. كل واحدة تعريض صغير، والهدف ليس الراحة بل الألفة مع عدم الراحة."),
+  ("h2","في اليوم نفسه"),
+  ("p","اوصل مبكراً بما يكفي للتوقف عن الاستعجال، وأحمِ صوتك بلطف لا بشكل كامل (الإحماء الكامل قبل ساعة يضيع، والإفراط في الغناء قبل الأداء أسوأ من إحماء قصير)، وأبقِ الماء قريباً، وقلل القهوة التي تزيد الحلق الجاف جفافاً."),
+  ("p","تحقق من الأمور العملية التي تصنع ذعراً يمكن تجنبه: من أين يأتي المونيتور أو الموسيقى، وهل المقام هو نفسه الذي تدرّبت عليه، وأين تقف. ومعظم ما يسميه المغانون رهبة المسرح يوم الأداء هو واحد من هذه الثلاثة في غير موضعه."),
+  ("h2","حين يكون الأمر أكثر من رهبة"),
+  ("p","هناك خط بين رهبة الأداء وبين شيء يحتاج أكثر من درس غناء. فإن كان الخوف يمنع الغناء أمام أي أحد إطلاقاً، أو جاءت معه أعراض هلع قبل الحدث بوقت طويل، أو كان جزءاً من قلق أوسع، فمدرّب الغناء هو المهني الخطأ الذي يُعتمد عليه وحده، وقول ذلك جزء من التعليم الصادق.")]},
+"sight-singing-for-beginners":{
+ "en":[("h2","Solfege or numbers"),
+  ("p","Both systems work and mixing them does not. Solfege syllables are easier to sing and easier to keep in tune, because a vowel carries pitch better than a consonant does. Numbers are easier to transpose and easier to think about, because 1 to 7 do not move when the key does."),
+  ("p","Pick one and stay with it for a few months. A singer who switches every week never gets fluent in either, and fluency is the whole point."),
+  ("h2","Rhythm before pitch, in practice"),
+  ("p","Clap the line first, counting the subdivisions out loud, with the foot keeping the beat. Then clap it again with the metronome at half the target speed. Only then sing it."),
+  ("p","Reading rhythm is a separate skill from reading pitch, and it is the one that stalls beginners, because a wrong rhythm makes a right note sound wrong while a wrong note in the right rhythm still sounds like the tune."),
+  ("h2","Finding the first note"),
+  ("p","Sight-singing starts before the first note: find the tonic from a reference, sing the tonic quietly, then measure the first note as an interval from it. Singers who hunt for the first note by trial and error are guessing, and guessing is what makes reading feel impossible."),
+  ("p","The same applies at every leap. Name the interval before singing it, then sing it. Naming first is slower for a week and much faster afterwards."),
+  ("h2","Look ahead of your voice"),
+  ("p","The eyes should be a beat or two in front of the sound. Before starting a line, scan it for the two things that cause accidents: the biggest leap and any accidental. Those two are worth five seconds and save the line."),
+  ("p","Looking back at a note just sung is the most common reading habit to break, because it means the next note arrives unseen."),
+  ("h2","The mistakes that keep beginners stuck"),
+  ("p","Stopping at a wrong note instead of continuing. Guessing intervals instead of measuring them. Reading the pitches and ignoring the key signature. And practising the same line until it is memorised, which trains memory rather than reading."),
+  ("p","The fix for the last one is simple and unpopular: read something new every session, even badly, and keep the old lines for a warm-up."),
+  ("h2","How fast it improves"),
+  ("p","Five to ten minutes daily for three or four months changes reading from a struggle into a skill, and the change is not gradual: most singers find that intervals start arriving by name somewhere in the second month."),
+  ("p","What improves first is rhythm and the ability to keep going through a mistake. What improves last is speed on material with accidentals, which is a normal order and not a sign of being stuck.")],
+ "ar":[("h2","السولفيج أم الأرقام"),
+  ("p","النظامان يعملان، وخلطهما لا يعمل. مقاطع السولفيج أسهل في الغناء وأسهل في الضبط، لأن الحرف الممدود يحمل النغمة أفضل من الساكن. والأرقام أسهل في النقل وأسهل في التفكير، لأن 1 إلى 7 لا تتحرك حين يتحرك المقام."),
+  ("p","اختر واحداً وابقَ عليه أشهراً. ومن يبدّل كل أسبوع لا يتقن أياً منهما، والإتقان هو الهدف كله."),
+  ("h2","الإيقاع قبل النغمة، عملياً"),
+  ("p","صفّق السطر أولاً، وعُدّ التقسيمات بصوت عالٍ، والقدم تحفظ النبض. ثم صفّقه مرة أخرى مع المترونوم بنصف السرعة المطلوبة. وبعدها فقط غنِّه."),
+  ("p","قراءة الإيقاع مهارة منفصلة عن قراءة النغمة، وهي التي توقف المبتدئين، لأن الإيقاع الخاطئ يجعل النغمة الصحيحة تبدو خاطئة، بينما النغمة الخاطئة في الإيقاع الصحيح تبقى تبدو لحناً."),
+  ("h2","إيجاد النغمة الأولى"),
+  ("p","الغناء من النوتة يبدأ قبل النغمة الأولى: جد نغمة الأساس من مرجع، وغنِّها بهدوء، ثم قِس النغمة الأولى كمسافة منها. ومن يبحث عن النغمة الأولى بالتجربة والخطأ يخمّن، والتخمين هو ما يجعل القراءة تبدو مستحيلة."),
+  ("p","والشيء نفسه عند كل قفزة. سمِّ المسافة قبل غنائها، ثم غنِّها. التسمية أولاً أبطأ لأسبوع وأسرع كثيراً بعدها."),
+  ("h2","انظر أمام صوتك"),
+  ("p","يجب أن تكون العينان نبضة أو نبضتين قبل الصوت. وقبل بدء السطر، امسحه بحثاً عن الأمرين اللذين يسببان الحوادث: أكبر قفزة، وأي علامة تحويل. هذان يستحقان خمس ثوانٍ ويوفران السطر."),
+  ("p","والنظر إلى الوراء إلى نغمة غُنّيت للتو أكثر عادة قراءة يجب كسرها، لأنها تعني أن النغمة التالية تصل دون أن تُرى."),
+  ("h2","أخطاء تُبقي المبتدئ مكانه"),
+  ("p","التوقف عند نغمة خاطئة بدل الاستمرار. وتخمين المسافات بدل قياسها. وقراءة النغمات وإهمال علامة المقام. والتدرب على السطر نفسه حتى يُحفظ، وهذا يدرّب الذاكرة لا القراءة."),
+  ("p","وحل الأخير بسيط وغير محبوب: اقرأ شيئاً جديداً في كل جلسة، ولو بشكل سيئ، واحفظ الأسطر القديمة للإحماء."),
+  ("h2","كم يتحسن بسرعة"),
+  ("p","خمس إلى عشر دقائق يومياً لثلاثة أو أربعة أشهر تحوّل القراءة من صراع إلى مهارة، والتحول ليس تدريجياً: معظم المغنين يجدون أن المسافات تبدأ بالوصول بأسمائها في الشهر الثاني تقريباً."),
+  ("p","أول ما يتحسن هو الإيقاع والقدرة على الاستمرار بعد خطأ. وآخر ما يتحسن هو السرعة في مواد فيها علامات تحويل، وهذا ترتيب طبيعي لا علامة على التوقف.")]}}
+_pw34=_HW2.write
+class _Cap34:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write34(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw34(s,t)
+    cap=_Cap34(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw34(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s22=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s22 in _DEEP34 and '<p class="cta">' in out:
+        parts=[]
+        for tag,txt in _DEEP34[_s22]["ar" if _a else "en"]:
+            parts.append("<%s>%s</%s>"%(tag,txt,tag))
+        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+    return s.f.write(out)
+_HW2.write=_write34
