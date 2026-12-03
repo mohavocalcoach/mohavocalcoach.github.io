@@ -297,3 +297,112 @@ def _write35(s,t):
         out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
     return s.f.write(out)
 _HW2.write=_write35
+
+
+# --- Depth edit 36: vocal health guide + rhythm subdivision guide get real sections (2026-12-03) ---
+_DEEP36={
+"vocal-health-tips-for-singers":{
+ "en":[("h2","What tires the voice, and what does not"),
+  ("p","Singing tires a voice less than talking does in the wrong conditions. An hour of careful singing with warm-up is easier on the folds than twenty minutes of talking over a loud room, because singing has breath support behind it and shouting does not."),
+  ("p","The habits that do the damage are unglamorous: talking over music in a car or a restaurant, shouting across a noisy room, whispering hard for a long time (which strains more than quiet speech), and singing high for a long stretch without a break."),
+  ("h2","Water, honestly"),
+  ("p","Water helps when it is drunk through the day, not in the ten minutes before singing. The vocal folds need surface moisture, and that is a slow process. A glass of water immediately before a lesson mostly makes a singer need the bathroom."),
+  ("p","Steam and humid air help a dry throat faster than water does. Caffeine and alcohol dry the folds, which matters less for one coffee than for a day of both on a hot, dry day."),
+  ("h2","The morning voice"),
+  ("p","Most voices are lower and huskier on waking, because the folds hold fluid overnight. That is normal and it resolves with fifteen to twenty minutes of gentle use: humming, sliding, light speech. Trying to hit the top of the range before that is how singers decide they have lost notes they still have."),
+  ("h2","Warm-up and cool-down"),
+  ("p","Five to ten minutes of warm-up before heavy singing, ascending gradually, is enough for most voices. After a long or loud session, a cool-down of gentle humming and descending slides helps the voice settle instead of stopping abruptly."),
+  ("h2","When to rest and when to keep singing"),
+  ("p","A tired voice does not need total silence; it needs less volume and less range. Gentle speech is fine. What helps is a day of easy use, avoiding shouting, and staying out of the top of the range until the voice feels like itself again."),
+  ("p","With a cold, light humming and gentle slides are usually safe if they do not hurt. Singing full voice through a cold, at volume, in the top of the range, is what turns a week off into a month off."),
+  ("h2","The signs that need a doctor"),
+  ("p","Hoarseness that lasts more than two or three weeks, pain when singing or speaking, a clear loss of range, a speaking voice that has changed and stayed changed, difficulty swallowing, or the feeling of a lump in the throat. Any of those is a reason to see a doctor rather than a teacher."),
+  ("p","A singing teacher is not a medical professional and should not be diagnosing a voice. What a teacher can do is hear the habits that cause strain and change them, which is a different job from treating a voice that is already injured."),
+  ("h2","Habits that protect the voice indirectly"),
+  ("p","Sleep is the one singers underestimate most. So is smoking, including the second-hand kind. Clearing the throat hard is a habit worth replacing with a sip of water or a small swallow. And in a week with a performance, marking in rehearsals and saving the full voice and the top notes for the performance is what keeps the performance possible.")],
+ "ar":[("h2","ما يُتعب الصوت وما لا يُتعبه"),
+  ("p","الغناء يُتعب الصوت أقل من الكلام في ظروف سيئة. ساعة غناء بحذر مع إحماء أسهل على الأوتار من عشرين دقيقة كلام فوق مكان صاخب، لأن الغناء خلفه دعم نفسي والصراخ ليس خلفه شيء."),
+  ("p","والعادات التي تؤذي غير لامعة: الكلام فوق الموسيقى في سيارة أو مطعم، والصراخ عبر غرفة صاخبة، والهمس بقوة لمدة طويلة (وهو أشد إجهاداً من الكلام الهادئ)، والغناء العالي لفترة متصلة دون راحة."),
+  ("h2","الماء، بصراحة"),
+  ("p","الماء يفيد حين يُشرب على مدى اليوم لا في الدقائق العشر قبل الغناء. الأوتار الصوتية تحتاج رطوبة سطحية، وهذا عملية بطيئة. وكوب ماء قبل الدرس مباشرة يجعل المغني يحتاج الحمام أكثر مما يريح صوته."),
+  ("p","البخار والهواء الرطب يفيدان الحلق الجاف أسرع من الماء. والكافيين والكحول يجففان الأوتار، وهذا أقل أهمية لقهوة واحدة منه ليوم فيه الاثنان في جو حار جاف."),
+  ("h2","صوت الصباح"),
+  ("p","معظم الأصوات أخفض وأبحّ عند الاستيقاظ، لأن الأوتار تحتجز سوائل خلال الليل. هذا طبيعي ويزول باستخدام لطيف خمس عشرة إلى عشرين دقيقة: دندنة، وانزلاقات، وكلام خفيف. ومحاولة الوصول إلى أعلى المدى قبل ذلك هي كيف يستنتج المغني أنه فقد نغمات ما زالت موجودة."),
+  ("h2","الإحماء والتبريد"),
+  ("p","خمس إلى عشر دقائق إحماء قبل الغناء الثقيل، صعوداً بالتدريج، تكفي معظم الأصوات. وبعد جلسة طويلة أو عالية، تبريد بالدندنة اللطيفة والانزلاقات الهابطة يساعد الصوت على الاستقرار بدل التوقف المفاجئ."),
+  ("h2","متى ترتاح ومتى تستمر في الغناء"),
+  ("p","الصوت المتعب لا يحتاج صمتاً تاماً؛ يحتاج صوتاً أقل ومدى أقل. الكلام اللطيف لا يضر. والمفيد يوم من الاستخدام السهل، وتجنب الصراخ، والبقاء بعيداً عن أعلى المدى حتى يعود الصوت كما كان."),
+  ("p","مع الزكام، الدندنة الخفيفة والانزلاقات اللطيفة آمنة عادةً إن لم تكن مؤلمة. أما الغناء بالصوت الكامل خلال الزكام، بصوت عالٍ وفي أعلى المدى، فهو ما يحول أسبوع راحة إلى شهر."),
+  ("h2","علامات تحتاج طبيباً"),
+  ("p","بحّة تستمر أكثر من أسبوعين أو ثلاثة، أو ألم عند الغناء أو الكلام، أو فقدان واضح للمدى، أو صوت كلام تغيّر وبقي متغيراً، أو صعوبة في البلع، أو إحساس بكتلة في الحلق. أي من هذه سبب لزيارة طبيب لا مدرّب."),
+  ("p","مدرّب الغناء ليس مهنياً طبياً ولا يجب أن يشخّص صوتاً. ما يستطيعه المدرّب أن يسمع العادات التي تسبب الشد ويغيّرها، وهذا عمل مختلف عن علاج صوت مُصاب بالفعل."),
+  ("h2","عادات تحمي الصوت بشكل غير مباشر"),
+  ("p","النوم أكثر ما يقلل المغنون من أهميته. وكذلك التدخين، بما فيه التدخين السلبي. وتنظيف الحلق بقوة عادة تستحق الاستبدال برشفة ماء أو بلعة صغيرة. وفي أسبوع فيه أداء، التوفير في البروفات وحفظ الصوت الكامل والنغمات العالية للأداء هو ما يبقي الأداء ممكناً.")]},
+"rhythm-subdivision-and-metronome-practice":{
+ "en":[("h2","Why the metronome feels wrong at first"),
+  ("p","The metronome does not follow, and that is the whole point. For the first week it will feel as though it is early or late, and what it is doing is showing the difference between the beat and the beat as played. That difference is the thing being trained."),
+  ("p","Set it slow enough that you can be accurate, not slow enough to be bored. If a phrase is clean at 60 and falls apart at 70, the working tempo is 60, and the tempo is not the exercise."),
+  ("h2","Subdivision, counted out loud"),
+  ("p","One click per beat, then two notes inside each beat, then three, then four, counted aloud. Counting aloud is not a beginner habit to drop: it is how the subdivision gets internalised, and most timing problems disappear when a student is made to say the numbers."),
+  ("p","Sing or play the phrase with each subdivision in turn. A phrase that is clean in eighths and muddy in triplets tells you something specific about where the hand or the breath is late."),
+  ("h2","Move the click"),
+  ("p","Once a phrase is steady with the click on every beat, put the click only on beats two and four, or on every second beat, and keep going. This forces the pulse to be carried internally instead of being collected from the machine."),
+  ("p","The harder version is the click on the off-beats, which is uncomfortable for a week and then very useful: it is the same skill a singer needs when the band is not playing the beat they are counting."),
+  ("h2","Diagnosing rushing and dragging"),
+  ("p","Rushing is almost never even. It happens at a specific place: a leap, a bar with more notes, a chord change, a breath. Recording once and listening for where the tempo moves is worth more than an hour of playing the whole piece with a metronome."),
+  ("p","Dragging usually means the technique is not secure at that tempo, not that the student is unmusical. Slow down until the place is clean, then rebuild the tempo from there rather than from the beginning of the piece."),
+  ("h2","Tempo ladders"),
+  ("p","Three clean repeats at a tempo, then up by four beats per minute, then three clean repeats again. When it breaks, note the tempo and the reason, because the reason is the exercise for tomorrow."),
+  ("p","A tempo reached this way holds under pressure. A tempo reached by trying harder at the original speed does not survive a performance."),
+  ("h2","Rhythm for singers specifically"),
+  ("p","For a singer, consonants take time and breaths take time, and neither is written into the bar. A breath is a rhythmic event and should be planned as a rest rather than grabbed wherever it fits, which is why singers who breathe well sound steadier than singers who breathe often."),
+  ("p","Words also move the rhythm: a cluster of consonants at the start of a phrase will arrive late unless the phrase starts slightly early. Marking those places in the score is faster than repeating the line twenty times."),
+  ("h2","Practising without a metronome"),
+  ("p","Count out loud, tap the beat with a foot or a hand, and sing against a drone or a backing track. The metronome is a check rather than a crutch, and a musician who can only keep time with a click has not yet learned to keep time.")],
+ "ar":[("h2","لماذا يبدو المترونوم خاطئاً في البداية"),
+  ("p","المترونوم لا يتبعك، وهذا هو المقصود كله. في الأسبوع الأول سيبدو كأنه متقدم أو متأخر، وهو في الحقيقة يُظهر الفرق بين النبض والنبض كما يُعزف. وهذا الفرق هو ما يُدرَّب."),
+  ("p","اضبطه ببطء يكفي لتكون دقيقاً، لا ببطء يُصيبك بالملل. فإن كانت الجملة نظيفة على 60 وتنهار على 70، فالسرعة العاملة هي 60، والسرعة ليست التمرين."),
+  ("h2","التقسيم، بالعدّ بصوت عالٍ"),
+  ("p","نقرة واحدة لكل نبضة، ثم نغمتان داخل كل نبضة، ثم ثلاث، ثم أربع، بالعدّ بصوت عالٍ. والعدّ بصوت عالٍ ليس عادة مبتدئين يجب تركها: هو كيف يُستوعب التقسيم، ومعظم مشاكل الوقت تزول حين يُطلب من الطالب أن يقول الأرقام."),
+  ("p","غنِّ أو اعزف الجملة بكل تقسيم بالترتيب. جملة نظيفة بالثمن وضبابية بالثلاثيات تخبرك شيئاً محدداً عن موضع تأخر اليد أو النفس."),
+  ("h2","حرّك النقرة"),
+  ("p","حين تستقر الجملة والنقرة على كل نبضة، اجعل النقرة على النبضتين الثانية والرابعة فقط، أو على كل نبضة ثانية، واستمر. هذا يفرض أن يُحمل النبض داخلياً بدل جمعه من الجهاز."),
+  ("p","النسخة الأصعب هي النقرة على النبضات المضادة، وهي غير مريحة أسبوعاً ثم مفيدة جداً: إنها المهارة نفسها التي يحتاجها المغني حين لا تعزف الفرقة النبضة التي يعدّها."),
+  ("h2","تشخيص الاستعجال والتأخر"),
+  ("p","الاستعجال لا يكون منتظماً تقريباً أبداً. يحدث في موضع محدد: قفزة، أو مازورة فيها نغمات أكثر، أو تغيير كورد، أو نفس. وتسجيل واحد والاستماع إلى موضع تحرك السرعة أنفع من ساعة عزف للقطعة كلها مع المترونوم."),
+  ("p","التأخر يعني عادةً أن التقنية غير مستقرة على تلك السرعة، لا أن الطالب غير موسيقي. أبطئ حتى ينظف الموضع، ثم أعد بناء السرعة من هناك لا من أول القطعة."),
+  ("h2","سلالم السرعة"),
+  ("p","ثلاث إعادات نظيفة على سرعة، ثم ارفع أربع نبضات في الدقيقة، ثم ثلاث إعادات نظيفة مرة أخرى. وحين ينكسر، سجّل السرعة والسبب، لأن السبب هو تمرين الغد."),
+  ("p","السرعة التي تُبلَغ بهذه الطريقة تصمد تحت الضغط. والسرعة التي تُبلَغ بمحاولة أكبر على السرعة الأصلية لا تصمد في أداء."),
+  ("h2","الإيقاع للمغنين خاصةً"),
+  ("p","عند المغني، الحروف الساكنة تأخذ وقتاً والأنفاس تأخذ وقتاً، ولا شيء من ذلك مكتوب في المازورة. والنفس حدث إيقاعي يجب أن يُخطط كسكتة لا أن يُلتقط حيث يتيسر، ولهذا يبدو من يتنفس جيداً أثبت إيقاعاً ممن يتنفس كثيراً."),
+  ("p","الكلمات تحرك الإيقاع أيضاً: تجمع الحروف الساكنة في بداية الجملة سيصل متأخراً إن لم تبدأ الجملة مبكراً قليلاً. وتعليم تلك المواضع في النوتة أسرع من تكرار السطر عشرين مرة."),
+  ("h2","التدريب بلا مترونوم"),
+  ("p","عُدّ بصوت عالٍ، ودقّ النبض بالقدم أو اليد، وغنِّ على درون أو موسيقى مصاحبة. المترونوم فحص لا عكاز، ومن لا يحفظ الوقت إلا مع نقرة لم يتعلم حفظ الوقت بعد.")]}}
+_pw36=_HW2.write
+class _Cap36:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write36(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw36(s,t)
+    cap=_Cap36(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw36(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s24=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s24 in _DEEP36 and '<p class="cta">' in out:
+        parts=[]
+        for tag,txt in _DEEP36[_s24]["ar" if _a else "en"]:
+            parts.append("<%s>%s</%s>"%(tag,txt,tag))
+        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+    return s.f.write(out)
+_HW2.write=_write36
