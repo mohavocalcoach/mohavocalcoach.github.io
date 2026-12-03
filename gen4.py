@@ -497,3 +497,108 @@ def _write37(s,t):
         out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
     return s.f.write(out)
 _HW2.write=_write37
+
+
+# --- Depth edit 38: weekly practice plan guide + maqam ear training guide get real sections (2026-12-03) ---
+_DEEP38={
+"building-a-weekly-practice-plan-for-music-students":{
+ "en":[("h2","Why most weekly plans fail"),
+  ("p","Not because the student is lazy. They fail because the plan has five goals instead of one, because nothing is written down, because the tempo is never decided in advance, and because a missed day is treated as the end of the plan rather than as a day."),
+  ("p","A plan that survives a bad week is worth more than a better plan that does not, and the difference between the two is usually how small the minimum version is."),
+  ("h2","One goal, stated as an outcome"),
+  ("p","A goal is not \"practise the second movement\". It is \"play bars 9 to 16 at 72 with no stops, three times in a row\". The second version can be failed and passed, which is what makes it useful: at the end of the week the student knows whether it happened."),
+  ("p","Everything else in the week is maintenance. One goal, one outcome, and the rest of the time keeps the pieces alive."),
+  ("h2","The session in three parts"),
+  ("p","Five minutes of warm-up, most of the session on the goal, and a third of it on music the student enjoys and can already play. The last part is not a reward and it is not optional: it is what keeps the instrument associated with pleasure, and it is the part most students drop when they are busy, which is exactly when they need it."),
+  ("h2","Slow practice, done properly"),
+  ("p","Slow enough to be accurate, with a metronome, in segments short enough to repeat. Hands separately before together, one bar before four, and three clean repeats before any increase in tempo."),
+  ("p","The common mistake is practising at a speed where the mistake happens, which teaches the mistake. The other is playing the passage from the beginning every time, which means the hard bar gets practised once and the easy bars get practised twenty times."),
+  ("h2","Mixing and grinding"),
+  ("p","When something is new, repeat it in isolation until it is roughly right. Once it is roughly right, mix it with the material around it, because that is the condition it has to survive. Intermediate students who only grind stay fluent in the practice room and fall apart in the piece."),
+  ("h2","The review day"),
+  ("p","One day a week, play through everything without stopping and record it. Then compare with the recording from last week, note one thing that improved and one thing to change, and write both down. The written note is what stops next week's plan from being a copy of this week's."),
+  ("h2","Planning for a week that goes wrong"),
+  ("p","Decide in advance what the ten-minute version of the session is: the warm-up, the goal at a slow tempo, and nothing else. A student who has a ten-minute version keeps the habit through a bad week; a student whose plan requires forty minutes loses the habit and then the month."),
+  ("h2","When progress stalls"),
+  ("p","Change one variable, not all of them: the tempo, the size of the segment, hands separately, or the metronome on a different beat. A stall is usually a sign that the same approach has been repeated long enough to stop working, rather than a sign that the student has reached a limit.")],
+ "ar":[("h2","لماذا تفشل معظم الخطط الأسبوعية"),
+  ("p","ليس لأن الطالب كسول. تفشل لأن الخطة فيها خمسة أهداف لا هدف واحد، ولأن شيئاً لا يُكتب، ولأن السرعة لا تُحدد مسبقاً، ولأن يوماً فائتاً يُعامل كنهاية الخطة لا كيوم."),
+  ("p","الخطة التي تصمد في أسبوع سيئ أنفع من خطة أفضل لا تصمد، والفرق بينهما عادةً هو حجم النسخة الدنيا."),
+  ("h2","هدف واحد مكتوب كنتيجة"),
+  ("p","الهدف ليس \"تدرّب على الحركة الثانية\". الهدف هو \"اعزف المازورات 9 إلى 16 على سرعة 72 دون توقف، ثلاث مرات متتالية\". النسخة الثانية يمكن أن تفشل وتنجح، وهذا ما يجعلها مفيدة: بنهاية الأسبوع يعرف الطالب هل حدث الأمر."),
+  ("p","كل ما عدا ذلك في الأسبوع صيانة. هدف واحد ونتيجة واحدة، وباقي الوقت يبقي القطع حية."),
+  ("h2","الجلسة في ثلاثة أجزاء"),
+  ("p","خمس دقائق إحماء، ومعظم الجلسة على الهدف، وثلثها على موسيقى يستمتع بها الطالب ويستطيع عزفها بالفعل. والجزء الأخير ليس مكافأة وليس اختيارياً: هو ما يبقي الآلة مرتبطة بالمتعة، وهو الجزء الذي يتركه معظم الطلاب حين ينشغلون، وهو بالضبط الوقت الذي يحتاجونه فيه."),
+  ("h2","التدريب البطيء، بشكل صحيح"),
+  ("p","بطيء بما يكفي للدقة، مع المترونوم، في مقاطع قصيرة تكفي للتكرار. اليدان منفصلتين قبل الاجتماع، ومازورة قبل أربع، وثلاث إعادات نظيفة قبل أي زيادة في السرعة."),
+  ("p","الخطأ الشائع أن يتدرب الطالب على سرعة تحدث فيها الأخطاء، فيعلّم الخطأ. والآخر أن يعزف المقطع من بدايته كل مرة، فيتدرب الصعب مرة ويتدرب السهل عشرين مرة."),
+  ("h2","الخلط والتكرار الممل"),
+  ("p","حين يكون الشيء جديداً، كرره منفرداً حتى يصبح مقبولاً تقريباً. وحين يصبح مقبولاً، اخلطه بالمادة المحيطة به، لأن تلك هي الحالة التي يجب أن يصمد فيها. والطلاب المتوسطون الذين يكررون فقط يبقون طلقاء في غرفة التدريب وينهارون في القطعة."),
+  ("h2","يوم المراجعة"),
+  ("p","يوماً واحداً في الأسبوع، اعزف كل شيء دون توقف وسجّله. ثم قارن بتسجيل الأسبوع الماضي، وسجّل شيئاً واحداً تحسن وشيئاً واحداً يجب تغييره، واكتب الاثنين. والملاحظة المكتوبة هي ما يمنع خطة الأسبوع القادم من أن تكون نسخة من هذه."),
+  ("h2","التخطيط لأسبوع يسوء"),
+  ("p","حدد مسبقاً ما هي النسخة ذات العشر دقائق من الجلسة: الإحماء، والهدف بسرعة بطيئة، ولا شيء آخر. الطالب الذي لديه نسخة عشر دقائق يحفظ العادة خلال أسبوع سيئ؛ والطالب الذي تحتاج خطته أربعين دقيقة يفقد العادة ثم الشهر."),
+  ("h2","حين يتوقف التقدم"),
+  ("p","غيّر متغيراً واحداً لا كل شيء: السرعة، أو حجم المقطع، أو اليدين منفصلتين، أو النقرة على نبضة مختلفة. والتوقف عادةً علامة على أن الطريقة نفسها تكررت مدة كافية لتتوقف عن العمل، لا علامة على أن الطالب وصل حداً.")]},
+"ear-training-maqam-intervals-for-oud-and-voice":{
+ "en":[("h2","Why maqam intervals resist the piano"),
+  ("p","A maqam uses intervals that sit between the ones a piano keyboard can produce. The neutral second and the neutral third are not out of tune and not approximations of the Western intervals: they are their own distances, and a fretted instrument or a keyboard will round them to the nearest key."),
+  ("p","That is why the oud, which has no frets, and the voice, which has no keys, are the two instruments the tradition actually trusts. Ear training for maqam is training the ear to hear a distance that no fixed instrument can show you."),
+  ("h2","Hearing the neutral interval"),
+  ("p","Start against a drone on the tonic. Sing the second degree slightly lower than a major second and slightly higher than a minor second, and hold it. The sensation to learn is the one in between, and it takes a few sessions before the ear stops trying to pull it to one side or the other."),
+  ("p","Then compare deliberately: sing the small second, the neutral second and the large second on the same two notes. Naming the three in order is what makes the neutral one recognisable afterwards."),
+  ("h2","Sing it before you play it"),
+  ("p","The order matters. Sing the note or phrase first, then find it on the oud and check. Playing first and singing after teaches the hand to lead the ear, which is the wrong direction for maqam, where the point is to hear the colour before reproducing it."),
+  ("h2","One signature interval per maqam"),
+  ("p","Each maqam is recognised by one or two intervals rather than by the whole scale. Bayati has its second degree, Rast its third, Hijaz its augmented second, Saba a fourth that behaves in its own way. Learn the signature interval of one maqam at a time and the rest of the scale follows it."),
+  ("p","Trying to learn five maqamat at once produces a singer who can name them and cannot hear the difference, which is the failure mode worth avoiding."),
+  ("h2","Drone practice, in steps"),
+  ("p","First a drone on the tonic, singing the scale up and down slowly and listening for drift. Then a drone on the fifth, which is harder because the ear has to hold the tonic without hearing it. Then a drone and a short phrase from a real piece, sung against it."),
+  ("h2","Transcribing by ear"),
+  ("p","Take four bars of a recording, slow it down, and sing it until it is secure, then find it on the oud. Four bars is enough; a whole taqsim is not a beginner exercise. The transcription is where the ear training meets the repertoire, and it is the exercise that makes the maqam audible in a song rather than only in a scale."),
+  ("h2","How long it takes"),
+  ("p","A few minutes a day, one maqam every two or three weeks. The change is not dramatic from week to week, but after a few months a singer hears a maqam in a song they have never analysed and knows where home is, which is the point of the whole exercise.")],
+ "ar":[("h2","لماذا تصعب مسافات المقام على البيانو"),
+  ("p","المقام يستخدم مسافات تقع بين ما تستطيع لوحة البيانو إنتاجه. والثانية المحايدة والثالثة المحايدة ليستا نشازاً ولا تقريباً من المسافات الغربية: هما مسافتان بذاتهما، والآلة ذات الفريتات أو اللوحة ستقرّبهما إلى أقرب مفتاح."),
+  ("p","ولهذا العود، الخالي من الفريتات، والصوت، الخالي من المفاتيح، هما الآلتان التي يثق بهما التقليد فعلاً. والتدريب السمعي للمقام هو تدريب الأذن على سماع مسافة لا تستطيع آلة ثابتة أن تُظهرها لك."),
+  ("h2","سماع المسافة المحايدة"),
+  ("p","ابدأ على درون على نغمة الأساس. غنِّ الدرجة الثانية أخفض قليلاً من الثانية الكبيرة وأعلى قليلاً من الثانية الصغيرة، وامسكها. والإحساس الذي يجب تعلمه هو ما بين الاثنين، ويحتاج بضع جلسات قبل أن تتوقف الأذن عن محاولة جذبها إلى أحد الطرفين."),
+  ("p","ثم قارن بتعمد: غنِّ الثانية الصغيرة والمحايدة والكبيرة على النغمتين نفسيهما. وتسمية الثلاث بالترتيب هي ما يجعل المحايدة مميزة بعد ذلك."),
+  ("h2","غنِّ قبل أن تعزف"),
+  ("p","الترتيب مهم. غنِّ النغمة أو الجملة أولاً، ثم جدها على العود وتحقق. والعزف أولاً والغناء بعده يعلّم اليد أن تقود الأذن، وهذا الاتجاه الخطأ في المقام، حيث الهدف سماع اللون قبل إنتاجه."),
+  ("h2","مسافة مميزة واحدة لكل مقام"),
+  ("p","كل مقام يُعرف بمسافة أو مسافتين لا بالسلم كله. البياتي له درجته الثانية، والراست ثالثته، والحجاز مسافته الثانية المزيدة، والصبا رابعة تتصرف بطريقتها. تعلّم المسافة المميزة لمقام واحد في المرة، ويتبعها باقي السلم."),
+  ("p","محاولة تعلم خمسة مقامات معاً تُنتج مغنياً يستطيع تسميتها ولا يسمع الفرق، وهذا هو الفشل الذي يستحق التجنب."),
+  ("h2","التدريب على الدرون، خطوة بخطوة"),
+  ("p","أولاً درون على نغمة الأساس، وغنِّ السلم صعوداً وهبوطاً ببطء واستمع إلى الانحراف. ثم درون على الخامسة، وهو أصعب لأن الأذن يجب أن تحمل نغمة الأساس دون سماعها. ثم درون وجملة قصيرة من قطعة حقيقية، تُغنى عليه."),
+  ("h2","النقل بالسمع"),
+  ("p","خذ أربع مازورات من تسجيل، وأبطئه، وغنِّها حتى تستقر، ثم جدها على العود. أربع مازورات تكفي؛ وتقسيم كامل ليس تمرين مبتدئ. والنقل هو حيث يلتقي التدريب السمعي بالريبرتوار، وهو التمرين الذي يجعل المقام مسموعاً في أغنية لا في سلم فقط."),
+  ("h2","كم يستغرق"),
+  ("p","دقائق قليلة يومياً، ومقام كل أسبوعين أو ثلاثة. والتغير ليس دراماتيكياً من أسبوع لآخر، لكن بعد شهور يسمع المغني مقاماً في أغنية لم يحللها قط ويعرف أين البيت، وهذا هو هدف التمرين كله.")]}}
+_pw38=_HW2.write
+class _Cap38:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write38(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw38(s,t)
+    cap=_Cap38(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw38(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s26=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s26 in _DEEP38 and '<p class="cta">' in out:
+        parts=[]
+        for tag,txt in _DEEP38[_s26]["ar" if _a else "en"]:
+            parts.append("<%s>%s</%s>"%(tag,txt,tag))
+        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+    return s.f.write(out)
+_HW2.write=_write38
