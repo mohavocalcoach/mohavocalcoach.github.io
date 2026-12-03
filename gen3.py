@@ -464,3 +464,88 @@ def _write20(s,t):
         out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
     return s.f.write(out)
 _HW2.write=_write20
+
+# --- Batch 21: choir singers + online kids guitar + singing-with-a-cold guide (2026-12-03) ---
+P["vocal-coach-for-choir-singers"]=("Vocal Coaching for Choir Singers","تدريب صوتي لمن يغنّون في الكورال","Vocal coaching for choir singers","تدريب صوتي لمن يغنّون في الكورال",
+ "Vocal coaching for choir singers with Moha: blend and intonation, breathing at the conductor's tempo, holding your own part, and keeping the voice healthy through long rehearsals.",
+ "تدريب صوتي لمن يغنّون في الكورال مع محمد ناصر: الاندماج وضبط النغمة، والتنفس على سرعة القائد، والثبات على صوتك، وحفظ صحة الصوت في التدريبات الطويلة.",
+ ["Choir singing asks for something different from solo singing: a sound that blends, an ear that holds its own line while other people sing something else, and a voice that survives a long rehearsal without strain.",
+  "Moha coaches choir singers one-to-one, online or in person in Cairo by arrangement, in Arabic or English. The work is individual even though the goal is a section that sounds like one voice.",
+  "Typical work covers intonation in the middle of a chord rather than alone, breath that lasts a whole phrase at the conductor's tempo, vowels matched to the rest of the section, and the difference between singing quietly and singing without support.",
+  "Holding a part is a separate skill and it is trained separately: singing your line against a recorded other part until the other part stops pulling you off it.",
+  "He has 10 years of teaching experience and a Bachelor of Music Education from Helwan University (2020), and has taught in international schools. He teaches in person in Cairo at leading music academies and specialised venues across Egypt, and has worked as a voice coach at the opera. To book, send a message on WhatsApp or email mmohanaser@gmail.com with your voice part, your choir and what you find hardest."],
+ ["الغناء في الكورال يطلب شيئاً مختلفاً عن الغناء المنفرد: صوتاً يندمج، وأذناً تحتفظ بخطها بينما يغني غيرك شيئاً آخر، وصوتاً يصمد في تدريب طويل دون إجهاد.",
+  "يدرّب محمد ناصر من يغنّون في الكورال فردياً، أونلاين أو حضورياً في القاهرة بالاتفاق، بالعربية أو الإنجليزية. العمل فردي وإن كان الهدف قسمًا يبدو كصوت واحد.",
+  "يشمل العمل عادة ضبط النغمة في وسط الكورد لا منفردة، ونفساً يكفي جملة كاملة على سرعة القائد، وحروف علة مطابقة لبقية القسم، والفرق بين الغناء بهدوء والغناء بلا دعم.",
+  "الثبات على صوتك مهارة منفصلة وتُدرَّب منفصلة: أن تغني خطك مقابل خط آخر مسجّل حتى يتوقف الخط الآخر عن سحبك إليه.",
+  "لديه 10 سنوات من خبرة التدريس وبكالوريوس التربية الموسيقية من جامعة حلوان (2020)، ودرّس في مدارس دولية. ويدرّس حضورياً في القاهرة في أكاديميات موسيقى كبرى وأماكن متخصصة في مصر، وقد عمل كمدرب صوت في الأوبرا. للحجز راسلنا على واتساب أو بالبريد mmohanaser@gmail.com واذكر صوتك في الكورال والكورال الذي تغني فيه وما يصعب عليك."])
+P["online-guitar-lessons-for-kids"]=("Online Guitar Lessons for Kids","دروس جيتار أونلاين للأطفال","Online guitar lessons for kids","دروس جيتار أونلاين للأطفال",
+ "Online guitar lessons for children with Moha: the right-sized instrument, the first chords and clean changes, strumming and songs they know, one-to-one over video.",
+ "دروس جيتار أونلاين للأطفال مع محمد ناصر: آلة بالمقاس المناسب، وأول الكوردات وتغييراتها النظيفة، والسترَمينج وأغانٍ يعرفونها، فردياً بالفيديو.",
+ ["Moha teaches guitar to children online, one-to-one over video, in Arabic or English, and in person in Cairo by arrangement.",
+  "The first practical question is the instrument. A full-size guitar is too big for most young children, and a guitar that hurts to hold is the fastest way to lose interest; a smaller body or a shorter scale with light strings makes the first months much easier.",
+  "Beginners start with one chord, then a second, then the change between them. The change is practised in the air first and then with a single strum, so the hand learns the movement before it has to keep time.",
+  "Strumming is taught with the right hand on muted strings, so rhythm can be learned without waiting for the left hand to catch up.",
+  "Songs are chosen from what the child already listens to, transposed into a key whose chords they can play now rather than in a year.",
+  "He has 10 years of teaching experience and a Bachelor of Music Education from Helwan University (2020), and has taught in international schools. He teaches in person in Cairo at leading music academies and specialised venues across Egypt, and has worked as a voice coach at the opera. To book, send a message on WhatsApp or email mmohanaser@gmail.com with the child's age and what guitar they have."],
+ ["يدرّس محمد ناصر الجيتار للأطفال أونلاين، فردياً بالفيديو، بالعربية أو الإنجليزية، وحضورياً في القاهرة بالاتفاق.",
+  "أول سؤال عملي هو الآلة. الجيتار بالمقاس الكامل كبير على معظم الأطفال الصغار، والجيتار الذي يؤلم عند حمله أسرع طريق لفقدان الاهتمام؛ فالجسم الأصغر أو المقاس الأقصر مع أوتار خفيفة يجعل الأشهر الأولى أسهل بكثير.",
+  "يبدأ المبتدئ بكورد واحد ثم ثانٍ ثم التغيير بينهما. يُتدرَّب على التغيير في الهواء أولاً ثم بضربة واحدة، حتى تتعلم اليد الحركة قبل أن تُطلب منها المحافظة على الإيقاع.",
+  "يُدرَّس السترَمينج باليد اليمنى على أوتار مكتومة، حتى يتعلم الطفل الإيقاع دون انتظار اليد اليسرى.",
+  "تُختار الأغاني من الذي يسمعه الطفل بالفعل، وتُنقل إلى مقام كورداته في متناوله الآن لا بعد سنة.",
+  "لديه 10 سنوات من خبرة التدريس وبكالوريوس التربية الموسيقية من جامعة حلوان (2020)، ودرّس في مدارس دولية. ويدرّس حضورياً في القاهرة في أكاديميات موسيقى كبرى وأماكن متخصصة في مصر، وقد عمل كمدرب صوت في الأوبرا. للحجز راسلنا على واتساب أو بالبريد mmohanaser@gmail.com واذكر عمر الطفل ونوع الجيتار لديه."])
+ART["how-to-sing-with-a-cold"]=("How to Sing With a Cold (and When Not To)","كيف تغني وأنت مصاب بالبرد (ومتى لا تغني)","How to sing with a cold","كيف تغني وأنت مصاب بالبرد",
+ "What to do when you have to sing with a cold: what changes in the voice, how to warm up gently, what to avoid, and when cancelling is the right decision.",
+ "ما تفعله إذا اضطررت للغناء وأنت مصاب بالبرد: ما يتغير في الصوت، وكيف تُحمّي بهدوء، وما تتجنبه، ومتى يكون الإلغاء القرار الصحيح.",
+ ["A cold changes the instrument. Swelling in the throat and sinuses makes the folds heavier, the resonance different and the pitch harder to control, so the voice you have this week is not the voice you practised with.",
+  "The first decision is whether to sing at all. If the voice is hoarse, if speaking is an effort, or if there is pain, singing will not clear it and can make the recovery longer.",
+  "If you do have to sing, reduce the range before you reduce the volume. Take the song down a tone or two, drop the highest phrases, and keep the middle of the voice where it takes the least effort.",
+  "Warm up gently and briefly: humming, lip trills and a few slides, no more. A long warm-up on a tired voice spends the voice you need for the performance itself.",
+  "Avoid the things that make it worse: whispering, hard throat-clearing, very cold drinks, and singing over a room that is louder than you are.",
+  "Water helps more than any home remedy, and steam can ease the feeling of dryness without fixing anything underneath it.",
+  "Afterwards, rest the voice properly. Most of the damage from singing on a cold happens in the days after, when the voice goes back to normal use while it is still recovering."],
+ ["البرد يغيّر الآلة. التورم في الحلق والجيوب يجعل الحبال أثقل والرنين مختلفاً والنغمة أصعب في التحكم، فالصوت الذي لديك هذا الأسبوع ليس الصوت الذي تدرّبت به.",
+  "القرار الأول هو هل تغني أصلاً. إذا كان الصوت أجش، أو كان الكلام مجهوداً، أو كان هناك ألم، فالغناء لن ينظّف الصوت وقد يطيل فترة التعافي.",
+  "إذا اضطررت للغناء، قلّل المساحة قبل أن تقلل الصوت. انزل بالأغنية توناً أو تونين، واحذف أعلى الجُمل، وأبقِ وسط الصوت حيث الجهد الأقل.",
+  "أحمِ صوتك بهدوء وقصيراً: طنين وتمرين شفاه وبعض الانزلاقات، لا أكثر. الإحماء الطويل على صوت متعب يستهلك الصوت الذي تحتاجه للأداء نفسه.",
+  "تجنّب ما يزيد الأمر سوءاً: الهمس، وتنظيف الحلق بقوة، والمشروبات شديدة البرودة، والغناء فوق غرفة أعلى من صوتك.",
+  "الماء يفيد أكثر من أي علاج منزلي، والبخار يخفف الإحساس بالجفاف دون أن يصلح ما تحته.",
+  "بعد ذلك أرِح الصوت فعلاً. معظم الضرر من الغناء مع البرد يحدث في الأيام التالية، عندما يعود الصوت إلى استخدامه الطبيعي وهو ما زال يتعافى."])
+P["how-to-sing-with-a-cold"]=ART["how-to-sing-with-a-cold"]
+_LB_SLUGS|={"vocal-coach-for-choir-singers","online-guitar-lessons-for-kids"}
+_REL21={
+"vocal-coach-for-choir-singers":('<p>Related: <a href="/singing-lessons/">Singing lessons</a> · <a href="/pitch-accuracy-exercises-for-singers/">Pitch accuracy exercises</a> · <a href="/vocal-coach/">Vocal coach in Cairo and online</a></p>','<p>صفحات ذات صلة: <a href="/ar/singing-lessons/">دروس الغناء</a> · <a href="/ar/pitch-accuracy-exercises-for-singers/">تمارين دقة النغمة</a> · <a href="/ar/vocal-coach/">مدرب صوت في القاهرة وأونلاين</a></p>'),
+"online-guitar-lessons-for-kids":('<p>Related: <a href="/guitar-lessons/">Guitar lessons</a> · <a href="/online-guitar-lessons/">Online guitar lessons</a> · <a href="/guitar-clean-chord-changes-and-barre-chords/">Clean chord changes</a></p>','<p>صفحات ذات صلة: <a href="/ar/guitar-lessons/">دروس الجيتار</a> · <a href="/ar/online-guitar-lessons/">دروس جيتار أونلاين</a> · <a href="/ar/guitar-clean-chord-changes-and-barre-chords/">تغييرات الكوردات النظيفة</a></p>'),
+"how-to-sing-with-a-cold":('<p>Related: <a href="/vocal-health-tips-for-singers/">Vocal health tips</a> · <a href="/voice-care-for-singers/">Voice care</a> · <a href="/blog/">All guides</a></p>','<p>صفحات ذات صلة: <a href="/ar/vocal-health-tips-for-singers/">نصائح لصحة الصوت</a> · <a href="/ar/voice-care-for-singers/">العناية بالصوت</a> · <a href="/ar/blog/">كل المقالات</a></p>'),
+"vocal-coaching":('<p>Related: <a href="/vocal-coach-for-choir-singers/">Coaching for choir singers</a> · <a href="/voice-training/">Voice training</a> · <a href="/singing-lessons/">Singing lessons</a></p>','<p>صفحات ذات صلة: <a href="/ar/vocal-coach-for-choir-singers/">تدريب لمن يغنّون في الكورال</a> · <a href="/ar/voice-training/">تدريب الصوت</a> · <a href="/ar/singing-lessons/">دروس الغناء</a></p>'),
+"guitar-lessons":('<p>Related: <a href="/online-guitar-lessons-for-kids/">Online guitar lessons for kids</a> · <a href="/online-guitar-lessons/">Online guitar lessons</a> · <a href="/guitar-for-beginners/">Guitar for beginners</a></p>','<p>صفحات ذات صلة: <a href="/ar/online-guitar-lessons-for-kids/">دروس جيتار أونلاين للأطفال</a> · <a href="/ar/online-guitar-lessons/">دروس جيتار أونلاين</a> · <a href="/ar/guitar-for-beginners/">الجيتار للمبتدئين</a></p>'),
+"music-lessons-for-children":('<p>Related: <a href="/online-guitar-lessons-for-kids/">Online guitar lessons for kids</a> · <a href="/online-piano-lessons-for-kids/">Online piano lessons for kids</a> · <a href="/kids-singing-lessons-cairo/">Kids singing lessons</a></p>','<p>صفحات ذات صلة: <a href="/ar/online-guitar-lessons-for-kids/">دروس جيتار أونلاين للأطفال</a> · <a href="/ar/online-piano-lessons-for-kids/">دروس بيانو أونلاين للأطفال</a> · <a href="/ar/kids-singing-lessons-cairo/">دروس غناء للأطفال</a></p>'),
+"vocal-health-tips-for-singers":('<p>Related: <a href="/how-to-sing-with-a-cold/">How to sing with a cold</a> · <a href="/voice-care-for-singers/">Voice care</a> · <a href="/blog/">All guides</a></p>','<p>صفحات ذات صلة: <a href="/ar/how-to-sing-with-a-cold/">كيف تغني وأنت مصاب بالبرد</a> · <a href="/ar/voice-care-for-singers/">العناية بالصوت</a> · <a href="/ar/blog/">كل المقالات</a></p>')}
+_pw21=_HW2.write
+class _Cap21:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write21(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw21(s,t)
+    cap=_Cap21(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw21(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s9=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s9 in _REL21:
+        _en,_ar=_REL21[_s9]
+        out=out.replace("</main>",(_ar if _a else _en)+"</main>",1)
+    if _s9 in ("vocal-coach-for-choir-singers","online-guitar-lessons-for-kids"):
+        out=out.replace("From $20 per hour internationally, 600 EGP per hour in Egypt and 50 AED or SAR per hour in the Gulf.","Ask for the current rate when you book.")
+        out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
+    return s.f.write(out)
+_HW2.write=_write21
