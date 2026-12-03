@@ -602,3 +602,5 @@ def _write38(s,t):
         out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
     return s.f.write(out)
 _HW2.write=_write38
+
+exec(open("gen5.py",encoding="utf-8").read())
