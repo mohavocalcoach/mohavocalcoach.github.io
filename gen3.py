@@ -617,3 +617,97 @@ def _write22(s,t):
         out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
     return s.f.write(out)
 _HW2.write=_write22
+
+# --- Batch 23: drums for kids + piano for singers + first-lesson guide (2026-12-03) ---
+P["drum-lessons-for-kids"]=("Drum Lessons for Kids","دروس درامز للأطفال","Drum lessons for kids in Cairo and online","دروس درامز للأطفال في القاهرة وأونلاين",
+ "Drum lessons for children with Moha: a kit that fits the child, the first groove, coordination before speed, and how to practise at home without filling the flat with noise.",
+ "دروس درامز للأطفال مع محمد ناصر: طقم يناسب الطفل، وأول جروف، والتنسيق قبل السرعة، وكيف يتدرب في البيت دون أن يمتلئ الشقة بالصوت.",
+ ["Moha teaches drums to children, online over video or in person in Cairo by arrangement, in Arabic or English.",
+  "The kit matters more than parents expect. A child sitting on an adult throne with the pedals out of reach learns to play around the kit instead of on it, so the first thing to fix is height: throne up, snare and hi-hat at the right level, pedals where the feet actually land.",
+  "The first lesson is usually one groove, hi-hat in eighths with kick and snare in the middle, played slowly with a metronome until the child can keep it going while talking. Being able to talk over a groove is the honest test of whether it has been learned.",
+  "Speed comes from coordination, not from effort. Hands are trained separately from feet first and then together, and the tempo only goes up when the pattern survives at the tempo it is already at.",
+  "Noise is the usual worry at home. A practice pad covers the hands and the feet can be practised on the floor with a metronome, so a week without a full kit is not a lost week. Muted cymbals or a small electronic kit are worth looking at before a full acoustic kit goes into a flat.",
+  "Children are taught both reading and playing by ear: simple charts so they can learn from a page, and songs they know so the ear develops alongside the hands.",
+  "He has 10 years of teaching experience and a Bachelor of Music Education from Helwan University (2020), and has taught in international schools. He teaches in person in Cairo at leading music academies and specialised venues across Egypt, and has worked as a voice coach at the opera. To book, send a message on WhatsApp or email mmohanaser@gmail.com with the child's age and what they have to practise on."],
+ ["يدرّس محمد ناصر الدرامز للأطفال، أونلاين بالفيديو أو حضورياً في القاهرة بالاتفاق، بالعربية أو الإنجليزية.",
+  "الطقم أهم مما يتوقع الأهل. الطفل الجالس على كرسي بمقاس الكبار والبدالات بعيدة عن قدميه يتعلم العزف حول الطقم لا عليه، فأول ما يُضبط هو الارتفاع: الكرسي أعلى، والسنير والهاي هات في المستوى الصحيح، والبدالات حيث تصل القدم فعلاً.",
+  "الدرس الأول عادة جروف واحد: هاي هات على الأثمن مع الكيك والسنير في المنتصف، يُعزف ببطء مع مترونوم حتى يستطيع الطفل إبقاءه وهو يتكلم. القدرة على الكلام فوق الجروف هي الاختبار الصادق لتعلمه.",
+  "السرعة تأتي من التنسيق لا من المجهود. تُدرَّب اليدان منفصلتين عن القدمين أولاً ثم معاً، ولا ترتفع السرعة إلا حين يصمد النمط على السرعة التي هو عليها.",
+  "الصوت هو القلق المعتاد في البيت. الوسادة التدريبية تغطي اليدين، والقدمان يمكن تدريبهما على الأرض مع مترونوم، فأسبوع بلا طقم كامل ليس أسبوعاً ضائعاً. والصنجات المكتومة أو الطقم الإلكتروني الصغير جديران بالنظر قبل إدخال طقم أكوستيك كامل في شقة.",
+  "يتعلم الطفل القراءة والسمع معاً: تدوينات بسيطة ليتعلم من الصفحة، وأغانٍ يعرفها لتنمو الأذن مع اليدين.",
+  "لديه 10 سنوات من خبرة التدريس وبكالوريوس التربية الموسيقية من جامعة حلوان (2020)، ودرّس في مدارس دولية. ويدرّس حضورياً في القاهرة في أكاديميات موسيقى كبرى وأماكن متخصصة في مصر، وقد عمل كمدرب صوت في الأوبرا. للحجز راسلنا على واتساب أو بالبريد mmohanaser@gmail.com واذكر عمر الطفل وما لديه للتدريب عليه."])
+P["piano-for-singers"]=("Piano for Singers","البيانو للمغنين","Piano for singers: accompanying yourself","البيانو للمغنين: مصاحبة نفسك",
+ "Piano lessons for singers who want to accompany themselves: chords from the vocal line, simple patterns that survive while you sing, and playing a song in the key you actually sing it in.",
+ "دروس بيانو للمغنين الذين يريدون مصاحبة أنفسهم: كوردات من خط الغناء، وأنماط بسيطة تصمد أثناء الغناء، والعزف في المقام الذي تغني به فعلاً.",
+ ["Moha teaches piano to singers, online or in person in Cairo by arrangement, in Arabic or English. The aim is not to make a pianist out of a singer; it is to make a singer who can sit at a piano and accompany themselves.",
+  "A singer learning piano does not need the pianist's route. The work starts from chords and from the vocal line rather than from scales and pieces, and it moves in the direction the songs need.",
+  "The first useful skill is finding the key. Singers often learn a song in the key it was recorded in, which may sit badly on their voice, and being able to move a song into a comfortable key is the most practical thing the piano gives a singer.",
+  "Accompaniment patterns stay simple: a bass note, a chord, and a rhythm the right hand can keep while the mouth is busy. Simple and steady sounds better under a voice than busy and shaky, and it is what an audience hears.",
+  "Singing and playing at once is trained in order: the pattern first, until it needs no attention, then the voice one phrase at a time, starting with the phrase that is easiest to sing rather than the first one in the song.",
+  "Singers who already read a little work on voicing, so the accompaniment stays under the melody instead of competing with it, and on pedal, which is the difference between a muddy accompaniment and a clear one.",
+  "He has 10 years of teaching experience and a Bachelor of Music Education from Helwan University (2020), and has taught in international schools. He teaches in person in Cairo at leading music academies and specialised venues across Egypt, and has worked as a voice coach at the opera. To book, send a message on WhatsApp or email mmohanaser@gmail.com with a song you want to accompany yourself on."],
+ ["يدرّس محمد ناصر البيانو للمغنين، أونلاين أو حضورياً في القاهرة بالاتفاق، بالعربية أو الإنجليزية. الهدف ليس صناعة عازف بيانو من مغنٍّ، بل مغنٍّ يستطيع الجلوس إلى البيانو ومصاحبة نفسه.",
+  "المغني الذي يتعلم البيانو لا يحتاج طريق عازف البيانو. يبدأ العمل من الكوردات ومن خط الغناء لا من السلالم والقطع، ويتحرك في الاتجاه الذي تحتاجه الأغاني.",
+  "أول مهارة مفيدة هي إيجاد المقام. كثيراً ما يتعلم المغني الأغنية في المقام الذي سُجلت به، وقد لا يناسب صوته، والقدرة على نقل الأغنية إلى مقام مريح هي أنفع ما يمنحه البيانو للمغني.",
+  "أنماط المصاحبة تبقى بسيطة: نغمة باس وكورد وإيقاع تستطيع اليد اليمنى إبقاءه والفم مشغول. البسيط والثابت يبدو تحت الصوت أفضل من المزدحم والمهتز، وهو ما يسمعه الجمهور.",
+  "الغناء والعزف معاً يُدرَّبان بالترتيب: النمط أولاً حتى لا يحتاج انتباهاً، ثم الصوت جملة جملة، بدءاً بالجملة الأسهل في الغناء لا الأولى في الأغنية.",
+  "من يقرأ قليلاً بالفعل يعمل على إبراز اللحن، حتى تبقى المصاحبة تحت اللحن لا تنافسه، وعلى الدواسة، وهي الفرق بين مصاحبة عكرة ومصاحبة واضحة.",
+  "لديه 10 سنوات من خبرة التدريس وبكالوريوس التربية الموسيقية من جامعة حلوان (2020)، ودرّس في مدارس دولية. ويدرّس حضورياً في القاهرة في أكاديميات موسيقى كبرى وأماكن متخصصة في مصر، وقد عمل كمدرب صوت في الأوبرا. للحجز راسلنا على واتساب أو بالبريد mmohanaser@gmail.com واذكر أغنية تريد أن تصاحب نفسك عليها."])
+ART["how-to-prepare-for-your-first-singing-lesson"]=("How to Prepare for Your First Singing Lesson","كيف تستعد لأول درس غناء","How to prepare for your first singing lesson","كيف تستعد لأول درس غناء",
+ "What to bring, what to sing and what actually happens in a first singing lesson, so the hour goes on your voice instead of on deciding what to do.",
+ "ما تحضره، وما تغنيه، وما يحدث فعلاً في أول درس غناء، حتى تذهب الساعة إلى صوتك لا إلى اختيار ما نفعله.",
+ ["A first lesson needs less preparation than people think, but a little of it changes what the hour can do.",
+  "Bring a song you already sing. Not the hardest one, and not one picked to impress: something you know well enough to sing without reading the words. It gives the teacher a real starting point, and it shows habits that a scale cannot.",
+  "Bring a second song in a different style if you have one. A ballad and an upbeat song, or something in Arabic and something in English, show two different uses of the same voice and usually make the first diagnosis faster.",
+  "You do not need to know your vocal range or your voice type. Part of the first lesson is finding out, and a label guessed in advance only gets in the way. What helps is knowing roughly where singing starts to feel tight, and saying so.",
+  "Say what you actually want out of it, in plain words: to sing in tune, to stop losing your voice after a long night, to prepare one song for an audition, or to be able to sing in front of people without your throat closing. The answer changes what gets worked on first.",
+  "Expect to sing, and expect to be corrected. A first lesson is usually some singing, some listening and one or two things to work on, not a performance. Singing badly in the first lesson is normal and is the reason the lesson exists.",
+  "Bring water at room temperature, and avoid a heavy meal or a lot of coffee right before. Neither will ruin a lesson, but both make singing less comfortable than it needs to be.",
+  "If the lesson is online, test the setup beforehand: headphones, a room with some soft furnishing, and the device somewhere you can stand up and move away from."],
+ ["أول درس يحتاج استعداداً أقل مما يتصور الناس، لكن القليل منه يغيّر ما يمكن أن تفعله الساعة.",
+  "أحضر أغنية تغنيها بالفعل. ليست الأصعب، وليست المختارة للإبهار: شيء تعرفه جيداً بما يكفي لتغنيه دون قراءة الكلمات. يعطي المدرّب نقطة بداية حقيقية، ويكشف عادات لا يكشفها أي تمرين.",
+  "أحضر أغنية ثانية بأسلوب مختلف إن كانت لديك. أغنية هادئة وأخرى سريعة، أو واحدة بالعربية وواحدة بالإنجليزية، تُظهر استخدامين مختلفين للصوت نفسه وتجعل التشخيص الأول أسرع عادة.",
+  "لا تحتاج أن تعرف مساحتك الصوتية أو نوع صوتك. جزء من الدرس الأول هو اكتشاف ذلك، والتصنيف المُخمَّن مسبقاً يعطّل العمل. المفيد أن تعرف تقريباً أين يبدأ الصوت في الشدّ، وأن تقول ذلك.",
+  "قل ما تريده فعلاً بكلمات بسيطة: أن تغني بنغمة صحيحة، أو أن تتوقف عن فقدان صوتك بعد سهرة طويلة، أو أن تحضّر أغنية واحدة لاختبار، أو أن تغني أمام الناس دون أن ينغلق حلقك. الجواب يغيّر ما نعمل عليه أولاً.",
+  "توقّع أن تغني وأن تُصحَّح. الدرس الأول عادة غناء واستماع وشيئان للعمل عليهما، لا أداء. الغناء السيئ في الدرس الأول طبيعي وهو سبب وجود الدرس.",
+  "أحضر ماءً بدرجة حرارة الغرفة، وتجنّب وجبة ثقيلة أو كثيراً من القهوة قبل الدرس مباشرة. لا شيء من هذا يفسد الدرس، لكنهما يجعلان الغناء أقل راحة مما يجب.",
+  "إن كان الدرس أونلاين، اختبر التجهيز مسبقاً: سماعات، وغرفة فيها بعض الأثاث الناعم، والجهاز في مكان تستطيع الوقوف فيه والابتعاد عنه."])
+P["how-to-prepare-for-your-first-singing-lesson"]=ART["how-to-prepare-for-your-first-singing-lesson"]
+_LB_SLUGS|={"drum-lessons-for-kids","piano-for-singers"}
+_REL23={
+"drum-lessons-for-kids":('<p>Related: <a href="/drums-lessons/">Drum lessons</a> · <a href="/online-drum-lessons/">Online drum lessons</a> · <a href="/drum-rudiments-and-groove-practice/">Rudiments and groove practice</a></p>','<p>صفحات ذات صلة: <a href="/ar/drums-lessons/">دروس الدرامز</a> · <a href="/ar/online-drum-lessons/">دروس درامز أونلاين</a> · <a href="/ar/drum-rudiments-and-groove-practice/">الرودمنتس والجروف</a></p>'),
+"piano-for-singers":('<p>Related: <a href="/piano-lessons/">Piano lessons</a> · <a href="/singing-while-playing-guitar-or-piano/">Singing while playing</a> · <a href="/piano-hand-independence-and-voicing/">Hand independence and voicing</a></p>','<p>صفحات ذات صلة: <a href="/ar/piano-lessons/">دروس البيانو</a> · <a href="/ar/singing-while-playing-guitar-or-piano/">الغناء مع العزف</a> · <a href="/ar/piano-hand-independence-and-voicing/">استقلال اليدين وإبراز اللحن</a></p>'),
+"how-to-prepare-for-your-first-singing-lesson":('<p>Related: <a href="/singing-lessons-for-beginners/">Singing lessons for beginners</a> · <a href="/how-to-warm-up-your-voice/">How to warm up your voice</a> · <a href="/blog/">All guides</a></p>','<p>صفحات ذات صلة: <a href="/ar/singing-lessons-for-beginners/">دروس غناء للمبتدئين</a> · <a href="/ar/how-to-warm-up-your-voice/">كيف تحمي صوتك</a> · <a href="/ar/blog/">كل المقالات</a></p>'),
+"drums-lessons":('<p>Related: <a href="/drum-lessons-for-kids/">Drum lessons for kids</a> · <a href="/online-drum-lessons/">Online drum lessons</a> · <a href="/drums-teacher-cairo/">Drums teacher in Cairo</a></p>','<p>صفحات ذات صلة: <a href="/ar/drum-lessons-for-kids/">دروس درامز للأطفال</a> · <a href="/ar/online-drum-lessons/">دروس درامز أونلاين</a> · <a href="/ar/drums-teacher-cairo/">مدرّس درامز في القاهرة</a></p>'),
+"piano-lessons":('<p>Related: <a href="/piano-for-singers/">Piano for singers</a> · <a href="/piano-lessons-for-adults/">Piano lessons for adults</a> · <a href="/piano-teacher-cairo/">Piano teacher in Cairo</a></p>','<p>صفحات ذات صلة: <a href="/ar/piano-for-singers/">البيانو للمغنين</a> · <a href="/ar/piano-lessons-for-adults/">دروس بيانو للكبار</a> · <a href="/ar/piano-teacher-cairo/">مدرّس بيانو في القاهرة</a></p>'),
+"music-lessons-for-children":('<p>Related: <a href="/drum-lessons-for-kids/">Drum lessons for kids</a> · <a href="/kids-singing-lessons-cairo/">Kids singing lessons</a> · <a href="/music-lessons-for-kids-how-to-start/">How to start music lessons for a child</a></p>','<p>صفحات ذات صلة: <a href="/ar/drum-lessons-for-kids/">دروس درامز للأطفال</a> · <a href="/ar/kids-singing-lessons-cairo/">دروس غناء للأطفال</a> · <a href="/ar/music-lessons-for-kids-how-to-start/">كيف تبدأ دروس الموسيقى لطفلك</a></p>'),
+"singing-lessons-for-beginners":('<p>Related: <a href="/how-to-prepare-for-your-first-singing-lesson/">Preparing for a first lesson</a> · <a href="/singing-lessons/">Singing lessons</a> · <a href="/how-to-find-your-vocal-range/">Finding your vocal range</a></p>','<p>صفحات ذات صلة: <a href="/ar/how-to-prepare-for-your-first-singing-lesson/">الاستعداد لأول درس</a> · <a href="/ar/singing-lessons/">دروس الغناء</a> · <a href="/ar/how-to-find-your-vocal-range/">إيجاد مساحتك الصوتية</a></p>'),
+"set-up-for-online-music-lessons":('<p>Related: <a href="/how-to-prepare-for-your-first-singing-lesson/">Preparing for a first lesson</a> · <a href="/online-lessons/">Online lessons</a> · <a href="/online-vocal-coach/">Online vocal coach</a></p>','<p>صفحات ذات صلة: <a href="/ar/how-to-prepare-for-your-first-singing-lesson/">الاستعداد لأول درس</a> · <a href="/ar/online-lessons/">الدروس الأونلاين</a> · <a href="/ar/online-vocal-coach/">مدرب صوت أونلاين</a></p>')}
+_pw23=_HW2.write
+class _Cap23:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write23(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw23(s,t)
+    cap=_Cap23(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw23(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s11=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s11 in _REL23:
+        _en,_ar=_REL23[_s11]
+        out=out.replace("</main>",(_ar if _a else _en)+"</main>",1)
+    if _s11 in ("drum-lessons-for-kids","piano-for-singers"):
+        out=out.replace("From $20 per hour internationally, 600 EGP per hour in Egypt and 50 AED or SAR per hour in the Gulf.","Ask for the current rate when you book.")
+        out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
+    return s.f.write(out)
+_HW2.write=_write23
