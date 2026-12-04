@@ -315,3 +315,87 @@ def _write41b(s,t):
             out=out[:_i]+_x+out[_i:]
     return s.f.write(out)
 _HW2.write=_write41b
+
+# --- Depth edit 42: music theory basics + how to read music get real sections (2026-12-04) ---
+_DEEP42={
+"music-theory-basics":{
+ "en":[("h2","What theory is for"),
+  ("p","Theory describes what musicians already do, so it is most useful when it follows the music rather than leads it. Learn a piece by ear or by hand first, then ask why it sounds the way it does, and the rule you find will stay because it explains something you have heard."),
+  ("h2","Why the major scale is built that way"),
+  ("p","The pattern whole, whole, half, whole, whole, whole, half is the shape that puts the half steps between the third and fourth notes and between the seventh and eighth. Those two half steps are what pull the ear towards the fourth note and the top note, and that pull is what makes a scale sound like it is going somewhere."),
+  ("h2","Keys and the notes that belong"),
+  ("p","A key is a set of seven notes that belong together, and a song in that key mostly stays inside them. Knowing the key tells a guitarist or pianist which chords are likely, tells a singer which notes are safe, and tells everyone which note will feel like home when the song ends."),
+  ("h2","Chords come from the scale"),
+  ("p","Stack every other note of a major scale and you get a chord on each step: three of them major, three minor and one diminished. The first, fourth and fifth are the major ones, which is why so many songs are built on just those three. Numbering chords by step rather than by name is also what lets a musician move a song to another key quickly."),
+  ("h2","Major and minor"),
+  ("p","The difference between a major and a minor chord is one note: the third is a semitone lower in the minor chord. That single semitone is the reason one sounds bright and the other darker, and it is why intervals are worth learning early."),
+  ("h2","A sensible order to learn it in"),
+  ("p","Notes and the staff, then rhythm and the time signature, then the major scale, then intervals, then chords in one key, then a second key. Each step uses the one before, and a student who skips ahead usually comes back for the gap. Ten minutes of theory next to ten minutes of playing works better than an hour of either."),
+  ("h2","Theory for oud and Arabic voice"),
+  ("p","Arabic music uses maqamat, which include intervals smaller than a semitone that the Western staff does not write, so the notation is a guide and the ear is the authority. The ideas of scale, interval and rhythm still carry over, and a student who knows both systems can read a lead sheet and still play a taqsim by feel. Moha teaches theory online, or in person in Cairo by arrangement.")],
+ "ar":[("h2","ما فائدة النظرية"),
+  ("p","النظرية تصف ما يفعله الموسيقيون أصلاً، فهي أنفع حين تتبع الموسيقى لا حين تقودها. تعلّم المقطوعة بالسمع أو باليد أولاً، ثم اسأل لماذا تبدو هكذا، والقاعدة التي تجدها ستبقى لأنها تفسر شيئاً سمعته."),
+  ("h2","لماذا يُبنى السلم الكبير هكذا"),
+  ("p","النمط: بعد كامل، كامل، نصف، كامل، كامل، كامل، نصف هو الشكل الذي يضع نصفي البعد بين النغمة الثالثة والرابعة وبين السابعة والثامنة. وهذان النصفان هما ما يشدّ الأذن نحو النغمة الرابعة والنغمة العليا، وهذا الشد هو ما يجعل السلم يبدو ذاهباً إلى مكان."),
+  ("h2","المقامات والنغمات التي تنتمي إليها"),
+  ("p","المقام الغربي (الـ key) مجموعة من سبع نغمات تنتمي معاً، والأغنية فيه تبقى غالباً داخلها. ومعرفته تخبر عازف الجيتار أو البيانو أي الكوردات محتملة، وتخبر المغني أي النغمات آمنة، وتخبر الجميع أي نغمة ستبدو كالبيت حين تنتهي الأغنية."),
+  ("h2","الكوردات تأتي من السلم"),
+  ("p","ضع فوق كل نغمة نغمة تخطّيها في السلم الكبير فيظهر كورد على كل درجة: ثلاثة كبيرة وثلاثة صغيرة وواحد منقوص. والأول والرابع والخامس هي الكبيرة، ولهذا تُبنى أغانٍ كثيرة على هذه الثلاثة فقط. وترقيم الكوردات بالدرجة لا بالاسم هو ما يتيح للموسيقي نقل الأغنية إلى مقام آخر بسرعة."),
+  ("h2","الكبير والصغير"),
+  ("p","الفرق بين الكورد الكبير والصغير نغمة واحدة: الثالثة أخفض بنصف بعد في الكورد الصغير. ونصف البعد هذا هو سبب أن أحدهما يبدو مشرقاً والآخر أغمق، ولهذا تستحق المسافات أن تُتعلم مبكراً."),
+  ("h2","ترتيب معقول للتعلم"),
+  ("p","النغمات والمدرج، ثم الإيقاع والميزان، ثم السلم الكبير، ثم المسافات، ثم الكوردات في مقام واحد، ثم مقام ثانٍ. كل خطوة تستخدم التي قبلها، والطالب الذي يقفز يعود عادةً لسدّ الفجوة. وعشر دقائق نظرية إلى جانب عشر دقائق عزف أنفع من ساعة من أيٍّ منهما."),
+  ("h2","النظرية للعود والغناء العربي"),
+  ("p","الموسيقى العربية تستخدم المقامات، وفيها مسافات أصغر من نصف البعد لا يكتبها المدرج الغربي، فالنوتة دليل والأذن هي المرجع. وتبقى أفكار السلم والمسافة والإيقاع صالحة، والطالب الذي يعرف النظامين يقرأ ورقة لحن ويعزف تقسيماً بإحساسه. ويدرّس محمد ناصر النظرية أونلاين أو حضورياً في القاهرة بالاتفاق.")]},
+"how-to-read-music-for-beginners":{
+ "en":[("h2","Learn the staff in small pieces"),
+  ("p","Five lines and four spaces is a lot to take in at once, so learn a few notes at a time. Start with the notes around middle C, then widen. Anchor notes help: once you know where one note sits, its neighbours are a step above or below, and you can find the rest from there."),
+  ("h2","Rhythm is half of reading"),
+  ("p","Many beginners read the pitch and guess the rhythm, and that is the usual reason a piece sounds wrong. Read the rhythm on its own first: clap it while counting out loud, one-and-two-and, then add the notes. The time signature at the start tells you how many beats are in each bar and which note gets one beat."),
+  ("h2","Sharps, flats and the key signature"),
+  ("p","A sharp raises a note by a semitone and a flat lowers it by a semitone. The key signature at the start of the line lists the sharps or flats that apply to the whole piece, so check it before you play the first bar. A sharp or flat written beside a single note applies only until the end of that bar."),
+  ("h2","Read ahead"),
+  ("p","Fluent readers look slightly ahead of the note they are playing. Try keeping your eyes one beat in front of your hands, and when you stumble, keep going rather than going back. Stopping to correct every mistake teaches the habit of stopping."),
+  ("h2","Something new every week"),
+  ("p","Reading improves by reading new music, not by replaying the pieces you already know. Five minutes a day with something unfamiliar and easy, a bar or two at a time, builds more fluency than an hour on a single page that you eventually play from memory."),
+  ("h2","Reading and playing by ear together"),
+  ("p","Reading and playing by ear support each other. Ear helps you notice when what you read is wrong, and reading gives you music you could not have worked out alone. Moha teaches reading online, or in person in Cairo by arrangement, in Arabic or English.")],
+ "ar":[("h2","تعلّم المدرج بقطع صغيرة"),
+  ("p","خمسة خطوط وأربع مسافات كثير لتستوعبه دفعة واحدة، فتعلّم بضع نغمات في المرة. ابدأ بالنغمات حول دو الوسطى ثم توسّع. والنغمات المرجعية تساعد: حين تعرف مكان نغمة واحدة، فجيرانها درجة فوقها أو تحتها، وتجد الباقي منها."),
+  ("h2","الإيقاع نصف القراءة"),
+  ("p","كثير من المبتدئين يقرؤون الدرجة ويخمّنون الإيقاع، وهذا السبب المعتاد لأن المقطوعة تبدو خطأ. اقرأ الإيقاع وحده أولاً: صفّق مع العدّ بصوت عالٍ، واحد وإثنين و، ثم أضف النغمات. والميزان في البداية يخبرك كم نبضة في المازورة وأي نغمة تأخذ نبضة."),
+  ("h2","الدييز والبيمول وإشارة المقام"),
+  ("p","الدييز يرفع النغمة نصف بعد والبيمول يخفضها نصف بعد. وإشارة المقام في بداية السطر تسرد الدييزات أو البيمولات التي تنطبق على المقطوعة كلها، فراجعها قبل عزف المازورة الأولى. أما الدييز أو البيمول المكتوب بجانب نغمة واحدة فيسري حتى نهاية تلك المازورة فقط."),
+  ("h2","اقرأ للأمام"),
+  ("p","القارئ الطلق ينظر قليلاً أمام النغمة التي يعزفها. حاول إبقاء عينيك نبضة أمام يديك، وحين تتعثر فاستمر بدل الرجوع. التوقف لتصحيح كل خطأ يعلّم عادة التوقف."),
+  ("h2","شيء جديد كل أسبوع"),
+  ("p","القراءة تتحسن بقراءة موسيقى جديدة لا بإعادة ما تعرفه. خمس دقائق يومياً مع شيء غير مألوف وسهل، مازورة أو اثنتين في المرة، تبني طلاقة أكثر من ساعة على صفحة واحدة تعزفها في النهاية من الذاكرة."),
+  ("h2","القراءة والعزف بالسمع معاً"),
+  ("p","القراءة والعزف بالسمع يدعمان بعضهما. الأذن تنبهك حين تكون القراءة خطأ، والقراءة تعطيك موسيقى ما كنت لتستخرجها وحدك. ويدرّس محمد ناصر القراءة أونلاين أو حضورياً في القاهرة بالاتفاق، بالعربية أو الإنجليزية.")]}}
+_pw42=_HW2.write
+class _Cap42:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write42(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw42(s,t)
+    cap=_Cap42(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw42(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s42=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s42 in _DEEP42 and '<p class="cta">' in out:
+        parts=[]
+        for tag,txt in _DEEP42[_s42]["ar" if _a else "en"]:
+            parts.append("<%s>%s</%s>"%(tag,txt,tag))
+        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+    return s.f.write(out)
+_HW2.write=_write42
