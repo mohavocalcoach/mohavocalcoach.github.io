@@ -399,3 +399,102 @@ def _write42(s,t):
         out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
     return s.f.write(out)
 _HW2.write=_write42
+
+# --- Batch 43: guitar teacher in Egypt + drum teacher in Egypt + how to count rhythm guide (2026-12-04) ---
+P["guitar-teacher-egypt"]=("Guitar Teacher in Egypt","مدرّس جيتار في مصر","Guitar teacher in Egypt: online lessons in Arabic or English","مدرّس جيتار في مصر: دروس أونلاين بالعربية أو الإنجليزية",
+ "Guitar teacher for students in Egypt: online lessons in Arabic or English, beginners to intermediate, acoustic or electric, and in person in Cairo by arrangement.",
+ "مدرّس جيتار لطلاب في مصر: دروس أونلاين بالعربية أو الإنجليزية، من المبتدئ إلى المتوسط، أكوستيك أو كهربائي، وحضورياً في القاهرة بالاتفاق.",
+ ["Students in Egypt looking for a guitar teacher usually want one of three things: a first guitar and a first song, a clear way out of chords that never quite sound clean, or help with playing along with a band or a singer. Lessons are built around whichever of these the student came for.",
+  "Lessons are online, one-to-one, in Arabic or English, so the student can be anywhere in Egypt and the teacher does not have to be in the same city. For students in Cairo, in-person lessons are also possible by arrangement.",
+  "The first lessons cover how to hold the guitar, tuning, a handful of open chords and a steady strum. The goal of the first month is a simple song played from start to finish at a slow, steady tempo, not a long list of half-learned chords.",
+  "Acoustic and electric are both taught. A student who only has an acoustic guitar can learn everything in the early months on it, and a student with an electric one needs a small amp or headphones and a cable. The guitar should be easy to play: low enough strings and in tune.",
+  "Online lessons need a phone, tablet or laptop with a camera angle that shows the left hand and the strumming hand, and a quiet corner. Moha helps set this up in the first lesson, and students are encouraged to record a short clip between lessons so progress can be heard.",
+  "Beyond beginner level, lessons cover barre chords, chord charts, rhythm and strumming variety, simple soloing and basic theory when it helps the song. Students who sing as well as play can work on both together.",
+  "Moha has 10 years of teaching experience and holds a Bachelor of Music Education (2020). To book a first lesson, write on WhatsApp or by email."],
+ ["الطلاب في مصر الباحثون عن مدرّس جيتار يريدون عادةً واحداً من ثلاثة: جيتار أول وأغنية أولى، أو طريقاً واضحاً للخروج من كوردات لا تخرج نظيفة، أو مساعدة في العزف مع فرقة أو مغنٍّ. وتُبنى الدروس حول ما جاء الطالب من أجله.",
+  "الدروس أونلاين وفردية بالعربية أو الإنجليزية، فيمكن للطالب أن يكون في أي مكان في مصر دون أن يكون المدرّس في المدينة نفسها. ولطلاب القاهرة تتوفر أيضاً دروس حضورية بالاتفاق.",
+  "تشمل الدروس الأولى كيف تمسك الجيتار، والضبط، وعدداً قليلاً من الكوردات المفتوحة، وضربة منتظمة. وهدف الشهر الأول أغنية بسيطة تُعزف من أولها إلى آخرها بسرعة بطيئة وثابتة، لا قائمة طويلة من الكوردات نصف المتعلَّمة.",
+  "يُدرَّس الأكوستيك والكهربائي كلاهما. الطالب الذي لديه جيتار أكوستيك فقط يستطيع تعلم كل شيء في الأشهر الأولى عليه، والذي لديه كهربائي يحتاج مضخماً صغيراً أو سماعات وكابلاً. ويجب أن يكون الجيتار سهل العزف: أوتار منخفضة بما يكفي ومضبوطة.",
+  "تحتاج الدروس أونلاين إلى هاتف أو تابلت أو لابتوب بزاوية كاميرا تُظهر اليد اليسرى ويد الضرب، وإلى ركن هادئ. ويساعد محمد في ضبط ذلك في الدرس الأول، ويُشجَّع الطلاب على تسجيل مقطع قصير بين الدروس ليُسمع التقدم.",
+  "بعد مستوى المبتدئ تشمل الدروس الكوردات المعقوفة (البار)، وجداول الكوردات، والإيقاع وتنويع الضرب، وعزفاً منفرداً بسيطاً، ونظرية أساسية حين تفيد الأغنية. والطلاب الذين يغنون ويعزفون يمكنهم العمل على الاثنين معاً.",
+  "لدى محمد ناصر 10 سنوات من خبرة التدريس وبكالوريوس التربية الموسيقية (2020). ولحجز أول درس اكتب على واتساب أو بالبريد."])
+P["drums-teacher-egypt"]=("Drum Teacher in Egypt","مدرّس درامز في مصر","Drum teacher in Egypt: online lessons in Arabic or English","مدرّس درامز في مصر: دروس أونلاين بالعربية أو الإنجليزية",
+ "Drum teacher for students in Egypt: online lessons with a practice pad or an electronic kit, grooves and rudiments, reading rhythm, and in person in Cairo by arrangement.",
+ "مدرّس درامز لطلاب في مصر: دروس أونلاين ببادة تدريب أو طقم إلكتروني، وجروف وروديمنت، وقراءة الإيقاع، وحضورياً في القاهرة بالاتفاق.",
+ ["Drums is the instrument most people in Egypt assume they cannot learn online, because the kit is loud and takes up a room. In practice, a lot of the real learning happens on a practice pad, and a teacher can watch grip, stroke and posture on camera well enough to correct them.",
+  "Lessons are online, one-to-one, in Arabic or English, for students anywhere in Egypt. For students in Cairo, in-person lessons are also possible by arrangement.",
+  "A student does not need a full kit to start. A practice pad and a pair of sticks cover grip, single and double strokes, accents and the basics of timing, and an electronic kit with headphones adds grooves and fills without disturbing the neighbours.",
+  "The first month covers how to hold the sticks, where to strike, wrist rather than whole arm, a steady hi-hat foot and one basic groove played slowly against a metronome. Speed comes later, and mostly comes by itself once the movement is automatic.",
+  "From there, lessons build coordination one limb at a time, add the rudiments that are actually used, and move on to grooves in the styles the student wants. Reading rhythm is taught alongside playing, so a student can follow a chart in a band when the time comes.",
+  "Online lessons need a camera angle that shows the hands and, when there is a kit, the feet. Moha helps set this up in the first lesson. Students should protect their hearing from the start, as cymbals are loud over years of playing.",
+  "Moha has 10 years of teaching experience and holds a Bachelor of Music Education (2020). To book a first lesson, write on WhatsApp or by email."],
+ ["الدرامز هو الآلة التي يظن معظم الناس في مصر أنه لا يمكن تعلمها أونلاين لأن الطقم عالٍ ويأخذ غرفة. وفي الواقع يحدث جزء كبير من التعلم الحقيقي على بادة التدريب، ويستطيع المدرّس مشاهدة الإمساك والضربة ووضعية الجلوس عبر الكاميرا بما يكفي لتصحيحها.",
+  "الدروس أونلاين وفردية بالعربية أو الإنجليزية لطلاب في أي مكان في مصر. ولطلاب القاهرة تتوفر أيضاً دروس حضورية بالاتفاق.",
+  "لا يحتاج الطالب طقماً كاملاً ليبدأ. بادة تدريب وعصوان تغطيان الإمساك والضربات المفردة والمزدوجة والتشديد وأساسيات الوقت، وطقم إلكتروني بسماعات يضيف الجروف والفيل دون إزعاج الجيران.",
+  "يغطي الشهر الأول كيف تمسك العصا، وأين تضرب، والرسغ بدل الذراع كلها، وقدم هاي هات ثابتة، وجروفاً أساسياً واحداً يُعزف ببطء مع المترونوم. والسرعة تأتي لاحقاً ومن نفسها تقريباً حين تصبح الحركة تلقائية.",
+  "بعد ذلك تبني الدروس التنسيق طرفاً واحداً في المرة، وتضيف الروديمنت المستخدمة فعلاً، وتنتقل إلى جروف في الأنماط التي يريدها الطالب. وتُدرَّس قراءة الإيقاع مع العزف، فيستطيع الطالب متابعة ورقة في فرقة حين يحين الوقت.",
+  "تحتاج الدروس أونلاين إلى زاوية كاميرا تُظهر اليدين، وعند وجود طقم القدمين أيضاً. ويساعد محمد في ضبط ذلك في الدرس الأول. وعلى الطالب حماية سمعه من البداية، فالصنجات عالية على مدى سنوات العزف.",
+  "لدى محمد ناصر 10 سنوات من خبرة التدريس وبكالوريوس التربية الموسيقية (2020). ولحجز أول درس اكتب على واتساب أو بالبريد."])
+ART["how-to-count-rhythm"]=("How to Count Rhythm","كيف تعدّ الإيقاع","How to count rhythm out loud","كيف تعدّ الإيقاع بصوت عالٍ",
+ "How to count rhythm out loud: the beat, counting eighth notes, rests, and the habit of clapping before you play.",
+ "كيف تعدّ الإيقاع بصوت عالٍ: النبضة، وعدّ الأثمان، والسكتات، وعادة التصفيق قبل العزف.",
+ ["Counting out loud is the quickest way to find out whether you understand a rhythm. If you can say it, you can usually play it, and if you cannot say it, playing it faster will not help.",
+  "Start with the beat. Tap your foot or a finger at a steady speed and count one, two, three, four in time with it. The beat does not change while the rhythm on top of it does, and a beginner who loses the beat has nothing to measure the rhythm against.",
+  "Quarter notes land on the numbers. Eighth notes, which are twice as fast, land on the numbers and on the word and between them: one-and-two-and-three-and-four-and. Say the and as clearly as the number, because the and is where most students rush.",
+  "Rests are counted like notes. A rest is silence for the same length as the note, so say its number in your head or out loud and keep the beat going. Students who skip the counting of rests tend to come in early after them.",
+  "Clap before you play. Clapping the rhythm while counting separates the timing problem from the finger problem, and a bar that fails on the instrument often turns out to be fine on the hands. Once the clapping is steady, add the notes.",
+  "Slow down until it is correct, then move up in small steps with a metronome. If the count falls apart at a faster speed, that speed is the limit for now, and the next session starts a few clicks below it.",
+  "Moha teaches counting and reading rhythm as part of lessons on any instrument, online or in person in Cairo by arrangement."],
+ ["العدّ بصوت عالٍ أسرع طريقة لمعرفة هل تفهم إيقاعاً ما. إن استطعت قوله فغالباً تستطيع عزفه، وإن لم تستطع قوله فعزفه أسرع لن يفيد.",
+  "ابدأ بالنبضة. اضرب بقدمك أو بإصبعك بسرعة ثابتة وعُدّ واحد، إثنين، ثلاثة، أربعة معها. النبضة لا تتغير بينما يتغير الإيقاع فوقها، والمبتدئ الذي يفقد النبضة لا يجد ما يقيس عليه الإيقاع.",
+  "الأرباع تقع على الأرقام. والأثمان، وهي أسرع بمرتين، تقع على الأرقام وعلى كلمة «و» بينها: واحد و إثنين و ثلاثة و أربعة و. انطق «و» بوضوح كالرقم، لأن «و» هي موضع تسرّع معظم الطلاب.",
+  "السكتات تُعدّ كالنغمات. السكتة صمت بطول النغمة نفسها، فقل رقمها في رأسك أو بصوت عالٍ وأبقِ النبضة تسير. والطلاب الذين يتركون عدّ السكتات يدخلون مبكراً بعدها.",
+  "صفّق قبل أن تعزف. التصفيق مع العدّ يفصل مشكلة الوقت عن مشكلة الأصابع، والمازورة التي تفشل على الآلة كثيراً ما تتضح سليمة على اليدين. وحين يثبت التصفيق أضف النغمات.",
+  "أبطئ حتى يصح، ثم ارفع بخطوات صغيرة مع المترونوم. وإن انهار العدّ عند سرعة أعلى فهذه السرعة هي الحد حالياً، وتبدأ الجلسة التالية أقل منها ببضع نقرات.",
+  "ويدرّس محمد ناصر العدّ وقراءة الإيقاع ضمن الدروس على أي آلة، أونلاين أو حضورياً في القاهرة بالاتفاق."])
+P["how-to-count-rhythm"]=ART["how-to-count-rhythm"]
+_LB_SLUGS|={"guitar-teacher-egypt","drums-teacher-egypt"}
+_REL43={
+"guitar-teacher-egypt":('<p>Related: <a href="/guitar-teacher-cairo/">Guitar teacher in Cairo</a> · <a href="/online-guitar-lessons/">Online guitar lessons</a> · <a href="/how-to-practice-guitar-for-beginners/">How to practice guitar</a></p>','<p>صفحات ذات صلة: <a href="/ar/guitar-teacher-cairo/">مدرّس جيتار في القاهرة</a> · <a href="/ar/online-guitar-lessons/">دروس جيتار أونلاين</a> · <a href="/ar/how-to-practice-guitar-for-beginners/">كيف تتدرب على الجيتار</a></p>'),
+"drums-teacher-egypt":('<p>Related: <a href="/drums-teacher-cairo/">Drum teacher in Cairo</a> · <a href="/online-drum-lessons/">Online drum lessons</a> · <a href="/drum-rudiments-and-groove-practice/">Rudiments and groove practice</a></p>','<p>صفحات ذات صلة: <a href="/ar/drums-teacher-cairo/">مدرّس درامز في القاهرة</a> · <a href="/ar/online-drum-lessons/">دروس درامز أونلاين</a> · <a href="/ar/drum-rudiments-and-groove-practice/">الروديمنت والجروف</a></p>'),
+"how-to-count-rhythm":('<p>Related: <a href="/rhythm-subdivision-and-metronome-practice/">Rhythm subdivision and metronome practice</a> · <a href="/how-to-read-music-for-beginners/">How to read music</a> · <a href="/music-theory-basics/">Music theory basics</a></p>','<p>صفحات ذات صلة: <a href="/ar/rhythm-subdivision-and-metronome-practice/">تقسيم الإيقاع وتدريب المترونوم</a> · <a href="/ar/how-to-read-music-for-beginners/">كيف تقرأ النوتة</a> · <a href="/ar/music-theory-basics/">أساسيات النظرية</a></p>'),
+}
+_XL43={"guitar-teacher-cairo":(' · <a href="/guitar-teacher-egypt/">Guitar teacher in Egypt</a>',' · <a href="/ar/guitar-teacher-egypt/">مدرّس جيتار في مصر</a>',"guitar-teacher-egypt/"),
+"drums-teacher-cairo":(' · <a href="/drums-teacher-egypt/">Drum teacher in Egypt</a>',' · <a href="/ar/drums-teacher-egypt/">مدرّس درامز في مصر</a>',"drums-teacher-egypt/"),
+"rhythm-subdivision-and-metronome-practice":(' · <a href="/how-to-count-rhythm/">How to count rhythm</a>',' · <a href="/ar/how-to-count-rhythm/">كيف تعدّ الإيقاع</a>',"how-to-count-rhythm/"),
+"how-to-read-music-for-beginners":(' · <a href="/how-to-count-rhythm/">How to count rhythm</a>',' · <a href="/ar/how-to-count-rhythm/">كيف تعدّ الإيقاع</a>',"how-to-count-rhythm/")}
+_REL43["rhythm-subdivision-and-metronome-practice"]=('<p>Related: <a href="/how-to-count-rhythm/">How to count rhythm</a> · <a href="/how-to-read-music-for-beginners/">How to read music</a> · <a href="/music-theory-basics/">Music theory basics</a></p>','<p>صفحات ذات صلة: <a href="/ar/how-to-count-rhythm/">كيف تعدّ الإيقاع</a> · <a href="/ar/how-to-read-music-for-beginners/">كيف تقرأ النوتة</a> · <a href="/ar/music-theory-basics/">أساسيات النظرية</a></p>')
+_pw43=_HW2.write
+class _Cap43:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write43(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw43(s,t)
+    cap=_Cap43(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw43(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s43=_pth[:-11] if _pth.endswith("/index.html") else ""
+    _has=("Related:" in out) or ("صفحات ذات صلة" in out)
+    if _s43 in _REL43 and not _has:
+        _en,_ar=_REL43[_s43]
+        out=out.replace("</main>",(_ar if _a else _en)+"</main>",1)
+    elif _s43 in _XL43 and _has and _XL43[_s43][2] not in out:
+        _x=_XL43[_s43][1 if _a else 0]
+        _i=out.find("</p>",max(out.rfind("Related:"),out.rfind("صفحات ذات صلة")))
+        if _i>0:
+            out=out[:_i]+_x+out[_i:]
+    if _s43 in ("guitar-teacher-egypt","drums-teacher-egypt"):
+        out=out.replace("From $20 per hour internationally, 600 EGP per hour in Egypt and 50 AED or SAR per hour in the Gulf.","Ask for the current rate when you book.")
+        out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
+    return s.f.write(out)
+_HW2.write=_write43
