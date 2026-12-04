@@ -87,3 +87,110 @@ def _write39(s,t):
         out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
     return s.f.write(out)
 _HW2.write=_write39
+
+
+# --- Depth edit 40: intervals and chord function guide + ear training guide get real sections (2026-12-04) ---
+_DEEP40={
+"intervals-and-chord-function-for-intermediate-musicians":{
+ "en":[("h2","Intervals, in the order that works"),
+  ("p","Start with the octave, because it is the same note and the ear recognises it instantly. Then the fifth, then the third, then the second, then the sixth and seventh, and the fourth somewhere in the middle. The tritone goes last, because it is the one that needs a name before it can be heard."),
+  ("p","Sing each interval up from a reference note, then check it on the instrument. Checking afterwards rather than before is what makes the ear do the work; playing first turns the exercise into copying."),
+  ("h2","Size is not the whole story: quality"),
+  ("p","A third can be major or minor, a fifth perfect, augmented or diminished, and the difference is one semitone. That semitone is the whole difference between a major and a minor chord, which is why interval quality is worth more to an intermediate musician than interval size alone."),
+  ("p","Counting semitones is the reliable method and hearing the quality is the goal. Most musicians use the count until the sound takes over, and the count never fully goes away, which is fine."),
+  ("h2","Chord function: three jobs, not twelve chords"),
+  ("p","In any key, chords have jobs rather than identities. The first chord is home, the fifth is the one that pulls home, the fourth moves away from home, and the sixth is the soft substitute for home. Everything else is a variation on those four jobs."),
+  ("p","The pull of the fifth comes from two notes: the seventh degree of the scale, which wants to rise to the tonic, and the fourth degree, which wants to fall to the third. Hearing those two notes move is hearing a cadence, and once a musician hears it, chord charts stop being lists."),
+  ("h2","Numbers, in practice"),
+  ("p","Writing a song as numbers (1 5 6 4) makes it transposable, comparable and easy to discuss. Two songs with the same numbers are the same harmonic shape, which is why so many songs feel familiar, and why a substitution that works in one usually works in the other."),
+  ("p","The exercise worth doing once a week: take a song, write the numbers, play it in a second key, then try replacing one chord with its neighbour in the same function and listen to whether the melody still sits on it."),
+  ("h2","Melody against the chord"),
+  ("p","A melody note is either a chord tone or it is not. Chord tones sound settled, the notes between them sound like motion, and a note held across a chord change becomes tension that resolves when the harmony moves again. That single idea explains most of what sounds sophisticated in a pop song."),
+  ("h2","Where theory stops helping"),
+  ("p","Theory describes what happened; it does not decide what should happen next. Phrasing, style and the maqam systems of Arabic music all live outside the Western chord vocabulary, and a musician who applies theory as a rule book writes correct music that nobody wants to hear twice."),
+  ("h2","Ten minutes of theory that changes playing"),
+  ("p","Sing one interval up and down from a reference, name it, check it. Write the numbers of a song you already play. Try one substitution and decide whether it works. That is the whole exercise, and it is worth more than a chapter of a theory book read without an instrument in hand.")],
+ "ar":[("h2","المسافات، بالترتيب الذي يعمل"),
+  ("p","ابدأ بالأوكتاف، لأنه النغمة نفسها والأذن تعرفه فوراً. ثم الخامسة، ثم الثالثة، ثم الثانية، ثم السادسة والسابعة، والرابعة في مكان ما في الوسط. والتريتون أخيراً، لأنه المسافة التي تحتاج اسماً قبل أن تُسمع."),
+  ("p","غنِّ كل مسافة صعوداً من نغمة مرجعية، ثم تحقق منها على الآلة. والتحقق بعد الغناء لا قبله هو ما يجعل الأذن تقوم بالعمل؛ والعزف أولاً يحوّل التمرين إلى تقليد."),
+  ("h2","الحجم ليس كل شيء: النوع"),
+  ("p","الثالثة قد تكون كبيرة أو صغيرة، والخامسة تامة أو مزيدة أو ناقصة، والفرق نصف درجة. وذلك النصف هو الفرق كله بين كورد كبير وصغير، ولهذا نوع المسافة أنفع للموسيقي المتوسط من حجمها وحده."),
+  ("p","عدّ أنصاف الدرجات هو الطريقة الموثوقة، وسماع النوع هو الهدف. ومعظم الموسيقيين يستخدمون العدّ حتى يتولى السمع الأمر، والعدّ لا يختفي تماماً، وهذا لا بأس به."),
+  ("h2","وظيفة الكورد: ثلاث وظائف لا اثنا عشر كورداً"),
+  ("p","في أي مقام، للكوردات وظائف لا هويات. الكورد الأول هو البيت، والخامس هو الذي يشد إلى البيت، والرابع يبتعد عن البيت، والسادس بديل رقيق للبيت. وما عدا ذلك تنويع على هذه الوظائف الأربع."),
+  ("p","شدّ الخامس يأتي من نغمتين: الدرجة السابعة من السلم، التي تريد الصعود إلى الأساس، والدرجة الرابعة، التي تريد الهبوط إلى الثالثة. وسماع هاتين النغمتين يتحركان هو سماع الكادنس، وحين يسمعه الموسيقي تتوقف أوراق الكوردات عن أن تكون قوائم."),
+  ("h2","الأرقام، عملياً"),
+  ("p","كتابة الأغنية بالأرقام (1 5 6 4) تجعلها قابلة للنقل والمقارنة وسهلة النقاش. وأي أغنيتين بالأرقام نفسها لهما الشكل الهارموني نفسه، ولهذا تبدو أغانٍ كثيرة مألوفة، ولهذا يعمل البديل الذي ينجح في واحدة عادةً في الأخرى."),
+  ("p","التمرين الذي يستحق مرة أسبوعياً: خذ أغنية، واكتب أرقامها، واعزفها في مقام ثانٍ، ثم حاول استبدال كورد بجاره في الوظيفة نفسها واستمع هل يبقى اللحن عليه."),
+  ("h2","اللحن أمام الكورد"),
+  ("p","نغمة اللحن إما من نغمات الكورد أو ليست منها. نغمات الكورد تبدو مستقرة، والنغمات بينها تبدو حركة، والنغمة الممسوكة عبر تغيير الكورد تصبح شداً يزول حين تتحرك الهارموني مرة أخرى. وهذه الفكرة وحدها تفسر معظم ما يبدو متطوراً في أغنية بوب."),
+  ("h2","حيث تتوقف النظرية عن المساعدة"),
+  ("p","النظرية تصف ما حدث؛ ولا تقرر ما يجب أن يحدث بعده. والتقسيم والأسلوب وأنظمة المقام في الموسيقى العربية كلها خارج مفردات الكورد الغربية، والموسيقي الذي يستخدم النظرية كدفتر قواعد يكتب موسيقى صحيحة لا يريد أحد سماعها مرتين."),
+  ("h2","عشر دقائق نظرية تغيّر العزف"),
+  ("p","غنِّ مسافة واحدة صعوداً وهبوطاً من مرجع، وسمِّها، وتحقق منها. اكتب أرقام أغنية تعزفها بالفعل. جرّب بديلاً واحداً وقرر هل ينجح. هذا هو التمرين كله، وأنفع من فصل في كتاب نظرية يُقرأ دون آلة في اليد.")]},
+"ear-training-for-singers":{
+ "en":[("h2","What ear training actually trains"),
+  ("p","Four separate things, usually mixed together: matching a pitch with the voice, recognising an interval, hearing harmony underneath a melody, and hearing a note in the head before singing it. The last one is the one that makes singers reliable, and it is trained last and least often."),
+  ("p","Naming all four matters because progress is uneven. A singer can be excellent at matching and hopeless at harmony, and the practice that fixes one is not the practice that fixes the other."),
+  ("h2","Pitch matching, precisely"),
+  ("p","Play a note, listen until it is in the ear, then sing it softly on an open vowel. Soft matters: a quiet voice can be adjusted, a loud one is already committed. Then decide whether the note you sang was above, below or on the pitch, and slide towards it rather than jumping."),
+  ("p","The glide is the technique that makes this work. Singing a slow slide from wherever you are to the target teaches the ear the distance, and after a few weeks the slide gets shorter until the note arrives directly."),
+  ("h2","The reference habit"),
+  ("p","Before singing a song, find its tonic: play it, sing it, and hold it for a moment. Singers who do this are in tune from the first note; singers who start from whatever note comes out of their mouth spend the first line finding the key in public."),
+  ("p","A drone is the cheapest reference and the most useful. Singing a scale against a drone exposes every note that is slightly off, in a way that singing with a piano does not, because the piano gives you the answer."),
+  ("h2","Intervals by name"),
+  ("p","Learn intervals up from a reference note and name them out loud. Many singers use the opening of a familiar song as an anchor, which works and is worth using early, but the anchors should fade: an ear that needs a song to find a fifth is slower than one that just hears it."),
+  ("h2","Singing back melodies"),
+  ("p","Three or four notes at a time, steps before leaps, and without the instrument for the second attempt. The instrument is a check, not a support. Melodies that move by step teach the scale; melodies with leaps teach intervals, and both are needed."),
+  ("h2","Hearing harmony"),
+  ("p","Two exercises do most of the work: sing the third above a melody while it plays, and sing the root while a chord is held. Both are uncomfortable at first, because the ear is being asked to hold one note against another rather than follow the tune."),
+  ("h2","Five minutes, every day"),
+  ("p","Two minutes of matching, two of intervals, one of singing back a melody. Record one minute a week and keep the files: the improvement is invisible day to day and obvious over a month, and the recordings are the only way to hear it."),
+  ("h2","When it is not improving"),
+  ("p","Almost always one of three things: the material is too hard, the tempo of the exercise is too fast, or the singer is checking with the instrument before singing instead of after. All three are fixable, and none of them means the singer has no ear.")],
+ "ar":[("h2","ما يدرّبه التدريب السمعي فعلاً"),
+  ("p","أربعة أشياء منفصلة، تختلط عادةً: مطابقة نغمة بالصوت، وتمييز مسافة، وسماع الهارموني تحت اللحن، وسماع النغمة في الرأس قبل غنائها. والأخيرة هي ما يجعل المغنين موثوقين، وهي آخر ما يُدرَّب وأقل ما يُدرَّب."),
+  ("p","تسمية الأربعة مهمة لأن التقدم متفاوت. قد يكون المغني ممتازاً في المطابقة وعاجزاً في الهارموني، والتمرين الذي يصلح واحدة ليس التمرين الذي يصلح الأخرى."),
+  ("h2","مطابقة النغمة، بدقة"),
+  ("p","اعزف نغمة، واستمع حتى تدخل الأذن، ثم غنِّها بهدوء على حرف ممدود. والهدوء مهم: الصوت الهادئ يمكن تعديله، والعالي محسوم بالفعل. ثم قرر هل خرجت النغمة أعلى أم أقل أم على الضبط، وانزلق نحوها بدل القفز."),
+  ("p","الانزلاق هو التقنية التي تجعل ذلك يعمل. غناء انزلاق بطيء من حيث أنت إلى الهدف يعلّم الأذن المسافة، وبعد أسابيع يقصر الانزلاق حتى تصل النغمة مباشرة."),
+  ("h2","عادة المرجع"),
+  ("p","قبل غناء أغنية، جد نغمة أساسها: اعزفها، وغنِّها، وامسكها لحظة. والمغنون الذين يفعلون ذلك مضبوطون من النغمة الأولى؛ ومن يبدأ من النغمة التي تخرج من فمه يقضي السطر الأول في البحث عن المقام أمام الناس."),
+  ("p","الدرون أرخص مرجع وأنفعها. غناء سلم على درون يكشف كل نغمة منحرفة قليلاً، بطريقة لا يفعلها الغناء مع بيانو، لأن البيانو يعطيك الجواب."),
+  ("h2","المسافات بالاسم"),
+  ("p","تعلّم المسافات صعوداً من نغمة مرجعية وسمِّها بصوت عالٍ. وكثير من المغنين يستخدمون افتتاحية أغنية مألوفة كمرتكز، وهذا يعمل ويستحق الاستخدام مبكراً، لكن المرتكزات يجب أن تخف: الأذن التي تحتاج أغنية لتجد خامسة أبطأ من التي تسمعها."),
+  ("h2","إعادة غناء الألحان"),
+  ("p","ثلاث أو أربع نغمات في المرة، بالدرجات قبل القفزات، ودون الآلة في المحاولة الثانية. الآلة فحص لا سند. والألحان التي تتحرك بالدرجات تعلّم السلم؛ والتي فيها قفزات تعلّم المسافات، والاثنان مطلوبان."),
+  ("h2","سماع الهارموني"),
+  ("p","تمرينان يقومان بمعظم العمل: غنِّ الثالثة فوق لحن وهو يُعزف، وغنِّ الأساس وكورد ممسوك. وكلاهما غير مريح في البداية، لأن الأذن يُطلب منها أن تحمل نغمة أمام أخرى بدل أن تتبع اللحن."),
+  ("h2","خمس دقائق كل يوم"),
+  ("p","دقيقتان مطابقة، ودقيقتان مسافات، ودقيقة إعادة لحن. سجّل دقيقة أسبوعياً واحفظ الملفات: التحسن غير مرئي يوماً بيوم وواضح على مدى شهر، والتسجيلات هي الطريقة الوحيدة لسماعه."),
+  ("h2","حين لا يتحسن"),
+  ("p","أحد ثلاثة دائماً تقريباً: المادة أصعب من اللازم، أو سرعة التمرين عالية، أو المغني يتحقق بالآلة قبل الغناء لا بعده. والثلاثة قابلة للإصلاح، ولا واحد منها يعني أن المغني بلا أذن.")]}}
+_pw40=_HW2.write
+class _Cap40:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write40(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw40(s,t)
+    cap=_Cap40(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw40(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s28=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s28 in _DEEP40 and '<p class="cta">' in out:
+        parts=[]
+        for tag,txt in _DEEP40[_s28]["ar" if _a else "en"]:
+            parts.append("<%s>%s</%s>"%(tag,txt,tag))
+        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+    return s.f.write(out)
+_HW2.write=_write40
