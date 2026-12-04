@@ -377,3 +377,100 @@ def _write50(s,t):
         out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
     return s.f.write(out)
 _HW2.write=_write50
+
+# --- Batch 51: voice coaching for podcasters + for content creators + protecting your voice when you talk all day guide (2026-12-04) ---
+P["voice-coaching-for-podcasters"]=("Voice Coaching for Podcasters","تدريب صوتي لصنّاع البودكاست","Voice coaching for podcasters: a voice people want to keep listening to","تدريب صوتي لصنّاع البودكاست: صوت يستمر المستمع في سماعه",
+ "Voice coaching for podcasters: breath, pace, warmth, clarity, microphone habits and keeping your voice in shape for long recordings, online or in person in Cairo by arrangement.",
+ "تدريب صوتي لصنّاع البودكاست: التنفس والإيقاع والدفء والوضوح وعادات الميكروفون والحفاظ على الصوت في التسجيلات الطويلة، أونلاين أو حضورياً في القاهرة بالاتفاق.",
+ ["A podcast is only a voice. Listeners decide in the first minute whether they want to stay, and a voice that sounds tired, rushed or flat loses them before the content has a chance.",
+  "Lessons begin with a recording. Moha listens to a few minutes of an episode and notes where the breath runs short, where the pace speeds up, where the voice goes flat and which sounds are unclear or heavy on the microphone.",
+  "Breath and pace come first. Many hosts take a quick breath at the top of the chest and then speed up to the end of the sentence. A lower breath and a pause at the end of each idea make a host sound calmer and easier to follow.",
+  "Warmth and variety come next. A steady, even voice becomes tiring over thirty minutes. The work covers changing pitch and energy with the meaning of the words, and smiling slightly on the lines that need it.",
+  "Microphone habits are practical. Distance, angle, plosives and the sound of breathing all change what the listener hears, and a few small adjustments often improve an episode more than editing does.",
+  "Long recordings are hard on the voice. Warming up, drinking water, taking short breaks and knowing when to stop protect a host who records several episodes in one day.",
+  "Moha has 10 years of teaching experience and has trained TV presenters and voice-over artists, whose names are not shared. Lessons are online, or in person in Cairo by arrangement, in Arabic or English."],
+ ["البودكاست صوت فقط. يقرر المستمع في الدقيقة الأولى هل يبقى، والصوت المتعب أو المتعجل أو المسطح يفقده قبل أن يأخذ المحتوى فرصته.",
+  "تبدأ الدروس بتسجيل. يستمع محمد إلى بضع دقائق من حلقة ويدوّن أين يقصر النفَس، وأين يتسارع الإيقاع، وأين ينسطح الصوت، وأي الأصوات غير واضحة أو ثقيلة على الميكروفون.",
+  "التنفس والإيقاع أولاً. كثير من المقدّمين يأخذون نفَساً سريعاً في أعلى الصدر ثم يتسارعون حتى نهاية الجملة. والنفَس الأخفض والوقفة في نهاية كل فكرة يجعلان المقدّم أهدأ وأسهل في المتابعة.",
+  "ثم الدفء والتنوع. الصوت الثابت المتساوي يُتعب بعد ثلاثين دقيقة. ويشمل العمل تغيير الدرجة والطاقة مع معنى الكلمات، وابتسامة خفيفة في الجمل التي تحتاجها.",
+  "عادات الميكروفون عملية. فالبعد والزاوية وأصوات الانفجار وصوت التنفس كلها تغيّر ما يسمعه المستمع، وتعديلات صغيرة تحسّن الحلقة أكثر من المونتاج في أحيان كثيرة.",
+  "التسجيلات الطويلة مرهقة للصوت. الإحماء وشرب الماء وأخذ فواصل قصيرة ومعرفة متى تتوقف تحمي المقدّم الذي يسجل عدة حلقات في يوم واحد.",
+  "لدى محمد ناصر 10 سنوات من خبرة التدريس، وقد درّب مذيعين تلفزيونيين وفنانين في التعليق الصوتي لا تُذكر أسماؤهم. الدروس أونلاين أو حضورياً في القاهرة بالاتفاق، بالعربية أو الإنجليزية."])
+P["voice-coaching-for-content-creators"]=("Voice Coaching for Content Creators","تدريب صوتي لصنّاع المحتوى","Voice coaching for content creators: speak clearly and keep your voice","تدريب صوتي لصنّاع المحتوى: كلام واضح وصوت يدوم",
+ "Voice coaching for YouTubers, streamers and content creators: clear speech, energy without strain, pace, hooks and looking after the voice, online or in person in Cairo by arrangement.",
+ "تدريب صوتي لليوتيوبرز والبثّ المباشر وصنّاع المحتوى: كلام واضح، وطاقة دون إجهاد، وإيقاع، وافتتاحيات، والعناية بالصوت، أونلاين أو حضورياً في القاهرة بالاتفاق.",
+ ["Content creators talk a lot, often for hours, and often while editing, moving or playing. The voice has to hold energy without turning into shouting, and it has to stay clear when the creator is tired.",
+  "Lessons start by listening to your videos or streams. Moha notes where energy is forced, where words run together, where the voice drops at the end of sentences and where the throat is working too hard.",
+  "Energy without strain is the main skill. Excitement should come from the breath and from the meaning of the words, not from pushing the throat. Creators who learn this can keep a lively voice for much longer.",
+  "Clarity matters more on small speakers and phone screens. The work covers consonants, word endings and a pace that suits the topic, in Arabic or English, whichever language the channel uses.",
+  "The first ten seconds matter. Lessons practise a clear, confident opening line and a steady start, so the voice sounds settled before the point is made.",
+  "Voice care is part of the job. Warming up, drinking water, resting between long sessions and avoiding shouting over game or music audio protect the voice a creator depends on.",
+  "Moha has 10 years of teaching experience and has trained TV presenters and voice-over artists, whose names are not shared. Lessons are online, or in person in Cairo by arrangement."],
+ ["صانع المحتوى يتكلم كثيراً، وأحياناً لساعات، وغالباً أثناء المونتاج أو الحركة أو اللعب. وعلى الصوت أن يحمل الطاقة دون أن يتحول إلى صراخ، وأن يبقى واضحاً حين يكون صاحبه متعباً.",
+  "تبدأ الدروس بالاستماع إلى فيديوهاتك أو بثوثك. يدوّن محمد أين تكون الطاقة مصطنعة، وأين تتداخل الكلمات، وأين ينخفض الصوت في نهاية الجمل، وأين تعمل الحنجرة بجهد زائد.",
+  "الطاقة دون إجهاد هي المهارة الأساسية. الحماس يجب أن يأتي من النفَس ومن معنى الكلمات لا من دفع الحنجرة. ومن يتعلم ذلك يحافظ على صوت حيّ لوقت أطول بكثير.",
+  "الوضوح أهم على السماعات الصغيرة وشاشات الهاتف. ويشمل العمل الحروف ونهايات الكلمات وإيقاعاً يناسب الموضوع، بالعربية أو الإنجليزية بحسب لغة القناة.",
+  "الثواني العشر الأولى مهمة. تتدرب الدروس على جملة افتتاح واضحة وواثقة وبداية ثابتة، ليبدو الصوت مستقراً قبل أن تُقال الفكرة.",
+  "العناية بالصوت جزء من العمل. الإحماء وشرب الماء والراحة بين الجلسات الطويلة وتجنب الصراخ فوق صوت اللعبة أو الموسيقى تحمي الصوت الذي يعتمد عليه صانع المحتوى.",
+  "لدى محمد ناصر 10 سنوات من خبرة التدريس، وقد درّب مذيعين تلفزيونيين وفنانين في التعليق الصوتي لا تُذكر أسماؤهم. الدروس أونلاين أو حضورياً في القاهرة بالاتفاق."])
+ART["how-to-protect-your-voice-when-you-talk-all-day"]=("How to Protect Your Voice When You Talk All Day","كيف تحمي صوتك حين تتكلم طوال اليوم","How to protect your voice when you talk all day","كيف تحمي صوتك حين تتكلم طوال اليوم",
+ "How to protect your voice when you talk all day: breath, volume, water, rest, warm-ups, background noise and the signs that mean you should stop.",
+ "كيف تحمي صوتك حين تتكلم طوال اليوم: التنفس والصوت العالي والماء والراحة والإحماء والضجيج والعلامات التي تعني أن تتوقف.",
+ ["Teachers, presenters, salespeople and creators use the voice for hours. Most voice trouble comes from habits that are easy to change, not from a weak voice.",
+  "Breathe low and slowly. Talking on a high chest breath makes the neck work harder, and by the afternoon the voice feels tight. A relaxed breath before each long sentence is enough.",
+  "Do not talk over noise. Raising your voice above a crowd, a fan or music is the fastest way to a hoarse voice. Move closer, use a microphone or wait for a quieter moment.",
+  "Drink water through the day, in small amounts, and keep your mouth and throat from drying out. Very dry air and long silent stretches followed by loud speech are both hard on the voice.",
+  "Use short rests. A minute of silence between sessions lets the voice recover, and a few easy hums or lip trills at the start of the day prepare it.",
+  "Do not clear your throat often or whisper hard. Both put more strain on the voice than speaking softly at an easy pitch.",
+  "Know when to stop. A voice that is hoarse, painful or gone for more than a couple of weeks should be checked by a doctor. Moha helps with voice use and habits in lessons, online or in person in Cairo by arrangement."],
+ ["المعلمون والمقدّمون والبائعون وصنّاع المحتوى يستخدمون الصوت لساعات. ومعظم مشاكل الصوت تأتي من عادات سهلة التغيير لا من ضعف في الصوت.",
+  "تنفّس منخفضاً وببطء. الكلام على نفَس أعلى الصدر يجعل الرقبة تعمل أكثر، وبحلول العصر يصبح الصوت مشدوداً. ويكفي نفَس مرتخٍ قبل كل جملة طويلة.",
+  "لا تتكلم فوق الضجيج. رفع الصوت فوق الزحام أو المروحة أو الموسيقى أسرع طريق إلى البحة. اقترب أو استخدم ميكروفوناً أو انتظر لحظة أهدأ.",
+  "اشرب الماء على مدار اليوم بكميات صغيرة، ولا تدع الفم والحلق يجفّان. الهواء الجاف جداً، والصمت الطويل يتبعه كلام عالٍ، كلاهما مرهق للصوت.",
+  "خذ راحات قصيرة. دقيقة صمت بين الجلسات تتيح للصوت أن يتعافى، وبضع همهمات هادئة أو اهتزازات الشفتين في بداية اليوم تجهّزه.",
+  "لا تتنحنح كثيراً ولا تهمس بقوة. كلاهما يجهد الصوت أكثر من الكلام بهدوء على درجة مريحة.",
+  "اعرف متى تتوقف. الصوت المبحوح أو المؤلم أو المفقود لأكثر من أسبوعين يجب أن يفحصه طبيب. ويساعد محمد ناصر في استخدام الصوت وعاداته في الدروس، أونلاين أو حضورياً في القاهرة بالاتفاق."])
+P["how-to-protect-your-voice-when-you-talk-all-day"]=ART["how-to-protect-your-voice-when-you-talk-all-day"]
+_LB_SLUGS|={"voice-coaching-for-podcasters","voice-coaching-for-content-creators"}
+_REL51={
+"voice-coaching-for-podcasters":('<p>Related: <a href="/voice-coaching-for-presenters/">Voice coaching for presenters</a> · <a href="/voice-over-training/">Voice-over training</a> · <a href="/how-to-sound-confident-on-camera/">How to sound confident on camera</a></p>','<p>صفحات ذات صلة: <a href="/ar/voice-coaching-for-presenters/">تدريب صوتي للمقدّمين</a> · <a href="/ar/voice-over-training/">التعليق الصوتي</a> · <a href="/ar/how-to-sound-confident-on-camera/">كيف تبدو واثقاً بصوتك أمام الكاميرا</a></p>'),
+"voice-coaching-for-content-creators":('<p>Related: <a href="/voice-coaching-for-podcasters/">Voice coaching for podcasters</a> · <a href="/how-to-sound-confident-on-camera/">How to sound confident on camera</a> · <a href="/how-to-protect-your-voice-when-you-talk-all-day/">Protect your voice when you talk all day</a></p>','<p>صفحات ذات صلة: <a href="/ar/voice-coaching-for-podcasters/">تدريب صوتي لصنّاع البودكاست</a> · <a href="/ar/how-to-sound-confident-on-camera/">كيف تبدو واثقاً بصوتك أمام الكاميرا</a> · <a href="/ar/how-to-protect-your-voice-when-you-talk-all-day/">كيف تحمي صوتك حين تتكلم طوال اليوم</a></p>'),
+"how-to-protect-your-voice-when-you-talk-all-day":('<p>Related: <a href="/vocal-health-tips-for-singers/">Vocal health tips</a> · <a href="/voice-coaching-for-teachers/">Voice coaching for teachers</a> · <a href="/how-to-warm-up-your-voice/">How to warm up your voice</a></p>','<p>صفحات ذات صلة: <a href="/ar/vocal-health-tips-for-singers/">نصائح لصحة الصوت</a> · <a href="/ar/voice-coaching-for-teachers/">تدريب صوتي للمعلمين</a> · <a href="/ar/how-to-warm-up-your-voice/">كيف تسخّن صوتك قبل الغناء</a></p>')}
+_XL51={"voice-over-training":(' · <a href="/voice-coaching-for-podcasters/">Voice coaching for podcasters</a>',' · <a href="/ar/voice-coaching-for-podcasters/">تدريب صوتي لصنّاع البودكاست</a>',"voice-coaching-for-podcasters/"),
+"voice-coaching-for-presenters":(' · <a href="/voice-coaching-for-podcasters/">Voice coaching for podcasters</a> · <a href="/voice-coaching-for-content-creators/">Voice coaching for content creators</a>',' · <a href="/ar/voice-coaching-for-podcasters/">تدريب صوتي لصنّاع البودكاست</a> · <a href="/ar/voice-coaching-for-content-creators/">تدريب صوتي لصنّاع المحتوى</a>',"voice-coaching-for-content-creators/"),
+"voice-coaching-for-teachers":(' · <a href="/how-to-protect-your-voice-when-you-talk-all-day/">Protect your voice when you talk all day</a>',' · <a href="/ar/how-to-protect-your-voice-when-you-talk-all-day/">كيف تحمي صوتك حين تتكلم طوال اليوم</a>',"how-to-protect-your-voice-when-you-talk-all-day/"),
+"vocal-health-tips-for-singers":(' · <a href="/how-to-protect-your-voice-when-you-talk-all-day/">Protect your voice when you talk all day</a>',' · <a href="/ar/how-to-protect-your-voice-when-you-talk-all-day/">كيف تحمي صوتك حين تتكلم طوال اليوم</a>',"how-to-protect-your-voice-when-you-talk-all-day/")}
+_pw51=_HW2.write
+class _Cap51:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write51(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw51(s,t)
+    cap=_Cap51(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw51(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s51=_pth[:-11] if _pth.endswith("/index.html") else ""
+    _has=("Related:" in out) or ("صفحات ذات صلة" in out)
+    if _s51 in _REL51 and not _has:
+        _en,_ar=_REL51[_s51]
+        out=out.replace("</main>",(_ar if _a else _en)+"</main>",1)
+    elif _s51 in _XL51 and _has and _XL51[_s51][2] not in out:
+        _x=_XL51[_s51][1 if _a else 0]
+        _i=out.find("</p>",max(out.rfind("Related:"),out.rfind("صفحات ذات صلة")))
+        if _i>0:
+            out=out[:_i]+_x+out[_i:]
+    if _s51 in ("voice-coaching-for-podcasters","voice-coaching-for-content-creators"):
+        out=out.replace("From $20 per hour internationally, 600 EGP per hour in Egypt and 50 AED or SAR per hour in the Gulf.","Ask for the current rate when you book.")
+        out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
+    return s.f.write(out)
+_HW2.write=_write51
