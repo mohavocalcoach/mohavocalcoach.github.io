@@ -1779,3 +1779,96 @@ def _write67(s,t):
         out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
     return s.f.write(out)
 _HW2.write=_write67
+
+# --- Batch 68: online music lessons for teens, online singing lessons for beginners, how to sing harmony ---
+P["online-music-lessons-for-teens"]=("Online Music Lessons for Teens","دروس موسيقى أونلاين للمراهقين","Online music lessons for teens: singing, oud, piano, guitar and drums","دروس موسيقى أونلاين للمراهقين: غناء وعود وبيانو وجيتار ودرامز",
+ "Online music lessons for teens: one-to-one singing, oud, piano, guitar and drums with Moha, planned around school, in Arabic or English.",
+ "دروس موسيقى أونلاين للمراهقين: غناء وعود وبيانو وجيتار ودرامز فردية مع محمد ناصر، مخطط لها حول المدرسة، بالعربية أو الإنجليزية.",
+ ["Teenagers have full weeks, strong tastes and little patience for exercises that feel pointless. Online lessons fit around school and let them learn the music they actually like.",
+  "Moha teaches singing, oud, piano, guitar, drums and music theory one-to-one online. A teen can bring a song they love, and the lesson turns it into technique they can use.",
+  "Lessons are planned around the school week. Short, regular practice of ten to twenty minutes a day works better than a long session before the lesson.",
+  "Teens working toward a school concert, an audition or simply their own songs get a plan built around that goal.",
+  "Lessons are in Arabic or English. A parent can join the first lesson to meet the teacher and see how it works. In person in Cairo is possible by arrangement.",
+  "Moha has 10 years of teaching experience and has taught in international schools. Ask for availability and the current rate when you book."],
+ ["للمراهقين أسابيع مزدحمة وأذواق قوية وصبر قليل على تمارين تبدو بلا معنى. والدروس أونلاين تناسب المدرسة وتتيح لهم تعلم الموسيقى التي يحبونها فعلاً.",
+  "يدرّس محمد ناصر الغناء والعود والبيانو والجيتار والدرامز ونظريات الموسيقى بشكل فردي أونلاين. يستطيع المراهق أن يحضر أغنية يحبها، ويحوّلها الدرس إلى تقنية يستطيع استعمالها.",
+  "تُخطَّط الدروس حول الأسبوع الدراسي. تدريب قصير منتظم من عشر إلى عشرين دقيقة يومياً أفضل من جلسة طويلة قبل الدرس.",
+  "المراهقون الذين يستعدون لحفل مدرسي أو اختبار أو لأغانيهم الخاصة يحصلون على خطة مبنية على هذا الهدف.",
+  "الدروس بالعربية أو الإنجليزية. ويمكن لأحد الوالدين حضور الدرس الأول للتعرف على المدرّس ورؤية كيف يسير. والدرس الحضوري في القاهرة ممكن بالاتفاق.",
+  "لدى محمد ناصر 10 سنوات من خبرة التدريس ودرّس في مدارس دولية. اسأل عن المواعيد المتاحة وعن السعر الحالي عند الحجز."])
+P["online-singing-lessons-for-beginners"]=("Online Singing Lessons for Beginners","دروس غناء أونلاين للمبتدئين","Online singing lessons for beginners: start from home, at your own pace","دروس غناء أونلاين للمبتدئين: ابدأ من بيتك وبوتيرتك",
+ "Online singing lessons for beginners: breathing, finding your range, singing in tune and your first songs, one-to-one with Moha in Arabic or English.",
+ "دروس غناء أونلاين للمبتدئين: التنفس ومعرفة مداك والغناء بدرجة صحيحة وأولى أغانيك، فردية مع محمد ناصر بالعربية أو الإنجليزية.",
+ ["You do not need experience or a perfect voice to start. Online lessons let you begin from home, with no audience and no pressure.",
+  "The first lessons cover breathing, posture and finding your comfortable range. Moha listens to your voice and chooses exercises that suit it.",
+  "Next comes singing in tune. You learn to listen, match single notes and hold them steady, with short exercises you can repeat at home.",
+  "Songs come early. You sing something you like in a key that fits you, so you can enjoy the progress.",
+  "All you need is a phone or laptop, headphones if you have them and a quiet corner. Moha explains the setup in the first lesson.",
+  "Moha has 10 years of teaching experience. Lessons are in Arabic or English. Ask about availability and the current rate when you book."],
+ ["لا تحتاج إلى خبرة ولا إلى صوت مثالي لتبدأ. الدروس أونلاين تتيح لك البدء من بيتك دون جمهور ودون ضغط.",
+  "الدروس الأولى تغطي التنفس والوقفة ومعرفة مداك المريح. يصغي محمد إلى صوتك ويختار تمارين تناسبه.",
+  "ثم الغناء بدرجة صحيحة. تتعلم الاستماع ومطابقة النغمات المفردة وتثبيتها، بتمارين قصيرة تكررها في البيت.",
+  "تأتي الأغاني مبكراً. تغني شيئاً تحبه بمقام يناسبك، لتستمتع بالتقدم.",
+  "كل ما تحتاجه هاتف أو حاسوب وسماعات إن وُجدت وركن هادئ. ويشرح محمد التجهيز في الدرس الأول.",
+  "لدى محمد ناصر 10 سنوات من خبرة التدريس. الدروس بالعربية أو الإنجليزية. اسأل عن المواعيد المتاحة وعن السعر الحالي عند الحجز."])
+ART["how-to-sing-harmony"]=("How to Sing Harmony","كيف تغني الهارموني","How to sing harmony","كيف تغني الهارموني",
+ "How to sing harmony: know the melody first, start with thirds, learn your part alone, listen to the other singer and stay steady.",
+ "كيف تغني الهارموني: اعرف اللحن أولاً، وابدأ بالثالثات، وتعلم جزءك وحده، واستمع للمغني الآخر، وابقَ ثابتاً.",
+ ["Singing harmony means singing a different note from the melody that sounds good with it. It is a skill that can be learned step by step.",
+  "Know the melody first. You cannot hold a harmony line if the main tune is not clear in your head. Sing the melody until it is automatic.",
+  "Start with thirds. A harmony a third above or below the melody is the most common and the easiest to hear. Sing the melody against a held note, then move to a line that follows it.",
+  "Learn your part alone. Practise the harmony line by itself, slowly, until you can sing it without the melody. Then record the melody and sing along.",
+  "Listen to the other singer. Harmony works when the two voices blend. If you can hear your own note too loudly, you are probably pushing. Aim for a balance where you hear both.",
+  "Stay steady when the melody moves. The hardest moment is when the other singer goes somewhere you do not. Keep your own line in your head and trust it.",
+  "Practise with a teacher or a friend. Moha works on harmony with singers, online or in person in Cairo by arrangement."],
+ ["غناء الهارموني يعني غناء نغمة مختلفة عن اللحن تنسجم معه. وهي مهارة يمكن تعلمها خطوة خطوة.",
+  "اعرف اللحن أولاً. لا تستطيع الاحتفاظ بخط هارموني إن لم يكن اللحن الرئيسي واضحاً في ذهنك. غنِّ اللحن حتى يصير تلقائياً.",
+  "ابدأ بالثالثات. الهارموني على بعد ثالثة فوق اللحن أو تحته هو الأشيع والأسهل سماعاً. غنِّ اللحن مقابل نغمة ممتدة ثم انتقل إلى خط يتبعه.",
+  "تعلّم جزءك وحده. تدرب على خط الهارموني منفرداً وببطء حتى تغنيه دون اللحن. ثم سجّل اللحن وغنِّ معه.",
+  "استمع إلى المغني الآخر. الهارموني ينجح حين يمتزج الصوتان. إن سمعت نغمتك أعلى مما ينبغي فغالباً تدفع صوتك. اهدف إلى توازن تسمع فيه الاثنين.",
+  "ابقَ ثابتاً حين يتحرك اللحن. أصعب لحظة حين يذهب المغني الآخر إلى مكان لا تذهب إليه. أبقِ خطك في ذهنك وثق به.",
+  "تدرب مع مدرّس أو صديق. ويعمل محمد ناصر على الهارموني مع المغنين، أونلاين أو حضورياً في القاهرة بالاتفاق."])
+P["how-to-sing-harmony"]=ART["how-to-sing-harmony"]
+_LB_SLUGS|={"online-music-lessons-for-teens","online-singing-lessons-for-beginners"}
+_REL68={
+"online-music-lessons-for-teens":('<p>Related: <a href="/singing-lessons-for-teens/">Singing lessons for teens</a> · <a href="/guitar-lessons-for-teens/">Guitar lessons for teens</a> · <a href="/piano-lessons-for-teens/">Piano lessons for teens</a></p>','<p>صفحات ذات صلة: <a href="/ar/singing-lessons-for-teens/">دروس غناء للمراهقين</a> · <a href="/ar/guitar-lessons-for-teens/">دروس جيتار للمراهقين</a> · <a href="/ar/piano-lessons-for-teens/">دروس بيانو للمراهقين</a></p>'),
+"online-singing-lessons-for-beginners":('<p>Related: <a href="/singing-lessons-for-beginners/">Singing lessons for beginners</a> · <a href="/online-singing-lessons/">Online singing lessons</a> · <a href="/how-to-prepare-for-your-first-singing-lesson/">How to prepare for your first singing lesson</a></p>','<p>صفحات ذات صلة: <a href="/ar/singing-lessons-for-beginners/">دروس غناء للمبتدئين</a> · <a href="/ar/online-singing-lessons/">دروس غناء أونلاين</a> · <a href="/ar/how-to-prepare-for-your-first-singing-lesson/">كيف تستعد لأول درس غناء</a></p>'),
+"how-to-sing-harmony":('<p>Related: <a href="/how-to-sing-in-tune/">How to sing in tune</a> · <a href="/ear-training-for-singers/">Ear training for singers</a> · <a href="/how-to-sing-in-a-band/">How to sing in a band</a></p>','<p>صفحات ذات صلة: <a href="/ar/how-to-sing-in-tune/">كيف تغني بدرجة صحيحة</a> · <a href="/ar/ear-training-for-singers/">تدريب الأذن للمغنين</a> · <a href="/ar/how-to-sing-in-a-band/">كيف تغني في فرقة</a></p>')}
+_XL68={"singing-lessons-for-teens":(' · <a href="/online-music-lessons-for-teens/">Online music lessons for teens</a>',' · <a href="/ar/online-music-lessons-for-teens/">دروس موسيقى أونلاين للمراهقين</a>',"online-music-lessons-for-teens/"),
+"singing-lessons-for-beginners":(' · <a href="/online-singing-lessons-for-beginners/">Online singing lessons for beginners</a>',' · <a href="/ar/online-singing-lessons-for-beginners/">دروس غناء أونلاين للمبتدئين</a>',"online-singing-lessons-for-beginners/"),
+"how-to-sing-in-a-band":(' · <a href="/how-to-sing-harmony/">How to sing harmony</a>',' · <a href="/ar/how-to-sing-harmony/">كيف تغني الهارموني</a>',"how-to-sing-harmony/"),
+"ear-training-for-singers":(' · <a href="/how-to-sing-harmony/">How to sing harmony</a>',' · <a href="/ar/how-to-sing-harmony/">كيف تغني الهارموني</a>',"how-to-sing-harmony/")}
+_pw68=_HW2.write
+class _Cap68:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write68(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw68(s,t)
+    cap=_Cap68(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw68(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s68=_pth[:-11] if _pth.endswith("/index.html") else ""
+    _has=("Related:" in out) or ("صفحات ذات صلة" in out)
+    if _s68 in _REL68 and not _has:
+        _en,_ar=_REL68[_s68]
+        out=out.replace("</main>",(_ar if _a else _en)+"</main>",1)
+    elif _s68 in _XL68 and _has and _XL68[_s68][2] not in out:
+        _x=_XL68[_s68][1 if _a else 0]
+        _i=out.find("</p>",max(out.rfind("Related:"),out.rfind("صفحات ذات صلة")))
+        if _i>0:
+            out=out[:_i]+_x+out[_i:]
+    if _s68 in ("online-music-lessons-for-teens","online-singing-lessons-for-beginners"):
+        out=out.replace("From $20 per hour internationally, 600 EGP per hour in Egypt and 50 AED or SAR per hour in the Gulf.","Ask for the current rate when you book.")
+        out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
+    return s.f.write(out)
+_HW2.write=_write68
