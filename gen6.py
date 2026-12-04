@@ -1449,3 +1449,94 @@ def _write63(s,t):
         out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
     return s.f.write(out)
 _HW2.write=_write63
+
+# --- Batch 64: piano lessons for beginners, ear training for beginners, how to find your singing style ---
+P["piano-lessons-for-beginners"]=("Piano Lessons for Beginners","دروس بيانو للمبتدئين","Piano lessons for beginners: first notes, both hands and simple pieces","دروس بيانو للمبتدئين: أول النغمات واليدان معاً وقطع بسيطة",
+ "Piano lessons for beginners: finding the notes, hand position, reading and simple pieces, online or in person in Cairo by arrangement.",
+ "دروس بيانو للمبتدئين: معرفة النغمات ووضع اليد والقراءة وقطع بسيطة، أونلاين أو حضورياً في القاهرة بالاتفاق.",
+ ["The first piano lessons are about getting comfortable. You learn where the notes are, how to sit and how to place your hands so they stay relaxed.",
+  "Then come simple patterns with one hand. A few notes played evenly build control faster than a hard piece played badly. Moha adds the second hand when the first is steady.",
+  "Reading is introduced slowly. You start with a few notes on the staff and add more as they become familiar. Some students also learn by ear, and both skills help each other.",
+  "You play real pieces early. A short tune you recognise keeps you motivated, and Moha picks pieces that fit your level.",
+  "A keyboard at home is enough to begin, and a phone or laptop on a stand lets the teacher see your hands online. In person in Cairo is possible by arrangement.",
+  "Children, teens and adults are welcome. Moha has 10 years of teaching experience. Lessons are in Arabic or English."],
+ ["تدور أولى دروس البيانو حول الراحة. تتعلم أين النغمات وكيف تجلس وكيف تضع يديك لتبقيا مرتخيتين.",
+  "ثم تأتي أنماط بسيطة بيد واحدة. بضع نغمات تُعزف بانتظام تبني التحكم أسرع من قطعة صعبة تُعزف بشكل سيئ. ويضيف محمد اليد الثانية حين تثبت الأولى.",
+  "تُقدَّم القراءة ببطء. تبدأ بنغمات قليلة على المدرج وتضيف أكثر كلما أُلفت. ويتعلم بعض الطلاب بالسماع أيضاً، والمهارتان تعززان بعضهما.",
+  "تعزف قطعاً حقيقية مبكراً. لحن قصير تعرفه يبقيك متحمساً، ويختار محمد قطعاً تناسب مستواك.",
+  "لوحة مفاتيح في البيت تكفي للبداية، وهاتف أو حاسوب على حامل يتيح للمدرّس رؤية يديك أونلاين. والدرس الحضوري في القاهرة ممكن بالاتفاق.",
+  "الأطفال والمراهقون والبالغون مرحّب بهم. لدى محمد ناصر 10 سنوات من خبرة التدريس. الدروس بالعربية أو الإنجليزية."])
+P["ear-training-for-beginners"]=("Ear Training for Beginners","تدريب الأذن للمبتدئين","Ear training for beginners: hear pitch, intervals and rhythm","تدريب الأذن للمبتدئين: سماع الدرجات والمسافات والإيقاع",
+ "Ear training for beginners: hearing high and low, matching notes, simple intervals and rhythm patterns, online or in person in Cairo by arrangement.",
+ "تدريب الأذن للمبتدئين: سماع الأعلى والأخفض، ومطابقة النغمات، ومسافات بسيطة، وأنماط إيقاع، أونلاين أو حضورياً في القاهرة بالاتفاق.",
+ ["Ear training teaches you to hear what you play and sing. It helps singers stay in tune and helps instrumentalists learn songs faster.",
+  "Beginners start with high and low. You decide whether a second note is higher or lower, then sing it back. This simple step builds the base for pitch.",
+  "Next come simple intervals. You learn to recognise the distance between two notes by linking each one to a short tune you know, and to sing it.",
+  "Rhythm is part of it. You clap back short patterns and count them aloud, which builds a steady inner pulse.",
+  "For oud and voice, lessons can also include the small steps of the Arabic maqam, so the ear learns the sounds of the music you play.",
+  "Practice is short and regular, about ten minutes a day. Moha has 10 years of teaching experience. Lessons are online or in person in Cairo by arrangement, in Arabic or English."],
+ ["تدريب الأذن يعلّمك أن تسمع ما تعزفه وتغنيه. وهو يساعد المغنين على البقاء بدرجة صحيحة ويساعد العازفين على تعلم الأغاني أسرع.",
+  "يبدأ المبتدئون بالأعلى والأخفض. تقرر هل النغمة الثانية أعلى أم أخفض ثم تغنيها. هذه الخطوة البسيطة تبني أساس الدرجة.",
+  "ثم تأتي مسافات بسيطة. تتعلم تمييز البعد بين نغمتين بربط كل واحدة بلحن قصير تعرفه، وتغنيه.",
+  "الإيقاع جزء من ذلك. تصفّق أنماطاً قصيرة وتعدّها بصوت عالٍ، فيبني ذلك نبضاً داخلياً ثابتاً.",
+  "وللعود والصوت يمكن أن تشمل الدروس خطوات المقام العربي الصغيرة، لتتعلم الأذن أصوات الموسيقى التي تعزفها.",
+  "التدريب قصير ومنتظم، نحو عشر دقائق يومياً. لدى محمد ناصر 10 سنوات من خبرة التدريس. الدروس أونلاين أو حضورياً في القاهرة بالاتفاق، بالعربية أو الإنجليزية."])
+ART["how-to-find-your-singing-style"]=("How to Find Your Singing Style","كيف تجد أسلوبك في الغناء","How to find your singing style","كيف تجد أسلوبك في الغناء",
+ "How to find your singing style: listen widely, notice what you enjoy, try songs in your range, record yourself and keep what feels like you.",
+ "كيف تجد أسلوبك في الغناء: استمع على نطاق واسع، ولاحظ ما تستمتع به، وجرّب أغاني في مداك، وسجّل نفسك، واحتفظ بما يشبهك.",
+ ["A singing style is the way your voice, taste and habits come together. You do not have to choose it in one day. It grows as you sing more.",
+  "Listen widely. Hear singers from different styles and notice what you enjoy: the tone, the way they shape words or the way they use silence.",
+  "Try songs in your range. Sing a few songs from different styles and see which ones sit comfortably. A song that suits your voice usually feels easier and sounds more natural.",
+  "Learn from singers without copying them. Copying helps you learn how a sound is made, but your style appears where your own voice and choices differ from the model.",
+  "Record yourself. Listening back shows which songs and sounds feel like you and which feel forced.",
+  "Keep what is honest. If a choice feels natural and the listener believes it, keep it. Moha works with singers in pop, jazz, musical theatre and soul, and in Arabic songs, online or in person in Cairo by arrangement."],
+ ["الأسلوب في الغناء هو الطريقة التي يجتمع بها صوتك وذوقك وعاداتك. لا يلزم أن تختاره في يوم واحد. إنه ينمو كلما غنيت أكثر.",
+  "استمع على نطاق واسع. اسمع مغنين من أساليب مختلفة ولاحظ ما تستمتع به: اللون الصوتي أو طريقتهم في تشكيل الكلمات أو استخدامهم للصمت.",
+  "جرّب أغاني في مداك. غنِّ عدة أغانٍ من أساليب مختلفة وانظر أيها يقع براحة. الأغنية التي تناسب صوتك تبدو عادة أسهل وأكثر طبيعية.",
+  "تعلّم من المغنين دون تقليدهم. التقليد يساعدك على معرفة كيف يُصنع الصوت، لكن أسلوبك يظهر حيث يختلف صوتك وخياراتك عن النموذج.",
+  "سجّل نفسك. الاستماع يُظهر أي الأغاني والأصوات تشبهك وأيها تبدو متكلفة.",
+  "احتفظ بما هو صادق. إن بدا الاختيار طبيعياً وصدّقه المستمع فاحتفظ به. ويعمل محمد ناصر مع المغنين في البوب والجاز والمسرح الغنائي والسول وفي الأغاني العربية، أونلاين أو حضورياً في القاهرة بالاتفاق."])
+P["how-to-find-your-singing-style"]=ART["how-to-find-your-singing-style"]
+_LB_SLUGS|={"piano-lessons-for-beginners","ear-training-for-beginners"}
+_REL64={
+"piano-lessons-for-beginners":('<p>Related: <a href="/piano-lessons/">Piano lessons</a> · <a href="/how-to-practice-piano-for-beginners/">How to practice piano as a beginner</a> · <a href="/learn-piano-online-for-beginners/">Learn piano online for beginners</a></p>','<p>صفحات ذات صلة: <a href="/ar/piano-lessons/">دروس بيانو</a> · <a href="/ar/how-to-practice-piano-for-beginners/">كيف تتدرب على البيانو كمبتدئ</a> · <a href="/ar/learn-piano-online-for-beginners/">تعلم البيانو أونلاين للمبتدئين</a></p>'),
+"ear-training-for-beginners":('<p>Related: <a href="/ear-training-for-singers/">Ear training for singers</a> · <a href="/online-ear-training-lessons/">Online ear training lessons</a> · <a href="/how-to-sing-in-tune/">How to sing in tune</a></p>','<p>صفحات ذات صلة: <a href="/ar/ear-training-for-singers/">تدريب الأذن للمغنين</a> · <a href="/ar/online-ear-training-lessons/">دروس تدريب الأذن أونلاين</a> · <a href="/ar/how-to-sing-in-tune/">كيف تغني بدرجة صحيحة</a></p>'),
+"how-to-find-your-singing-style":('<p>Related: <a href="/choosing-songs-that-fit-your-voice/">Choosing songs that fit your voice</a> · <a href="/pop-singing-technique-for-beginners/">Pop singing technique for beginners</a> · <a href="/how-to-find-your-vocal-range/">How to find your vocal range</a></p>','<p>صفحات ذات صلة: <a href="/ar/choosing-songs-that-fit-your-voice/">اختيار أغانٍ تناسب صوتك</a> · <a href="/ar/pop-singing-technique-for-beginners/">تقنية الغناء البوب للمبتدئين</a> · <a href="/ar/how-to-find-your-vocal-range/">كيف تعرف مدى صوتك</a></p>')}
+_XL64={"piano-lessons":(' · <a href="/piano-lessons-for-beginners/">Piano lessons for beginners</a>',' · <a href="/ar/piano-lessons-for-beginners/">دروس بيانو للمبتدئين</a>',"piano-lessons-for-beginners/"),
+"online-ear-training-lessons":(' · <a href="/ear-training-for-beginners/">Ear training for beginners</a>',' · <a href="/ar/ear-training-for-beginners/">تدريب الأذن للمبتدئين</a>',"ear-training-for-beginners/"),
+"how-to-find-your-vocal-range":(' · <a href="/how-to-find-your-singing-style/">How to find your singing style</a>',' · <a href="/ar/how-to-find-your-singing-style/">كيف تجد أسلوبك في الغناء</a>',"how-to-find-your-singing-style/"),
+"choosing-songs-that-fit-your-voice":(' · <a href="/how-to-find-your-singing-style/">How to find your singing style</a>',' · <a href="/ar/how-to-find-your-singing-style/">كيف تجد أسلوبك في الغناء</a>',"how-to-find-your-singing-style/")}
+_pw64=_HW2.write
+class _Cap64:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write64(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw64(s,t)
+    cap=_Cap64(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw64(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s64=_pth[:-11] if _pth.endswith("/index.html") else ""
+    _has=("Related:" in out) or ("صفحات ذات صلة" in out)
+    if _s64 in _REL64 and not _has:
+        _en,_ar=_REL64[_s64]
+        out=out.replace("</main>",(_ar if _a else _en)+"</main>",1)
+    elif _s64 in _XL64 and _has and _XL64[_s64][2] not in out:
+        _x=_XL64[_s64][1 if _a else 0]
+        _i=out.find("</p>",max(out.rfind("Related:"),out.rfind("صفحات ذات صلة")))
+        if _i>0:
+            out=out[:_i]+_x+out[_i:]
+    if _s64 in ("piano-lessons-for-beginners","ear-training-for-beginners"):
+        out=out.replace("From $20 per hour internationally, 600 EGP per hour in Egypt and 50 AED or SAR per hour in the Gulf.","Ask for the current rate when you book.")
+        out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
+    return s.f.write(out)
+_HW2.write=_write64
