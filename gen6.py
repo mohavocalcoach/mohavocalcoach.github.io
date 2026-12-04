@@ -98,3 +98,91 @@ def _write47(s,t):
         out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
     return s.f.write(out)
 _HW2.write=_write47
+
+# --- Depth edit 48: oud practice plan + how to choose an oud for beginners get real sections (2026-12-04) ---
+_DEEP48={
+"oud-practice-plan-maqam-and-taqsim":{
+ "en":[("h2","One job per session"),
+  ("p","A session with one job is easier to finish and easier to judge. Monday is right hand, Tuesday a maqam scale, Wednesday a short taqsim, Thursday listening, and so on, with a rest day. If you only have fifteen minutes, do the job for the day and stop."),
+  ("h2","Right hand: even before fast"),
+  ("p","Work on open courses with the risha at a slow tempo and listen for the same volume and tone on down and up strokes. Move on to rhythms such as maqsum only when the plain strokes are even, and speed up in small steps."),
+  ("h2","A maqam a week"),
+  ("p","Choose one maqam for the week and stay with it. Play it slowly up and down, sing it, and find where the quarter-tone note sits by ear instead of by habit. By the end of the week you should be able to start on the tonic, go to the fourth and fifth and return, without looking for the notes."),
+  ("h2","Taqsim in small steps"),
+  ("p","Start with two minutes. Begin on the tonic, move to the fourth and the fifth, then return and rest. A taqsim has a shape: an opening, a development and a close, and a short one with a clear shape is better than a long one that wanders. Record it and listen for where the phrase loses direction."),
+  ("h2","Listening is practice"),
+  ("p","Pick one recording a week and follow the maqam changes. Write down the main phrases, then try to play two or three of them from memory. Listening with an instrument in your hands trains the ear faster than listening alone."),
+  ("h2","Keep a short log"),
+  ("p","A notebook with the date, the maqam, the tempo and one sentence about what was hard is enough. After a month it shows what improved and what is stuck, and it tells you what to ask in the next lesson."),
+  ("h2","When to ask for a teacher"),
+  ("p","A teacher can hear intonation and right-hand habits that are hard to catch yourself, and can tell you whether a note is where it belongs. Moha teaches oud online, or in person in Cairo by arrangement, in Arabic or English.")],
+ "ar":[("h2","مهمة واحدة في كل جلسة"),
+  ("p","الجلسة ذات المهمة الواحدة أسهل في إنهائها وأسهل في الحكم عليها. الاثنين اليد اليمنى، والثلاثاء سلم مقام، والأربعاء تقسيم قصير، والخميس استماع، وهكذا مع يوم راحة. وإن لم يكن لديك سوى خمس عشرة دقيقة فأدِّ مهمة اليوم وتوقف."),
+  ("h2","اليد اليمنى: متساوية قبل السرعة"),
+  ("p","اعمل على الأزواج المفتوحة بالريشة بسرعة بطيئة وأصغِ إلى الشدة واللون نفسيهما في ضربتي النزول والصعود. وانتقل إلى إيقاعات مثل المقسوم حين تتساوى الضربات العادية فقط، وسرّع بخطوات صغيرة."),
+  ("h2","مقام كل أسبوع"),
+  ("p","اختر مقاماً واحداً للأسبوع وابقَ معه. اعزفه صعوداً ونزولاً ببطء، وغنِّه، وجد موضع نغمة ربع البعد بأذنك لا بالعادة. وفي نهاية الأسبوع يجب أن تستطيع البدء من القرار والذهاب إلى الرابعة والخامسة والعودة دون البحث عن النغمات."),
+  ("h2","التقسيم بخطوات صغيرة"),
+  ("p","ابدأ بدقيقتين. ابدأ من القرار، وانتقل إلى الرابعة والخامسة، ثم عُد واستقر. وللتقسيم شكل: افتتاح وتطوير وإغلاق، والقصير ذو الشكل الواضح أفضل من الطويل التائه. سجّله واستمع إلى أين تفقد العبارة اتجاهها."),
+  ("h2","الاستماع تدريب"),
+  ("p","اختر تسجيلاً واحداً كل أسبوع وتابع تحولات المقام. دوّن العبارات الرئيسية ثم حاول عزف اثنتين أو ثلاث منها من الذاكرة. والاستماع والآلة في يدك يدرّب الأذن أسرع من الاستماع وحده."),
+  ("h2","احتفظ بسجل قصير"),
+  ("p","دفتر فيه التاريخ والمقام والسرعة وجملة عما كان صعباً يكفي. وبعد شهر يُظهر ما تحسن وما تعطل، ويخبرك ماذا تسأل في الدرس القادم."),
+  ("h2","متى تطلب مدرّساً"),
+  ("p","المدرّس يسمع النغمة والعادات في اليد اليمنى التي يصعب التقاطها وحدك، ويخبرك هل النغمة في مكانها. ويدرّس محمد ناصر العود أونلاين أو حضورياً في القاهرة بالاتفاق، بالعربية أو الإنجليزية.")]},
+"how-to-choose-an-oud-for-beginners":{
+ "en":[("h2","Spend on playability, not decoration"),
+  ("p","A plain oud that is straight, well set up and stays in tune is a better first instrument than a decorated one that is not. Rosettes and inlay do not help a beginner, and a clear, even sound does."),
+  ("h2","Check the neck"),
+  ("p","Look along the neck from the headstock end. It should be straight, without a twist or a bow. Check where the neck meets the body, and look for cracks along the seams of the soundboard and the bowl."),
+  ("h2","Action and the nut"),
+  ("p","On an oud with no frets the height of the strings at the nut matters a lot. If it is too high, the first notes are hard to press and sharp. If it is too low, the strings buzz on open notes. A good teacher or player can tell by pressing a few notes."),
+  ("h2","Strings and tuning stability"),
+  ("p","Ask how the strings are set and what tuning the instrument is sold in. Pegs that slip are one of the most common beginner frustrations, because the oud has to be retuned often and a slipping peg makes that impossible. Turn each peg and check it holds."),
+  ("h2","Weight and comfort"),
+  ("p","Sit with the oud for a few minutes before you decide. It should rest on your leg without effort and your right arm should be able to move freely across the body. A heavy or awkward instrument will tire you and shorten your practice."),
+  ("h2","Buying locally or online"),
+  ("p","If you can, try the instrument in person and bring someone who plays. If you are buying without trying, ask for clear photos of the neck, back and pegs, and ask about returns before you pay. Never rely on a description alone."),
+  ("h2","A pick, a case and a tuner"),
+  ("p","Add a risha (plectrum), a soft case or bag and a tuner app to the list. The tuner app is free and helps the student get the strings close before the lesson. Moha can help check a first oud in the first lesson, online or in person in Cairo by arrangement.")],
+ "ar":[("h2","أنفق على سهولة العزف لا على الزينة"),
+  ("p","عود بسيط مستقيم ومضبوط الإعداد ويثبت على الدوزان أفضل كأول آلة من عود مزخرف ليس كذلك. الوردة والترصيع لا يفيدان المبتدئ، والصوت الصافي المتساوي يفيده."),
+  ("h2","افحص الزند"),
+  ("p","انظر على امتداد الزند من جهة الرأس. يجب أن يكون مستقيماً دون التواء أو انحناء. وافحص موضع التقاء الزند بالجسم، وابحث عن شقوق على طول لحامات الوجه والطاسة."),
+  ("h2","ارتفاع الأوتار والعتبة"),
+  ("p","في عود بلا دساتين يهم كثيراً ارتفاع الأوتار عند العتبة. إن كان عالياً صعب ضغط النغمات الأولى وجاءت حادة، وإن كان منخفضاً طنّت الأوتار على النغمات المفتوحة. والمدرّس أو العازف الجيد يعرف ذلك بضغط بضع نغمات."),
+  ("h2","الأوتار وثبات الدوزان"),
+  ("p","اسأل كيف رُكّبت الأوتار وعلى أي دوزان يُباع العود. المفاتيح التي تنزلق من أكثر ما يزعج المبتدئ، لأن العود يحتاج إلى إعادة دوزنة كثيراً والمفتاح المنزلق يجعل ذلك مستحيلاً. أدر كل مفتاح وتأكد أنه يثبت."),
+  ("h2","الوزن والراحة"),
+  ("p","اجلس مع العود بضع دقائق قبل أن تقرر. يجب أن يستقر على ساقك دون جهد، وأن تستطيع ذراعك اليمنى التحرك بحرية عبر الجسم. والآلة الثقيلة أو غير المريحة ستتعبك وتقصّر تدريبك."),
+  ("h2","الشراء محلياً أو أونلاين"),
+  ("p","إن استطعت فجرّب الآلة بنفسك واصطحب من يعزف. وإن اشتريت دون تجربة فاطلب صوراً واضحة للزند والظهر والمفاتيح، واسأل عن الإرجاع قبل أن تدفع. ولا تعتمد على الوصف وحده."),
+  ("h2","ريشة وحقيبة ومضبط"),
+  ("p","أضف إلى القائمة ريشة وحقيبة ناعمة وتطبيق ضبط. وتطبيق الضبط مجاني ويساعد الطالب على تقريب الأوتار قبل الدرس. ويستطيع محمد المساعدة في فحص أول عود في الدرس الأول، أونلاين أو حضورياً في القاهرة بالاتفاق.")]}}
+_pw48=_HW2.write
+class _Cap48:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write48(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw48(s,t)
+    cap=_Cap48(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw48(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s48=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s48 in _DEEP48 and '<p class="cta">' in out:
+        parts=[]
+        for tag,txt in _DEEP48[_s48]["ar" if _a else "en"]:
+            parts.append("<%s>%s</%s>"%(tag,txt,tag))
+        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+    return s.f.write(out)
+_HW2.write=_write48
