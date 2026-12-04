@@ -680,3 +680,92 @@ def _write54(s,t):
         out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
     return s.f.write(out)
 _HW2.write=_write54
+
+# --- Depth edit 55: oud for beginners + choosing an online vocal coach in Egypt (2026-12-04) ---
+_DEEP55={
+"oud-for-beginners":{
+ "en":[("h2","Sitting and holding"),
+  ("p","Sit on a chair without arms, with the back of the oud resting against your stomach and the forearm of your right arm across the top of the body. The neck should tilt slightly upward and the left hand should be able to move freely. If the oud slides, shift your position before you blame your hands."),
+  ("h2","Your first sounds"),
+  ("p","Start with open strings. Play each course slowly with the risha and listen for an even, clear sound. A first goal is simple: the same volume on every downstroke and upstroke."),
+  ("h2","Finding notes without frets"),
+  ("p","Place one finger at a time and listen. Check each note against the open string above or below it, and sing it quietly if you can. Slow, careful listening in the first weeks saves a lot of correction later."),
+  ("h2","Your first maqam"),
+  ("p","Rast is a common first maqam because it sounds familiar and sits comfortably under the hand. Play it slowly up and down and then try a short phrase. Move to Hijaz and Bayati when Rast feels steady."),
+  ("h2","Right-hand rhythm"),
+  ("p","Add a simple rhythm such as a steady down-up pattern once the plain strokes are even. Count out loud and keep the wrist loose. Speed comes after evenness."),
+  ("h2","A fifteen-minute session"),
+  ("p","Three minutes tuning and open strings, four minutes on one maqam scale, four minutes on a short phrase and four minutes on a rhythm pattern. Fifteen focused minutes a day is enough to begin."),
+  ("h2","Learning online or in person"),
+  ("p","Moha teaches oud online in Arabic or English, and in person in Cairo by arrangement. He has 10 years of teaching experience.")],
+ "ar":[("h2","الجلوس والإمساك"),
+  ("p","اجلس على كرسي بلا مسندين، مع استناد ظهر العود إلى بطنك وساعد يدك اليمنى فوق الجسم. يجب أن يميل الزند قليلاً إلى الأعلى وأن تتحرك اليد اليسرى بحرية. وإن انزلق العود فغيّر وضعيتك قبل أن تلوم يديك."),
+  ("h2","أولى الأصوات"),
+  ("p","ابدأ بالأوتار المفتوحة. اعزف كل زوج ببطء بالريشة واستمع إلى صوت متساوٍ وصافٍ. والهدف الأول بسيط: الشدة نفسها في كل ضربة نزول وصعود."),
+  ("h2","إيجاد النغمات بلا دساتين"),
+  ("p","ضع إصبعاً واحداً في كل مرة واستمع. قارن كل نغمة بالوتر المفتوح فوقها أو تحتها، وغنِّها بهدوء إن استطعت. والاستماع البطيء المتأنّي في الأسابيع الأولى يوفر كثيراً من التصحيح لاحقاً."),
+  ("h2","أول مقام"),
+  ("p","الراست مقام أول شائع لأنه مألوف ويستقر تحت اليد. اعزفه صعوداً ونزولاً ببطء ثم جرّب عبارة قصيرة. وانتقل إلى الحجاز والبياتي حين يثبت الراست."),
+  ("h2","إيقاع اليد اليمنى"),
+  ("p","أضف إيقاعاً بسيطاً مثل نمط نزول وصعود ثابت حين تتساوى الضربات العادية. عُدّ بصوت عالٍ وأبقِ المعصم مرتخياً. والسرعة تأتي بعد التساوي."),
+  ("h2","جلسة من خمس عشرة دقيقة"),
+  ("p","ثلاث دقائق للدوزنة والأوتار المفتوحة، وأربع لسلم مقام واحد، وأربع لعبارة قصيرة، وأربع لنمط إيقاعي. خمس عشرة دقيقة مركزة يومياً تكفي للبداية."),
+  ("h2","التعلم أونلاين أو حضورياً"),
+  ("p","يدرّس محمد ناصر العود أونلاين بالعربية أو الإنجليزية، وحضورياً في القاهرة بالاتفاق. ولديه 10 سنوات من خبرة التدريس.")]},
+"choosing-a-vocal-coach-in-egypt-online":{
+ "en":[("h2","Questions worth asking"),
+  ("p","How would you describe my voice after hearing me? What would we work on first? How do you give feedback between lessons? A coach who answers these clearly is easier to trust than one who talks mostly about results."),
+  ("h2","Language and dialect"),
+  ("p","If you sing in Arabic, ask whether the coach works on Arabic diction, maqam and ornament as well as general technique. If you sing in English, ask about pronunciation and style. Moha works in Arabic or English."),
+  ("h2","What a trial lesson should show you"),
+  ("p","You should hear one or two things change in your own voice, even small ones. You should understand why. You should leave with a short exercise. If none of these happen, the fit may not be right."),
+  ("h2","Time zones and booking"),
+  ("p","Online lessons make it easy to book at times that suit you, including evenings. Ask how to book, how to move a lesson and how much notice is needed, so there are no surprises."),
+  ("h2","Technology that helps"),
+  ("p","A stable connection, headphones and a quiet room help most. A phone on a stand where the coach can see you breathe is better than a phone in your hand."),
+  ("h2","Online or in person"),
+  ("p","Online suits most students in Egypt and abroad. Some prefer to meet, and Moha also teaches in person in Cairo by arrangement."),
+  ("h2","Be careful with big promises"),
+  ("p","Singing improves with regular practice. A coach who guarantees a result in a few weeks, or who cannot explain what an exercise is for, is a reason to ask more questions before you book.")],
+ "ar":[("h2","أسئلة تستحق أن تُسأل"),
+  ("p","كيف تصف صوتي بعد أن سمعتني؟ بماذا سنبدأ؟ كيف تعطي ملاحظات بين الدروس؟ المدرّب الذي يجيب بوضوح أسهل في الثقة به ممن يتحدث في الغالب عن النتائج."),
+  ("h2","اللغة واللهجة"),
+  ("p","إن كنت تغني بالعربية فاسأل هل يعمل المدرّب على نطق الحروف العربية والمقام والزخرفة إضافة إلى التقنية العامة. وإن كنت تغني بالإنجليزية فاسأل عن النطق والأسلوب. ويعمل محمد ناصر بالعربية أو الإنجليزية."),
+  ("h2","ما الذي يجب أن يُريك الدرس التجريبي"),
+  ("p","يجب أن تسمع شيئاً أو شيئين يتغيران في صوتك، حتى لو كانا صغيرين. ويجب أن تفهم السبب. ويجب أن تغادر بتمرين قصير. وإن لم يحدث شيء من ذلك فقد لا يكون التوافق مناسباً."),
+  ("h2","المواعيد والحجز"),
+  ("p","الدروس أونلاين تسهّل الحجز في أوقات تناسبك، ومنها المساء. اسأل كيف تحجز وكيف تؤجل درساً وكم من الإشعار المسبق يلزم، حتى لا تكون هناك مفاجآت."),
+  ("h2","تقنية تساعدك"),
+  ("p","اتصال مستقر وسماعات وغرفة هادئة تفيد أكثر من غيرها. والهاتف على حامل يرى فيه المدرّب تنفسك أفضل من هاتف في يدك."),
+  ("h2","أونلاين أم حضورياً"),
+  ("p","الأونلاين يناسب أغلب الطلاب في مصر وخارجها. ويفضل بعضهم اللقاء، ويدرّب محمد ناصر أيضاً حضورياً في القاهرة بالاتفاق."),
+  ("h2","احذر الوعود الكبيرة"),
+  ("p","الغناء يتحسن بالتدريب المنتظم. والمدرّب الذي يضمن نتيجة في أسابيع قليلة، أو لا يستطيع شرح فائدة التمرين، سبب لتسأل أكثر قبل أن تحجز.")]},
+}
+_pw55=_HW2.write
+class _Cap55:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write55(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw55(s,t)
+    cap=_Cap55(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw55(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s55=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s55 in _DEEP55 and '<p class="cta">' in out:
+        parts=[]
+        for tag,txt in _DEEP55[_s55]["ar" if _a else "en"]:
+            parts.append("<%s>%s</%s>"%(tag,txt,tag))
+        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+    return s.f.write(out)
+_HW2.write=_write55
