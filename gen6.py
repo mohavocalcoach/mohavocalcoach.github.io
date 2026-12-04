@@ -474,3 +474,92 @@ def _write51(s,t):
         out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
     return s.f.write(out)
 _HW2.write=_write51
+
+# --- Depth edit 52: learn piano online for beginners + piano hand independence and voicing (2026-12-04) ---
+_DEEP52={
+"learn-piano-online-for-beginners":{
+ "en":[("h2","Set up the camera so a teacher can help"),
+  ("p","Place the phone or laptop to the side of the keyboard so the camera shows both hands and the keys. A second view from the front of the keyboard, if you can manage it, shows posture. A teacher who sees your hands can correct small habits early."),
+  ("h2","A simple first month"),
+  ("p","Week one is posture, finger numbers, middle C and five-note patterns. Week two adds the full set of white keys and counting four beats. Week three puts the hands together on a very simple tune. Week four adds a short piece you can play from start to end. Go slower if you need to."),
+  ("h2","Learn to count from the start"),
+  ("p","Clap and count out loud before you play. A steady beat matters more than speed, and a student who counts early finds reading rhythm much easier later."),
+  ("h2","Reading music or playing by ear"),
+  ("p","Start with a little of both. Learning to read the notes of the treble and bass clefs gives you freedom later, and playing a tune you know by ear keeps lessons enjoyable. Neither has to wait for the other."),
+  ("h2","Common first problems"),
+  ("p","Tense shoulders and wrists, flat fingers and hurrying are the usual ones. If your hands feel tired, stop and shake them out. Playing should never hurt."),
+  ("h2","How long until it sounds like music"),
+  ("p","Most beginners play a simple tune with both hands within the first weeks of regular short practice. Progress depends on how often you practise, so a small amount every day is better than a long session once a week."),
+  ("h2","Online lessons with Moha"),
+  ("p","Moha teaches piano online in Arabic or English, and in person in Cairo by arrangement. He has 10 years of teaching experience.")],
+ "ar":[("h2","رتّب الكاميرا ليستطيع المدرّس مساعدتك"),
+  ("p","ضع الهاتف أو الحاسوب إلى جانب لوحة المفاتيح بحيث تُظهر الكاميرا اليدين والمفاتيح. ومنظر ثانٍ من أمام لوحة المفاتيح، إن أمكن، يُظهر وضعية الجلوس. والمدرّس الذي يرى يديك يصحح العادات الصغيرة مبكراً."),
+  ("h2","شهر أول بسيط"),
+  ("p","الأسبوع الأول للجلسة وأرقام الأصابع ونغمة الدو الوسطى وأنماط من خمس نغمات. الأسبوع الثاني يضيف المفاتيح البيضاء كاملة وعدّ أربع ضربات. الأسبوع الثالث يجمع اليدين على لحن بسيط جداً. الأسبوع الرابع يضيف مقطوعة قصيرة تعزفها من البداية إلى النهاية. وإن احتجت فاذهب أبطأ."),
+  ("h2","تعلّم العدّ منذ البداية"),
+  ("p","صفّق وعُدّ بصوت عالٍ قبل أن تعزف. الضربة الثابتة أهم من السرعة، والطالب الذي يعدّ مبكراً يجد قراءة الإيقاع أسهل بكثير لاحقاً."),
+  ("h2","قراءة النوتة أم العزف بالأذن"),
+  ("p","ابدأ بقليل من الاثنين. تعلّم قراءة نغمات مفتاحي صول وفا يمنحك حرية لاحقاً، وعزف لحن تعرفه بالأذن يُبقي الدروس ممتعة. ولا يجب أن ينتظر أحدهما الآخر."),
+  ("h2","مشكلات أولى شائعة"),
+  ("p","توتر الكتفين والمعصمين، والأصابع المسطحة، والتعجل هي الأكثر شيوعاً. وإن تعبت يداك فتوقف وانفضهما. العزف يجب ألا يؤلم أبداً."),
+  ("h2","متى يبدو الأمر موسيقى"),
+  ("p","معظم المبتدئين يعزفون لحناً بسيطاً باليدين خلال الأسابيع الأولى من التدريب القصير المنتظم. والتقدم يعتمد على عدد مرات التدرب، فالقليل كل يوم أفضل من جلسة طويلة مرة في الأسبوع."),
+  ("h2","دروس أونلاين مع محمد"),
+  ("p","يدرّس محمد ناصر البيانو أونلاين بالعربية أو الإنجليزية، وحضورياً في القاهرة بالاتفاق. ولديه 10 سنوات من خبرة التدريس.")]},
+"piano-hand-independence-and-voicing":{
+ "en":[("h2","Split the problem into parts"),
+  ("p","When a passage fails, ask what is failing: the left-hand pattern, the right-hand melody, or the moment they meet. Practise the part that fails alone, then put the hands together on only that bar."),
+  ("h2","Left hand first, then quiet"),
+  ("p","Play the accompaniment until it is automatic, then play it softly while the right hand sings over it. If the left hand gets louder when the right hand moves, return to playing it alone at a quiet level."),
+  ("h2","Voicing a chord"),
+  ("p","In a chord, decide which note is the top voice and let it speak a little more than the others. Play the chord several times, changing which finger carries the weight, and listen for the version where the melody note leads."),
+  ("h2","Use the pedal carefully"),
+  ("p","A pedal can hide uneven playing. Practise without it first, then add it and change it with the harmony, listening for blur when two chords mix."),
+  ("h2","Cross-rhythm practice"),
+  ("p","For two against three, count the shared beat aloud and tap the pattern on a table with both hands before going to the keys. Slowly build the rhythm until the hands stop interfering with each other."),
+  ("h2","Record and listen back"),
+  ("p","A short recording on a phone shows the balance better than playing does. Listen for a melody that is buried, an accompaniment that is too heavy and bars where the tempo shifts."),
+  ("h2","A twelve-minute session"),
+  ("p","Three minutes for the left hand alone, three for the right alone, four for both hands slowly on the hard bar and two to play it through and record it. Moha teaches piano online in Arabic or English, and in person in Cairo by arrangement.")],
+ "ar":[("h2","قسّم المشكلة إلى أجزاء"),
+  ("p","حين يفشل مقطع اسأل: ما الذي يفشل؟ نمط اليد اليسرى أم لحن اليد اليمنى أم لحظة التقائهما؟ تدرّب على الجزء الفاشل وحده، ثم اجمع اليدين على ذلك الميزان فقط."),
+  ("h2","اليد اليسرى أولاً ثم بهدوء"),
+  ("p","اعزف المرافقة حتى تصبح تلقائية، ثم اعزفها بصوت خافت بينما تغني اليد اليمنى فوقها. وإن ارتفع صوت اليد اليسرى حين تتحرك اليمنى فارجع إلى عزفها وحدها بمستوى هادئ."),
+  ("h2","توزيع أصوات الجواب"),
+  ("p","في الجواب حدّد أي نغمة هي الصوت العلوي ودعها تُسمَع أكثر قليلاً من غيرها. اعزف الجواب عدة مرات مع تغيير الإصبع الذي يحمل الثقل، واستمع إلى النسخة التي تقود فيها نغمة اللحن."),
+  ("h2","استخدم الدواسة بحذر"),
+  ("p","الدواسة قد تخفي العزف غير المتساوي. تدرّب بدونها أولاً، ثم أضفها وبدّلها مع الهارموني، واستمع إلى التشويش حين يختلط جوابان."),
+  ("h2","تدريب الإيقاعات المتقاطعة"),
+  ("p","في اثنين مقابل ثلاثة، عُدّ الضربة المشتركة بصوت عالٍ وانقر النمط على الطاولة باليدين قبل الانتقال إلى المفاتيح. ابنِ الإيقاع ببطء حتى تتوقف اليدان عن إزعاج إحداهما الأخرى."),
+  ("h2","سجّل واستمع"),
+  ("p","تسجيل قصير على الهاتف يُظهر التوازن أفضل مما يُظهره العزف. استمع إلى لحن مدفون، ومرافقة ثقيلة، وموازين يتغير فيها الإيقاع."),
+  ("h2","جلسة من اثنتي عشرة دقيقة"),
+  ("p","ثلاث دقائق لليد اليسرى وحدها، وثلاث لليمنى وحدها، وأربع لليدين معاً ببطء على الميزان الصعب، ودقيقتان لعزفه كاملاً وتسجيله. ويدرّس محمد ناصر البيانو أونلاين بالعربية أو الإنجليزية، وحضورياً في القاهرة بالاتفاق.")]},
+}
+_pw52=_HW2.write
+class _Cap52:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write52(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw52(s,t)
+    cap=_Cap52(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw52(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s52=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s52 in _DEEP52 and '<p class="cta">' in out:
+        parts=[]
+        for tag,txt in _DEEP52[_s52]["ar" if _a else "en"]:
+            parts.append("<%s>%s</%s>"%(tag,txt,tag))
+        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+    return s.f.write(out)
+_HW2.write=_write52
