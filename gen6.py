@@ -583,3 +583,100 @@ def _both():
     _sm2()
     _split_sitemaps()
 _atexit.register(_both)
+
+
+# --- Batch 54: singing lessons for busy adults + voice coaching for sales and phone calls + running out of breath guide (2026-12-04) ---
+P["singing-lessons-for-busy-adults"]=("Singing Lessons for Busy Adults","دروس غناء للبالغين المشغولين","Singing lessons for busy adults: short, regular and useful","دروس غناء للبالغين المشغولين: قصيرة ومنتظمة ومفيدة",
+ "Singing lessons for busy adults: one-to-one online lessons, ten-minute practice plans and steady progress around work and family, or in person in Cairo by arrangement.",
+ "دروس غناء للبالغين المشغولين: دروس فردية أونلاين، وخطط تدريب من عشر دقائق، وتقدم ثابت بين العمل والأسرة، أو حضورياً في القاهرة بالاتفاق.",
+ ["Many adults want to sing but have a full week. Work, family and travel leave little time, and a long practice routine is the first thing to go. Lessons for busy adults are built around that.",
+  "Practice is short. A plan of ten minutes a day, with a breath exercise, a short warm-up and one phrase from a song, gives more than an hour once a week. Moha sets the plan after the first lesson and changes it as your week changes.",
+  "Lessons are one-to-one and online, so there is no travel. Many students have a lesson from home or from the office in a quiet room, with a phone or laptop and headphones. In person in Cairo is possible by arrangement.",
+  "Every lesson has one clear goal. You leave knowing what to practise and why, and the next lesson starts from what you did. This keeps progress steady even when a week is missed.",
+  "You choose the songs. Singing music you enjoy keeps practice from feeling like another task. Moha works in pop, jazz, musical theatre and soul, and with Arabic songs as well.",
+  "Beginners are welcome, and so are adults who have not sung since school. The first lessons focus on breath, an easy range and finding your own voice.",
+  "Moha has 10 years of teaching experience. Lessons are in Arabic or English."],
+ ["كثير من البالغين يريدون الغناء لكن أسبوعهم ممتلئ. العمل والأسرة والسفر تترك وقتاً قليلاً، وروتين التدريب الطويل أول ما يسقط. ودروس البالغين المشغولين مبنية على ذلك.",
+  "التدريب قصير. خطة من عشر دقائق يومياً، فيها تمرين تنفس وإحماء قصير وعبارة من أغنية، تعطي أكثر من ساعة مرة في الأسبوع. يضع محمد الخطة بعد الدرس الأول ويعدّلها مع تغيّر أسبوعك.",
+  "الدروس فردية وأونلاين، فلا تنقّل. كثير من الطلاب يأخذون الدرس من البيت أو المكتب في غرفة هادئة بهاتف أو حاسوب وسماعات. والدرس الحضوري في القاهرة ممكن بالاتفاق.",
+  "لكل درس هدف واضح واحد. تغادر وأنت تعرف ماذا تتدرب عليه ولماذا، ويبدأ الدرس التالي مما فعلته. وهذا يُبقي التقدم ثابتاً حتى لو فاتك أسبوع.",
+  "أنت تختار الأغاني. غناء موسيقى تحبها يمنع التدريب من أن يصبح مهمة أخرى. ويعمل محمد في البوب والجاز والمسرح الغنائي والسول، ومع الأغاني العربية أيضاً.",
+  "المبتدئون مرحّب بهم، وكذلك البالغون الذين لم يغنّوا منذ المدرسة. تركز الدروس الأولى على التنفس ومدى سهل وإيجاد صوتك الخاص.",
+  "لدى محمد ناصر 10 سنوات من خبرة التدريس. الدروس بالعربية أو الإنجليزية."])
+P["voice-coaching-for-sales-and-phone-calls"]=("Voice Coaching for Sales and Phone Calls","تدريب صوتي للمبيعات والمكالمات الهاتفية","Voice coaching for sales and phone calls: a clear, steady voice","تدريب صوتي للمبيعات والمكالمات الهاتفية: صوت واضح وثابت",
+ "Voice coaching for people who talk on the phone and to clients all day: clarity, pace, warmth, breath and protecting the voice, online or in person in Cairo by arrangement.",
+ "تدريب صوتي لمن يتكلمون في الهاتف ومع العملاء طوال اليوم: الوضوح والإيقاع والدفء والتنفس وحماية الصوت، أونلاين أو حضورياً في القاهرة بالاتفاق.",
+ ["On a call, the voice is all the other person has. A voice that is rushed, flat or tight is heard as nervous or bored, whatever is being said.",
+  "Lessons begin with a recorded call or a read-aloud script. Moha listens for pace, breath, where the voice drops at the end of sentences and where words blur.",
+  "Pace and pauses come first. A short pause before a key point and a slightly slower pace make a message easier to follow and sound more sure.",
+  "Warmth is trained too. A relaxed breath, a soft smile and a little variety in pitch change how a voice is received, even by phone.",
+  "Clarity matters on poor lines and speakers. The work covers consonants, word endings and keeping the voice forward, in Arabic or English.",
+  "Long days of calls tire the voice. Water, short breaks, easy humming and not talking over noise protect it through the week.",
+  "Moha has 10 years of teaching experience and has trained TV presenters and voice-over artists, whose names are not shared. Lessons are online, or in person in Cairo by arrangement."],
+ ["في المكالمة، الصوت هو كل ما لدى الطرف الآخر. والصوت المتعجل أو المسطح أو المشدود يُسمع على أنه توتر أو ملل، أياً كان ما يُقال.",
+  "تبدأ الدروس بمكالمة مسجّلة أو نص تقرؤه بصوت عالٍ. يستمع محمد إلى الإيقاع والتنفس وأين ينخفض الصوت في نهاية الجمل وأين تتداخل الكلمات.",
+  "الإيقاع والوقفات أولاً. وقفة قصيرة قبل نقطة مهمة وإيقاع أبطأ قليلاً يجعلان الرسالة أسهل في المتابعة وأكثر ثقة.",
+  "الدفء يُدرَّب أيضاً. نفَس مسترخٍ وابتسامة خفيفة وقليل من التنوع في الدرجة تغيّر كيف يُستقبل الصوت، حتى عبر الهاتف.",
+  "الوضوح مهم على الخطوط والسماعات الضعيفة. ويشمل العمل الحروف ونهايات الكلمات وإبقاء الصوت أمامياً، بالعربية أو الإنجليزية.",
+  "أيام المكالمات الطويلة تُتعب الصوت. الماء والاستراحات القصيرة والهمهمة الهادئة وعدم الكلام فوق الضجيج تحميه طوال الأسبوع.",
+  "لدى محمد ناصر 10 سنوات من خبرة التدريس، وقد درّب مذيعين تلفزيونيين وفنانين في التعليق الصوتي لا تُذكر أسماؤهم. الدروس أونلاين أو حضورياً في القاهرة بالاتفاق."])
+ART["how-to-stop-running-out-of-breath-when-singing"]=("How to Stop Running Out of Breath When Singing","كيف تتوقف عن نفاد النفَس أثناء الغناء","How to stop running out of breath when singing","كيف تتوقف عن نفاد النفَس أثناء الغناء",
+ "How to stop running out of breath when singing: low breath, slow release, phrasing, where to breathe, posture and simple exercises.",
+ "كيف تتوقف عن نفاد النفَس أثناء الغناء: التنفس المنخفض، والإخراج البطيء، وتقسيم العبارات، ومواضع التنفس، والوقفة، وتمارين بسيطة.",
+ ["Running out of breath in the middle of a phrase is common, and it is rarely about lung size. It usually comes from taking a shallow breath and letting the air out too fast.",
+  "Breathe low and quietly. Let the lower ribs and belly expand as you breathe in, and keep the shoulders still. A loud, high breath is a sign the breath is shallow.",
+  "Release slowly. Practise a long, steady hiss on one breath, and try to keep it even from start to finish. If it is strong at the start and weak at the end, the air is leaving too fast.",
+  "Mark your breaths. Sing the song with a pencil and decide where you will breathe, at the end of a line or at a comma, rather than where you happen to run out. A planned breath is a quick, silent one.",
+  "Do not wait until the tank is empty. Take small top-up breaths at the natural pauses so you never reach the end of a phrase with nothing left.",
+  "Check your posture. A collapsed chest leaves less room for breath. Stand or sit tall with the neck relaxed and the chin level.",
+  "Practise a short routine each day: a few slow breaths in, a steady hiss, then one phrase from a song on a single breath. Moha works on breath in lessons, online or in person in Cairo by arrangement."],
+ ["نفاد النفَس في منتصف العبارة شائع، وقلّما يتعلق بحجم الرئتين. وغالباً يأتي من نفَس ضحل ومن إخراج الهواء بسرعة كبيرة.",
+  "تنفّس منخفضاً وبهدوء. دع الضلوع السفلى والبطن يتسعان عند الشهيق وأبقِ الكتفين ساكنين. النفَس العالي المسموع علامة على أنه ضحل.",
+  "أخرج الهواء ببطء. تدرّب على فحيح طويل ثابت على نفَس واحد، وحاول إبقاءه متساوياً من البداية للنهاية. إن كان قوياً في البداية وضعيفاً في النهاية فالهواء يخرج بسرعة.",
+  "علّم أنفاسك. غنِّ الأغنية بقلم رصاص وحدد أين ستتنفس، في نهاية السطر أو عند الفاصلة، بدل أن تتنفس حيث ينفد الهواء. والنفَس المخطط له سريع وصامت.",
+  "لا تنتظر حتى يفرغ المخزون. خذ أنفاساً صغيرة تعويضية في الوقفات الطبيعية كي لا تصل إلى نهاية العبارة وليس معك شيء.",
+  "افحص وقفتك. الصدر المنهار يترك مساحة أقل للنفَس. قف أو اجلس منتصباً والرقبة مرتخية والذقن مستوية.",
+  "تدرّب كل يوم على روتين قصير: بضعة شهقات بطيئة، وفحيح ثابت، ثم عبارة من أغنية على نفَس واحد. ويعمل محمد ناصر على التنفس في الدروس، أونلاين أو حضورياً في القاهرة بالاتفاق."])
+P["how-to-stop-running-out-of-breath-when-singing"]=ART["how-to-stop-running-out-of-breath-when-singing"]
+_LB_SLUGS|={"singing-lessons-for-busy-adults","voice-coaching-for-sales-and-phone-calls"}
+_REL54={
+"singing-lessons-for-busy-adults":('<p>Related: <a href="/vocal-coach-for-adults/">Vocal coach for adults</a> · <a href="/how-to-practice-singing-every-day/">How to practice singing every day</a> · <a href="/singing-lessons-for-beginners/">Singing lessons for beginners</a></p>','<p>صفحات ذات صلة: <a href="/ar/vocal-coach-for-adults/">مدرب صوت للبالغين</a> · <a href="/ar/how-to-practice-singing-every-day/">كيف تتدرب على الغناء كل يوم</a> · <a href="/ar/singing-lessons-for-beginners/">دروس غناء للمبتدئين</a></p>'),
+"voice-coaching-for-sales-and-phone-calls":('<p>Related: <a href="/voice-coaching-for-presenters/">Voice coaching for presenters</a> · <a href="/public-speaking-voice-coach/">Public speaking voice coach</a> · <a href="/how-to-protect-your-voice-when-you-talk-all-day/">Protect your voice when you talk all day</a></p>','<p>صفحات ذات صلة: <a href="/ar/voice-coaching-for-presenters/">تدريب صوتي للمقدّمين</a> · <a href="/ar/public-speaking-voice-coach/">مدرب صوت للحديث أمام الجمهور</a> · <a href="/ar/how-to-protect-your-voice-when-you-talk-all-day/">كيف تحمي صوتك حين تتكلم طوال اليوم</a></p>'),
+"how-to-stop-running-out-of-breath-when-singing":('<p>Related: <a href="/breathing-techniques-for-singers/">Breathing techniques for singers</a> · <a href="/how-to-warm-up-your-voice/">How to warm up your voice</a> · <a href="/how-to-sing-with-more-power-without-straining/">Sing with more power without straining</a></p>','<p>صفحات ذات صلة: <a href="/ar/breathing-techniques-for-singers/">تمارين التنفس للمغنين</a> · <a href="/ar/how-to-warm-up-your-voice/">كيف تسخّن صوتك قبل الغناء</a> · <a href="/ar/how-to-sing-with-more-power-without-straining/">كيف تغني بقوة أكبر دون إجهاد</a></p>')}
+_XL54={"vocal-coach-for-adults":(' · <a href="/singing-lessons-for-busy-adults/">Singing lessons for busy adults</a>',' · <a href="/ar/singing-lessons-for-busy-adults/">دروس غناء للبالغين المشغولين</a>',"singing-lessons-for-busy-adults/"),
+"public-speaking-voice-coach":(' · <a href="/voice-coaching-for-sales-and-phone-calls/">Voice coaching for sales and phone calls</a>',' · <a href="/ar/voice-coaching-for-sales-and-phone-calls/">تدريب صوتي للمبيعات والمكالمات الهاتفية</a>',"voice-coaching-for-sales-and-phone-calls/"),
+"breathing-techniques-for-singers":(' · <a href="/how-to-stop-running-out-of-breath-when-singing/">Stop running out of breath</a>',' · <a href="/ar/how-to-stop-running-out-of-breath-when-singing/">كيف تتوقف عن نفاد النفَس أثناء الغناء</a>',"how-to-stop-running-out-of-breath-when-singing/")}
+_pw54=_HW2.write
+class _Cap54:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write54(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw54(s,t)
+    cap=_Cap54(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw54(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s54=_pth[:-11] if _pth.endswith("/index.html") else ""
+    _has=("Related:" in out) or ("صفحات ذات صلة" in out)
+    if _s54 in _REL54 and not _has:
+        _en,_ar=_REL54[_s54]
+        out=out.replace("</main>",(_ar if _a else _en)+"</main>",1)
+    elif _s54 in _XL54 and _has and _XL54[_s54][2] not in out:
+        _x=_XL54[_s54][1 if _a else 0]
+        _i=out.find("</p>",max(out.rfind("Related:"),out.rfind("صفحات ذات صلة")))
+        if _i>0:
+            out=out[:_i]+_x+out[_i:]
+    if _s54 in ("singing-lessons-for-busy-adults","voice-coaching-for-sales-and-phone-calls"):
+        out=out.replace("From $20 per hour internationally, 600 EGP per hour in Egypt and 50 AED or SAR per hour in the Gulf.","Ask for the current rate when you book.")
+        out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
+    return s.f.write(out)
+_HW2.write=_write54
