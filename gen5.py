@@ -498,3 +498,91 @@ def _write43(s,t):
         out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
     return s.f.write(out)
 _HW2.write=_write43
+
+# --- Depth edit 44: pitch accuracy exercises + vibrato and sustained notes get real sections (2026-12-04) ---
+_DEEP44={
+"pitch-accuracy-exercises-for-singers":{
+ "en":[("h2","Flat, sharp and wandering are different problems"),
+  ("p","Singing flat usually points to low energy or too little breath, and singing sharp to pushing or tension. Drifting during a long note points to breath that is not steady. Naming which one you do is half the fix, because each has a different exercise."),
+  ("h2","Match, then hold"),
+  ("p","Play a note, sing it, and hold it for four seconds while listening for beating, the slow wobble you hear when two close pitches rub together. When the wobble stops, you have matched it. Do this on five notes in your comfortable range before moving outside it."),
+  ("h2","Small steps before big leaps"),
+  ("p","Practise a half step and a whole step up and down from a held note, then a third, then a fifth. Leaps are where most intonation is lost, and the usual mistake is to aim for the new note while still thinking about the old one. Hear the target in your head before you sing it."),
+  ("h2","Inner hearing"),
+  ("p","Sing a note, then hear the next one silently before singing it. A singer who can imagine the pitch accurately lands on it more often than one who relies on feeling the throat. Check the result against an instrument afterwards, not before."),
+  ("h2","Vowels and pitch"),
+  ("p","Pitch often slips when the vowel changes. Sing the same note on ah, eh, ee, oh and oo and listen for one that sits lower or higher than the rest. That vowel is the one to practise slowly."),
+  ("h2","Tuner apps: useful, with limits"),
+  ("p","A tuner shows what you did, which is useful for checking, but it can teach you to watch the screen instead of listening. Use it after a phrase, not during it, and trust the drone for the way notes sit against each other."),
+  ("h2","Maqam and small intervals"),
+  ("p","Arabic singing uses intervals that are not on a piano, so a keyboard is only a rough reference. A drone on the tonic and listening to the sound of each degree against it is the reliable method, and a teacher who works in maqam can say whether a note is where it belongs.")],
+ "ar":[("h2","النشاز نزولاً وصعوداً والتذبذب مشاكل مختلفة"),
+  ("p","الغناء أخفض من النغمة يشير عادةً إلى طاقة منخفضة أو هواء قليل، والأعلى منها إلى دفع أو توتر. والانجراف أثناء النغمة الطويلة يشير إلى هواء غير ثابت. وتسمية ما تفعله نصف الحل، لأن لكل منها تمريناً مختلفاً."),
+  ("h2","طابق ثم أمسك"),
+  ("p","اعزف نغمة، وغنّها، وأمسكها أربع ثوانٍ وأنت تصغي إلى الارتجاف، وهو التموج البطيء الذي تسمعه حين تحتك نغمتان متقاربتان. وحين يتوقف التموج تكون قد طابقتها. افعل ذلك على خمس نغمات في مداك المريح قبل الخروج منه."),
+  ("h2","خطوات صغيرة قبل القفزات الكبيرة"),
+  ("p","تدرّب على نصف بعد وبعد كامل صعوداً ونزولاً من نغمة ممسوكة، ثم الثالثة، ثم الخامسة. القفزات هي موضع ضياع معظم الدقة، والخطأ المعتاد أن تصوّب نحو النغمة الجديدة وأنت لا تزال تفكر في القديمة. اسمع الهدف في رأسك قبل أن تغنّيه."),
+  ("h2","السمع الداخلي"),
+  ("p","غنِّ نغمة، ثم اسمع التالية صامتاً قبل أن تغنّيها. المغني الذي يتخيل الدرجة بدقة يصيبها أكثر ممن يعتمد على إحساس الحنجرة. وتحقق من النتيجة على آلة بعد الغناء لا قبله."),
+  ("h2","الحروف المتحركة والدرجة"),
+  ("p","كثيراً ما تنزلق الدرجة حين يتغير الحرف. غنِّ النغمة نفسها على آ وإ وإي وأو وأو ولاحظ أيها يقع أخفض أو أعلى من الباقي. ذلك الحرف هو الذي يستحق التدرب عليه ببطء."),
+  ("h2","تطبيقات الضبط: مفيدة بحدود"),
+  ("p","يُظهر المضبط ما فعلته، وهذا مفيد للتحقق، لكنه قد يعلّمك مراقبة الشاشة بدل الإصغاء. استخدمه بعد العبارة لا أثناءها، وثق بالنغمة الممسوكة (الدرون) في معرفة كيف تقع النغمات بعضها من بعض."),
+  ("h2","المقام والمسافات الصغيرة"),
+  ("p","الغناء العربي يستخدم مسافات ليست على البيانو، فالكيبورد مرجع تقريبي فقط. والدرون على الأساس والإصغاء إلى صوت كل درجة أمامه هو الطريقة الموثوقة، والمدرّس الذي يعمل في المقام يستطيع القول هل النغمة في مكانها.")]},
+"vibrato-and-sustained-notes-for-singers":{
+ "en":[("h2","What vibrato is and is not"),
+  ("p","Natural vibrato is a regular, small movement in pitch, usually a little under a semitone wide, at a speed that is fairly consistent from singer to singer. It comes from a free voice and steady breath, which is why trying to make it by hand rarely works."),
+  ("h2","Why a straight note comes first"),
+  ("p","A singer who cannot hold a steady pitch cannot tell vibrato from drifting. Sing one comfortable note on ah at an even volume and check on a recording that the pitch stays where you put it. A straight tone is also a useful colour in its own right, so it is not a lesser skill."),
+  ("h2","Breath that does not push"),
+  ("p","Sustained notes fail most often because the breath is spent too quickly at the start. Aim for a steady flow rather than a big push. If the note gets louder and sharper in the first second and then dies, the push was too big."),
+  ("h2","Jaw, tongue and neck"),
+  ("p","Tension in the jaw or the root of the tongue stops the voice moving freely. Check in a mirror: the jaw should hang loose, the tongue should rest and the neck should stay long. Gentle yawning before the exercise often releases what the mirror shows."),
+  ("h2","Exercises that help"),
+  ("p","Sing a long note and let a gentle pulse of breath ride on it, slowly and evenly. Then repeat on different vowels and in different parts of your range. The goal is a movement you can allow rather than operate."),
+  ("h2","Straight tone and vibrato in style"),
+  ("p","Different styles use vibrato differently. Pop and jazz singers often use a straight tone and add vibrato at the ends of phrases, and classical singers use it more continuously. Choose by the music, and be able to do both."),
+  ("h2","When vibrato is a problem"),
+  ("p","A very fast, tight shake or a very wide, slow wobble usually comes from tension or too much pressure, not from the voice being bad. Reduce the push, relax the jaw and the tongue, and check again. If it stays, a teacher can hear what is happening. Moha teaches this online, or in person in Cairo by arrangement.")],
+ "ar":[("h2","ما هو الفيبراتو وما ليس هو"),
+  ("p","الفيبراتو الطبيعي حركة صغيرة منتظمة في الدرجة، وعادةً أقل من نصف بعد عرضاً، بسرعة متقاربة نسبياً بين المغنين. وهو ينبع من صوت حر وهواء ثابت، ولهذا نادراً ما ينجح صنعه باليد."),
+  ("h2","لماذا تأتي النغمة المستقيمة أولاً"),
+  ("p","المغني الذي لا يستطيع إمساك درجة ثابتة لا يميّز الفيبراتو من الانجراف. غنِّ نغمة مريحة على آ بصوت متساوٍ وتحقق في تسجيل أن الدرجة تبقى حيث وضعتها. والصوت المستقيم لون مفيد بحد ذاته، فليس مهارة أقل."),
+  ("h2","هواء لا يدفع"),
+  ("p","تفشل النغمات الممتدة غالباً لأن الهواء يُستهلك بسرعة في البداية. اهدف إلى تدفق ثابت لا إلى دفعة كبيرة. فإن ارتفع الصوت وعلا في الثانية الأولى ثم مات، فالدفعة كانت كبيرة."),
+  ("h2","الفك واللسان والرقبة"),
+  ("p","التوتر في الفك أو جذر اللسان يمنع الصوت من الحركة الحرة. تحقق في المرآة: الفك مرتخٍ، واللسان مستريح، والرقبة طويلة. والتثاؤب اللطيف قبل التمرين كثيراً ما يحرر ما تُظهره المرآة."),
+  ("h2","تمارين تساعد"),
+  ("p","غنِّ نغمة طويلة واترك نبضة هواء لطيفة تركبها، ببطء وبانتظام. ثم كرر على حروف مختلفة وفي أجزاء مختلفة من مداك. الهدف حركة تسمح بها لا تشغّلها."),
+  ("h2","الصوت المستقيم والفيبراتو بحسب الأسلوب"),
+  ("p","تستخدم الأساليب المختلفة الفيبراتو بشكل مختلف. مغنو البوب والجاز كثيراً ما يستخدمون صوتاً مستقيماً ويضيفون الفيبراتو في نهايات العبارات، والكلاسيكيون يستخدمونه بشكل أكثر استمراراً. اختر بحسب الموسيقى، وكن قادراً على الاثنين."),
+  ("h2","حين يكون الفيبراتو مشكلة"),
+  ("p","الهزّة السريعة الضيقة جداً أو التموج البطيء الواسع جداً تأتي عادةً من التوتر أو الضغط الزائد، لا من أن الصوت سيئ. خفّف الدفع، وأرخِ الفك واللسان، وتحقق مرة أخرى. فإن بقيت فالمدرّس يستطيع أن يسمع ما يحدث. ويدرّس محمد ناصر ذلك أونلاين أو حضورياً في القاهرة بالاتفاق.")]}}
+_pw44=_HW2.write
+class _Cap44:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write44(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw44(s,t)
+    cap=_Cap44(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw44(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s44=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s44 in _DEEP44 and '<p class="cta">' in out:
+        parts=[]
+        for tag,txt in _DEEP44[_s44]["ar" if _a else "en"]:
+            parts.append("<%s>%s</%s>"%(tag,txt,tag))
+        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+    return s.f.write(out)
+_HW2.write=_write44
