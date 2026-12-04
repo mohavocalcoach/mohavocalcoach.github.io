@@ -284,3 +284,96 @@ def _write49(s,t):
         out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
     return s.f.write(out)
 _HW2.write=_write49
+
+# --- Depth edit 50: clean chord changes/barre + choosing an online singing teacher (2026-12-04) ---
+_DEEP50={
+"guitar-clean-chord-changes-and-barre-chords":{
+ "en":[("h2","Find the slowest speed that is clean"),
+  ("p","Choose a tempo where the change is clean every time, even if it feels embarrassingly slow. Raise it a little only after five clean changes in a row. Speed built on mistakes is hard to undo."),
+  ("h2","Shape the hand before you land"),
+  ("p","Let the fingers form the next chord in the air, just above the strings, and then drop them together. Many players move one finger at a time, which is why the change is slow. Think of the chord as one shape."),
+  ("h2","Use the fingers that stay"),
+  ("p","Some chord pairs share a finger or a string. Keep that finger down, or let it slide, and move only the others. This cuts the distance the hand has to travel and keeps the change smooth."),
+  ("h2","Barre chords: where the finger sits"),
+  ("p","Place the barre finger close to the fret, not in the middle of the space, and turn it slightly onto its bony edge. Keep the thumb behind the neck, roughly opposite the middle finger, and relax the shoulder. Check each string one at a time and note which one is dead, because it tells you what to adjust."),
+  ("h2","Build strength in short rounds"),
+  ("p","Press for a few seconds, release, shake the hand out and repeat. Three or four short rounds a day work better than one long, painful one. Stop if there is sharp pain or tingling."),
+  ("h2","A ten-minute routine"),
+  ("p","Two minutes of a chord pair without strumming, three minutes with slow strums, three minutes of barre shape checks and two minutes playing a simple progression with a steady beat. Use a metronome or a slow track."),
+  ("h2","Common problems"),
+  ("p","A buzzing string usually means the finger is too far from the fret or not pressing at its tip. A muted string means another finger is touching it. A late change means the hand starts moving on the beat instead of just before it.")],
+ "ar":[("h2","ابحث عن أبطأ سرعة نظيفة"),
+  ("p","اختر سرعة يكون فيها التبديل نظيفاً في كل مرة، حتى لو بدت بطيئة جداً. ارفعها قليلاً فقط بعد خمس مرات نظيفة متتالية. السرعة المبنية على الأخطاء يصعب تصحيحها."),
+  ("h2","شكّل اليد قبل الهبوط"),
+  ("p","دع الأصابع تكوّن الجواب التالي في الهواء فوق الأوتار مباشرة، ثم أنزلها معاً. كثير من العازفين ينقلون إصبعاً واحداً في كل مرة، ولهذا يكون التبديل بطيئاً. فكّر في الجواب كشكل واحد."),
+  ("h2","استخدم الأصابع الثابتة"),
+  ("p","بعض أزواج الأجوبة تشترك في إصبع أو وتر. أبقِ هذا الإصبع مضغوطاً أو دعه ينزلق، وحرّك الباقي فقط. هذا يقلل المسافة التي تقطعها اليد ويجعل التبديل سلساً."),
+  ("h2","جواب الباري: موضع الإصبع"),
+  ("p","ضع إصبع الباري قريباً من الحاجز المعدني لا في منتصف المسافة، وأمِله قليلاً على حافته الصلبة. أبقِ الإبهام خلف الزند تقريباً مقابل الإصبع الوسطى، واسترخِ في الكتف. افحص الأوتار واحداً واحداً ولاحظ أيها ميت، فهذا يدلك على ما تعدّله."),
+  ("h2","ابنِ القوة بجولات قصيرة"),
+  ("p","اضغط بضع ثوانٍ ثم أرخِ وانفض اليد وكرر. ثلاث أو أربع جولات قصيرة في اليوم أفضل من جولة طويلة مؤلمة. توقف إن شعرت بألم حاد أو تنميل."),
+  ("h2","روتين من عشر دقائق"),
+  ("p","دقيقتان لزوج من الأجوبة دون عزف، وثلاث دقائق بضربات بطيئة، وثلاث دقائق لفحص شكل الباري، ودقيقتان لتتابع بسيط بإيقاع ثابت. استخدم مترونوم أو مقطعاً بطيئاً."),
+  ("h2","مشكلات شائعة"),
+  ("p","الوتر الطنان يعني غالباً أن الإصبع بعيد عن الحاجز أو لا يضغط بطرفه. والوتر الميت يعني أن إصبعاً آخر يلمسه. والتبديل المتأخر يعني أن اليد تبدأ الحركة على الضربة بدل قبلها بقليل.")]},
+"how-to-choose-an-online-singing-teacher":{
+ "en":[("h2","Questions to ask before the first lesson"),
+  ("p","What will we work on in the first lesson? How do you teach someone with my level and goals? How long are lessons and how do we book or move one? A clear answer to these tells you more than a long biography."),
+  ("h2","What a good first lesson feels like"),
+  ("p","The teacher listens to you sing or speak, asks what you want, explains one or two things you can fix and gives you a short exercise to practise. You should leave knowing what to do tomorrow."),
+  ("h2","Signs to be careful about"),
+  ("p","Be careful if a teacher promises a fixed result in a fixed number of weeks, pushes you to pay for a long package before you have met, cannot explain what an exercise is for, or tells you to sing through pain. Singing should not hurt."),
+  ("h2","Check the technical side"),
+  ("p","Ask which app is used and whether sound quality is good enough to hear detail. Headphones help you hear the teacher, and a phone or laptop placed so the teacher can see your posture and breathing helps the teacher hear and see you."),
+  ("h2","Style and language"),
+  ("p","Not every teacher works in every style. Ask whether they teach the kind of music you want to sing, and in the language you think in. Moha works in pop, jazz, musical theatre and soul, in Arabic or English."),
+  ("h2","How progress is tracked"),
+  ("p","A good teacher gives you notes after each lesson, or a recording, and returns to them in the next one. Ask how that works. Progress in singing is slow and steady, and a record of it keeps you motivated."),
+  ("h2","Online or in person"),
+  ("p","Online lessons suit most students and save travel. Some students prefer to meet, and Moha also teaches in person in Cairo by arrangement."),
+  ("h2","Trust your own ear"),
+  ("p","After a few lessons, ask yourself if you sound easier and clearer and whether you understand what you are practising. If the answer is yes, the fit is good.")],
+ "ar":[("h2","أسئلة قبل الدرس الأول"),
+  ("p","ماذا سنعمل في الدرس الأول؟ كيف تدرّس من في مستواي وأهدافي؟ كم مدة الدرس وكيف نحجز أو نؤجل؟ الإجابة الواضحة عن هذه الأسئلة تخبرك أكثر من سيرة ذاتية طويلة."),
+  ("h2","كيف يبدو الدرس الأول الجيد"),
+  ("p","يستمع المدرّس إليك وأنت تغني أو تتحدث، ويسأل عما تريد، ويشرح لك شيئاً أو شيئين يمكن إصلاحهما، ويعطيك تمريناً قصيراً. يجب أن تغادر وأنت تعرف ماذا تفعل غداً."),
+  ("h2","علامات تستدعي الحذر"),
+  ("p","احذر إن وعدك المدرّس بنتيجة ثابتة في عدد ثابت من الأسابيع، أو دفعك لدفع باقة طويلة قبل أن تلتقيا، أو عجز عن شرح فائدة التمرين، أو طلب منك الغناء رغم الألم. الغناء لا يجب أن يؤلم."),
+  ("h2","افحص الجانب التقني"),
+  ("p","اسأل عن التطبيق المستخدم وهل جودة الصوت كافية لسماع التفاصيل. سماعات الأذن تساعدك على سماع المدرّس، ووضع الهاتف أو الحاسوب بحيث يرى المدرّس وقفتك وتنفسك يساعده على السمع والرؤية."),
+  ("h2","الأسلوب واللغة"),
+  ("p","ليس كل مدرّس يعمل في كل الأساليب. اسأل هل يدرّس النوع الذي تريد غناءه وباللغة التي تفكر بها. ويعمل محمد ناصر في البوب والجاز والمسرح الغنائي والسول، بالعربية أو الإنجليزية."),
+  ("h2","كيف يُتابَع التقدم"),
+  ("p","المدرّس الجيد يعطيك ملاحظات بعد كل درس أو تسجيلاً ويعود إليها في الدرس التالي. اسأل كيف يتم ذلك. التقدم في الغناء بطيء وثابت، وسجل له يبقيك متحمساً."),
+  ("h2","أونلاين أم حضورياً"),
+  ("p","الدروس أونلاين تناسب أغلب الطلاب وتوفر عناء التنقل. ويفضل بعض الطلاب اللقاء، ويدرّب محمد ناصر أيضاً حضورياً في القاهرة بالترتيب المسبق."),
+  ("h2","ثق بأذنك"),
+  ("p","بعد بضعة دروس اسأل نفسك هل صار صوتك أسهل وأوضح وهل تفهم ما تتدرب عليه. إن كان الجواب نعم فالتوافق جيد.")]},
+}
+_pw50=_HW2.write
+class _Cap50:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write50(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw50(s,t)
+    cap=_Cap50(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw50(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s50=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s50 in _DEEP50 and '<p class="cta">' in out:
+        parts=[]
+        for tag,txt in _DEEP50[_s50]["ar" if _a else "en"]:
+            parts.append("<%s>%s</%s>"%(tag,txt,tag))
+        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+    return s.f.write(out)
+_HW2.write=_write50
