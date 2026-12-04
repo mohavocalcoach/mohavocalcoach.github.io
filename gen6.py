@@ -1376,3 +1376,76 @@ def _write62(s,t):
         out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
     return s.f.write(out)
 _HW2.write=_write62
+
+# --- Depth edit 63: how to sing with a cold + how to memorise lyrics ---
+_DEEP63={
+"how-to-sing-with-a-cold":{
+ "en":[("h2","Decide whether to sing at all"),
+  ("p","A light head cold with a clear throat is different from a sore, hoarse or painful throat. If singing hurts or your voice is hoarse, rest it. Pushing a swollen voice can make a short illness last longer."),
+  ("h2","Keep the warm-up short and easy"),
+  ("p","Use gentle humming and soft slides in the middle of your range. Do not test the top or bottom. If the voice does not respond after a few minutes, stop."),
+  ("h2","Do not force volume"),
+  ("p","A cold changes how you hear yourself, and it is tempting to push. Use a microphone if there is one, sing a little lower or lighter, and keep the breath easy."),
+  ("h2","Choose lighter material"),
+  ("p","If you must sing, pick songs that sit in the comfortable middle of your range and avoid long, loud or high phrases. A key change can help for a few days."),
+  ("h2","Rest and see a doctor if it lingers"),
+  ("p","Drink water, sleep and talk less. If hoarseness lasts for more than a couple of weeks, see a doctor. Moha can help you plan practice around a recovering voice, online or in person in Cairo by arrangement.")],
+ "ar":[("h2","قرر هل تغني أصلاً"),
+  ("p","نزلة برد خفيفة مع حلق سليم تختلف عن حلق مؤلم أو بحّة أو ألم. إن كان الغناء يؤلم أو كان الصوت مبحوحاً فأرحه. دفع صوت متورم قد يطيل مرضاً قصيراً."),
+  ("h2","اجعل الإحماء قصيراً وسهلاً"),
+  ("p","استخدم همهمة لطيفة وانزلاقات ناعمة في وسط مداك. لا تختبر الأعلى ولا الأخفض. وإن لم يستجب الصوت بعد دقائق فتوقف."),
+  ("h2","لا تفرض مستوى الصوت"),
+  ("p","نزلة البرد تغيّر طريقة سماعك لنفسك ومن المغري أن تدفع. استخدم ميكروفوناً إن وُجد، وغنِّ أخفض أو أخف قليلاً، وأبقِ النفَس سهلاً."),
+  ("h2","اختر مادة أخف"),
+  ("p","إن كان لا بد من الغناء فاختر أغاني تقع في وسط مداك المريح وتجنب العبارات الطويلة أو العالية أو القوية. وتغيير المقام قد ينفع لبضعة أيام."),
+  ("h2","الراحة ومراجعة الطبيب إن طال الأمر"),
+  ("p","اشرب الماء ونم وتكلم أقل. وإن استمرت البحة أكثر من أسبوعين فراجع طبيباً. ويستطيع محمد ناصر مساعدتك في تخطيط التدريب حول صوت يتعافى، أونلاين أو حضورياً في القاهرة بالاتفاق.")]},
+"how-to-memorise-lyrics":{
+ "en":[("h2","Understand the story first"),
+  ("p","Read the lyrics as a short story before you try to memorise them. Words that follow a meaning are easier to remember than a list of lines."),
+  ("h2","Learn in small chunks"),
+  ("p","Take two lines at a time. Say them, sing them, then add the next two. Go back to the start of the section each time so the chain stays connected."),
+  ("h2","Link the words to the melody"),
+  ("p","Sing the lines on the melody from the start. The tune acts as a cue for the words, and learning them together is faster than learning the words alone."),
+  ("h2","Test yourself without the page"),
+  ("p","Cover the lyrics and sing from memory, then check. The lines you miss are the ones to repeat. Looking at the page too early hides what you do not yet know."),
+  ("h2","Leave it and return"),
+  ("p","Practise for a short time, rest, then come back later in the day and the next day. Moha helps singers prepare songs, online or in person in Cairo by arrangement.")],
+ "ar":[("h2","افهم القصة أولاً"),
+  ("p","اقرأ الكلمات كقصة قصيرة قبل أن تحاول حفظها. الكلمات التي تتبع معنى أسهل تذكراً من قائمة أسطر."),
+  ("h2","تعلّم على دفعات صغيرة"),
+  ("p","خذ سطرين في كل مرة. قلهما وغنِّهما ثم أضف السطرين التاليين. وارجع إلى بداية المقطع في كل مرة لتبقى السلسلة متصلة."),
+  ("h2","اربط الكلمات باللحن"),
+  ("p","غنِّ الأسطر على اللحن منذ البداية. اللحن يعمل كإشارة للكلمات، وتعلمهما معاً أسرع من تعلم الكلمات وحدها."),
+  ("h2","اختبر نفسك دون الورقة"),
+  ("p","غطِّ الكلمات وغنِّ من الذاكرة ثم تحقق. الأسطر التي نسيتها هي التي تكررها. النظر إلى الورقة مبكراً يخفي ما لا تعرفه بعد."),
+  ("h2","اتركها وعد إليها"),
+  ("p","تدرب لوقت قصير ثم ارتح وعد لاحقاً في اليوم وفي اليوم التالي. ويساعد محمد ناصر المغنين في تحضير الأغاني، أونلاين أو حضورياً في القاهرة بالاتفاق.")]},
+}
+_pw63=_HW2.write
+class _Cap63:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write63(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw63(s,t)
+    cap=_Cap63(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw63(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s63=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s63 in _DEEP63 and '<p class="cta">' in out:
+        parts=[]
+        for tag,txt in _DEEP63[_s63]["ar" if _a else "en"]:
+            parts.append("<%s>%s</%s>"%(tag,txt,tag))
+        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+    return s.f.write(out)
+_HW2.write=_write63
