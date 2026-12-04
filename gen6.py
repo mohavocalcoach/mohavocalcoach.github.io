@@ -769,3 +769,96 @@ def _write55(s,t):
         out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
     return s.f.write(out)
 _HW2.write=_write55
+
+# --- Batch 56: guitar for singers + piano lessons for busy adults + how to sing in tune guide (2026-12-04) ---
+P["guitar-for-singers"]=("Guitar for Singers","جيتار للمغنين","Guitar for singers: accompany yourself with a few clean chords","جيتار للمغنين: رافق نفسك بأجوبة قليلة نظيفة",
+ "Guitar lessons for singers: simple chords, steady strumming and singing while you play, online or in person in Cairo by arrangement.",
+ "دروس جيتار للمغنين: أجوبة بسيطة وضربات منتظمة والغناء أثناء العزف، أونلاين أو حضورياً في القاهرة بالاتفاق.",
+ ["A singer who can play a few chords can practise anywhere, write simple songs and sing without a backing track. The guitar does not have to be advanced. A handful of clean chords and a steady strum go a long way.",
+  "Lessons start with the songs you want to sing. Moha picks the easiest set of chords that fits your key, and a few common shapes cover a large number of songs.",
+  "Strumming comes next. A simple down-up pattern that stays steady is more useful than a complicated one that speeds up. Lessons practise the pattern alone before the voice joins it.",
+  "Then the two parts come together. You play the chords and speak the words in rhythm first, then sing. If the hands and voice fight, we slow down and separate them again.",
+  "Key matters for a singer. A song in the wrong key strains the voice, so lessons also cover how to move a song to a key that suits you and the chord shapes that go with it.",
+  "Moha teaches guitar and singing together, which helps when the two need to work as one. Lessons are in Arabic or English, online or in person in Cairo by arrangement. He has 10 years of teaching experience."],
+ ["المغني الذي يعزف بضعة أجوبة يستطيع التدرب في أي مكان وكتابة أغانٍ بسيطة والغناء دون موسيقى مرافقة. ولا يلزم أن يكون الجيتار متقدماً. حفنة من الأجوبة النظيفة وضربة ثابتة تكفي لمسافة طويلة.",
+  "تبدأ الدروس من الأغاني التي تريد غناءها. يختار محمد أسهل مجموعة أجوبة تناسب مقامك، وبضعة أشكال شائعة تغطي عدداً كبيراً من الأغاني.",
+  "ثم الضرب. نمط بسيط نزول وصعود يبقى ثابتاً أنفع من نمط معقد يتسارع. وتتدرب الدروس على النمط وحده قبل أن ينضم الصوت.",
+  "ثم يجتمع الجزءان. تعزف الأجوبة وتقول الكلمات بإيقاع أولاً ثم تغني. وإن تعارضت اليدان مع الصوت أبطأنا وفصلناهما من جديد.",
+  "الطبقة مهمة للمغني. الأغنية في مقام غير مناسب ترهق الصوت، لذا تشمل الدروس كيف تنقل أغنية إلى مقام يناسبك وأشكال الأجوبة المناسبة له.",
+  "يدرّس محمد ناصر الجيتار والغناء معاً، وهذا يفيد حين يجب أن يعملا كشيء واحد. الدروس بالعربية أو الإنجليزية، أونلاين أو حضورياً في القاهرة بالاتفاق. ولديه 10 سنوات من خبرة التدريس."])
+P["piano-lessons-for-busy-adults"]=("Piano Lessons for Busy Adults","دروس بيانو للبالغين المشغولين","Piano lessons for busy adults: short practice that adds up","دروس بيانو للبالغين المشغولين: تدريب قصير يتراكم",
+ "Piano lessons for busy adults: one-to-one online lessons, fifteen-minute practice plans and steady progress around work and family, or in person in Cairo by arrangement.",
+ "دروس بيانو للبالغين المشغولين: دروس فردية أونلاين، وخطط تدريب من خمس عشرة دقيقة، وتقدم ثابت بين العمل والأسرة، أو حضورياً في القاهرة بالاتفاق.",
+ ["Many adults start piano with good intentions and stop when the week fills up. Lessons for busy adults are built to survive that, with short practice and clear goals.",
+  "Fifteen focused minutes a day beats a long session once a week. A plan has three parts: a warm-up with five-note patterns, one short piece section, and a few minutes of counting or reading. Moha sets the plan and adjusts it as your schedule changes.",
+  "Lessons are one-to-one and online, so there is no travel. A keyboard at home is enough to begin, and a phone or laptop on a stand lets the teacher see your hands and posture. In person in Cairo is possible by arrangement.",
+  "Each lesson has one main goal, and you leave knowing what to practise. If a week is missed, the next lesson picks up from where you were without pressure.",
+  "You choose the music. Playing pieces you like keeps you coming back to the keyboard, and Moha chooses arrangements that fit your level.",
+  "Beginners and adults returning after years away are both welcome. Moha has 10 years of teaching experience. Lessons are in Arabic or English."],
+ ["كثير من البالغين يبدأون البيانو بنية صادقة ويتوقفون حين يمتلئ الأسبوع. ودروس البالغين المشغولين مبنية لتصمد أمام ذلك، بتدريب قصير وأهداف واضحة.",
+  "خمس عشرة دقيقة مركزة يومياً أفضل من جلسة طويلة مرة في الأسبوع. والخطة من ثلاثة أجزاء: إحماء بأنماط من خمس نغمات، ومقطع قصير من قطعة، وبضع دقائق من العدّ أو القراءة. يضع محمد الخطة ويعدّلها مع تغيّر جدولك.",
+  "الدروس فردية وأونلاين، فلا تنقّل. لوحة مفاتيح في البيت تكفي للبداية، وهاتف أو حاسوب على حامل يتيح للمدرّس رؤية يديك ووضعيتك. والدرس الحضوري في القاهرة ممكن بالاتفاق.",
+  "لكل درس هدف رئيسي واحد، وتغادر وأنت تعرف ماذا تتدرب عليه. وإن فاتك أسبوع، يبدأ الدرس التالي من حيث كنت دون ضغط.",
+  "أنت تختار الموسيقى. عزف قطع تحبها يعيدك إلى لوحة المفاتيح، ويختار محمد توزيعات تناسب مستواك.",
+  "المبتدئون والبالغون العائدون بعد سنوات كلهم مرحّب بهم. لدى محمد ناصر 10 سنوات من خبرة التدريس. الدروس بالعربية أو الإنجليزية."])
+ART["how-to-sing-in-tune"]=("How to Sing in Tune","كيف تغني بدرجة صحيحة","How to sing in tune","كيف تغني بدرجة صحيحة",
+ "How to sing in tune: listening first, matching single notes, breath, relaxed posture, slow practice and recording yourself.",
+ "كيف تغني بدرجة صحيحة: الاستماع أولاً، ومطابقة النغمة الواحدة، والتنفس، والوقفة المرتخية، والتدريب البطيء، وتسجيل نفسك.",
+ ["Singing in tune is a skill, and most people can improve it. It depends on listening, on a steady breath and on a relaxed body, more than on talent.",
+  "Listen before you sing. Play a note on a piano or an app, hold it in your mind and then sing it. If you cannot hear the target clearly, you cannot match it, so slow listening comes first.",
+  "Match single notes. Sing one note at a time against a steady sound and adjust until the two sound like one. Move up or down by a step only when the first note is steady.",
+  "Support the note with a steady breath. A shaky breath makes the pitch wobble, and a note that starts well can sag by the end. Breathe low and let the air flow evenly.",
+  "Relax the jaw, neck and shoulders. Tension in the throat often makes notes sharp or flat, and a loose jaw is easier to correct than a tight one.",
+  "Practise slowly with a reference. Sing simple scales or a short phrase with a piano or a drone, and stop when a note is off to find the cause before you move on.",
+  "Record yourself and listen back. Your own voice sounds different from outside, and a recording shows where the pitch drifts. Moha works on this in lessons, online or in person in Cairo by arrangement."],
+ ["الغناء بدرجة صحيحة مهارة، ومعظم الناس يستطيعون تحسينها. وهي تعتمد على الاستماع والنفَس الثابت والجسم المرتخي أكثر مما تعتمد على الموهبة.",
+  "استمع قبل أن تغني. اعزف نغمة على بيانو أو تطبيق، واحتفظ بها في ذهنك ثم غنِّها. فإن لم تسمع الهدف بوضوح لم تستطع مطابقته، لذا الاستماع البطيء أولاً.",
+  "طابق نغمة واحدة. غنِّ نغمة واحدة مقابل صوت ثابت وعدّل حتى يبدو الصوتان واحداً. وتحرك درجة صعوداً أو نزولاً فقط حين تثبت النغمة الأولى.",
+  "ادعم النغمة بنفَس ثابت. النفَس المرتجف يجعل الدرجة تهتز، والنغمة التي تبدأ جيداً قد تهبط بنهايتها. تنفّس منخفضاً ودع الهواء يتدفق بانتظام.",
+  "أرخِ الفك والرقبة والكتفين. التوتر في الحلق كثيراً ما يجعل النغمات عالية أو منخفضة، والفك المرتخي أسهل تصحيحاً من المشدود.",
+  "تدرّب ببطء مع مرجع. غنِّ سلالم بسيطة أو عبارة قصيرة مع بيانو أو نغمة ممتدة، وتوقف حين تكون نغمة غير صحيحة لتعرف السبب قبل أن تنتقل.",
+  "سجّل نفسك واستمع. صوتك يبدو مختلفاً من الخارج، والتسجيل يُظهر أين تنحرف الدرجة. ويعمل محمد ناصر على ذلك في الدروس، أونلاين أو حضورياً في القاهرة بالاتفاق."])
+P["how-to-sing-in-tune"]=ART["how-to-sing-in-tune"]
+_LB_SLUGS|={"guitar-for-singers","piano-lessons-for-busy-adults"}
+_REL56={
+"guitar-for-singers":('<p>Related: <a href="/singing-while-playing-guitar-or-piano/">Singing while playing guitar or piano</a> · <a href="/online-guitar-lessons/">Online guitar lessons</a> · <a href="/how-to-practice-guitar-for-beginners/">How to practice guitar for beginners</a></p>','<p>صفحات ذات صلة: <a href="/ar/singing-while-playing-guitar-or-piano/">الغناء أثناء العزف على الجيتار أو البيانو</a> · <a href="/ar/online-guitar-lessons/">دروس جيتار أونلاين</a> · <a href="/ar/how-to-practice-guitar-for-beginners/">كيف تتدرب على الجيتار كمبتدئ</a></p>'),
+"piano-lessons-for-busy-adults":('<p>Related: <a href="/piano-lessons-for-adults/">Piano lessons for adults</a> · <a href="/how-to-practice-piano-for-beginners/">How to practice piano as a beginner</a> · <a href="/singing-lessons-for-busy-adults/">Singing lessons for busy adults</a></p>','<p>صفحات ذات صلة: <a href="/ar/piano-lessons-for-adults/">دروس بيانو للبالغين</a> · <a href="/ar/how-to-practice-piano-for-beginners/">كيف تتدرب على البيانو كمبتدئ</a> · <a href="/ar/singing-lessons-for-busy-adults/">دروس غناء للبالغين المشغولين</a></p>'),
+"how-to-sing-in-tune":('<p>Related: <a href="/pitch-accuracy-exercises-for-singers/">Pitch accuracy for singers</a> · <a href="/ear-training-for-singers/">Ear training for singers</a> · <a href="/breathing-techniques-for-singers/">Breathing techniques for singers</a></p>','<p>صفحات ذات صلة: <a href="/ar/pitch-accuracy-exercises-for-singers/">دقة الدرجة للمغنين</a> · <a href="/ar/ear-training-for-singers/">تدريب الأذن للمغنين</a> · <a href="/ar/breathing-techniques-for-singers/">تمارين التنفس للمغنين</a></p>')}
+_XL56={"singing-while-playing-guitar-or-piano":(' · <a href="/guitar-for-singers/">Guitar for singers</a>',' · <a href="/ar/guitar-for-singers/">جيتار للمغنين</a>',"guitar-for-singers/"),
+"piano-lessons-for-adults":(' · <a href="/piano-lessons-for-busy-adults/">Piano lessons for busy adults</a>',' · <a href="/ar/piano-lessons-for-busy-adults/">دروس بيانو للبالغين المشغولين</a>',"piano-lessons-for-busy-adults/"),
+"pitch-accuracy-exercises-for-singers":(' · <a href="/how-to-sing-in-tune/">How to sing in tune</a>',' · <a href="/ar/how-to-sing-in-tune/">كيف تغني بدرجة صحيحة</a>',"how-to-sing-in-tune/"),
+"ear-training-for-singers":(' · <a href="/how-to-sing-in-tune/">How to sing in tune</a>',' · <a href="/ar/how-to-sing-in-tune/">كيف تغني بدرجة صحيحة</a>',"how-to-sing-in-tune/")}
+_pw56=_HW2.write
+class _Cap56:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write56(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw56(s,t)
+    cap=_Cap56(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw56(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s56=_pth[:-11] if _pth.endswith("/index.html") else ""
+    _has=("Related:" in out) or ("صفحات ذات صلة" in out)
+    if _s56 in _REL56 and not _has:
+        _en,_ar=_REL56[_s56]
+        out=out.replace("</main>",(_ar if _a else _en)+"</main>",1)
+    elif _s56 in _XL56 and _has and _XL56[_s56][2] not in out:
+        _x=_XL56[_s56][1 if _a else 0]
+        _i=out.find("</p>",max(out.rfind("Related:"),out.rfind("صفحات ذات صلة")))
+        if _i>0:
+            out=out[:_i]+_x+out[_i:]
+    if _s56 in ("guitar-for-singers","piano-lessons-for-busy-adults"):
+        out=out.replace("From $20 per hour internationally, 600 EGP per hour in Egypt and 50 AED or SAR per hour in the Gulf.","Ask for the current rate when you book.")
+        out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
+    return s.f.write(out)
+_HW2.write=_write56
