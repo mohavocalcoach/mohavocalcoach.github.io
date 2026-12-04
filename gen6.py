@@ -1540,3 +1540,76 @@ def _write64(s,t):
         out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
     return s.f.write(out)
 _HW2.write=_write64
+
+# --- Depth edit 65: learning songs by ear + how to count rhythm ---
+_DEEP65={
+"learning-songs-by-ear":{
+ "en":[("h2","Choose songs that help you"),
+  ("p","Start with slow songs that have a clear melody and few chords. A song with a steady, simple bass line is easier to work out than a busy one."),
+  ("h2","Sing it before you play it"),
+  ("p","If you can sing a phrase, you can find it on an instrument. Sing it slowly, then search for the first note and follow the tune one note at a time. Your voice already knows the shape."),
+  ("h2","Use loops"),
+  ("p","Loop a short section of the recording so you can hear it again and again without stopping. Two or three bars is enough. Many apps and players can slow a recording down without changing the pitch."),
+  ("h2","Write down what you find"),
+  ("p","Note the key, the chords and the melody as you work them out. A short note saves you from working it out again next week."),
+  ("h2","For oud and voice"),
+  ("p","For Arabic songs, listen for the maqam first. Knowing the maqam tells you which notes to expect and where the melody is likely to rest. Moha teaches this in lessons, online or in person in Cairo by arrangement.")],
+ "ar":[("h2","اختر أغاني تساعدك"),
+  ("p","ابدأ بأغانٍ بطيئة ذات لحن واضح وأجوبة قليلة. الأغنية ذات خط الباص الثابت البسيط أسهل استخراجاً من الأغنية المزدحمة."),
+  ("h2","غنِّها قبل أن تعزفها"),
+  ("p","إن استطعت غناء عبارة استطعت إيجادها على الآلة. غنِّها ببطء ثم ابحث عن النغمة الأولى وتابع اللحن نغمة نغمة. صوتك يعرف الشكل بالفعل."),
+  ("h2","استخدم التكرار"),
+  ("p","كرر مقطعاً قصيراً من التسجيل لتسمعه مراراً دون توقف. يكفي ميزانان أو ثلاثة. وكثير من التطبيقات والمشغلات تبطّئ التسجيل دون تغيير الدرجة."),
+  ("h2","دوّن ما تجده"),
+  ("p","سجّل المقام والأجوبة واللحن أثناء استخراجها. ملاحظة قصيرة توفر عليك استخراجها من جديد الأسبوع القادم."),
+  ("h2","للعود والصوت"),
+  ("p","في الأغاني العربية استمع إلى المقام أولاً. معرفة المقام تخبرك أي النغمات تتوقع وأين يرجّح أن يستريح اللحن. ويعلّم محمد ناصر ذلك في الدروس، أونلاين أو حضورياً في القاهرة بالاتفاق.")]},
+"how-to-count-rhythm":{
+ "en":[("h2","Count the bar, not just the note"),
+  ("p","Know how many beats are in a bar before you start. If the bar has four beats, your count goes one, two, three, four and starts again. Counting the whole bar shows you where each note sits."),
+  ("h2","Sixteenth notes"),
+  ("p","Sixteenth notes are twice as fast as eighth notes. Count them one-e-and-a, two-e-and-a, and so on. Say the syllables evenly and slowly first."),
+  ("h2","Counting in threes"),
+  ("p","Some rhythms group the beats in threes. Count one-two-three, two-two-three and feel the first count of each group slightly stronger. Tap the strong beat with your foot."),
+  ("h2","Common mistakes"),
+  ("p","The most common mistakes are rushing easy notes, holding long notes too short and skipping the count on rests. Slowing down and clapping while counting finds all three."),
+  ("h2","Counting in Arabic music"),
+  ("p","Arabic rhythms use their own cycles and names. Moha teaches them with a count and with the hand, online or in person in Cairo by arrangement.")],
+ "ar":[("h2","عدّ الميزان لا النغمة فقط"),
+  ("p","اعرف كم نبضة في الميزان قبل أن تبدأ. إن كان في الميزان أربع نبضات فعدّك واحد اثنان ثلاثة أربعة ثم يبدأ من جديد. عدّ الميزان كله يُريك موضع كل نغمة."),
+  ("h2","النغمات الستة عشرية"),
+  ("p","النغمات الستة عشرية أسرع بمرتين من الثمانية. عدّها واحد-إي-ونْ-أ، اثنان-إي-ونْ-أ وهكذا. انطق المقاطع بانتظام وببطء أولاً."),
+  ("h2","العدّ بالثلاثيات"),
+  ("p","بعض الإيقاعات تجمع النبضات في ثلاثات. عدّ واحد-اثنان-ثلاثة، اثنان-اثنان-ثلاثة وأحسّ بأول عدّة في كل مجموعة أقوى قليلاً. وانقر النبضة القوية بقدمك."),
+  ("h2","أخطاء شائعة"),
+  ("p","أشيع الأخطاء التسرع في النغمات السهلة وقصر النغمات الطويلة وإهمال عدّ فترات الصمت. التبطيء والتصفيق أثناء العدّ يكشف الثلاثة."),
+  ("h2","العدّ في الموسيقى العربية"),
+  ("p","للإيقاعات العربية دوراتها وأسماؤها. ويعلّمها محمد ناصر بالعدّ وباليد، أونلاين أو حضورياً في القاهرة بالاتفاق.")]},
+}
+_pw65=_HW2.write
+class _Cap65:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write65(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw65(s,t)
+    cap=_Cap65(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw65(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s65=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s65 in _DEEP65 and '<p class="cta">' in out:
+        parts=[]
+        for tag,txt in _DEEP65[_s65]["ar" if _a else "en"]:
+            parts.append("<%s>%s</%s>"%(tag,txt,tag))
+        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+    return s.f.write(out)
+_HW2.write=_write65
