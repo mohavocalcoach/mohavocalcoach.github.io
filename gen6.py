@@ -1117,3 +1117,96 @@ def _write59(s,t):
         out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
     return s.f.write(out)
 _HW2.write=_write59
+
+# --- Batch 60: guitar + music theory for busy adults, how to learn a new song quickly ---
+P["guitar-lessons-for-busy-adults"]=("Guitar Lessons for Busy Adults","دروس جيتار للبالغين المشغولين","Guitar lessons for busy adults: short practice, real songs","دروس جيتار للبالغين المشغولين: تدريب قصير وأغانٍ حقيقية",
+ "Guitar lessons for busy adults: one-to-one online lessons, short practice plans and real songs around work and family, or in person in Cairo by arrangement.",
+ "دروس جيتار للبالغين المشغولين: دروس فردية أونلاين، وخطط تدريب قصيرة، وأغانٍ حقيقية بين العمل والأسرة، أو حضورياً في القاهرة بالاتفاق.",
+ ["Many adults pick up a guitar, play for a week and then stop because the week fills up. Lessons for busy adults are built around short practice that you can keep up.",
+  "Ten to fifteen minutes a day is enough to make progress. A plan has three parts: a few minutes on chord changes, one short strumming pattern and a section of a song you like. Moha sets the plan and adjusts it when your schedule changes.",
+  "Playing real songs early keeps practice enjoyable. Moha picks the easiest chord shapes for the songs you want to play, so you get to a full song sooner.",
+  "Each lesson has one main goal, and you leave knowing what to practise. If you miss a week, the next lesson starts from where you were.",
+  "Lessons are one-to-one and online, so there is no travel. A phone or laptop on a stand lets the teacher see your hands. In person in Cairo is possible by arrangement.",
+  "Beginners and adults returning after years away are both welcome. Moha has 10 years of teaching experience. Lessons are in Arabic or English."],
+ ["كثير من البالغين يلتقطون جيتاراً ويعزفون أسبوعاً ثم يتوقفون لأن الأسبوع يمتلئ. ودروس البالغين المشغولين مبنية على تدريب قصير تستطيع الاستمرار عليه.",
+  "من عشر إلى خمس عشرة دقيقة يومياً تكفي لتحقيق تقدم. والخطة من ثلاثة أجزاء: بضع دقائق على تغيير الأجوبة، ونمط ضرب قصير واحد، ومقطع من أغنية تحبها. يضع محمد الخطة ويعدّلها حين يتغير جدولك.",
+  "عزف أغانٍ حقيقية مبكراً يُبقي التدريب ممتعاً. يختار محمد أسهل أشكال الأجوبة للأغاني التي تريد عزفها، فتصل إلى أغنية كاملة أسرع.",
+  "لكل درس هدف رئيسي واحد، وتغادر وأنت تعرف ماذا تتدرب عليه. وإن فاتك أسبوع، يبدأ الدرس التالي من حيث كنت.",
+  "الدروس فردية وأونلاين، فلا تنقّل. هاتف أو حاسوب على حامل يتيح للمدرّس رؤية يديك. والدرس الحضوري في القاهرة ممكن بالاتفاق.",
+  "المبتدئون والبالغون العائدون بعد سنوات كلهم مرحّب بهم. لدى محمد ناصر 10 سنوات من خبرة التدريس. الدروس بالعربية أو الإنجليزية."])
+P["music-theory-for-busy-adults"]=("Music Theory for Busy Adults","نظريات الموسيقى للبالغين المشغولين","Music theory for busy adults: small steps that stick","نظريات الموسيقى للبالغين المشغولين: خطوات صغيرة تثبت",
+ "Music theory for busy adults: one-to-one online lessons, short study plans and theory tied to the music you play or sing, or in person in Cairo by arrangement.",
+ "نظريات الموسيقى للبالغين المشغولين: دروس فردية أونلاين، وخطط دراسة قصيرة، ونظرية مرتبطة بالموسيقى التي تعزفها أو تغنيها، أو حضورياً في القاهرة بالاتفاق.",
+ ["Music theory can feel heavy for an adult with a full week. Taught in small steps and tied to music you already play or sing, it becomes easier to remember.",
+  "A study session can be ten minutes: one idea, such as the notes of a scale or how a chord is built, then one example from a song you know. Short regular sessions stay in memory better than a long one.",
+  "Moha links each idea to your instrument or voice. If you play oud, the idea is shown in a maqam. If you sing, it is shown in a melody. Theory that you can hear and use is theory you keep.",
+  "Lessons are one-to-one and online, so there is no travel. In person in Cairo is possible by arrangement.",
+  "Reading music, rhythm, scales, chords and intervals are all covered at your pace. Beginners and returning adults are both welcome.",
+  "Moha has 10 years of teaching experience and a Bachelor of Music Education (2020). Lessons are in Arabic or English."],
+ ["قد تبدو نظريات الموسيقى ثقيلة على بالغ أسبوعه مزدحم. لكنها حين تُدرَّس بخطوات صغيرة وترتبط بموسيقى تعزفها أو تغنيها بالفعل تصبح أسهل تذكراً.",
+  "يمكن أن تكون جلسة الدراسة عشر دقائق: فكرة واحدة، مثل نغمات سلّم أو كيف يُبنى جواب، ثم مثال من أغنية تعرفها. الجلسات القصيرة المنتظمة تبقى في الذاكرة أفضل من جلسة طويلة.",
+  "يربط محمد كل فكرة بآلتك أو صوتك. إن كنت تعزف العود تُعرض الفكرة في مقام. وإن كنت تغني تُعرض في لحن. النظرية التي تسمعها وتستعملها هي التي تبقى معك.",
+  "الدروس فردية وأونلاين، فلا تنقّل. والدرس الحضوري في القاهرة ممكن بالاتفاق.",
+  "قراءة النوتة والإيقاع والسلالم والأجوبة والمسافات كلها تُغطى بوتيرتك. المبتدئون والبالغون العائدون كلهم مرحّب بهم.",
+  "لدى محمد ناصر 10 سنوات من خبرة التدريس وبكالوريوس تربية موسيقية (2020). الدروس بالعربية أو الإنجليزية."])
+ART["how-to-learn-a-new-song-quickly"]=("How to Learn a New Song Quickly","كيف تتعلم أغنية جديدة بسرعة","How to learn a new song quickly","كيف تتعلم أغنية جديدة بسرعة",
+ "How to learn a new song quickly: listen first, split it into sections, learn the melody before the words and practise the hard part slowly.",
+ "كيف تتعلم أغنية جديدة بسرعة: استمع أولاً، وقسّمها إلى مقاطع، وتعلم اللحن قبل الكلمات، وتدرب على الجزء الصعب ببطء.",
+ ["Learning a song fast is mostly about order. A clear routine saves more time than singing it over and over.",
+  "Listen first. Play the song a few times with no singing and notice how it is built: verse, chorus and any bridge. Knowing the shape makes every step easier.",
+  "Split the song into sections. Learn one verse or one chorus at a time instead of the whole song at once. When a section is steady, add the next.",
+  "Learn the melody before the words. Hum or sing on one vowel until the tune is steady, then add the lyrics line by line.",
+  "Practise the hard part slowly. Mark the line where you stumble and repeat only that line, slowly, then speed it up. Repeating the whole song wastes time on what you already know.",
+  "Sing along with the recording, then without it. Singing with the track shows you where you differ, and singing without it shows what you really know.",
+  "Come back the next day. A short second session after a night of sleep fixes a song in memory more than one long session. Moha helps singers learn songs, online or in person in Cairo by arrangement."],
+ ["تعلّم أغنية بسرعة يتعلق بالترتيب أكثر من أي شيء. وروتين واضح يوفّر وقتاً أكثر من غنائها مراراً.",
+  "استمع أولاً. شغّل الأغنية عدة مرات دون غناء ولاحظ كيف بُنيت: مقطع وكوبليه وأي جسر. معرفة الشكل تسهّل كل خطوة.",
+  "قسّم الأغنية إلى مقاطع. تعلّم مقطعاً أو كوبليهاً واحداً في كل مرة بدل الأغنية كلها. وحين يثبت مقطع أضف التالي.",
+  "تعلّم اللحن قبل الكلمات. دندن أو غنِّ على حرف علة واحد حتى يثبت اللحن، ثم أضف الكلمات سطراً سطراً.",
+  "تدرب على الجزء الصعب ببطء. علّم السطر الذي تتعثر فيه وكرر ذلك السطر وحده ببطء ثم زد السرعة. تكرار الأغنية كلها يضيّع الوقت فيما تعرفه بالفعل.",
+  "غنِّ مع التسجيل ثم بدونه. الغناء مع المسار يُريك أين تختلف، والغناء بدونه يُريك ما تعرفه فعلاً.",
+  "عد في اليوم التالي. جلسة ثانية قصيرة بعد ليلة نوم تثبّت الأغنية في الذاكرة أكثر من جلسة طويلة. ويساعد محمد ناصر المغنين في تعلم الأغاني، أونلاين أو حضورياً في القاهرة بالاتفاق."])
+P["how-to-learn-a-new-song-quickly"]=ART["how-to-learn-a-new-song-quickly"]
+_LB_SLUGS|={"guitar-lessons-for-busy-adults","music-theory-for-busy-adults"}
+_REL60={
+"guitar-lessons-for-busy-adults":('<p>Related: <a href="/guitar-lessons-for-adults/">Guitar lessons for adults</a> · <a href="/how-to-practice-guitar-for-beginners/">How to practice guitar for beginners</a> · <a href="/online-guitar-lessons/">Online guitar lessons</a></p>','<p>صفحات ذات صلة: <a href="/ar/guitar-lessons-for-adults/">دروس جيتار للبالغين</a> · <a href="/ar/how-to-practice-guitar-for-beginners/">كيف تتدرب على الجيتار للمبتدئين</a> · <a href="/ar/online-guitar-lessons/">دروس جيتار أونلاين</a></p>'),
+"music-theory-for-busy-adults":('<p>Related: <a href="/music-theory-basics/">Music theory basics</a> · <a href="/online-music-theory-lessons/">Online music theory lessons</a> · <a href="/music-theory-for-singers/">Music theory for singers</a></p>','<p>صفحات ذات صلة: <a href="/ar/music-theory-basics/">أساسيات نظريات الموسيقى</a> · <a href="/ar/online-music-theory-lessons/">دروس نظريات الموسيقى أونلاين</a> · <a href="/ar/music-theory-for-singers/">نظريات الموسيقى للمغنين</a></p>'),
+"how-to-learn-a-new-song-quickly":('<p>Related: <a href="/how-to-memorise-lyrics/">How to memorise lyrics</a> · <a href="/learning-songs-by-ear/">Learning songs by ear</a> · <a href="/singing-lessons-for-busy-adults/">Singing lessons for busy adults</a></p>','<p>صفحات ذات صلة: <a href="/ar/how-to-memorise-lyrics/">كيف تحفظ كلمات الأغاني</a> · <a href="/ar/learning-songs-by-ear/">تعلم الأغاني بالسماع</a> · <a href="/ar/singing-lessons-for-busy-adults/">دروس غناء للبالغين المشغولين</a></p>')}
+_XL60={"guitar-lessons-for-adults":(' · <a href="/guitar-lessons-for-busy-adults/">Guitar lessons for busy adults</a>',' · <a href="/ar/guitar-lessons-for-busy-adults/">دروس جيتار للبالغين المشغولين</a>',"guitar-lessons-for-busy-adults/"),
+"music-theory-basics":(' · <a href="/music-theory-for-busy-adults/">Music theory for busy adults</a>',' · <a href="/ar/music-theory-for-busy-adults/">نظريات الموسيقى للبالغين المشغولين</a>',"music-theory-for-busy-adults/"),
+"how-to-memorise-lyrics":(' · <a href="/how-to-learn-a-new-song-quickly/">How to learn a new song quickly</a>',' · <a href="/ar/how-to-learn-a-new-song-quickly/">كيف تتعلم أغنية جديدة بسرعة</a>',"how-to-learn-a-new-song-quickly/"),
+"learning-songs-by-ear":(' · <a href="/how-to-learn-a-new-song-quickly/">How to learn a new song quickly</a>',' · <a href="/ar/how-to-learn-a-new-song-quickly/">كيف تتعلم أغنية جديدة بسرعة</a>',"how-to-learn-a-new-song-quickly/")}
+_pw60=_HW2.write
+class _Cap60:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write60(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw60(s,t)
+    cap=_Cap60(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw60(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s60=_pth[:-11] if _pth.endswith("/index.html") else ""
+    _has=("Related:" in out) or ("صفحات ذات صلة" in out)
+    if _s60 in _REL60 and not _has:
+        _en,_ar=_REL60[_s60]
+        out=out.replace("</main>",(_ar if _a else _en)+"</main>",1)
+    elif _s60 in _XL60 and _has and _XL60[_s60][2] not in out:
+        _x=_XL60[_s60][1 if _a else 0]
+        _i=out.find("</p>",max(out.rfind("Related:"),out.rfind("صفحات ذات صلة")))
+        if _i>0:
+            out=out[:_i]+_x+out[_i:]
+    if _s60 in ("guitar-lessons-for-busy-adults","music-theory-for-busy-adults"):
+        out=out.replace("From $20 per hour internationally, 600 EGP per hour in Egypt and 50 AED or SAR per hour in the Gulf.","Ask for the current rate when you book.")
+        out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
+    return s.f.write(out)
+_HW2.write=_write60
