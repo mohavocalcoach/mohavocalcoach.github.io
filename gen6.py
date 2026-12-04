@@ -862,3 +862,92 @@ def _write56(s,t):
         out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
     return s.f.write(out)
 _HW2.write=_write56
+
+# --- Depth edit 57: how to warm up your voice + music lessons for kids how to start (2026-12-04) ---
+_DEEP57={
+"how-to-warm-up-your-voice":{
+ "en":[("h2","Why a warm-up works"),
+  ("p","A warm-up wakes up the breath, loosens the jaw and tongue and brings the voice gently into its range. A voice that starts cold has to work harder, and that shows as tightness or cracks on the first high notes."),
+  ("h2","Body first"),
+  ("p","Roll the shoulders, let the neck drop forward and back, and open the jaw a few times. Stand with the knees soft and the weight even on both feet. A relaxed body gives the voice room."),
+  ("h2","Tongue and lips"),
+  ("p","Lip trills, tongue trills and a few slow stretches of the tongue loosen the muscles that shape words. If lip trills stop, relax the face and support with a little more air."),
+  ("h2","Range, one step at a time"),
+  ("p","Slide gently from a comfortable middle note up a little, then down. Each round can go a bit further. Do not aim for the top of your range in a warm-up. The purpose is to prepare, not to test."),
+  ("h2","A warm-up before a performance or recording"),
+  ("p","On the day, warm up about half an hour before and keep it light. Finish with a short phrase from the song at a comfortable volume, so the voice knows what is coming."),
+  ("h2","A cool-down helps"),
+  ("p","After a long session, a minute of easy humming and soft slides down brings the voice back to rest. It is a small habit that helps the next day."),
+  ("h2","Learn it with a teacher"),
+  ("p","Moha adapts a warm-up to your voice, online or in person in Cairo by arrangement, in Arabic or English.")],
+ "ar":[("h2","لماذا ينفع الإحماء"),
+  ("p","الإحماء يوقظ النفَس ويرخي الفك واللسان ويُدخل الصوت في مداه برفق. والصوت الذي يبدأ بارداً يعمل بجهد أكبر، ويظهر ذلك شدّاً أو تكسّراً في أولى النغمات العالية."),
+  ("h2","الجسم أولاً"),
+  ("p","حرّك الكتفين، ودع الرقبة تميل إلى الأمام وإلى الخلف، وافتح الفك عدة مرات. قف والركبتان لينتان ووزنك موزع على القدمين. الجسم المرتخي يمنح الصوت مساحة."),
+  ("h2","اللسان والشفتان"),
+  ("p","اهتزاز الشفتين واهتزاز اللسان وبعض تمديدات اللسان البطيئة ترخي العضلات التي تشكّل الكلمات. وإن توقف اهتزاز الشفتين فأرخِ الوجه وادعم بقليل من الهواء الإضافي."),
+  ("h2","المدى خطوة خطوة"),
+  ("p","انزلق برفق من نغمة وسطى مريحة إلى الأعلى قليلاً ثم إلى الأسفل. وفي كل جولة يمكنك أن تذهب أبعد قليلاً. لا تستهدف أعلى مداك في الإحماء. الغرض أن تُجهّز لا أن تختبر."),
+  ("h2","إحماء قبل الأداء أو التسجيل"),
+  ("p","في اليوم نفسه، سخّن قبل نحو نصف ساعة وأبقِه خفيفاً. واختم بعبارة قصيرة من الأغنية بصوت مريح، ليعرف الصوت ما ينتظره."),
+  ("h2","التهدئة تفيد"),
+  ("p","بعد جلسة طويلة، دقيقة من الهمهمة الهادئة والانزلاقات الناعمة إلى الأسفل تعيد الصوت إلى راحته. عادة صغيرة تفيد اليوم التالي."),
+  ("h2","تعلّمه مع مدرّس"),
+  ("p","يكيّف محمد ناصر الإحماء مع صوتك، أونلاين أو حضورياً في القاهرة بالاتفاق، بالعربية أو الإنجليزية.")]},
+"music-lessons-for-kids-how-to-start":{
+ "en":[("h2","Signs a child is ready"),
+  ("p","A child who taps rhythms, sings around the house or asks to try an instrument is ready for a first lesson. Readiness is about interest and attention more than a fixed age."),
+  ("h2","What the first lesson looks like"),
+  ("p","A first lesson is short and playful: listening, clapping a rhythm, singing a familiar song and trying the instrument. The teacher is looking at what the child enjoys and how they hold their attention."),
+  ("h2","How a parent can help"),
+  ("p","Sit nearby for the first lessons online, set a regular practice time and listen to a short piece at the end of the week. Praise effort, not just results."),
+  ("h2","Practice that works for children"),
+  ("p","Five to ten minutes a day is a good start for younger children. A short, regular habit beats a long weekend session, and a small song at the end of practice makes it end on a high note."),
+  ("h2","Online or in person"),
+  ("p","Many children do well online with a parent beside them, and some prefer to meet in person. Moha offers online lessons and in person in Cairo by arrangement."),
+  ("h2","When progress feels slow"),
+  ("p","Children grow in steps, and a plateau is normal. Change the song or try a short game before changing the instrument. Talk to the teacher about what the child enjoys."),
+  ("h2","Choosing between singing, piano, oud, guitar and drums"),
+  ("p","Singing needs no instrument and builds listening. Piano is clear to see. Oud and guitar suit children whose hands are ready for the neck. Drums suit children who love rhythm. Moha has taught children and adults and has taught in international schools.")],
+ "ar":[("h2","علامات أن الطفل جاهز"),
+  ("p","الطفل الذي ينقر الإيقاعات ويغني في البيت أو يطلب تجربة آلة جاهز لدرس أول. الجاهزية تتعلق بالاهتمام والانتباه أكثر من عمر محدد."),
+  ("h2","كيف يبدو الدرس الأول"),
+  ("p","الدرس الأول قصير وممتع: استماع وتصفيق إيقاع وغناء أغنية مألوفة وتجربة الآلة. ينظر المدرّس إلى ما يستمتع به الطفل وكيف يحافظ على انتباهه."),
+  ("h2","كيف يساعد الوالد"),
+  ("p","اجلس قريباً في الدروس الأولى أونلاين، وحدد وقتاً منتظماً للتدريب، واستمع إلى مقطع قصير في نهاية الأسبوع. امدح الجهد لا النتيجة فقط."),
+  ("h2","تدريب يناسب الأطفال"),
+  ("p","من خمس إلى عشر دقائق يومياً بداية جيدة للأطفال الأصغر. عادة قصيرة منتظمة أفضل من جلسة طويلة في نهاية الأسبوع، وأغنية صغيرة في آخر التدريب تجعله ينتهي بنهاية سعيدة."),
+  ("h2","أونلاين أم حضورياً"),
+  ("p","كثير من الأطفال يتقدمون أونلاين مع والد بجانبهم، ويفضل بعضهم اللقاء حضورياً. ويقدّم محمد ناصر دروساً أونلاين وحضورياً في القاهرة بالاتفاق."),
+  ("h2","حين يبدو التقدم بطيئاً"),
+  ("p","الأطفال ينمون على خطوات، والتوقف المؤقت طبيعي. غيّر الأغنية أو جرّب لعبة قصيرة قبل أن تغيّر الآلة. وتحدّث مع المدرّس عمّا يستمتع به الطفل."),
+  ("h2","الاختيار بين الغناء والبيانو والعود والجيتار والدرامز"),
+  ("p","الغناء لا يحتاج آلة وينمّي الاستماع. البيانو واضح للعين. العود والجيتار يناسبان أطفالاً صارت أيديهم جاهزة للزند. والدرامز لمن يحب الإيقاع. وقد درّس محمد ناصر أطفالاً وبالغين ودرّس في مدارس دولية.")]},
+}
+_pw57=_HW2.write
+class _Cap57:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write57(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw57(s,t)
+    cap=_Cap57(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw57(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s57=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s57 in _DEEP57 and '<p class="cta">' in out:
+        parts=[]
+        for tag,txt in _DEEP57[_s57]["ar" if _a else "en"]:
+            parts.append("<%s>%s</%s>"%(tag,txt,tag))
+        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+    return s.f.write(out)
+_HW2.write=_write57
