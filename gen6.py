@@ -1210,3 +1210,76 @@ def _write60(s,t):
         out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
     return s.f.write(out)
 _HW2.write=_write60
+
+# --- Depth edit 61: vocal warm-up routine (intermediate) + voice care for singers ---
+_DEEP61={
+"vocal-warm-up-routine-for-intermediate-singers":{
+ "en":[("h2","Match the warm-up to the day"),
+  ("p","A morning voice is often lower and stiffer than an evening one, so start lower and go slower in the morning. On a heavy-use day, shorten the top-range work and spend more time on easy mid-range sounds."),
+  ("h2","Check your breath before your range"),
+  ("p","Before any scales, sing one long easy note and notice how steady it is. If it wobbles, spend two more minutes on low breathing before you go higher."),
+  ("h2","Add one skill per week"),
+  ("p","Once the base routine is steady, add one thing at a time, such as a short run, a staccato pattern or a soft-to-loud swell on one note. One new skill at a time shows what helps."),
+  ("h2","Warm up for the song, not just the voice"),
+  ("p","Finish by singing the hardest phrase of the song you are about to practise at half effort. That prepares the exact shapes your voice needs."),
+  ("h2","Know when to stop"),
+  ("p","If the voice feels scratchy or tight after ten minutes, stop and rest rather than push through. Moha can adjust a routine to your voice, online or in person in Cairo by arrangement.")],
+ "ar":[("h2","اجعل الإحماء يناسب يومك"),
+  ("p","صوت الصباح غالباً أخفض وأكثر تيبساً من صوت المساء، لذا ابدأ أخفض وأبطأ في الصباح. وفي يوم الاستخدام الكثير اختصر العمل على المدى العالي وأطل الوقت على أصوات سهلة في الوسط."),
+  ("h2","افحص نفَسك قبل مداك"),
+  ("p","قبل أي سلالم غنِّ نغمة طويلة سهلة واحدة ولاحظ مدى ثباتها. فإن اهتزت فاقضِ دقيقتين إضافيتين على التنفس المنخفض قبل أن ترتفع."),
+  ("h2","أضف مهارة واحدة كل أسبوع"),
+  ("p","حين يثبت الروتين الأساسي أضف شيئاً واحداً في كل مرة، مثل جملة سريعة أو نمط متقطع أو تدرج من الخافت إلى العالي على نغمة واحدة. مهارة جديدة واحدة تُظهر ما ينفع."),
+  ("h2","سخّن للأغنية لا للصوت فقط"),
+  ("p","اختم بغناء أصعب عبارة في الأغنية التي ستتدرب عليها بنصف جهد. هذا يجهّز الأشكال التي يحتاجها صوتك بالضبط."),
+  ("h2","اعرف متى تتوقف"),
+  ("p","إن شعرت بخشونة أو شدّ في الصوت بعد عشر دقائق فتوقف وارتح بدل أن تضغط. ويستطيع محمد ناصر تكييف الروتين مع صوتك أونلاين أو حضورياً في القاهرة بالاتفاق.")]},
+"voice-care-for-singers":{
+ "en":[("h2","Water and rest"),
+  ("p","Drink water through the day, not only before singing. Sleep matters too, because a tired body makes a tired voice."),
+  ("h2","Talking is singing too"),
+  ("p","Long stretches of loud talking, shouting over noise or whispering all load the voice. On heavy singing days, keep speech easy and speak at a comfortable pitch."),
+  ("h2","Plan your singing load"),
+  ("p","Build up gradually before a big event instead of adding long sessions at the last moment. Short sessions with breaks are kinder to the voice than one long block."),
+  ("h2","Warm up and cool down"),
+  ("p","A gentle warm-up before and a minute of easy humming after help the voice start and finish smoothly."),
+  ("h2","When to get medical advice"),
+  ("p","If hoarseness lasts for more than a couple of weeks, or singing is painful, see a doctor. A teacher can help with technique, but a doctor should check persistent voice problems.")],
+ "ar":[("h2","الماء والراحة"),
+  ("p","اشرب الماء طوال اليوم لا قبل الغناء فقط. والنوم مهم أيضاً لأن الجسم المتعب يعني صوتاً متعباً."),
+  ("h2","الكلام غناء أيضاً"),
+  ("p","فترات طويلة من الكلام بصوت عالٍ أو الصراخ فوق الضجيج أو الهمس كلها تحمّل الصوت. وفي أيام الغناء الكثير اجعل كلامك هادئاً وتحدث بدرجة مريحة."),
+  ("h2","خطط لحمل الغناء"),
+  ("p","ابنِ تدريجياً قبل مناسبة كبيرة بدل إضافة جلسات طويلة في اللحظة الأخيرة. الجلسات القصيرة مع فواصل ألطف على الصوت من فترة واحدة طويلة."),
+  ("h2","سخّن وهدّئ"),
+  ("p","إحماء لطيف قبل الغناء ودقيقة من الهمهمة الهادئة بعده يساعدان الصوت على البدء والانتهاء بسلاسة."),
+  ("h2","متى تطلب مشورة طبية"),
+  ("p","إن استمرت البحة أكثر من أسبوعين أو كان الغناء مؤلماً فراجع طبيباً. يستطيع المدرّس المساعدة في التقنية، لكن مشكلات الصوت المستمرة ينبغي أن يفحصها طبيب.")]},
+}
+_pw61=_HW2.write
+class _Cap61:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write61(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw61(s,t)
+    cap=_Cap61(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw61(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s61=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s61 in _DEEP61 and '<p class="cta">' in out:
+        parts=[]
+        for tag,txt in _DEEP61[_s61]["ar" if _a else "en"]:
+            parts.append("<%s>%s</%s>"%(tag,txt,tag))
+        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+    return s.f.write(out)
+_HW2.write=_write61
