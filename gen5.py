@@ -285,3 +285,33 @@ def _write41(s,t):
         out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
     return s.f.write(out)
 _HW2.write=_write41
+_XL41={"guitar-lessons":(' · <a href="/guitar-lessons-for-teens/">Guitar lessons for teens</a> · <a href="/how-to-practice-guitar-for-beginners/">How to practice guitar</a>',' · <a href="/ar/guitar-lessons-for-teens/">دروس الجيتار للمراهقين</a> · <a href="/ar/how-to-practice-guitar-for-beginners/">كيف تتدرب على الجيتار</a>'),
+"piano-lessons":(' · <a href="/piano-lessons-for-teens/">Piano lessons for teens</a>',' · <a href="/ar/piano-lessons-for-teens/">دروس البيانو للمراهقين</a>'),
+"singing-lessons-for-teens":(' · <a href="/guitar-lessons-for-teens/">Guitar lessons for teens</a> · <a href="/piano-lessons-for-teens/">Piano lessons for teens</a>',' · <a href="/ar/guitar-lessons-for-teens/">دروس الجيتار للمراهقين</a> · <a href="/ar/piano-lessons-for-teens/">دروس البيانو للمراهقين</a>')}
+_pw41b=_HW2.write
+class _Cap41b:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write41b(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw41b(s,t)
+    cap=_Cap41b(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw41b(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _sx=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _sx in _XL41 and "for-teens/" not in out.split("</main>")[0][-1500:] :
+        _x=_XL41[_sx][1 if _a else 0]
+        _i=out.find("</p>",max(out.rfind("Related:"),out.rfind("صفحات ذات صلة")))
+        if _i>0 and (out.rfind("Related:")>0 or out.rfind("صفحات ذات صلة")>0):
+            out=out[:_i]+_x+out[_i:]
+    return s.f.write(out)
+_HW2.write=_write41b
