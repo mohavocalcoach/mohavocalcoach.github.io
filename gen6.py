@@ -563,3 +563,23 @@ def _write52(s,t):
         out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
     return s.f.write(out)
 _HW2.write=_write52
+
+# --- Sitemap split for Google (2026-12-04): per-language sitemaps plus an index with fresh filenames ---
+import atexit as _atexit
+def _split_sitemaps():
+    import re as _re
+    _x=open("sitemap.xml",encoding="utf-8").read()
+    _u=_re.findall(r"<loc>([^<]+)</loc>",_x)
+    _hdr='<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+    _ar=[u for u in _u if "/ar/" in u or u.rstrip("/").endswith("/ar")]
+    _en=[u for u in _u if u not in set(_ar)]
+    for _n,_l in (("sitemap-en.xml",_en),("sitemap-ar.xml",_ar)):
+        open(_n,"w",encoding="utf-8").write(_hdr+"".join("<url><loc>%s</loc></url>"%u for u in _l)+"</urlset>")
+    _b="https://mohavocalcoach.github.io"
+    open("sitemap-index.xml","w",encoding="utf-8").write('<?xml version="1.0" encoding="UTF-8"?><sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><sitemap><loc>%s/sitemap-en.xml</loc></sitemap><sitemap><loc>%s/sitemap-ar.xml</loc></sitemap></sitemapindex>'%(_b,_b))
+    open("robots.txt","w").write("User-agent: *\nAllow: /\n\nSitemap: %s/sitemap-index.xml\nSitemap: %s/sitemap.xml\nSitemap: %s/sitemap-pages.xml\n"%(_b,_b,_b))
+_atexit.unregister(_sm2)
+def _both():
+    _sm2()
+    _split_sitemaps()
+_atexit.register(_both)
