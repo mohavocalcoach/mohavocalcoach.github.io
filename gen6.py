@@ -1706,3 +1706,76 @@ def _write66(s,t):
         out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
     return s.f.write(out)
 _HW2.write=_write66
+
+# --- Depth edit 67: how to sing high notes + how to read a chord chart ---
+_DEEP67={
+"how-to-sing-high-notes":{
+ "en":[("h2","Posture and breath for the top"),
+  ("p","Stand tall with the shoulders loose and the chin level. Reaching the chin up for a high note tightens the throat. Keep the breath low and let it move steadily, rather than gripping it."),
+  ("h2","Head voice and light singing"),
+  ("p","The top of the range often works best in a lighter coordination. Sing a few notes softly in a lighter tone first, then let them gain a little weight. Lightness is the way in, not the end of the story."),
+  ("h2","Move the song, not your voice"),
+  ("p","If a song sits too high, move it to a key that suits you. Singing in a key that is a step lower is not cheating, it is how singers choose songs. Save the very top for the moments that matter."),
+  ("h2","A short high-note session"),
+  ("p","Warm up in the middle first. Then do three or four slides up a five-note scale on a narrow vowel, resting between them, and stop while the voice still feels easy. Short and regular beats long and strained."),
+  ("h2","Learn it with a teacher"),
+  ("p","A teacher can hear where the voice changes and what is tightening. Moha works on this with singers online or in person in Cairo by arrangement.")],
+ "ar":[("h2","الوقفة والنفَس للنغمات العالية"),
+  ("p","قف منتصباً والكتفان مرتخيتان والذقن مستوية. رفع الذقن نحو النغمة العالية يشدّ الحلق. أبقِ النفَس منخفضاً ودعه يتحرك بثبات بدل أن تمسكه بقوة."),
+  ("h2","صوت الرأس والغناء الخفيف"),
+  ("p","أعلى المدى يعمل غالباً بأفضل شكل بتنسيق أخف. غنِّ بضع نغمات بهدوء بلون أخف أولاً ثم دعها تكتسب قليلاً من الوزن. الخفة هي المدخل لا نهاية القصة."),
+  ("h2","انقل الأغنية لا صوتك"),
+  ("p","إن كانت الأغنية عالية جداً فانقلها إلى مقام يناسبك. الغناء بمقام أخفض بدرجة ليس غشاً، بل هكذا يختار المغنون أغانيهم. واحتفظ بأعلى نغمة للحظات المهمة."),
+  ("h2","جلسة قصيرة للنغمات العالية"),
+  ("p","سخّن في الوسط أولاً. ثم قم بثلاثة أو أربعة انزلاقات على سلم من خمس نغمات بحرف علة ضيق مع راحة بينها، وتوقف والصوت ما زال مريحاً. القصير المنتظم أفضل من الطويل المجهد."),
+  ("h2","تعلّمها مع مدرّس"),
+  ("p","يستطيع المدرّس سماع أين يتغير الصوت وما الذي يشتدّ. ويعمل محمد ناصر على ذلك مع المغنين أونلاين أو حضورياً في القاهرة بالاتفاق.")]},
+"how-to-read-a-chord-chart":{
+ "en":[("h2","Using a capo"),
+  ("p","A capo on a guitar moves every chord up without changing the shapes. If a song is too low for your voice, a capo lets you sing it higher while playing the same easy chords."),
+  ("h2","Common chord patterns"),
+  ("p","Many songs use the same few chords in different orders. Once you recognise a pattern, such as the home chord, the fourth and the fifth, you can learn new songs faster."),
+  ("h2","Practise changes slowly"),
+  ("p","Choose two chords from the chart and move between them on a steady count until the change is smooth. Then add the next chord. Smooth changes matter more than speed."),
+  ("h2","Singing from a chart"),
+  ("p","If you sing, mark where you breathe and where the words start against the chords. Write the first note of each line above it so you can find your starting note."),
+  ("h2","Learn it with a teacher"),
+  ("p","Moha teaches chord charts to singers, guitarists and pianists, online or in person in Cairo by arrangement.")],
+ "ar":[("h2","استخدام الكابو"),
+  ("p","الكابو على الجيتار يرفع كل الأجوبة دون تغيير الأشكال. وإن كانت الأغنية منخفضة على صوتك فالكابو يتيح لك غناءها أعلى مع عزف الأجوبة السهلة نفسها."),
+  ("h2","أنماط أجوبة شائعة"),
+  ("p","كثير من الأغاني تستخدم الأجوبة القليلة نفسها بترتيبات مختلفة. وحين تتعرف على نمط، مثل جواب الرئيسي والرابع والخامس، تتعلم الأغاني الجديدة أسرع."),
+  ("h2","تدرب على التغيير ببطء"),
+  ("p","اختر جوابين من اللوحة وانتقل بينهما على عدّ ثابت حتى يصير الانتقال سلساً. ثم أضف الجواب التالي. الانتقال السلس أهم من السرعة."),
+  ("h2","الغناء من لوحة أجوبة"),
+  ("p","إن كنت تغني فعلّم أين تتنفس وأين تبدأ الكلمات مقابل الأجوبة. واكتب أول نغمة في كل سطر فوقه لتجد نغمة البداية."),
+  ("h2","تعلّمها مع مدرّس"),
+  ("p","يعلّم محمد ناصر لوحات الأجوبة للمغنين وعازفي الجيتار والبيانو، أونلاين أو حضورياً في القاهرة بالاتفاق.")]},
+}
+_pw67=_HW2.write
+class _Cap67:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write67(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw67(s,t)
+    cap=_Cap67(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw67(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s67=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s67 in _DEEP67 and '<p class="cta">' in out:
+        parts=[]
+        for tag,txt in _DEEP67[_s67]["ar" if _a else "en"]:
+            parts.append("<%s>%s</%s>"%(tag,txt,tag))
+        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+    return s.f.write(out)
+_HW2.write=_write67
