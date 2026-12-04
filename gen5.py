@@ -194,3 +194,94 @@ def _write40(s,t):
         out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
     return s.f.write(out)
 _HW2.write=_write40
+
+# --- Batch 41: guitar lessons for teens + piano lessons for teens + how to practice guitar for beginners guide (2026-12-04) ---
+P["guitar-lessons-for-teens"]=("Guitar Lessons for Teens","دروس الجيتار للمراهقين","Guitar lessons for teens: songs first, skills underneath","دروس جيتار للمراهقين: الأغاني أولاً والمهارة تحتها",
+ "Guitar lessons for teens: starting with songs they care about, sore fingers, practice that fits a school week, and building real skills underneath.",
+ "دروس الجيتار للمراهقين: البدء بأغانٍ يهتم بها الطالب، وألم الأصابع، وتدريب يناسب أسبوع المدرسة، وبناء مهارة حقيقية تحت الأغاني.",
+ ["Teenagers rarely start guitar because they want to learn guitar. They start because of one song, one player or one friend, and the lessons that work are the ones that take that reason seriously instead of replacing it with a method book.",
+  "The first goal is a song the student recognises, played in a simplified form within the first weeks. A few chords and a steady strum are enough for a surprising number of songs, and hearing the real thing come out of the guitar is what makes the student pick it up again on Wednesday.",
+  "Skills go underneath the songs without being announced. Clean chord changes, a steady right hand, counting, and a little reading of chord charts are all taught through the repertoire the student chose, so the song becomes the exercise.",
+  "Sore fingertips in the first two weeks are normal, and short sessions are kinder than long ones. Ten focused minutes on four days beats an hour on Saturday, because skin and muscle memory both build between sessions rather than during them.",
+  "A school week is crowded, so the practice plan has to be small enough to survive exams. One chord change, one strumming pattern and one section of the song is a plan a teenager can finish, and finishing is what keeps the habit alive.",
+  "Acoustic or electric depends on the music the student loves, and either works for learning. What matters more is that the guitar is playable: strings at a sensible height, tuned, and within reach, not in a case under the bed.",
+  "Lessons cover chords and changes, strumming and rhythm, reading chord charts, playing along with recordings, and basic theory when it helps the song. Moha teaches guitar online, or in person in Cairo by arrangement, in Arabic or English, and has 10 years of teaching experience."],
+ ["نادراً ما يبدأ المراهق الجيتار لأنه يريد تعلم الجيتار. يبدأ بسبب أغنية أو عازف أو صديق، والدروس التي تنجح هي التي تأخذ هذا السبب بجدية بدل أن تستبدله بكتاب منهج.",
+  "الهدف الأول أغنية يعرفها الطالب، تُعزف بشكل مبسّط خلال الأسابيع الأولى. عدد قليل من الكوردات وضربة منتظمة يكفيان لعدد مدهش من الأغاني، وسماع الأغنية الحقيقية تخرج من الجيتار هو ما يجعل الطالب يعود إليه يوم الأربعاء.",
+  "المهارة تذهب تحت الأغاني دون إعلان. تغيير الكوردات بنظافة، ويد يمنى ثابتة، والعدّ، وقدر من قراءة جداول الكوردات، كلها تُدرَّس من خلال الأغاني التي اختارها الطالب، فتصبح الأغنية هي التمرين.",
+  "ألم أطراف الأصابع في الأسبوعين الأولين طبيعي، والجلسات القصيرة ألطف من الطويلة. عشر دقائق مركزة في أربعة أيام أفضل من ساعة يوم السبت، لأن الجلد وذاكرة العضلات يُبنيان بين الجلسات لا أثناءها.",
+  "أسبوع المدرسة مزدحم، فيجب أن تكون خطة التدريب صغيرة بما يكفي لتصمد في الامتحانات. تغيير كورد واحد ونمط ضرب واحد ومقطع واحد من الأغنية خطة يستطيع المراهق إنهاءها، والإنهاء هو ما يُبقي العادة حية.",
+  "أكوستيك أم كهربائي يعتمد على الموسيقى التي يحبها الطالب، وكلاهما يصلح للتعلم. الأهم أن يكون الجيتار صالحاً للعزف: الأوتار على ارتفاع معقول، ومضبوطاً، وفي متناول اليد، لا في علبته تحت السرير.",
+  "تشمل الدروس الكوردات وتغييرها، والضرب والإيقاع، وقراءة جداول الكوردات، والعزف مع التسجيلات، ونظرية أساسية حين تفيد الأغنية. ويدرّس محمد ناصر الجيتار أونلاين أو حضورياً في القاهرة بالاتفاق، بالعربية أو الإنجليزية، ولديه 10 سنوات من خبرة التدريس."])
+P["piano-lessons-for-teens"]=("Piano Lessons for Teens","دروس البيانو للمراهقين","Piano lessons for teens: playing what they actually listen to","دروس بيانو للمراهقين: عزف ما يستمعون إليه فعلاً",
+ "Piano lessons for teens: playing music they like, reading without dread, chords and melody together, and a practice routine that fits a school week.",
+ "دروس البيانو للمراهقين: عزف موسيقى يحبونها، وقراءة بلا رهبة، والكوردات واللحن معاً، وروتين تدريب يناسب أسبوع المدرسة.",
+ ["A teenager who comes to piano after years of being told to practise needs a different lesson from a seven-year-old. The student has opinions about music, limited time and little patience for pieces that sound like exercises, and the lesson has to respect all three.",
+  "Pieces are chosen together. Some come from the music the student listens to, some from the repertoire that builds the hands, and the mix shifts according to what keeps the student coming back. A student who plays one piece they love will tolerate a scale for the sake of it.",
+  "Reading is taught without dread. Notes on the staff are learned in small groups, tied to pieces the student wants to play, and checked with short reading exercises rather than long drills. Fluent reading comes from reading something new every week, not from re-reading the same page.",
+  "Chords and melody together are the skill most teenagers want and few are taught. A left hand that plays chord shapes under a right-hand tune turns a lead sheet into a full sound, and it is also the shortest route to accompanying a singer or a friend.",
+  "Hands are checked early. Wrist height, curved fingers and relaxed shoulders prevent the tension that makes fast passages stall, and a teenager who sits growing taller at the same piano has to recheck seat height every few months.",
+  "Practice has to fit a school week. Fifteen minutes on five days, with one clear target for each day, is more useful than an hour that never happens. A keyboard with weighted keys is enough at home, and a plain notebook for the week's targets is enough to keep it honest.",
+  "Lessons cover repertoire, reading, chords and accompaniment, scales and technique in small doses, playing by ear, and basic theory. Moha teaches piano online, or in person in Cairo by arrangement, in Arabic or English, and has 10 years of teaching experience."],
+ ["المراهق الذي يأتي إلى البيانو بعد سنوات من قول «تدرّب» يحتاج درساً مختلفاً عن طفل في السابعة. للطالب آراء في الموسيقى، ووقت محدود، وصبر قليل على مقطوعات تبدو كتمارين، والدرس يجب أن يحترم الثلاثة.",
+  "تُختار المقطوعات معاً. بعضها من الموسيقى التي يستمع إليها الطالب، وبعضها من المقطوعات التي تبني اليدين، ويتغير المزيج بحسب ما يُبقي الطالب قادماً. والطالب الذي يعزف مقطوعة واحدة يحبها سيتحمل سلّماً من أجلها.",
+  "القراءة تُدرَّس بلا رهبة. تُتعلم النغمات على المدرج في مجموعات صغيرة مرتبطة بمقطوعات يريد الطالب عزفها، وتُراجع بتمارين قراءة قصيرة لا بتدريبات طويلة. والقراءة الطلقة تأتي من قراءة شيء جديد كل أسبوع لا من إعادة الصفحة نفسها.",
+  "الكوردات واللحن معاً هي المهارة التي يريدها معظم المراهقين ويُعلَّمها القليل. يد يسرى تعزف أشكال الكوردات تحت لحن اليد اليمنى تحوّل ورقة اللحن إلى صوت كامل، وهي أقصر طريق إلى مرافقة مغنٍّ أو صديق.",
+  "تُفحص اليدان مبكراً. ارتفاع الرسغ والأصابع المقوسة والكتفان المرتخيان تمنع التوتر الذي يُوقف المقاطع السريعة، والمراهق الذي يطول على البيانو نفسه عليه أن يراجع ارتفاع المقعد كل بضعة أشهر.",
+  "يجب أن يناسب التدريب أسبوع المدرسة. خمس عشرة دقيقة في خمسة أيام، بهدف واضح لكل يوم، أنفع من ساعة لا تحدث. وكيبورد بمفاتيح موزونة يكفي في البيت، ودفتر بسيط لأهداف الأسبوع يكفي ليبقي الأمر صادقاً.",
+  "تشمل الدروس المقطوعات، والقراءة، والكوردات والمرافقة، والسلالم والتقنية بجرعات صغيرة، والعزف بالسمع، ونظرية أساسية. ويدرّس محمد ناصر البيانو أونلاين أو حضورياً في القاهرة بالاتفاق، بالعربية أو الإنجليزية، ولديه 10 سنوات من خبرة التدريس."])
+ART["how-to-practice-guitar-for-beginners"]=("How to Practice Guitar for Beginners","كيف تتدرب على الجيتار للمبتدئين","How to practice guitar as a beginner","كيف تتدرب على الجيتار كمبتدئ",
+ "How to practice guitar as a beginner: short sessions, one change at a time, slow tempos, a metronome, and how to tell if practice is working.",
+ "كيف تتدرب على الجيتار كمبتدئ: جلسات قصيرة، وتغيير واحد في المرة، وسرعات بطيئة، ومترونوم، وكيف تعرف أن التدريب يعمل.",
+ ["Most beginners practise too long and too fast. Fifteen minutes with a clear target does more than an hour of strumming through songs, because the hands learn from repetition of one small movement and not from variety.",
+  "Start with one chord change. Pick two chords, switch between them slowly, and count how many clean changes fit into a minute. The number is boring and exact, and it is the best measure a beginner has of whether practice is working.",
+  "Slow is the working speed. A change that is clean at 50 beats per minute and sloppy at 90 should be practised at 50 until the fingers arrive together, then raised in small steps. Speed that is built on mistakes has to be unlearned later.",
+  "Use a metronome, even a free phone one. It tells the truth about rushing and stopping at the hard change, and a beginner who plays a few minutes a day against a click develops steadier time than one who never does.",
+  "Check the right hand as well. A steady down-and-up motion that continues even when the left hand is late is worth more than a perfect chord with a stopped strum, because songs are made of rhythm first.",
+  "End each session by playing something you like, even badly. It keeps the reason for practising in view, and it separates the work from the enjoyment so that neither cancels the other.",
+  "If practice is not improving, the cause is usually one of three: the target is too big, the tempo is too fast, or the guitar is hard to play because of high strings or poor tuning. All three can be fixed, and none of them means the student has no ability. Moha teaches this online, or in person in Cairo by arrangement."],
+ ["معظم المبتدئين يتدربون طويلاً وبسرعة. خمس عشرة دقيقة بهدف واضح تفعل أكثر من ساعة من العزف السريع على الأغاني، لأن اليدين تتعلمان من تكرار حركة صغيرة واحدة لا من التنويع.",
+  "ابدأ بتغيير كورد واحد. اختر كوردين، وبدّل بينهما ببطء، وعُدّ كم تغييراً نظيفاً يتسع له الدقيقة. الرقم مملّ ودقيق، وهو أفضل مقياس عند المبتدئ لمعرفة هل التدريب يعمل.",
+  "البطء هو سرعة العمل. تغيير نظيف على 50 نبضة في الدقيقة ومهزوز على 90 يجب أن يُتدرَّب على 50 حتى تصل الأصابع معاً، ثم يُرفع بخطوات صغيرة. والسرعة المبنية على الأخطاء يجب نسيانها لاحقاً.",
+  "استخدم مترونوم، ولو تطبيقاً مجانياً على الهاتف. هو يقول الحقيقة عن التسرع والتوقف عند التغيير الصعب، والمبتدئ الذي يعزف بضع دقائق يومياً مع النقر ينمّي وقتاً أثبت ممن لا يفعل.",
+  "افحص اليد اليمنى أيضاً. حركة نزول وصعود ثابتة تستمر حتى حين تتأخر اليد اليسرى أنفع من كورد مثالي مع ضربة متوقفة، لأن الأغاني مصنوعة من الإيقاع أولاً.",
+  "اختم كل جلسة بعزف شيء تحبه، ولو بشكل سيئ. هذا يُبقي سبب التدريب أمامك، ويفصل العمل عن المتعة فلا يلغي أحدهما الآخر.",
+  "إن لم يتحسن التدريب فالسبب غالباً أحد ثلاثة: الهدف كبير جداً، أو السرعة عالية، أو الجيتار صعب العزف بسبب ارتفاع الأوتار أو سوء الضبط. والثلاثة قابلة للإصلاح، ولا واحد منها يعني أن الطالب بلا قدرة. ويدرّس محمد ناصر ذلك أونلاين أو حضورياً في القاهرة بالاتفاق."])
+P["how-to-practice-guitar-for-beginners"]=ART["how-to-practice-guitar-for-beginners"]
+_LB_SLUGS|={"guitar-lessons-for-teens","piano-lessons-for-teens"}
+_REL41={
+"guitar-lessons-for-teens":('<p>Related: <a href="/guitar-lessons/">Guitar lessons</a> · <a href="/how-to-practice-guitar-for-beginners/">How to practice guitar</a> · <a href="/singing-lessons-for-teens/">Singing lessons for teens</a></p>','<p>صفحات ذات صلة: <a href="/ar/guitar-lessons/">دروس الجيتار</a> · <a href="/ar/how-to-practice-guitar-for-beginners/">كيف تتدرب على الجيتار</a> · <a href="/ar/singing-lessons-for-teens/">دروس غناء للمراهقين</a></p>'),
+"piano-lessons-for-teens":('<p>Related: <a href="/piano-lessons/">Piano lessons</a> · <a href="/how-to-practice-piano-for-beginners/">How to practice piano</a> · <a href="/singing-lessons-for-teens/">Singing lessons for teens</a></p>','<p>صفحات ذات صلة: <a href="/ar/piano-lessons/">دروس البيانو</a> · <a href="/ar/how-to-practice-piano-for-beginners/">كيف تتدرب على البيانو</a> · <a href="/ar/singing-lessons-for-teens/">دروس غناء للمراهقين</a></p>'),
+"how-to-practice-guitar-for-beginners":('<p>Related: <a href="/guitar-for-beginners/">Guitar for beginners</a> · <a href="/guitar-clean-chord-changes-and-barre-chords/">Clean chord changes</a> · <a href="/how-to-read-a-chord-chart/">Reading a chord chart</a></p>','<p>صفحات ذات صلة: <a href="/ar/guitar-for-beginners/">الجيتار للمبتدئين</a> · <a href="/ar/guitar-clean-chord-changes-and-barre-chords/">تغيير الكوردات بنظافة</a> · <a href="/ar/how-to-read-a-chord-chart/">قراءة جدول الكوردات</a></p>'),
+"guitar-lessons":('<p>Related: <a href="/guitar-lessons-for-teens/">Guitar lessons for teens</a> · <a href="/guitar-lessons-for-adults/">Guitar lessons for adults</a> · <a href="/how-to-practice-guitar-for-beginners/">How to practice guitar</a></p>','<p>صفحات ذات صلة: <a href="/ar/guitar-lessons-for-teens/">دروس الجيتار للمراهقين</a> · <a href="/ar/guitar-lessons-for-adults/">دروس الجيتار للكبار</a> · <a href="/ar/how-to-practice-guitar-for-beginners/">كيف تتدرب على الجيتار</a></p>'),
+"piano-lessons":('<p>Related: <a href="/piano-lessons-for-teens/">Piano lessons for teens</a> · <a href="/piano-lessons-for-adults/">Piano lessons for adults</a> · <a href="/how-to-practice-piano-for-beginners/">How to practice piano</a></p>','<p>صفحات ذات صلة: <a href="/ar/piano-lessons-for-teens/">دروس البيانو للمراهقين</a> · <a href="/ar/piano-lessons-for-adults/">دروس البيانو للكبار</a> · <a href="/ar/how-to-practice-piano-for-beginners/">كيف تتدرب على البيانو</a></p>'),
+"singing-lessons-for-teens":('<p>Related: <a href="/guitar-lessons-for-teens/">Guitar lessons for teens</a> · <a href="/piano-lessons-for-teens/">Piano lessons for teens</a></p>','<p>صفحات ذات صلة: <a href="/ar/guitar-lessons-for-teens/">دروس الجيتار للمراهقين</a> · <a href="/ar/piano-lessons-for-teens/">دروس البيانو للمراهقين</a></p>'),
+}
+_pw41=_HW2.write
+class _Cap41:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write41(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw41(s,t)
+    cap=_Cap41(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw41(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s41=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s41 in _REL41 and "Related:" not in out and "صفحات ذات صلة" not in out:
+        _en,_ar=_REL41[_s41]
+        out=out.replace("</main>",(_ar if _a else _en)+"</main>",1)
+    if _s41 in ("guitar-lessons-for-teens","piano-lessons-for-teens"):
+        out=out.replace("From $20 per hour internationally, 600 EGP per hour in Egypt and 50 AED or SAR per hour in the Gulf.","Ask for the current rate when you book.")
+        out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
+    return s.f.write(out)
+_HW2.write=_write41
