@@ -586,3 +586,103 @@ def _write44(s,t):
         out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
     return s.f.write(out)
 _HW2.write=_write44
+
+# --- Batch 45: music theory teacher in Egypt + singing teacher in Egypt + how to choose a music teacher guide (2026-12-04) ---
+P["music-theory-teacher-egypt"]=("Music Theory Teacher in Egypt","مدرّس نظريات موسيقى في مصر","Music theory teacher in Egypt: online lessons in Arabic or English","مدرّس نظريات موسيقى في مصر: دروس أونلاين بالعربية أو الإنجليزية",
+ "Music theory teacher for students in Egypt: online lessons in Arabic or English, reading music, scales and chords, school and exam support, and in person in Cairo by arrangement.",
+ "مدرّس نظريات موسيقى لطلاب في مصر: دروس أونلاين بالعربية أو الإنجليزية، وقراءة النوتة والسلالم والكوردات، ودعم المدرسة والامتحانات، وحضورياً في القاهرة بالاتفاق.",
+ ["Music theory in Egypt is often taught as a subject to memorise, and students who learn it that way tend to forget it. Lessons here connect each idea to something the student can hear or play, so the rule has a reason to stay.",
+  "Lessons are online, one-to-one, in Arabic or English, for students anywhere in Egypt. For students in Cairo, in-person lessons are also possible by arrangement.",
+  "Beginners start with the staff, note lengths, rhythm and the time signature, then the major scale and key signatures. The order matters, because each step uses the one before, and a gap early on shows up months later as confusion about chords.",
+  "Students who already play an instrument or sing can use theory to understand what they are doing: why a chord sounds the way it does, how intervals build a scale, how to transpose a song, and how to read a lead sheet.",
+  "Lessons also support school work. A student with a class syllabus or a school assessment can bring it to the lesson, and the work is arranged around what the school asks for, with practice questions and reading exercises.",
+  "Arabic music theory is covered as well, including maqam and the intervals that the Western staff does not write. Students who sing or play oud can see how the two systems relate and where they do not.",
+  "Moha has 10 years of teaching experience, has taught in international schools and holds a Bachelor of Music Education (2020). To book a first lesson, write on WhatsApp or by email."],
+ ["تُدرَّس نظريات الموسيقى في مصر كثيراً كمادة للحفظ، والطلاب الذين يتعلمونها هكذا ينسونها غالباً. وتربط الدروس هنا كل فكرة بشيء يستطيع الطالب سماعه أو عزفه، فيكون للقاعدة سبب لتبقى.",
+  "الدروس أونلاين وفردية بالعربية أو الإنجليزية لطلاب في أي مكان في مصر. ولطلاب القاهرة تتوفر أيضاً دروس حضورية بالاتفاق.",
+  "يبدأ المبتدئون بالمدرج وأطوال النغمات والإيقاع والميزان، ثم السلم الكبير وإشارات المقام. والترتيب مهم لأن كل خطوة تستخدم التي قبلها، والفجوة المبكرة تظهر بعد أشهر كارتباك في الكوردات.",
+  "الطلاب الذين يعزفون آلة أو يغنون يستطيعون استخدام النظرية لفهم ما يفعلونه: لماذا يبدو كورد ما هكذا، وكيف تبني المسافات السلم، وكيف تنقل أغنية إلى مقام آخر، وكيف تقرأ ورقة لحن.",
+  "وتدعم الدروس العمل المدرسي أيضاً. يستطيع الطالب الذي لديه منهج صف أو تقييم مدرسي أن يحضره إلى الدرس، ويُرتَّب العمل حول ما تطلبه المدرسة، مع أسئلة تدريبية وتمارين قراءة.",
+  "وتُغطّى نظرية الموسيقى العربية أيضاً، بما فيها المقام والمسافات التي لا يكتبها المدرج الغربي. ويستطيع من يغني أو يعزف العود أن يرى كيف يرتبط النظامان وأين يفترقان.",
+  "لدى محمد ناصر 10 سنوات من خبرة التدريس، ودرّس في مدارس دولية، وهو حاصل على بكالوريوس التربية الموسيقية (2020). ولحجز أول درس اكتب على واتساب أو بالبريد."])
+P["singing-teacher-egypt"]=("Singing Teacher in Egypt","مدرّس غناء في مصر","Singing teacher in Egypt: online lessons in Arabic or English","مدرّس غناء في مصر: دروس أونلاين بالعربية أو الإنجليزية",
+ "Singing teacher for students in Egypt: online lessons in Arabic or English, breathing, pitch and tone, Arabic and international songs, and in person in Cairo by arrangement.",
+ "مدرّس غناء لطلاب في مصر: دروس أونلاين بالعربية أو الإنجليزية، وتنفس ودرجة وجودة صوت، وأغانٍ عربية وعالمية، وحضورياً في القاهرة بالاتفاق.",
+ ["Students in Egypt come to a singing teacher for different reasons: they want to sing in tune, to stop their voice from tiring, to prepare for an audition or a school performance, or simply to enjoy singing more. Lessons start from the reason, not from a fixed method.",
+  "Lessons are online, one-to-one, in Arabic or English, for students anywhere in Egypt. For students in Cairo, in-person lessons are also possible by arrangement.",
+  "A first lesson is a conversation and a listen: what the student wants to sing, how the voice sounds today, where the breath runs out. From that, the teacher builds a short plan of exercises for the week.",
+  "The work covers breathing and posture, warming up, pitch, tone and volume, and singing in a way that does not strain the voice. Students can work on Arabic songs, international songs, or the basics of Arabic vocal style and maqam.",
+  "Beginners are welcome, including adults who think they cannot sing. Most pitch problems are trainable, and the first improvements usually come from listening and breath rather than from anything complicated.",
+  "Online lessons need a phone, tablet or laptop, headphones if possible, and a quiet room. Moha helps set this up in the first lesson and suggests recording a short clip between lessons so progress can be heard.",
+  "Moha has 10 years of teaching experience, has taught in international schools and has worked as a voice coach at the opera. To book a first lesson, write on WhatsApp or by email."],
+ ["يأتي الطلاب في مصر إلى مدرّس الغناء لأسباب مختلفة: يريدون الغناء بدرجة صحيحة، أو ألا يتعب صوتهم، أو التحضير لاختبار أداء أو حفلة مدرسية، أو ببساطة الاستمتاع أكثر بالغناء. وتبدأ الدروس من السبب لا من منهج ثابت.",
+  "الدروس أونلاين وفردية بالعربية أو الإنجليزية لطلاب في أي مكان في مصر. ولطلاب القاهرة تتوفر أيضاً دروس حضورية بالاتفاق.",
+  "الدرس الأول حديث واستماع: ماذا يريد الطالب أن يغني، وكيف يبدو الصوت اليوم، وأين ينفد النفَس. ومن ذلك يبني المدرّس خطة قصيرة من التمارين للأسبوع.",
+  "يشمل العمل التنفس ووضعية الجسم والإحماء والدرجة وجودة الصوت وشدته، والغناء بطريقة لا ترهق الصوت. ويمكن للطلاب العمل على أغانٍ عربية أو عالمية أو على أساسيات الأسلوب الصوتي العربي والمقامات.",
+  "المبتدئون مرحَّب بهم، ومنهم الكبار الذين يظنون أنهم لا يستطيعون الغناء. معظم مشاكل الدرجة قابلة للتدريب، والتحسن الأول يأتي عادةً من الإصغاء والتنفس لا من شيء معقد.",
+  "تحتاج الدروس أونلاين إلى هاتف أو تابلت أو لابتوب، وسماعات إن أمكن، وغرفة هادئة. ويساعد محمد في ضبط ذلك في الدرس الأول، ويقترح تسجيل مقطع قصير بين الدروس ليُسمع التقدم.",
+  "لدى محمد ناصر 10 سنوات من خبرة التدريس، ودرّس في مدارس دولية، وقد عمل كمدرب صوت في الأوبرا. ولحجز أول درس اكتب على واتساب أو بالبريد."])
+ART["how-to-choose-a-music-teacher"]=("How to Choose a Music Teacher","كيف تختار مدرّس موسيقى","How to choose a music teacher","كيف تختار مدرّس موسيقى",
+ "How to choose a music teacher: what to ask, what a good first lesson looks like, red flags, and when to change teacher.",
+ "كيف تختار مدرّس موسيقى: ماذا تسأل، وكيف يبدو الدرس الأول الجيد، وعلامات التحذير، ومتى تغيّر المدرّس.",
+ ["The best predictor of progress in music is whether the student keeps going, and the teacher has a large effect on that. A good match is worth more than a famous name, so it helps to know what you are looking for before the first lesson.",
+  "Ask what the first month will look like. A good teacher can describe it plainly: what you will play or sing by the end of it, what you will practise in between, and how they will tell whether it is working. A vague answer is a sign that the lessons will be vague too.",
+  "Ask about experience with students like you. A teacher who has taught adult beginners, children or exam students knows the usual problems of that group and will not be surprised by them. Teaching experience and playing experience are different skills.",
+  "Look for a first lesson that includes listening. The teacher should hear you play or sing before deciding what to do, and the plan should change according to what they hear. A lesson that follows the same book for every student does not do that.",
+  "Check that you can practise what you are given. A plan you cannot do in the time you have is a poor plan, however good the material. A teacher who adjusts the amount rather than blaming the student is worth keeping.",
+  "Watch for warning signs: lessons that are mostly the teacher playing, no feedback you can act on, no recording or notes to take home, pressure to buy equipment that is not needed, or a student who feels worse about music after each lesson.",
+  "It is fine to change teacher. If the lessons stop feeling useful after a few months, say so first, and if nothing changes, move on without guilt. Moha is happy to do a first lesson as a trial for the match, online or in person in Cairo by arrangement."],
+ ["أفضل مؤشر على التقدم في الموسيقى هو هل يستمر الطالب، والمدرّس له أثر كبير في ذلك. والتوافق الجيد أثمن من الاسم الشهير، فمن المفيد أن تعرف ما تبحث عنه قبل الدرس الأول.",
+  "اسأل كيف سيبدو الشهر الأول. المدرّس الجيد يستطيع وصفه ببساطة: ماذا ستعزف أو تغني بنهايته، وماذا ستتدرب عليه بين الدروس، وكيف سيعرف هل ينجح. والجواب الغامض علامة على أن الدروس ستكون غامضة أيضاً.",
+  "اسأل عن الخبرة مع طلاب مثلك. المدرّس الذي درّس مبتدئين كباراً أو أطفالاً أو طلاب امتحانات يعرف المشاكل المعتادة لهذه الفئة ولن تفاجئه. وخبرة التدريس وخبرة العزف مهارتان مختلفتان.",
+  "ابحث عن درس أول فيه إصغاء. على المدرّس أن يسمعك تعزف أو تغني قبل أن يقرر ماذا يفعل، وأن تتغير الخطة بحسب ما يسمع. والدرس الذي يتبع الكتاب نفسه لكل طالب لا يفعل ذلك.",
+  "تأكد أنك تستطيع التدرب على ما يُعطى لك. خطة لا تستطيع تنفيذها في الوقت المتاح خطة ضعيفة مهما كانت المادة جيدة. والمدرّس الذي يعدّل الكمية بدل لوم الطالب يستحق أن تبقى معه.",
+  "انتبه لعلامات التحذير: دروس يعزف فيها المدرّس معظم الوقت، ولا ملاحظات تستطيع العمل بها، ولا تسجيل أو ملاحظات تأخذها إلى البيت، وضغط لشراء معدات غير لازمة، أو طالب يشعر بسوء تجاه الموسيقى بعد كل درس.",
+  "لا بأس بتغيير المدرّس. فإن توقفت الدروس عن الفائدة بعد بضعة أشهر فقل ذلك أولاً، وإن لم يتغير شيء فانتقل دون ذنب. ويسعد محمد ناصر بإجراء درس أول تجريبي لاختبار التوافق، أونلاين أو حضورياً في القاهرة بالاتفاق."])
+P["how-to-choose-a-music-teacher"]=ART["how-to-choose-a-music-teacher"]
+_LB_SLUGS|={"music-theory-teacher-egypt","singing-teacher-egypt"}
+_REL45={
+"music-theory-teacher-egypt":('<p>Related: <a href="/music-theory-teacher-cairo/">Music theory teacher in Cairo</a> · <a href="/online-music-theory-lessons/">Online music theory lessons</a> · <a href="/music-theory-basics/">Music theory basics</a></p>','<p>صفحات ذات صلة: <a href="/ar/music-theory-teacher-cairo/">مدرّس نظريات موسيقى في القاهرة</a> · <a href="/ar/online-music-theory-lessons/">دروس نظريات موسيقى أونلاين</a> · <a href="/ar/music-theory-basics/">أساسيات النظرية</a></p>'),
+"singing-teacher-egypt":('<p>Related: <a href="/singing-teacher-cairo/">Singing teacher in Cairo</a> · <a href="/online-singing-lessons/">Online singing lessons</a> · <a href="/how-to-practice-singing-every-day/">How to practice singing every day</a></p>','<p>صفحات ذات صلة: <a href="/ar/singing-teacher-cairo/">مدرّس غناء في القاهرة</a> · <a href="/ar/online-singing-lessons/">دروس غناء أونلاين</a> · <a href="/ar/how-to-practice-singing-every-day/">كيف تتدرب على الغناء كل يوم</a></p>'),
+"how-to-choose-a-music-teacher":('<p>Related: <a href="/how-to-choose-an-online-singing-teacher/">Choosing an online singing teacher</a> · <a href="/building-a-weekly-practice-plan-for-music-students/">Building a weekly practice plan</a> · <a href="/online-lessons/">Online lessons</a></p>','<p>صفحات ذات صلة: <a href="/ar/how-to-choose-an-online-singing-teacher/">اختيار مدرّس غناء أونلاين</a> · <a href="/ar/building-a-weekly-practice-plan-for-music-students/">بناء خطة تدريب أسبوعية</a> · <a href="/ar/online-lessons/">الدروس أونلاين</a></p>'),
+}
+_XL45={"music-theory-teacher-cairo":(' · <a href="/music-theory-teacher-egypt/">Music theory teacher in Egypt</a>',' · <a href="/ar/music-theory-teacher-egypt/">مدرّس نظريات موسيقى في مصر</a>',"music-theory-teacher-egypt/"),
+"singing-teacher-cairo":(' · <a href="/singing-teacher-egypt/">Singing teacher in Egypt</a>',' · <a href="/ar/singing-teacher-egypt/">مدرّس غناء في مصر</a>',"singing-teacher-egypt/"),
+"building-a-weekly-practice-plan-for-music-students":(' · <a href="/how-to-choose-a-music-teacher/">How to choose a music teacher</a>',' · <a href="/ar/how-to-choose-a-music-teacher/">كيف تختار مدرّس موسيقى</a>',"how-to-choose-a-music-teacher/"),
+"how-to-choose-an-online-singing-teacher":(' · <a href="/how-to-choose-a-music-teacher/">How to choose a music teacher</a>',' · <a href="/ar/how-to-choose-a-music-teacher/">كيف تختار مدرّس موسيقى</a>',"how-to-choose-a-music-teacher/")}
+_REL45["building-a-weekly-practice-plan-for-music-students"]=('<p>Related: <a href="/how-to-choose-a-music-teacher/">How to choose a music teacher</a> · <a href="/online-lessons/">Online lessons</a> · <a href="/how-to-practice-singing-every-day/">How to practice singing every day</a></p>','<p>صفحات ذات صلة: <a href="/ar/how-to-choose-a-music-teacher/">كيف تختار مدرّس موسيقى</a> · <a href="/ar/online-lessons/">الدروس أونلاين</a> · <a href="/ar/how-to-practice-singing-every-day/">كيف تتدرب على الغناء كل يوم</a></p>')
+_REL45["how-to-choose-an-online-singing-teacher"]=('<p>Related: <a href="/how-to-choose-a-music-teacher/">How to choose a music teacher</a> · <a href="/online-lessons/">Online lessons</a> · <a href="/how-to-practice-singing-every-day/">How to practice singing every day</a></p>','<p>صفحات ذات صلة: <a href="/ar/how-to-choose-a-music-teacher/">كيف تختار مدرّس موسيقى</a> · <a href="/ar/online-lessons/">الدروس أونلاين</a> · <a href="/ar/how-to-practice-singing-every-day/">كيف تتدرب على الغناء كل يوم</a></p>')
+_pw45=_HW2.write
+class _Cap45:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write45(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw45(s,t)
+    cap=_Cap45(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw45(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s45=_pth[:-11] if _pth.endswith("/index.html") else ""
+    _has=("Related:" in out) or ("صفحات ذات صلة" in out)
+    if _s45 in _REL45 and not _has:
+        _en,_ar=_REL45[_s45]
+        out=out.replace("</main>",(_ar if _a else _en)+"</main>",1)
+    elif _s45 in _XL45 and _has and _XL45[_s45][2] not in out:
+        _x=_XL45[_s45][1 if _a else 0]
+        _i=out.find("</p>",max(out.rfind("Related:"),out.rfind("صفحات ذات صلة")))
+        if _i>0:
+            out=out[:_i]+_x+out[_i:]
+    if _s45 in ("music-theory-teacher-egypt","singing-teacher-egypt"):
+        out=out.replace("From $20 per hour internationally, 600 EGP per hour in Egypt and 50 AED or SAR per hour in the Gulf.","Ask for the current rate when you book.")
+        out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
+    return s.f.write(out)
+_HW2.write=_write45
