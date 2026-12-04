@@ -186,3 +186,101 @@ def _write48(s,t):
         out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
     return s.f.write(out)
 _HW2.write=_write48
+
+# --- Batch 49: voice coaching for presenters + vocal coach for professional singers + how to sound confident on camera guide (2026-12-04) ---
+P["voice-coaching-for-presenters"]=("Voice Coaching for Presenters","تدريب صوتي للمذيعين والمقدّمين","Voice coaching for presenters: a voice that carries and lasts","تدريب صوتي للمقدّمين: صوت يصل ويدوم",
+ "Voice coaching for TV, radio and online presenters: breath, projection, pace, clarity, warming up and looking after the voice, online or in person in Cairo by arrangement.",
+ "تدريب صوتي لمقدّمي التلفزيون والإذاعة والمحتوى الرقمي: التنفس والإسقاط والإيقاع والوضوح والإحماء والعناية بالصوت، أونلاين أو حضورياً في القاهرة بالاتفاق.",
+ ["A presenter is paid for the voice as much as for the words. It has to carry, sound relaxed and stay in good shape through long recording days, and it has to do so on a day when the presenter is tired.",
+  "Lessons start with how the voice is used now. Moha listens to a recording of the presenter reading or speaking, and notes where the breath runs out, where the pitch climbs when nervous, where words are swallowed and where the energy drops.",
+  "Breath and support come first. A presenter who breathes from the upper chest runs out of air at the end of a sentence and starts to push, and the voice sounds tight. Low, quiet breathing and a steady flow of air fix more than any trick.",
+  "Pace and pause come next. Presenters often speak faster than listeners can follow, and the cure is not slowing everything down but using pauses at the right places, so the listener has time to take in what was said.",
+  "Clarity and tone are trained on real scripts. The work covers consonants, vowels, stress on the right words and keeping the ends of sentences from dropping away, in Arabic or English, whichever the presenter works in.",
+  "Warming up before a recording and looking after the voice afterwards are part of the lesson. Hydration, resting the voice, avoiding shouting over noise and knowing when a hoarse voice needs a break protect a presenter's most important tool.",
+  "Moha has 10 years of teaching experience and has trained TV presenters and voice-over artists, whose names are not shared. Lessons are online, or in person in Cairo by arrangement, in Arabic or English."],
+ ["المقدّم يُدفع له مقابل الصوت بقدر ما يُدفع مقابل الكلمات. يجب أن يصل، ويبدو مرتخياً، ويبقى بحال جيدة خلال أيام التسجيل الطويلة، وأن يفعل ذلك في يوم يكون فيه المقدّم متعباً.",
+  "تبدأ الدروس من كيفية استخدام الصوت الآن. يستمع محمد إلى تسجيل للمقدّم يقرأ أو يتكلم، ويدوّن أين ينفد النفَس، وأين ترتفع الدرجة عند التوتر، وأين تُبتلع الكلمات، وأين تنخفض الطاقة.",
+  "التنفس والسند أولاً. المقدّم الذي يتنفس من أعلى الصدر ينفد هواؤه في نهاية الجملة فيبدأ بالدفع، ويبدو الصوت مشدوداً. والتنفس المنخفض الهادئ وتدفق الهواء الثابت يصلحان أكثر من أي حيلة.",
+  "ثم الإيقاع والوقفة. كثيراً ما يتكلم المقدّمون أسرع مما يستطيع المستمع المتابعة، والعلاج ليس إبطاء كل شيء بل استخدام وقفات في مواضعها، ليجد المستمع وقتاً لاستيعاب ما قيل.",
+  "الوضوح واللون يُدرَّبان على نصوص حقيقية. يشمل العمل الحروف الساكنة والمتحركة والتشديد على الكلمات الصحيحة ومنع نهايات الجمل من الهبوط، بالعربية أو الإنجليزية بحسب لغة عمل المقدّم.",
+  "الإحماء قبل التسجيل والعناية بالصوت بعده جزء من الدرس. شرب الماء وإراحة الصوت وتجنب الصراخ فوق الضجيج ومعرفة متى تحتاج البحة إلى راحة تحمي أهم أدوات المقدّم.",
+  "لدى محمد ناصر 10 سنوات من خبرة التدريس، وقد درّب مذيعين تلفزيونيين وفنانين في التعليق الصوتي لا تُذكر أسماؤهم. الدروس أونلاين أو حضورياً في القاهرة بالاتفاق، بالعربية أو الإنجليزية."])
+P["vocal-coach-for-professional-singers"]=("Vocal Coach for Professional Singers","مدرب صوت للمغنين المحترفين","Vocal coach for professional singers: keeping a working voice healthy","مدرب صوت للمغنين المحترفين: الحفاظ على صوت يعمل بصحة",
+ "Vocal coaching for working singers: stamina across a set, technique that holds up when tired, recovery, repertoire and performance preparation, online or in person in Cairo by arrangement.",
+ "تدريب صوتي للمغنين العاملين: التحمل خلال وصلة كاملة، وتقنية تصمد عند التعب، والتعافي، والمقطوعات، والتحضير للأداء، أونلاين أو حضورياً في القاهرة بالاتفاق.",
+ ["A working singer has different problems from a beginner. The voice has to last through a set, work on nights when it is tired, and do it again the next day. Lessons for professionals are less about starting and more about keeping the voice reliable.",
+  "The first lesson is a review of the working week: how many shows, how long the sets, how the voice feels at the end and the next morning. From that, Moha finds where the voice is paying for the job and what can be changed.",
+  "Technique is tested under load. A technique that works for ten minutes in a lesson may fail in the fortieth minute of a set, so the work includes long phrases, repeated high passages and singing while moving or holding a microphone.",
+  "Recovery is part of the work. Sleep, hydration, warming up and cooling down, how to talk between songs and when to rest the voice before a heavy week all affect how the voice sounds, and are easier to plan than to repair.",
+  "Repertoire is looked at too. Keys that sit slightly too high, songs placed too close together and endings that cost the most are common causes of strain, and a change of key or running order often helps more than any exercise.",
+  "Performance preparation covers microphone use, monitoring, working with a band and handling nerves. A professional singer also has to handle a bad night, and lessons include what to do when the voice is not at its best.",
+  "Moha has 10 years of teaching experience and has trained well-known singers, whose names are not shared. Lessons are online, or in person in Cairo by arrangement, in Arabic or English."],
+ ["للمغني العامل مشاكل تختلف عن المبتدئ. فعلى الصوت أن يدوم طوال وصلة، ويعمل في ليالٍ يكون فيها متعباً، ثم يفعل ذلك في اليوم التالي. ودروس المحترفين أقل عن البدء وأكثر عن إبقاء الصوت موثوقاً.",
+  "الدرس الأول مراجعة لأسبوع العمل: كم حفلة، وكم طول الوصلات، وكيف يبدو الصوت في نهايتها وفي صباح اليوم التالي. ومن ذلك يجد محمد أين يدفع الصوت ثمن العمل وما الذي يمكن تغييره.",
+  "تُختبر التقنية تحت الحمل. التقنية التي تعمل عشر دقائق في درس قد تفشل في الدقيقة الأربعين من وصلة، فيشمل العمل عبارات طويلة ومقاطع عالية متكررة والغناء مع الحركة أو إمساك ميكروفون.",
+  "التعافي جزء من العمل. النوم وشرب الماء والإحماء والتهدئة، وكيف تتكلم بين الأغاني ومتى تريح الصوت قبل أسبوع ثقيل، كلها تؤثر في الصوت وتخطيطها أسهل من إصلاحها.",
+  "وتُراجع المقطوعات أيضاً. مقامات مرتفعة قليلاً، وأغانٍ متقاربة جداً، ونهايات تكلّف أكثر، من أسباب الإجهاد الشائعة، وتغيير المقام أو الترتيب كثيراً ما يفيد أكثر من أي تمرين.",
+  "ويشمل التحضير للأداء استخدام الميكروفون والمراقبة والعمل مع فرقة والتعامل مع التوتر. وعلى المغني المحترف أيضاً أن يتعامل مع ليلة سيئة، وتشمل الدروس ماذا تفعل حين لا يكون الصوت في أفضل حال.",
+  "لدى محمد ناصر 10 سنوات من خبرة التدريس، وقد درّب مغنين مشهورين لا تُذكر أسماؤهم. الدروس أونلاين أو حضورياً في القاهرة بالاتفاق، بالعربية أو الإنجليزية."])
+ART["how-to-sound-confident-on-camera"]=("How to Sound Confident on Camera","كيف تبدو واثقاً بصوتك أمام الكاميرا","How to sound confident on camera","كيف تبدو واثقاً بصوتك أمام الكاميرا",
+ "How to sound confident on camera: breath before you start, pace, pauses, pitch, energy, microphone distance and how to recover from a mistake.",
+ "كيف تبدو واثقاً بصوتك أمام الكاميرا: التنفس قبل البدء، والإيقاع، والوقفات، والدرجة، والطاقة، وبعد الميكروفون، وكيف تتعافى من خطأ.",
+ ["Confidence on camera is mostly a sound problem. Viewers forgive a plain background faster than a voice that is tight, rushed or flat, and the voice is where nerves show first.",
+  "Breathe out before you begin. A slow breath out and a slow breath in drop the shoulders and the pitch a little, and the first sentence comes out steadier. Starting right after a held breath is the usual cause of a high, thin opening.",
+  "Slow down by about a tenth, not by half. Most people on camera speak faster than they think, and the fix is a small drop in pace plus a pause at the end of each idea. Pauses sound confident, and fillers do not.",
+  "Keep the pitch where you speak at a coffee table. Nerves push the voice upward, and raising your pitch to sound energetic makes it sound strained. Energy comes from variety in the voice, not from height.",
+  "Speak to one person. Picture a friend just behind the lens and talk to them. A voice that is speaking to someone sounds warmer than one that is addressing a crowd.",
+  "Mind the microphone. Keep the same distance and angle for the whole recording, face it rather than turning away, and do a short test, because a voice that is too close or too far loses the tone you are working on.",
+  "If you make a mistake, pause, take a breath and say the sentence again from the start. A clean restart is easier to edit and sounds more confident than pushing through. Moha helps with this in voice coaching, online or in person in Cairo by arrangement."],
+ ["الثقة أمام الكاميرا مشكلة صوت في الغالب. يغفر المشاهد خلفية بسيطة أسرع مما يغفر صوتاً مشدوداً أو متعجلاً أو مسطحاً، والصوت هو أول ما يُظهر التوتر.",
+  "أخرج نفَسك قبل أن تبدأ. نفَس خارج بطيء ثم داخل بطيء يخفضان الكتفين والدرجة قليلاً، وتخرج الجملة الأولى أثبت. والبدء بعد حبس النفَس هو السبب المعتاد لافتتاح عالٍ رفيع.",
+  "أبطئ بنحو العُشر لا النصف. معظم الناس أمام الكاميرا يتكلمون أسرع مما يظنون، والحل خفض صغير في السرعة مع وقفة في نهاية كل فكرة. الوقفات تبدو واثقة، والحشو لا يبدو.",
+  "أبقِ الدرجة حيث تتكلم على طاولة قهوة. التوتر يدفع الصوت إلى الأعلى، ورفع الدرجة ليبدو نشيطاً يجعله مجهداً. والطاقة تأتي من تنوع الصوت لا من ارتفاعه.",
+  "تحدّث إلى شخص واحد. تخيل صديقاً خلف العدسة مباشرة وكلّمه. الصوت الذي يخاطب شخصاً يبدو أدفأ من الذي يخاطب جمهوراً.",
+  "انتبه للميكروفون. أبقِ البعد والزاوية نفسيهما طوال التسجيل، وواجهه بدل أن تلتفت عنه، وأجرِ اختباراً قصيراً، فالصوت القريب جداً أو البعيد جداً يفقد اللون الذي تعمل عليه.",
+  "وإن أخطأت فتوقف وخذ نفَساً وأعد الجملة من أولها. إعادة نظيفة أسهل في المونتاج وتبدو أوثق من المواصلة بالقوة. ويساعد محمد في ذلك في التدريب الصوتي، أونلاين أو حضورياً في القاهرة بالاتفاق."])
+P["how-to-sound-confident-on-camera"]=ART["how-to-sound-confident-on-camera"]
+_LB_SLUGS|={"voice-coaching-for-presenters","vocal-coach-for-professional-singers"}
+_REL49={
+"voice-coaching-for-presenters":('<p>Related: <a href="/public-speaking-voice-coach/">Public speaking voice coach</a> · <a href="/voice-over-training/">Voice-over training</a> · <a href="/how-to-sound-confident-on-camera/">How to sound confident on camera</a></p>','<p>صفحات ذات صلة: <a href="/ar/public-speaking-voice-coach/">مدرب صوت للخطابة</a> · <a href="/ar/voice-over-training/">تدريب التعليق الصوتي</a> · <a href="/ar/how-to-sound-confident-on-camera/">كيف تبدو واثقاً أمام الكاميرا</a></p>'),
+"vocal-coach-for-professional-singers":('<p>Related: <a href="/vocal-coach-egypt/">Vocal coach in Egypt</a> · <a href="/vocal-health-tips-for-singers/">Vocal health tips</a> · <a href="/how-to-sing-in-a-band/">Singing in a band</a></p>','<p>صفحات ذات صلة: <a href="/ar/vocal-coach-egypt/">مدرب صوت في مصر</a> · <a href="/ar/vocal-health-tips-for-singers/">نصائح لصحة الصوت</a> · <a href="/ar/how-to-sing-in-a-band/">الغناء مع فرقة</a></p>'),
+"how-to-sound-confident-on-camera":('<p>Related: <a href="/voice-coaching-for-presenters/">Voice coaching for presenters</a> · <a href="/how-to-sing-with-a-microphone/">Singing with a microphone</a> · <a href="/how-to-warm-up-your-voice/">How to warm up your voice</a></p>','<p>صفحات ذات صلة: <a href="/ar/voice-coaching-for-presenters/">تدريب صوتي للمقدّمين</a> · <a href="/ar/how-to-sing-with-a-microphone/">الغناء بالميكروفون</a> · <a href="/ar/how-to-warm-up-your-voice/">كيف تُحمّي صوتك</a></p>'),
+}
+_XL49={"public-speaking-voice-coach":(' · <a href="/voice-coaching-for-presenters/">Voice coaching for presenters</a>',' · <a href="/ar/voice-coaching-for-presenters/">تدريب صوتي للمقدّمين</a>',"voice-coaching-for-presenters/"),
+"voice-over-training":(' · <a href="/voice-coaching-for-presenters/">Voice coaching for presenters</a>',' · <a href="/ar/voice-coaching-for-presenters/">تدريب صوتي للمقدّمين</a>',"voice-coaching-for-presenters/"),
+"vocal-coach-egypt":(' · <a href="/vocal-coach-for-professional-singers/">Vocal coach for professional singers</a>',' · <a href="/ar/vocal-coach-for-professional-singers/">مدرب صوت للمغنين المحترفين</a>',"vocal-coach-for-professional-singers/"),
+"vocal-health-tips-for-singers":(' · <a href="/vocal-coach-for-professional-singers/">Vocal coach for professional singers</a>',' · <a href="/ar/vocal-coach-for-professional-singers/">مدرب صوت للمغنين المحترفين</a>',"vocal-coach-for-professional-singers/")}
+_pw49=_HW2.write
+class _Cap49:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write49(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw49(s,t)
+    cap=_Cap49(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw49(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s49=_pth[:-11] if _pth.endswith("/index.html") else ""
+    _has=("Related:" in out) or ("صفحات ذات صلة" in out)
+    if _s49 in _REL49 and not _has:
+        _en,_ar=_REL49[_s49]
+        out=out.replace("</main>",(_ar if _a else _en)+"</main>",1)
+    elif _s49 in _XL49 and _has and _XL49[_s49][2] not in out:
+        _x=_XL49[_s49][1 if _a else 0]
+        _i=out.find("</p>",max(out.rfind("Related:"),out.rfind("صفحات ذات صلة")))
+        if _i>0:
+            out=out[:_i]+_x+out[_i:]
+    if _s49 in ("voice-coaching-for-presenters","vocal-coach-for-professional-singers"):
+        out=out.replace("From $20 per hour internationally, 600 EGP per hour in Egypt and 50 AED or SAR per hour in the Gulf.","Ask for the current rate when you book.")
+        out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
+    return s.f.write(out)
+_HW2.write=_write49
