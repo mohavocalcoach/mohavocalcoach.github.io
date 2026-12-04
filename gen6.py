@@ -1283,3 +1283,96 @@ def _write61(s,t):
         out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
     return s.f.write(out)
 _HW2.write=_write61
+
+# --- Batch 62: online lessons for expats, drum lessons for beginners, singing with a backing track ---
+P["online-music-lessons-for-expats"]=("Online Music Lessons for Expats","دروس موسيقى أونلاين للمقيمين في الخارج","Online music lessons for expats: lessons in Arabic or English","دروس موسيقى أونلاين للمقيمين في الخارج: بالعربية أو الإنجليزية",
+ "Online music lessons for Arabs and expats abroad: singing, oud, piano, guitar and drums with Moha, one-to-one, in Arabic or English.",
+ "دروس موسيقى أونلاين للعرب والمقيمين في الخارج: غناء وعود وبيانو وجيتار ودرامز مع محمد ناصر، فردية، بالعربية أو الإنجليزية.",
+ ["Living abroad makes it hard to find a teacher who speaks your language and knows the music you grew up with. Online lessons solve that. You learn from home, wherever you are.",
+  "Moha teaches singing, oud, piano, guitar, drums and music theory one-to-one online. Arabic is his native language and his English is at C1 level, so lessons run in either one, or a mix of both.",
+  "Arabic music is a natural fit. Lessons cover maqam, taqsim, mawwal and Arabic songs, as well as pop, jazz, musical theatre and soul.",
+  "Time zones are arranged around you. Lesson times are agreed in advance, and the lesson is a video call, so you only need a phone or laptop, a good connection and your instrument or your voice.",
+  "Children of Arab families abroad are welcome too, for example to learn Arabic songs or an instrument with a teacher who can talk with them in Arabic.",
+  "Moha has 10 years of teaching experience. Ask about availability and the current rate when you book."],
+ ["العيش في الخارج يجعل من الصعب إيجاد مدرّس يتحدث لغتك ويعرف الموسيقى التي نشأت عليها. والدروس أونلاين تحل ذلك. تتعلم من بيتك أينما كنت.",
+  "يدرّس محمد ناصر الغناء والعود والبيانو والجيتار والدرامز ونظريات الموسيقى بشكل فردي أونلاين. العربية لغته الأم وإنجليزيته بمستوى C1، فتجري الدروس بأي منهما أو بمزيج منهما.",
+  "الموسيقى العربية مناسبة تماماً. تغطي الدروس المقام والتقاسيم والموال والأغاني العربية، إضافة إلى البوب والجاز والمسرح الغنائي والسول.",
+  "تُرتَّب فروق التوقيت حولك. تُتفق أوقات الدروس مسبقاً، والدرس مكالمة فيديو، فتحتاج فقط هاتفاً أو حاسوباً واتصالاً جيداً وآلتك أو صوتك.",
+  "أطفال الأسر العربية في الخارج مرحّب بهم أيضاً، مثلاً لتعلم أغانٍ عربية أو آلة مع مدرّس يستطيع التحدث معهم بالعربية.",
+  "لدى محمد ناصر 10 سنوات من خبرة التدريس. اسأل عن المواعيد المتاحة وعن السعر الحالي عند الحجز."])
+P["drum-lessons-for-beginners"]=("Drum Lessons for Beginners","دروس درامز للمبتدئين","Drum lessons for beginners: grip, a steady beat and your first song","دروس درامز للمبتدئين: الإمساك وإيقاع ثابت وأول أغنية",
+ "Drum lessons for beginners: grip, a steady basic beat, simple fills and playing along with a song, online or in person in Cairo by arrangement.",
+ "دروس درامز للمبتدئين: الإمساك وإيقاع أساسي ثابت وفيلات بسيطة والعزف مع أغنية، أونلاين أو حضورياً في القاهرة بالاتفاق.",
+ ["A first drum lesson starts with grip and posture. A relaxed grip, a comfortable seat and sticks that bounce are the base for everything that follows.",
+  "Next comes a steady basic beat. Moha teaches hands and feet separately, then together, at a speed where the beat stays even. A slow, steady beat is better than a fast uneven one.",
+  "Counting is part of every lesson. Saying the beats aloud while you play helps you stay in time and know where you are in the bar.",
+  "Once the beat is steady, simple fills are added, and then you play along with a song you like. This is usually where beginners start to enjoy it most.",
+  "A practice pad and sticks are enough to begin at home, and they are quiet. Lessons are one-to-one and online, or in person in Cairo by arrangement.",
+  "Moha has 10 years of teaching experience. Lessons are in Arabic or English, for children, teens and adults."],
+ ["يبدأ أول درس درامز بالإمساك والوضعية. إمساك مرتخٍ ومقعد مريح وعصيّ ترتد هي أساس كل ما يليه.",
+  "ثم إيقاع أساسي ثابت. يعلّم محمد اليدين والقدمين كلاً على حدة ثم معاً، بسرعة يبقى فيها الإيقاع منتظماً. إيقاع بطيء ثابت أفضل من سريع غير منتظم.",
+  "العدّ جزء من كل درس. قول الضربات بصوت عالٍ أثناء العزف يساعدك على البقاء في الوقت ومعرفة موضعك في الميزان.",
+  "حين يثبت الإيقاع تُضاف فيلات بسيطة، ثم تعزف مع أغنية تحبها. وغالباً هنا يبدأ المبتدئون بالاستمتاع أكثر.",
+  "لوح تدريب وعصوان يكفيان للبدء في البيت، وهما هادئان. الدروس فردية وأونلاين، أو حضورياً في القاهرة بالاتفاق.",
+  "لدى محمد ناصر 10 سنوات من خبرة التدريس. الدروس بالعربية أو الإنجليزية، للأطفال والمراهقين والبالغين."])
+ART["how-to-sing-with-a-backing-track"]=("How to Sing with a Backing Track","كيف تغني مع موسيقى مرافقة","How to sing with a backing track","كيف تغني مع موسيقى مرافقة",
+ "How to sing with a backing track: pick the right key, learn the structure, set your volume, practise entries and rehearse the full run.",
+ "كيف تغني مع موسيقى مرافقة: اختر المقام المناسب، وتعلم البنية، واضبط الصوت، وتدرب على الدخول، وجرّب التمرير الكامل.",
+ ["A backing track gives you a band at any time, but it does not wait for you. A few habits make singing with one easier.",
+  "Check the key. Many tracks are in the original singer's key, which may not suit you. If it feels too high or low, look for a version in another key or ask for one before you perform.",
+  "Learn the structure. Know how many bars the intro lasts, where each verse and chorus starts and how the song ends. Listening without singing a few times makes the entries feel natural.",
+  "Set the volume so you can hear both. Turn the track to a level where you hear yourself clearly and the track still guides you. If you cannot hear yourself you will push, and if you cannot hear the track you will drift.",
+  "Practise the entries. Most mistakes are late or early starts. Count the bars of the intro aloud until the first word lands on time without thinking.",
+  "Rehearse the full run. Sing the whole song with the track in one go, standing, at performance volume, so there are no surprises.",
+  "Have a plan for mistakes. If you lose your place, listen for the next section start and rejoin there. Moha helps singers with backing tracks, online or in person in Cairo by arrangement."],
+ ["الموسيقى المرافقة تمنحك فرقة في أي وقت، لكنها لا تنتظرك. وبضع عادات تجعل الغناء معها أسهل.",
+  "افحص المقام. كثير من المسارات بمقام المغني الأصلي وقد لا يناسبك. وإن بدا عالياً أو منخفضاً فابحث عن نسخة بمقام آخر أو اطلب واحدة قبل الأداء.",
+  "تعلّم البنية. اعرف كم ميزاناً تستغرق المقدمة وأين يبدأ كل مقطع وكوبليه وكيف تنتهي الأغنية. والاستماع دون غناء عدة مرات يجعل الدخول طبيعياً.",
+  "اضبط الصوت لتسمع الاثنين. اجعل المسار بمستوى تسمع فيه نفسك بوضوح ويظل المسار يرشدك. إن لم تسمع نفسك ستدفع صوتك، وإن لم تسمع المسار ستنحرف.",
+  "تدرب على الدخول. معظم الأخطاء بدايات متأخرة أو مبكرة. عدّ موازين المقدمة بصوت عالٍ حتى تقع أول كلمة في وقتها دون تفكير.",
+  "جرّب التمرير الكامل. غنِّ الأغنية كلها مع المسار دفعة واحدة، واقفاً، بمستوى صوت الأداء، فلا تكون هناك مفاجآت.",
+  "ضع خطة للأخطاء. إن فقدت مكانك فاستمع لبداية المقطع التالي وانضم هناك. ويساعد محمد ناصر المغنين مع الموسيقى المرافقة، أونلاين أو حضورياً في القاهرة بالاتفاق."])
+P["how-to-sing-with-a-backing-track"]=ART["how-to-sing-with-a-backing-track"]
+_LB_SLUGS|={"online-music-lessons-for-expats","drum-lessons-for-beginners"}
+_REL62={
+"online-music-lessons-for-expats":('<p>Related: <a href="/online-music-lessons-worldwide/">Online music lessons worldwide</a> · <a href="/set-up-for-online-music-lessons/">Set up for online music lessons</a> · <a href="/arabic-singing-lessons/">Arabic singing lessons</a></p>','<p>صفحات ذات صلة: <a href="/ar/online-music-lessons-worldwide/">دروس موسيقى أونلاين حول العالم</a> · <a href="/ar/set-up-for-online-music-lessons/">تجهيز الدروس أونلاين</a> · <a href="/ar/arabic-singing-lessons/">دروس غناء عربي</a></p>'),
+"drum-lessons-for-beginners":('<p>Related: <a href="/drums-lessons/">Drum lessons</a> · <a href="/how-to-practice-drums-at-home/">How to practice drums at home</a> · <a href="/how-to-count-rhythm/">How to count rhythm</a></p>','<p>صفحات ذات صلة: <a href="/ar/drums-lessons/">دروس درامز</a> · <a href="/ar/how-to-practice-drums-at-home/">كيف تتدرب على الدرامز في البيت</a> · <a href="/ar/how-to-count-rhythm/">كيف تعدّ الإيقاع</a></p>'),
+"how-to-sing-with-a-backing-track":('<p>Related: <a href="/recording-your-singing-at-home/">Recording your singing at home</a> · <a href="/how-to-sing-with-a-microphone/">How to sing with a microphone</a> · <a href="/how-to-sing-in-a-band/">How to sing in a band</a></p>','<p>صفحات ذات صلة: <a href="/ar/recording-your-singing-at-home/">تسجيل غنائك في البيت</a> · <a href="/ar/how-to-sing-with-a-microphone/">كيف تغني مع الميكروفون</a> · <a href="/ar/how-to-sing-in-a-band/">كيف تغني في فرقة</a></p>')}
+_XL62={"online-music-lessons-worldwide":(' · <a href="/online-music-lessons-for-expats/">Online music lessons for expats</a>',' · <a href="/ar/online-music-lessons-for-expats/">دروس موسيقى أونلاين للمقيمين في الخارج</a>',"online-music-lessons-for-expats/"),
+"drums-lessons":(' · <a href="/drum-lessons-for-beginners/">Drum lessons for beginners</a>',' · <a href="/ar/drum-lessons-for-beginners/">دروس درامز للمبتدئين</a>',"drum-lessons-for-beginners/"),
+"recording-your-singing-at-home":(' · <a href="/how-to-sing-with-a-backing-track/">How to sing with a backing track</a>',' · <a href="/ar/how-to-sing-with-a-backing-track/">كيف تغني مع موسيقى مرافقة</a>',"how-to-sing-with-a-backing-track/"),
+"how-to-sing-with-a-microphone":(' · <a href="/how-to-sing-with-a-backing-track/">How to sing with a backing track</a>',' · <a href="/ar/how-to-sing-with-a-backing-track/">كيف تغني مع موسيقى مرافقة</a>',"how-to-sing-with-a-backing-track/")}
+_pw62=_HW2.write
+class _Cap62:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write62(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw62(s,t)
+    cap=_Cap62(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw62(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s62=_pth[:-11] if _pth.endswith("/index.html") else ""
+    _has=("Related:" in out) or ("صفحات ذات صلة" in out)
+    if _s62 in _REL62 and not _has:
+        _en,_ar=_REL62[_s62]
+        out=out.replace("</main>",(_ar if _a else _en)+"</main>",1)
+    elif _s62 in _XL62 and _has and _XL62[_s62][2] not in out:
+        _x=_XL62[_s62][1 if _a else 0]
+        _i=out.find("</p>",max(out.rfind("Related:"),out.rfind("صفحات ذات صلة")))
+        if _i>0:
+            out=out[:_i]+_x+out[_i:]
+    if _s62 in ("online-music-lessons-for-expats","drum-lessons-for-beginners"):
+        out=out.replace("From $20 per hour internationally, 600 EGP per hour in Egypt and 50 AED or SAR per hour in the Gulf.","Ask for the current rate when you book.")
+        out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
+    return s.f.write(out)
+_HW2.write=_write62
