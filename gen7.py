@@ -1,3 +1,4 @@
+
 # --- Batch 70: Arabic music lessons online, online piano lessons for adults, how to choose a first song to learn ---
 P["arabic-music-lessons-online"]=("Arabic Music Lessons Online","دروس موسيقى عربية أونلاين","Arabic music lessons online: maqam, oud and Arabic singing","دروس موسيقى عربية أونلاين: المقام والعود والغناء العربي",
  "Arabic music lessons online: maqam, oud, taqsim, mawwal and Arabic singing with Moha, one-to-one, in Arabic or English, from anywhere.",
@@ -90,3 +91,68 @@ def _write70(s,t):
         out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
     return s.f.write(out)
 _HW2.write=_write70
+
+# --- Depth edit 71: how to sing with a microphone + how to sing in a band ---
+_DEEP71={
+"how-to-sing-with-a-microphone":{
+ "en":[("h2","Practise with the microphone you will use"),
+  ("p","Handheld, headset and stand microphones feel different. Practise with the same type, held the same way, so the distance and angle become habit before the performance."),
+  ("h2","A short check before you sing"),
+  ("p","Say a few words, then sing the loudest and quietest lines of your song. Listen for popping, harshness and any change in volume as you move. Fix the distance first, then ask for changes to the sound."),
+  ("h2","Hold it still"),
+  ("p","Keep the microphone at the same distance from your mouth while you sing. Moving it up and down makes the volume jump. Move your body, not the microphone."),
+  ("h2","Practise at home"),
+  ("p","Record yourself on a phone held at a hand's width and listen back. Notice where consonants pop and where the voice gets thin, then adjust the angle and distance. Moha works on microphone technique with singers, online or in person in Cairo by arrangement.")],
+ "ar":[("h2","تدرّب بالميكروفون الذي ستستخدمه"),
+  ("p","الميكروفون اليدوي وميكروفون الرأس وميكروفون الحامل يختلف الإحساس بكل منها. تدرّب بالنوع نفسه وبالطريقة نفسها حتى تصبح المسافة والزاوية عادة قبل الحفل."),
+  ("h2","فحص قصير قبل الغناء"),
+  ("p","قل بضع كلمات، ثم غنِّ أعلى سطر وأهدأ سطر في أغنيتك. استمع إلى الفرقعة والحدّة وأي تغيّر في مستوى الصوت عند الحركة. أصلح المسافة أولاً، ثم اطلب تعديلات على الصوت."),
+  ("h2","ثبّته في مكانه"),
+  ("p","حافظ على المسافة نفسها بين الميكروفون وفمك أثناء الغناء. تحريكه لأعلى وأسفل يجعل مستوى الصوت يقفز. حرّك جسمك لا الميكروفون."),
+  ("h2","تدرّب في البيت"),
+  ("p","سجّل نفسك بهاتف على مسافة عرض كف واستمع. لاحظ أين تفرقع الحروف وأين يصبح الصوت رفيعاً، ثم عدّل الزاوية والمسافة. ويعمل محمد ناصر على تقنية الميكروفون مع المغنين، أونلاين أو حضورياً في القاهرة بالاتفاق.")]},
+"how-to-sing-in-a-band":{
+ "en":[("h2","Write down the setlist and keys"),
+  ("p","Keep one shared document with the order of songs, the key of each and any changes agreed in rehearsal. When everyone reads from the same page, fewer things go wrong on stage."),
+  ("h2","Rehearse the endings and the changes"),
+  ("p","Bands often rehearse the start of a song and forget the end. Practise how each song finishes, who gives the cue and how you move from one song to the next."),
+  ("h2","Listen as well as sing"),
+  ("p","Hear the drums and bass first, since they set the time. If you can follow them, you can sit inside the band instead of on top of it."),
+  ("h2","Look after your voice across a set"),
+  ("p","Put the hardest song where your voice is warm but not tired, and leave room to rest. Drink water and warm up before you start. Moha works with singers on this, online or in person in Cairo by arrangement.")],
+ "ar":[("h2","اكتب قائمة الأغاني والمفاتيح"),
+  ("p","احتفظ بمستند واحد مشترك فيه ترتيب الأغاني ومفتاح كل أغنية وأي تغييرات اتُّفق عليها في البروفة. حين يقرأ الجميع من الصفحة نفسها يقلّ الخطأ على المسرح."),
+  ("h2","تمرّن على النهايات والانتقالات"),
+  ("p","كثيراً ما تتمرن الفرق على بداية الأغنية وتنسى نهايتها. تدرّب على كيفية إنهاء كل أغنية ومن يعطي الإشارة وكيف تنتقلون من أغنية إلى التي تليها."),
+  ("h2","استمع كما تغني"),
+  ("p","أصغِ إلى الطبول والباص أولاً لأنهما يحددان الإيقاع. إن استطعت متابعتهما فستكون داخل الفرقة لا فوقها."),
+  ("h2","اعتنِ بصوتك طوال الفقرة"),
+  ("p","ضع الأغنية الأصعب حيث يكون صوتك دافئاً وغير متعب، واترك وقتاً للراحة. اشرب الماء وسخّن صوتك قبل أن تبدأ. ويعمل محمد ناصر مع المغنين على ذلك، أونلاين أو حضورياً في القاهرة بالاتفاق.")]},
+}
+_pw71=_HW2.write
+class _Cap71:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write71(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw71(s,t)
+    cap=_Cap71(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw71(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s71=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s71 in _DEEP71 and '<p class="cta">' in out:
+        parts=[]
+        for tag,txt in _DEEP71[_s71]["ar" if _a else "en"]:
+            parts.append("<%s>%s</%s>"%(tag,txt,tag))
+        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+    return s.f.write(out)
+_HW2.write=_write71
