@@ -1945,3 +1945,5 @@ def _write69(s,t):
         out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
     return s.f.write(out)
 _HW2.write=_write69
+
+exec(open("gen7.py",encoding="utf-8").read())
