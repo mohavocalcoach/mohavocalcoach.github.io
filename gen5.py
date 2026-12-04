@@ -686,3 +686,91 @@ def _write45(s,t):
         out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
     return s.f.write(out)
 _HW2.write=_write45
+
+# --- Depth edit 46: drum rudiments and groove practice + oud right-hand technique get real sections (2026-12-04) ---
+_DEEP46={
+"drum-rudiments-and-groove-practice":{
+ "en":[("h2","Why rudiments, and which ones"),
+  ("p","Rudiments are the small patterns that drumming is built from. There are dozens, but a player who is working on a kit needs only a handful at first: single strokes, double strokes, the paradiddle and the flam. Learn those well rather than many badly."),
+  ("h2","Grip and stroke height"),
+  ("p","A loose fulcrum between the thumb and first finger lets the stick bounce back off the head. If the stick is held tightly, the bounce is lost and the arm does the work. Keep the stroke height the same for every note at a given volume, and change height, not force, when you change volume."),
+  ("h2","Double strokes from the bounce"),
+  ("p","The second stroke of a double should come from the stick bouncing, not from a second hit. Start slowly with two even notes, let the stick rebound, and only raise the tempo when the second note sounds as full as the first."),
+  ("h2","Moving rudiments to the kit"),
+  ("p","A paradiddle on the snare is a pattern. The same pattern moved between snare and toms, or between hi-hat and snare, is a fill or a groove. Play the paradiddle on the pad, then orchestrate it slowly around the kit, keeping the accent on the same note."),
+  ("h2","What makes a groove feel good"),
+  ("p","A groove feels good when the kick, snare and hi-hat are tied to the same steady pulse and the volume of each is balanced. Ghost notes are quiet and the backbeat is clear. Most grooves that feel wrong are rushing in the hi-hat hand or hitting the snare too lightly."),
+  ("h2","Metronome, and then without it"),
+  ("p","Practise with a click at a slow tempo until the groove sits in the middle of it. Then lower the click's volume or drop every other beat so you have to hold the time yourself. A player who can keep time when the click is quiet has learned more than one who only plays with it."),
+  ("h2","Noise, neighbours and a practice pad"),
+  ("p","In a flat, an hour on a pad with a fixed routine is real practice. Rudiments, stick control and reading rhythm all work on a pad, and an electronic kit with headphones covers grooves. Moha teaches drums online, or in person in Cairo by arrangement.")],
+ "ar":[("h2","لماذا الروديمنت وأي منها"),
+  ("p","الروديمنت أنماط صغيرة يُبنى منها العزف على الدرامز. وهي عشرات، لكن من يعمل على طقم يحتاج في البداية إلى عدد قليل: الضربات المفردة والمزدوجة والباراديدل والفلام. تعلّمها جيداً بدل أن تتعلم كثيراً بشكل سيئ."),
+  ("h2","الإمساك وارتفاع الضربة"),
+  ("p","نقطة ارتكاز مرتخية بين الإبهام والسبابة تدع العصا ترتد عن الرأس. وإن أُمسكت العصا بإحكام ضاع الارتداد وتولّت الذراع العمل. أبقِ ارتفاع الضربة نفسه لكل نغمة عند شدة معينة، وغيّر الارتفاع لا القوة حين تغيّر الشدة."),
+  ("h2","الضربات المزدوجة من الارتداد"),
+  ("p","الضربة الثانية في المزدوجة يجب أن تأتي من ارتداد العصا لا من ضربة ثانية. ابدأ ببطء بنغمتين متساويتين، ودع العصا ترتد، ولا ترفع السرعة إلا حين تبدو الثانية ممتلئة كالأولى."),
+  ("h2","نقل الروديمنت إلى الطقم"),
+  ("p","الباراديدل على السنير نمط. والنمط نفسه منقولاً بين السنير والتومات، أو بين الهاي هات والسنير، يصبح فيلاً أو جروفاً. اعزف الباراديدل على البادة، ثم وزّعه ببطء حول الطقم مع إبقاء التشديد على النغمة نفسها."),
+  ("h2","ما الذي يجعل الجروف مريحاً"),
+  ("p","يبدو الجروف جيداً حين ترتبط الكيك والسنير والهاي هات بنبضة ثابتة واحدة وتتوازن شدة كل منها. النغمات الشبحية هادئة والباك بيت واضح. ومعظم الجروفات التي تبدو خاطئة تتسرع في يد الهاي هات أو تضرب السنير بخفة زائدة."),
+  ("h2","مع المترونوم ثم بدونه"),
+  ("p","تدرّب مع نقرة على سرعة بطيئة حتى يستقر الجروف في وسطها. ثم اخفض صوت النقرة أو أسقط كل نبضة ثانية لتحتفظ بالوقت بنفسك. فمن يحفظ الوقت والنقرة هادئة تعلّم أكثر ممن لا يعزف إلا معها."),
+  ("h2","الضجيج والجيران والبادة"),
+  ("p","في شقة، ساعة على بادة بروتين ثابت تدريب حقيقي. الروديمنت والتحكم بالعصا وقراءة الإيقاع كلها تُعمل على البادة، والطقم الإلكتروني بالسماعات يغطي الجروفات. ويدرّس محمد ناصر الدرامز أونلاين أو حضورياً في القاهرة بالاتفاق.")]},
+"oud-right-hand-technique-for-intermediate-players":{
+ "en":[("h2","The right hand makes the sound"),
+  ("p","On the oud the left hand chooses the note and the right hand decides how it sounds: its attack, its length, its colour. Two players with the same left-hand skill can sound very different because of the right hand."),
+  ("h2","The pick and the wrist"),
+  ("p","The pick is held between the thumb and first finger, with enough grip to stay put and enough freedom to move. The motion comes mainly from the wrist and a little from the forearm, not from the fingers or the whole arm. If the hand tires quickly, the grip is usually too tight."),
+  ("h2","Down and up are not the same"),
+  ("p","A down stroke and an up stroke feel and sound a little different, and learning to match them is the main work of the right hand. Practise alternating strokes on an open course and listen for the same volume and the same tone in both directions."),
+  ("h2","Where you strike"),
+  ("p","The sound changes with where the pick meets the strings. Closer to the bridge the tone is brighter and thinner, and nearer the end of the neck or over the soundhole it is rounder and softer. Choose the place on purpose, and keep it consistent within a phrase unless you want the colour to change."),
+  ("h2","Playing a course, not one string"),
+  ("p","Each course has two strings, and the pick has to meet both cleanly. A stroke that catches one string before the other gives a dull, split sound. Check this slowly on open courses before speeding up."),
+  ("h2","Rhythm patterns and stroke direction"),
+  ("p","Choose a stroke direction for each note of a phrase and keep it the same each time you play it. Strong beats often take the down stroke, and consistency lets the hand learn the phrase as a movement. Repeated notes and fast passages need a pattern the wrist can keep up."),
+  ("h2","Ornaments and tremolo"),
+  ("p","Ornaments in Arabic music depend on a controlled right hand as much as the left. Tremolo, a fast repeated stroke on one note, only sounds good if the strokes are even, and practising it slowly and increasing the speed in small steps is how it becomes even. Moha teaches oud online, or in person in Cairo by arrangement.")],
+ "ar":[("h2","اليد اليمنى تصنع الصوت"),
+  ("p","على العود تختار اليد اليسرى النغمة وتقرر اليد اليمنى كيف تبدو: هجومها وطولها ولونها. عازفان لهما مهارة اليسرى نفسها قد يبدوان مختلفين تماماً بسبب اليد اليمنى."),
+  ("h2","الريشة والرسغ"),
+  ("p","تُمسك الريشة بين الإبهام والسبابة، بقبضة تكفي لتثبتها وحرية تكفي لتتحرك. والحركة تأتي أساساً من الرسغ وقليلاً من الساعد، لا من الأصابع ولا من الذراع كلها. فإن تعبت اليد سريعاً فالقبضة غالباً مشدودة أكثر مما يلزم."),
+  ("h2","النزول والصعود ليسا متماثلين"),
+  ("p","ضربة النزول وضربة الصعود تختلفان قليلاً في الإحساس والصوت، وتعلّم مطابقتهما هو العمل الأساسي لليد اليمنى. تدرّب على ضربات متبادلة على زوج مفتوح وأصغِ إلى الشدة نفسها واللون نفسه في الاتجاهين."),
+  ("h2","أين تضرب"),
+  ("p","يتغير الصوت بتغير موضع التقاء الريشة بالأوتار. فكلما اقتربت من المشط كان اللون أسطع وأرق، وكلما اقتربت من نهاية الزند أو فوق فتحة الصوت صار أدفأ وأنعم. اختر الموضع عن قصد، وأبقِه ثابتاً في العبارة الواحدة ما لم تُرد تغيير اللون."),
+  ("h2","عزف الزوج لا وتر واحد"),
+  ("p","لكل زوج وتران، والريشة يجب أن تلاقيهما معاً بنظافة. والضربة التي تلتقط وتراً قبل الآخر تعطي صوتاً مبهماً منقسماً. افحص ذلك ببطء على الأزواج المفتوحة قبل التسريع."),
+  ("h2","أنماط الإيقاع واتجاه الضربة"),
+  ("p","اختر اتجاه ضربة لكل نغمة في العبارة وأبقِه نفسه كلما عزفتها. والنبضات القوية تأخذ غالباً ضربة النزول، والثبات يتيح لليد أن تتعلم العبارة كحركة. والنغمات المتكررة والمقاطع السريعة تحتاج نمطاً يستطيع الرسغ مجاراته."),
+  ("h2","الزخارف والتريمولو"),
+  ("p","الزخارف في الموسيقى العربية تعتمد على يد يمنى متحكَّمة كما تعتمد على اليسرى. والتريمولو، ضربة سريعة متكررة على نغمة واحدة، لا يبدو جيداً إلا إذا تساوت الضربات، وتدريبه ببطء ورفع السرعة بخطوات صغيرة هو ما يجعله متساوياً. ويدرّس محمد ناصر العود أونلاين أو حضورياً في القاهرة بالاتفاق.")]}}
+_pw46=_HW2.write
+class _Cap46:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write46(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw46(s,t)
+    cap=_Cap46(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw46(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s46=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s46 in _DEEP46 and '<p class="cta">' in out:
+        parts=[]
+        for tag,txt in _DEEP46[_s46]["ar" if _a else "en"]:
+            parts.append("<%s>%s</%s>"%(tag,txt,tag))
+        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+    return s.f.write(out)
+_HW2.write=_write46
