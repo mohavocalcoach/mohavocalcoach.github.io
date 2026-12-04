@@ -1613,3 +1613,96 @@ def _write65(s,t):
         out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
     return s.f.write(out)
 _HW2.write=_write65
+
+# --- Batch 66: guitar lessons for kids, oud lessons for beginners, practice routine for kids ---
+P["guitar-lessons-for-kids"]=("Guitar Lessons for Kids","دروس جيتار للأطفال","Guitar lessons for kids: short, playful and one song at a time","دروس جيتار للأطفال: قصيرة وممتعة وأغنية في كل مرة",
+ "Guitar lessons for kids: short playful lessons, first chords and simple songs, online with a parent nearby or in person in Cairo by arrangement.",
+ "دروس جيتار للأطفال: دروس قصيرة وممتعة وأجوبة أولى وأغانٍ بسيطة، أونلاين مع وجود أحد الوالدين أو حضورياً في القاهرة بالاتفاق.",
+ ["Children learn guitar best in short, playful lessons. A first lesson covers how to hold the guitar, how to pluck single strings and how to make a clear sound.",
+  "Songs come early. A child who can play a short tune they know feels progress quickly, and Moha picks simple songs that fit small hands.",
+  "Chords are added one at a time. Small fingers need time, so lessons use easy shapes first and move to harder ones when the child is ready.",
+  "A parent can sit nearby for online lessons, help with the setup and listen to a short piece at the end of the week. Five to ten minutes of practice a day is a good start.",
+  "Lessons are one-to-one and online, or in person in Cairo by arrangement. Moha has taught children, teens and adults, and has taught in international schools.",
+  "Moha has 10 years of teaching experience. Lessons are in Arabic or English."],
+ ["يتعلم الأطفال الجيتار أفضل في دروس قصيرة وممتعة. الدرس الأول يشمل كيف تمسك الجيتار وكيف تعزف على وتر واحد وكيف تُخرج صوتاً واضحاً.",
+  "تأتي الأغاني مبكراً. الطفل الذي يستطيع عزف لحن قصير يعرفه يشعر بالتقدم سريعاً، ويختار محمد أغاني بسيطة تناسب اليد الصغيرة.",
+  "تُضاف الأجوبة واحداً واحداً. الأصابع الصغيرة تحتاج وقتاً، لذا تستخدم الدروس أشكالاً سهلة أولاً وتنتقل إلى الأصعب حين يكون الطفل جاهزاً.",
+  "يمكن لأحد الوالدين الجلوس قريباً في الدروس أونلاين ومساعدته في التجهيز والاستماع إلى مقطع قصير في نهاية الأسبوع. من خمس إلى عشر دقائق تدريباً يومياً بداية جيدة.",
+  "الدروس فردية وأونلاين، أو حضورياً في القاهرة بالاتفاق. وقد درّس محمد ناصر أطفالاً ومراهقين وبالغين ودرّس في مدارس دولية.",
+  "لدى محمد ناصر 10 سنوات من خبرة التدريس. الدروس بالعربية أو الإنجليزية."])
+P["oud-lessons-for-beginners"]=("Oud Lessons for Beginners","دروس عود للمبتدئين","Oud lessons for beginners: holding the oud, the right hand and your first maqam","دروس عود للمبتدئين: حمل العود واليد اليمنى وأول مقام",
+ "Oud lessons for beginners: how to hold the oud, right-hand technique, finding notes and a first maqam, online or in person in Cairo by arrangement.",
+ "دروس عود للمبتدئين: كيف تمسك العود، وتقنية اليد اليمنى، وإيجاد النغمات، وأول مقام، أونلاين أو حضورياً في القاهرة بالاتفاق.",
+ ["The oud has no frets, so beginners need to learn where the notes are by ear and by touch. Lessons start slowly and build the habits that make the sound clean.",
+  "First comes holding the oud and the right hand. Moha shows how to sit, how to hold the pick and how to make even down and up strokes on open strings.",
+  "Next the left hand finds notes along one string. You learn where the fingers go for a simple scale and how to listen for the pitch rather than look for a mark.",
+  "Then a first maqam. A beginner often starts with a simple, familiar one so the ear learns its sound and then plays a short phrase in it.",
+  "You need your own oud. Moha can talk you through what to look for before you buy. Lessons are one-to-one and online, or in person in Cairo by arrangement.",
+  "Moha has 10 years of teaching experience. Lessons are in Arabic or English, for children, teens and adults."],
+ ["العود بلا دساتين، لذا يحتاج المبتدئ أن يتعلم أين النغمات بالسمع وباللمس. تبدأ الدروس ببطء وتبني العادات التي تجعل الصوت نظيفاً.",
+  "أولاً حمل العود واليد اليمنى. يريك محمد كيف تجلس وكيف تمسك الريشة وكيف تعزف ضربات نزولاً وصعوداً متساوية على الأوتار المفتوحة.",
+  "ثم تجد اليد اليسرى النغمات على وتر واحد. تتعلم أين تذهب الأصابع في سلم بسيط وكيف تصغي إلى الدرجة بدل أن تبحث عن علامة.",
+  "ثم أول مقام. غالباً يبدأ المبتدئ بمقام بسيط مألوف لتتعلم الأذن صوته ثم يعزف عبارة قصيرة فيه.",
+  "تحتاج إلى عود خاص بك. ويستطيع محمد أن يرشدك إلى ما تبحث عنه قبل الشراء. الدروس فردية وأونلاين، أو حضورياً في القاهرة بالاتفاق.",
+  "لدى محمد ناصر 10 سنوات من خبرة التدريس. الدروس بالعربية أو الإنجليزية، للأطفال والمراهقين والبالغين."])
+ART["how-to-build-a-practice-routine-for-kids"]=("How to Build a Practice Routine for Kids","كيف تبني روتين تدريب للأطفال","How to build a practice routine for kids","كيف تبني روتين تدريب للأطفال",
+ "How to build a practice routine for kids: same time each day, short sessions, one goal, a small reward of play and a parent who listens.",
+ "كيف تبني روتين تدريب للأطفال: وقت ثابت كل يوم، وجلسات قصيرة، وهدف واحد، ومكافأة صغيرة باللعب، ووالد يصغي.",
+ ["Children practise best when practice is a small, regular part of the day. A simple routine does more than a long session once a week.",
+  "Pick the same time each day. After school or before dinner works for many families. A fixed time becomes a habit, and a habit needs less nagging.",
+  "Keep sessions short. Five to ten minutes is enough for younger children, and up to twenty for older ones. Stop while the child still wants a little more.",
+  "Give each session one goal. It can be a single line of a song or one new chord. One clear goal is easier for a child to finish and to feel proud of.",
+  "End with something fun. Let them play a song they love or choose what to play last. Practice that ends well is easier to start tomorrow.",
+  "Listen without correcting every note. Sit nearby, ask them to play a piece and say what you liked. The teacher is there to fix technique.",
+  "If practice becomes a battle, tell the teacher. Moha adjusts the plan, online or in person in Cairo by arrangement."],
+ ["يتدرب الأطفال أفضل حين يكون التدريب جزءاً صغيراً ومنتظماً من اليوم. روتين بسيط أنفع من جلسة طويلة مرة في الأسبوع.",
+  "اختر الوقت نفسه كل يوم. بعد المدرسة أو قبل العشاء يناسب كثيراً من الأسر. الوقت الثابت يصير عادة، والعادة تحتاج تذكيراً أقل.",
+  "اجعل الجلسات قصيرة. من خمس إلى عشر دقائق تكفي الأصغر، وحتى عشرين للأكبر. توقف وما زال الطفل يريد القليل بعد.",
+  "أعطِ كل جلسة هدفاً واحداً. قد يكون سطراً من أغنية أو جواباً جديداً. هدف واحد واضح أسهل على الطفل في إنجازه وفي الفخر به.",
+  "اختم بشيء ممتع. دعهم يعزفون أغنية يحبونها أو يختارون ما يعزفونه أخيراً. التدريب الذي ينتهي جيداً أسهل بدءاً غداً.",
+  "استمع دون تصحيح كل نغمة. اجلس قريباً واطلب منهم عزف قطعة وقل ما أعجبك. المدرّس موجود لتصحيح التقنية.",
+  "إن صار التدريب معركة فأخبر المدرّس. يعدّل محمد ناصر الخطة، أونلاين أو حضورياً في القاهرة بالاتفاق."])
+P["how-to-build-a-practice-routine-for-kids"]=ART["how-to-build-a-practice-routine-for-kids"]
+_LB_SLUGS|={"guitar-lessons-for-kids","oud-lessons-for-beginners"}
+_REL66={
+"guitar-lessons-for-kids":('<p>Related: <a href="/online-guitar-lessons-for-kids/">Online guitar lessons for kids</a> · <a href="/guitar-lessons-for-teens/">Guitar lessons for teens</a> · <a href="/how-to-practice-guitar-for-beginners/">How to practice guitar for beginners</a></p>','<p>صفحات ذات صلة: <a href="/ar/online-guitar-lessons-for-kids/">دروس جيتار أونلاين للأطفال</a> · <a href="/ar/guitar-lessons-for-teens/">دروس جيتار للمراهقين</a> · <a href="/ar/how-to-practice-guitar-for-beginners/">كيف تتدرب على الجيتار للمبتدئين</a></p>'),
+"oud-lessons-for-beginners":('<p>Related: <a href="/oud-for-beginners/">Oud for beginners</a> · <a href="/how-to-choose-an-oud-for-beginners/">How to choose an oud</a> · <a href="/how-to-tune-an-oud/">How to tune an oud</a></p>','<p>صفحات ذات صلة: <a href="/ar/oud-for-beginners/">العود للمبتدئين</a> · <a href="/ar/how-to-choose-an-oud-for-beginners/">كيف تختار عوداً</a> · <a href="/ar/how-to-tune-an-oud/">كيف تضبط العود</a></p>'),
+"how-to-build-a-practice-routine-for-kids":('<p>Related: <a href="/music-lessons-for-kids-how-to-start/">Music lessons for kids: how to start</a> · <a href="/music-lessons-for-children/">Music lessons for children</a> · <a href="/building-a-weekly-practice-plan-for-music-students/">Building a weekly practice plan</a></p>','<p>صفحات ذات صلة: <a href="/ar/music-lessons-for-kids-how-to-start/">دروس الموسيقى للأطفال: كيف تبدأ</a> · <a href="/ar/music-lessons-for-children/">دروس موسيقى للأطفال</a> · <a href="/ar/building-a-weekly-practice-plan-for-music-students/">بناء خطة تدريب أسبوعية</a></p>')}
+_XL66={"online-guitar-lessons-for-kids":(' · <a href="/guitar-lessons-for-kids/">Guitar lessons for kids</a>',' · <a href="/ar/guitar-lessons-for-kids/">دروس جيتار للأطفال</a>',"guitar-lessons-for-kids/"),
+"oud-for-beginners":(' · <a href="/oud-lessons-for-beginners/">Oud lessons for beginners</a>',' · <a href="/ar/oud-lessons-for-beginners/">دروس عود للمبتدئين</a>',"oud-lessons-for-beginners/"),
+"music-lessons-for-kids-how-to-start":(' · <a href="/how-to-build-a-practice-routine-for-kids/">How to build a practice routine for kids</a>',' · <a href="/ar/how-to-build-a-practice-routine-for-kids/">كيف تبني روتين تدريب للأطفال</a>',"how-to-build-a-practice-routine-for-kids/"),
+"music-lessons-for-children":(' · <a href="/how-to-build-a-practice-routine-for-kids/">How to build a practice routine for kids</a>',' · <a href="/ar/how-to-build-a-practice-routine-for-kids/">كيف تبني روتين تدريب للأطفال</a>',"how-to-build-a-practice-routine-for-kids/")}
+_pw66=_HW2.write
+class _Cap66:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write66(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw66(s,t)
+    cap=_Cap66(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw66(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s66=_pth[:-11] if _pth.endswith("/index.html") else ""
+    _has=("Related:" in out) or ("صفحات ذات صلة" in out)
+    if _s66 in _REL66 and not _has:
+        _en,_ar=_REL66[_s66]
+        out=out.replace("</main>",(_ar if _a else _en)+"</main>",1)
+    elif _s66 in _XL66 and _has and _XL66[_s66][2] not in out:
+        _x=_XL66[_s66][1 if _a else 0]
+        _i=out.find("</p>",max(out.rfind("Related:"),out.rfind("صفحات ذات صلة")))
+        if _i>0:
+            out=out[:_i]+_x+out[_i:]
+    if _s66 in ("guitar-lessons-for-kids","oud-lessons-for-beginners"):
+        out=out.replace("From $20 per hour internationally, 600 EGP per hour in Egypt and 50 AED or SAR per hour in the Gulf.","Ask for the current rate when you book.")
+        out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
+    return s.f.write(out)
+_HW2.write=_write66
