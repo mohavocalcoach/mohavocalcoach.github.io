@@ -1872,3 +1872,76 @@ def _write68(s,t):
         out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
     return s.f.write(out)
 _HW2.write=_write68
+
+# --- Depth edit 69: how to sing with expression + recording your singing at home ---
+_DEEP69={
+"how-to-sing-with-expression":{
+ "en":[("h2","Know what the song is about"),
+  ("p","Before you work on volume or timing, say the words aloud as if you were telling someone. Decide who you are singing to and what you want them to feel. A clear idea makes your choices easier."),
+  ("h2","A simple dynamics exercise"),
+  ("p","Sing one phrase three times: quietly, at a medium level and fully. Notice how the meaning of the words changes with each. Then choose the level that fits the line in your song."),
+  ("h2","Face and body"),
+  ("p","Expression shows in the face and posture as well as in the sound. A relaxed face and open posture let the voice move more freely, and listeners can tell when a singer means it."),
+  ("h2","Learn from other singers"),
+  ("p","Listen to singers you admire and notice where they take a breath, where they linger and where they stay plain. Borrow the idea, not the copy."),
+  ("h2","Expression in Arabic songs"),
+  ("p","In Arabic singing, expression also comes from ornaments, from the way a phrase rests on a note and from the mood of the maqam. Moha works on this with singers, online or in person in Cairo by arrangement.")],
+ "ar":[("h2","اعرف عمّ تتحدث الأغنية"),
+  ("p","قبل أن تعمل على مستوى الصوت أو التوقيت، قل الكلمات بصوت عالٍ كأنك تحكيها لشخص. قرر لمن تغني وماذا تريده أن يشعر. الفكرة الواضحة تسهّل خياراتك."),
+  ("h2","تمرين بسيط على التدرج في القوة"),
+  ("p","غنِّ عبارة واحدة ثلاث مرات: بهدوء وبمستوى متوسط وبكامل القوة. لاحظ كيف يتغير معنى الكلمات في كل مرة. ثم اختر المستوى الذي يناسب السطر في أغنيتك."),
+  ("h2","الوجه والجسم"),
+  ("p","التعبير يظهر في الوجه والوقفة كما يظهر في الصوت. الوجه المرتخي والوقفة المفتوحة يتيحان للصوت أن يتحرك بحرية أكبر، والمستمعون يدركون حين يعني المغني ما يقول."),
+  ("h2","تعلّم من مغنين آخرين"),
+  ("p","استمع إلى مغنين تُعجب بهم ولاحظ أين يأخذون نفَساً وأين يطيلون وأين يبقون بسطاء. استعر الفكرة لا النسخة."),
+  ("h2","التعبير في الأغاني العربية"),
+  ("p","في الغناء العربي يأتي التعبير أيضاً من الزخارف ومن طريقة استقرار العبارة على نغمة ومن مزاج المقام. ويعمل محمد ناصر على ذلك مع المغنين، أونلاين أو حضورياً في القاهرة بالاتفاق.")]},
+"recording-your-singing-at-home":{
+ "en":[("h2","Use headphones with a backing track"),
+  ("p","If you sing along with a track, wear headphones so the track does not leak into your recording. Keep one ear free if you need to hear your own voice in the room."),
+  ("h2","Do more than one take"),
+  ("p","Record three or four takes of the same section and compare them. The best one is often not the first, and the differences show what is working."),
+  ("h2","Compare with a reference"),
+  ("p","Play your take next to a recording you like and listen for the gap in timing, breath and tone. Aim to close one gap at a time."),
+  ("h2","Keep a practice log"),
+  ("p","Save each recording with the date and a short note. After a few weeks, listen to the first and the latest. Progress that is hard to feel is easy to hear."),
+  ("h2","Share it with your teacher"),
+  ("p","Between lessons, send a short recording to a teacher so they can hear what happened at home. Moha works with recordings in lessons, online or in person in Cairo by arrangement.")],
+ "ar":[("h2","استخدم سماعات مع المسار المرافق"),
+  ("p","إن كنت تغني مع مسار فارتدِ سماعات حتى لا يتسرب المسار إلى تسجيلك. وأبقِ أذناً واحدة حرة إن احتجت أن تسمع صوتك في الغرفة."),
+  ("h2","سجّل أكثر من مرة"),
+  ("p","سجّل ثلاث أو أربع محاولات للمقطع نفسه وقارن بينها. الأفضل غالباً ليست الأولى، والفروق تُظهر ما ينجح."),
+  ("h2","قارن بمرجع"),
+  ("p","شغّل محاولتك بجانب تسجيل تحبه واستمع إلى الفرق في التوقيت والنفَس واللون. اهدف إلى سد فرق واحد في كل مرة."),
+  ("h2","احتفظ بسجل تدريب"),
+  ("p","احفظ كل تسجيل بالتاريخ وملاحظة قصيرة. وبعد أسابيع استمع إلى الأول والأحدث. التقدم الذي يصعب الشعور به يسهل سماعه."),
+  ("h2","شاركه مع مدرّسك"),
+  ("p","بين الدروس أرسل تسجيلاً قصيراً لمدرّسك ليسمع ما حدث في البيت. ويعمل محمد ناصر مع التسجيلات في الدروس، أونلاين أو حضورياً في القاهرة بالاتفاق.")]},
+}
+_pw69=_HW2.write
+class _Cap69:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write69(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw69(s,t)
+    cap=_Cap69(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw69(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s69=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s69 in _DEEP69 and '<p class="cta">' in out:
+        parts=[]
+        for tag,txt in _DEEP69[_s69]["ar" if _a else "en"]:
+            parts.append("<%s>%s</%s>"%(tag,txt,tag))
+        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+    return s.f.write(out)
+_HW2.write=_write69
