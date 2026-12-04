@@ -1044,3 +1044,76 @@ def _write58(s,t):
         out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
     return s.f.write(out)
 _HW2.write=_write58
+
+# --- Depth edit 59: performance preparation + practice singing every day ---
+_DEEP59={
+"performance-preparation-for-singers":{
+ "en":[("h2","The week before"),
+  ("p","Sing the full set through at least twice, standing, at performance volume. Mark the places where you tend to run out of breath and decide in advance where you will breathe."),
+  ("h2","The day of"),
+  ("p","Eat something light, drink water through the day and avoid straining your voice by talking over noise. Warm up about half an hour before you sing and keep it gentle."),
+  ("h2","Know the room"),
+  ("p","If you can, arrive early and sing a few lines in the space. Check how you hear yourself in the monitor and ask for more or less of your own voice if you need it."),
+  ("h2","When something goes wrong"),
+  ("p","Forgotten words, a late entry or a cracked note happen to every singer. Keep going, keep the breath low and let the next phrase be the focus. Most listeners do not notice what you do not draw attention to."),
+  ("h2","After the performance"),
+  ("p","Make a short note of what worked and what to fix, then rest your voice. Prepare with Moha online or in person in Cairo by arrangement.")],
+ "ar":[("h2","الأسبوع السابق"),
+  ("p","غنِّ المجموعة كاملة مرتين على الأقل واقفاً وبمستوى صوت الأداء. علّم الأماكن التي ينقطع فيها نفَسك عادةً وقرر مسبقاً أين ستتنفس."),
+  ("h2","يوم الأداء"),
+  ("p","تناول شيئاً خفيفاً واشرب الماء طوال اليوم وتجنب إجهاد صوتك بالكلام فوق الضجيج. سخّن صوتك قبل الغناء بنحو نصف ساعة وابقَ هادئاً."),
+  ("h2","اعرف المكان"),
+  ("p","إن أمكن فاحضر مبكراً وغنِّ بضعة أسطر في المكان. تحقق من كيف تسمع نفسك في السماعة واطلب صوتاً أعلى أو أخفض لنفسك إن احتجت."),
+  ("h2","حين يحدث خطأ"),
+  ("p","نسيان الكلمات أو الدخول المتأخر أو نغمة متكسرة تحدث لكل مغنٍّ. واصل، وأبقِ النفَس منخفضاً، واجعل العبارة التالية تركيزك. معظم المستمعين لا يلاحظون ما لا تلفت الانتباه إليه."),
+  ("h2","بعد الأداء"),
+  ("p","دوّن ملاحظة قصيرة بما نجح وما يحتاج إصلاحاً ثم أرح صوتك. وتحضّر مع محمد ناصر أونلاين أو حضورياً في القاهرة بالاتفاق.")]},
+"how-to-practice-singing-every-day":{
+ "en":[("h2","A simple 20-minute plan"),
+  ("p","Spend five minutes on breathing and a gentle warm-up, ten on one song or exercise you are working on, and five on something you enjoy. A fixed order makes it easy to start."),
+  ("h2","Choose one goal per session"),
+  ("p","Pick a single thing to improve, such as a steady breath on long phrases or a clean start on a high note. Practice with one goal is easier to judge than practice that tries to fix everything."),
+  ("h2","Record and listen"),
+  ("p","Record a phrase once a week and listen back. Small changes are hard to hear while you sing, and a recording shows them."),
+  ("h2","Rest days and tired voices"),
+  ("p","If your voice is tired or sore, do a light warm-up and rest. Practice should not hurt. A day off is better than singing on a strained voice."),
+  ("h2","Keep it going"),
+  ("p","A short daily habit beats a long irregular one. Tie practice to something you already do each day, and Moha can set a plan for your level online or in person in Cairo by arrangement.")],
+ "ar":[("h2","خطة بسيطة من 20 دقيقة"),
+  ("p","خصص خمس دقائق للتنفس وإحماء لطيف، وعشراً لأغنية أو تمرين تعمل عليه، وخمساً لشيء تستمتع به. الترتيب الثابت يسهّل البدء."),
+  ("h2","اختر هدفاً واحداً لكل جلسة"),
+  ("p","اختر شيئاً واحداً لتحسينه، مثل نفَس ثابت في العبارات الطويلة أو بداية نظيفة لنغمة عالية. التدريب بهدف واحد أسهل تقييماً من تدريب يحاول إصلاح كل شيء."),
+  ("h2","سجّل واستمع"),
+  ("p","سجّل عبارة مرة في الأسبوع واستمع إليها. التغيرات الصغيرة يصعب سماعها وأنت تغني، والتسجيل يُظهرها."),
+  ("h2","أيام الراحة والصوت المتعب"),
+  ("p","إن كان صوتك متعباً أو مؤلماً فاكتفِ بإحماء خفيف وارتح. يجب ألا يؤلمك التدريب. يوم راحة أفضل من الغناء بصوت مجهد."),
+  ("h2","استمر"),
+  ("p","عادة يومية قصيرة أفضل من عادة طويلة غير منتظمة. اربط التدريب بشيء تفعله كل يوم، ويستطيع محمد ناصر وضع خطة تناسب مستواك أونلاين أو حضورياً في القاهرة بالاتفاق.")]},
+}
+_pw59=_HW2.write
+class _Cap59:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write59(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw59(s,t)
+    cap=_Cap59(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw59(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s59=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s59 in _DEEP59 and '<p class="cta">' in out:
+        parts=[]
+        for tag,txt in _DEEP59[_s59]["ar" if _a else "en"]:
+            parts.append("<%s>%s</%s>"%(tag,txt,tag))
+        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+    return s.f.write(out)
+_HW2.write=_write59
