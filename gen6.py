@@ -951,3 +951,96 @@ def _write57(s,t):
         out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
     return s.f.write(out)
 _HW2.write=_write57
+
+# --- Batch 58: drum + oud lessons for busy adults, how to choose an audition song (2026-12-04) ---
+P["drum-lessons-for-busy-adults"]=("Drum Lessons for Busy Adults","دروس درامز للبالغين المشغولين","Drum lessons for busy adults: short practice, steady groove","دروس درامز للبالغين المشغولين: تدريب قصير وإيقاع ثابت",
+ "Drum lessons for busy adults: one-to-one online lessons, short practice plans and steady groove around work and family, or in person in Cairo by arrangement.",
+ "دروس درامز للبالغين المشغولين: دروس فردية أونلاين، وخطط تدريب قصيرة، وإيقاع ثابت بين العمل والأسرة، أو حضورياً في القاهرة بالاتفاق.",
+ ["Adults often want to play drums but think they lack the time or the space. Lessons for busy adults are built around short, focused practice that fits a full week.",
+  "A practice pad and sticks are enough to start. Ten to fifteen minutes a day on grip, single strokes and a basic beat does more than a long session once a week, and it is quiet enough for a flat.",
+  "Each lesson has one main goal, such as a steady basic beat, a simple fill or counting the bar out loud. You leave knowing exactly what to practise before the next lesson.",
+  "You choose the music. Playing along with songs you enjoy keeps practice something you look forward to, and Moha picks beats that fit your level.",
+  "Lessons are one-to-one and online, so there is no travel. A phone or laptop on a stand lets the teacher see your hands and posture. In person in Cairo is possible by arrangement.",
+  "Beginners and adults returning after years away are both welcome. Moha has 10 years of teaching experience. Lessons are in Arabic or English."],
+ ["كثير من البالغين يريدون العزف على الدرامز لكنهم يظنون أنهم لا يملكون الوقت أو المكان. ودروس البالغين المشغولين مبنية على تدريب قصير ومركز يناسب أسبوعاً مزدحماً.",
+  "لوح تدريب وعصوان يكفيان للبداية. من عشر إلى خمس عشرة دقيقة يومياً على الإمساك والضربات المفردة وإيقاع أساسي أنفع من جلسة طويلة مرة في الأسبوع، وهو هادئ بما يكفي لشقة.",
+  "لكل درس هدف رئيسي واحد، مثل إيقاع أساسي ثابت أو فيل بسيط أو عدّ الميزان بصوت عالٍ. وتغادر وأنت تعرف تماماً ماذا تتدرب عليه قبل الدرس التالي.",
+  "أنت تختار الموسيقى. العزف مع أغانٍ تحبها يجعل التدريب شيئاً تنتظره، ويختار محمد إيقاعات تناسب مستواك.",
+  "الدروس فردية وأونلاين، فلا تنقّل. هاتف أو حاسوب على حامل يتيح للمدرّس رؤية يديك ووضعيتك. والدرس الحضوري في القاهرة ممكن بالاتفاق.",
+  "المبتدئون والبالغون العائدون بعد سنوات كلهم مرحّب بهم. لدى محمد ناصر 10 سنوات من خبرة التدريس. الدروس بالعربية أو الإنجليزية."])
+P["oud-lessons-for-busy-adults"]=("Oud Lessons for Busy Adults","دروس عود للبالغين المشغولين","Oud lessons for busy adults: a small daily habit","دروس عود للبالغين المشغولين: عادة يومية صغيرة",
+ "Oud lessons for busy adults: one-to-one online lessons, short daily practice and steady progress around work and family, or in person in Cairo by arrangement.",
+ "دروس عود للبالغين المشغولين: دروس فردية أونلاين، وتدريب يومي قصير، وتقدم ثابت بين العمل والأسرة، أو حضورياً في القاهرة بالاتفاق.",
+ ["The oud rewards a small daily habit. Adults with busy weeks can make real progress with short sessions if the plan is clear.",
+  "A session can be fifteen minutes: a few minutes of right-hand strokes on open strings, a short scale in one maqam, and a phrase of a piece you like. Moha sets the plan and changes it as your schedule changes.",
+  "The right hand needs steady, relaxed strokes and the left hand needs clean finger placement without a fret to guide it. Short regular practice builds both better than a long weekend session.",
+  "Listening is part of practice. Playing a phrase and then listening to a recording of the same phrase helps you hear the small bends and ornaments that make the maqam sound right.",
+  "Lessons are one-to-one and online, so there is no travel. In person in Cairo is possible by arrangement. You need your own oud, and Moha can talk you through what to look for.",
+  "Beginners and adults returning to the oud are both welcome. Moha has 10 years of teaching experience. Lessons are in Arabic or English."],
+ ["العود يكافئ العادة اليومية الصغيرة. والبالغون ذوو الأسابيع المزدحمة يستطيعون تحقيق تقدم حقيقي بجلسات قصيرة إذا كانت الخطة واضحة.",
+  "يمكن أن تكون الجلسة خمس عشرة دقيقة: بضع دقائق من ضربات اليد اليمنى على الأوتار المفتوحة، وسلم قصير في مقام واحد، وعبارة من قطعة تحبها. يضع محمد الخطة ويغيّرها مع تغيّر جدولك.",
+  "اليد اليمنى تحتاج ضربات ثابتة مرتخية، واليد اليسرى تحتاج وضعاً نظيفاً للأصابع دون دساتين تدلّها. والتدريب القصير المنتظم يبني الاثنين أفضل من جلسة طويلة في نهاية الأسبوع.",
+  "الاستماع جزء من التدريب. أن تعزف عبارة ثم تستمع إلى تسجيل للعبارة نفسها يساعدك على سماع الانحناءات والزخارف الصغيرة التي تجعل المقام يبدو صحيحاً.",
+  "الدروس فردية وأونلاين، فلا تنقّل. والدرس الحضوري في القاهرة ممكن بالاتفاق. تحتاج إلى عود خاص بك، ويستطيع محمد أن يرشدك إلى ما تبحث عنه.",
+  "المبتدئون والبالغون العائدون إلى العود كلهم مرحّب بهم. لدى محمد ناصر 10 سنوات من خبرة التدريس. الدروس بالعربية أو الإنجليزية."])
+ART["how-to-choose-a-song-for-an-audition"]=("How to Choose a Song for an Audition","كيف تختار أغنية للاختبار","How to choose a song for an audition","كيف تختار أغنية للاختبار",
+ "How to choose a song for an audition: fit your range, follow the brief, pick something you know well and keep it short and clear.",
+ "كيف تختار أغنية للاختبار: تناسب مداك، وتتبع المطلوب، وتعرفها جيداً، وتكون قصيرة وواضحة.",
+ ["The right audition song is one that shows your voice at its best, not the hardest song you know. A good choice makes the next two minutes easier.",
+  "Read the brief first. If the audition asks for a style, a language or a length, follow it exactly. A great song that ignores the brief starts you behind.",
+  "Choose a song that sits comfortably in your range. Avoid a song where the highest or lowest note is the only way to make an impression. If a song is too high or low, ask about moving it to a key that suits you.",
+  "Pick a song you know well. You should be able to sing it without thinking about the words, so your attention is free for the performance. A song you have sung many times beats a new one.",
+  "Prepare a short version. Panels often hear only a minute or two, so know the strongest section and where you would start and stop.",
+  "Choose a song you connect with. Singers sound better when they care about the words, and the panel notices a story told with honesty.",
+  "Sing it for someone before the day. Moha helps singers pick and prepare audition songs, online or in person in Cairo by arrangement."],
+ ["أغنية الاختبار المناسبة هي التي تُظهر صوتك في أفضل حالاته، لا أصعب أغنية تعرفها. والاختيار الجيد يجعل الدقيقتين التاليتين أسهل.",
+  "اقرأ المطلوب أولاً. إن طلب الاختبار أسلوباً أو لغة أو مدة فاتبعه بدقة. الأغنية الرائعة التي تتجاهل المطلوب تبدأ بك متأخراً.",
+  "اختر أغنية تقع براحة في مداك. تجنب أغنية تكون أعلى نغمة أو أخفضها هي الطريقة الوحيدة لترك انطباع. وإن كانت الأغنية عالية أو منخفضة فاسأل عن نقلها إلى مقام يناسبك.",
+  "اختر أغنية تعرفها جيداً. يجب أن تغنيها دون التفكير في الكلمات، ليبقى انتباهك حراً للأداء. أغنية غنيتها مرات كثيرة أفضل من جديدة.",
+  "جهّز نسخة قصيرة. اللجان كثيراً ما تسمع دقيقة أو دقيقتين فقط، فاعرف أقوى مقطع وأين تبدأ وأين تتوقف.",
+  "اختر أغنية ترتبط بها. المغنون يبدون أفضل حين تهمهم الكلمات، واللجنة تلاحظ حكاية تُروى بصدق.",
+  "غنّها أمام شخص قبل اليوم. ويساعد محمد ناصر المغنين في اختيار أغاني الاختبار وتحضيرها، أونلاين أو حضورياً في القاهرة بالاتفاق."])
+P["how-to-choose-a-song-for-an-audition"]=ART["how-to-choose-a-song-for-an-audition"]
+_LB_SLUGS|={"drum-lessons-for-busy-adults","oud-lessons-for-busy-adults"}
+_REL58={
+"drum-lessons-for-busy-adults":('<p>Related: <a href="/drum-lessons-for-adults/">Drum lessons for adults</a> · <a href="/how-to-practice-drums-at-home/">How to practice drums at home</a> · <a href="/online-drum-lessons/">Online drum lessons</a></p>','<p>صفحات ذات صلة: <a href="/ar/drum-lessons-for-adults/">دروس درامز للبالغين</a> · <a href="/ar/how-to-practice-drums-at-home/">كيف تتدرب على الدرامز في البيت</a> · <a href="/ar/online-drum-lessons/">دروس درامز أونلاين</a></p>'),
+"oud-lessons-for-busy-adults":('<p>Related: <a href="/oud-lessons-for-adults/">Oud lessons for adults</a> · <a href="/oud-practice-plan-maqam-and-taqsim/">Oud practice plan</a> · <a href="/online-oud-lessons/">Online oud lessons</a></p>','<p>صفحات ذات صلة: <a href="/ar/oud-lessons-for-adults/">دروس عود للبالغين</a> · <a href="/ar/oud-practice-plan-maqam-and-taqsim/">خطة تدريب العود</a> · <a href="/ar/online-oud-lessons/">دروس عود أونلاين</a></p>'),
+"how-to-choose-a-song-for-an-audition":('<p>Related: <a href="/vocal-coach-for-auditions/">Vocal coach for auditions</a> · <a href="/choosing-songs-that-fit-your-voice/">Choosing songs that fit your voice</a> · <a href="/performance-preparation-for-singers/">Performance preparation for singers</a></p>','<p>صفحات ذات صلة: <a href="/ar/vocal-coach-for-auditions/">مدرب صوت للاختبارات</a> · <a href="/ar/choosing-songs-that-fit-your-voice/">اختيار أغانٍ تناسب صوتك</a> · <a href="/ar/performance-preparation-for-singers/">التحضير للأداء للمغنين</a></p>')}
+_XL58={"drum-lessons-for-adults":(' · <a href="/drum-lessons-for-busy-adults/">Drum lessons for busy adults</a>',' · <a href="/ar/drum-lessons-for-busy-adults/">دروس درامز للبالغين المشغولين</a>',"drum-lessons-for-busy-adults/"),
+"oud-lessons-for-adults":(' · <a href="/oud-lessons-for-busy-adults/">Oud lessons for busy adults</a>',' · <a href="/ar/oud-lessons-for-busy-adults/">دروس عود للبالغين المشغولين</a>',"oud-lessons-for-busy-adults/"),
+"vocal-coach-for-auditions":(' · <a href="/how-to-choose-a-song-for-an-audition/">How to choose a song for an audition</a>',' · <a href="/ar/how-to-choose-a-song-for-an-audition/">كيف تختار أغنية للاختبار</a>',"how-to-choose-a-song-for-an-audition/"),
+"choosing-songs-that-fit-your-voice":(' · <a href="/how-to-choose-a-song-for-an-audition/">How to choose a song for an audition</a>',' · <a href="/ar/how-to-choose-a-song-for-an-audition/">كيف تختار أغنية للاختبار</a>',"how-to-choose-a-song-for-an-audition/")}
+_pw58=_HW2.write
+class _Cap58:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write58(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw58(s,t)
+    cap=_Cap58(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw58(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s58=_pth[:-11] if _pth.endswith("/index.html") else ""
+    _has=("Related:" in out) or ("صفحات ذات صلة" in out)
+    if _s58 in _REL58 and not _has:
+        _en,_ar=_REL58[_s58]
+        out=out.replace("</main>",(_ar if _a else _en)+"</main>",1)
+    elif _s58 in _XL58 and _has and _XL58[_s58][2] not in out:
+        _x=_XL58[_s58][1 if _a else 0]
+        _i=out.find("</p>",max(out.rfind("Related:"),out.rfind("صفحات ذات صلة")))
+        if _i>0:
+            out=out[:_i]+_x+out[_i:]
+    if _s58 in ("drum-lessons-for-busy-adults","oud-lessons-for-busy-adults"):
+        out=out.replace("From $20 per hour internationally, 600 EGP per hour in Egypt and 50 AED or SAR per hour in the Gulf.","Ask for the current rate when you book.")
+        out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
+    return s.f.write(out)
+_HW2.write=_write58
