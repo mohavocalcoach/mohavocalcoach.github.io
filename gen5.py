@@ -774,3 +774,5 @@ def _write46(s,t):
         out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
     return s.f.write(out)
 _HW2.write=_write46
+
+exec(open("gen6.py",encoding="utf-8").read())
