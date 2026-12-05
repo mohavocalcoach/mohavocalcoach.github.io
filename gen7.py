@@ -421,3 +421,72 @@ def _write74(s,t):
         out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
     return s.f.write(out)
 _HW2.write=_write74
+
+# --- Depth edit 75: how to find your singing style + how to sing harmony ---
+_DEEP75={
+"how-to-find-your-singing-style":{
+ "en":[("h2","Make a short list of songs you love"),
+  ("p","Write down ten songs you could listen to on repeat. Look for what they share: the tempo, the mood, the language, the kind of voice. The pattern points toward your taste."),
+  ("h2","Sing in more than one language and genre"),
+  ("p","Try a song in Arabic, one in English, a ballad and an upbeat song. Your voice may sound different in each, and the contrast shows what feels natural."),
+  ("h2","Notice how you shape words"),
+  ("p","Style lives in small things: how you start a note, how you end a phrase, where you let a word breathe. Listen for these habits in your own recordings."),
+  ("h2","Give it time"),
+  ("p","A style is not fixed. It changes as your voice, skills and taste change. Revisit your recordings every few months and notice what has shifted.")],
+ "ar":[("h2","اصنع قائمة قصيرة بأغانٍ تحبها"),
+  ("p","اكتب عشر أغانٍ يمكنك سماعها مراراً. ابحث عما تشترك فيه: السرعة والمزاج واللغة ونوع الصوت. النمط يشير إلى ذوقك."),
+  ("h2","غنِّ بأكثر من لغة ونوع"),
+  ("p","جرّب أغنية بالعربية وأخرى بالإنجليزية وأغنية هادئة وأخرى سريعة. قد يبدو صوتك مختلفاً في كل منها، والتباين يُظهر ما هو طبيعي لك."),
+  ("h2","لاحظ كيف تشكّل الكلمات"),
+  ("p","الأسلوب يسكن التفاصيل الصغيرة: كيف تبدأ النغمة وكيف تنهي العبارة وأين تترك الكلمة تتنفس. استمع إلى هذه العادات في تسجيلاتك."),
+  ("h2","امنح الأمر وقتاً"),
+  ("p","الأسلوب ليس ثابتاً. يتغير مع تغير صوتك ومهاراتك وذوقك. عُد إلى تسجيلاتك كل بضعة أشهر ولاحظ ما تغيّر.")]},
+"how-to-sing-harmony":{
+ "en":[("h2","Hear the interval before you sing it"),
+  ("p","Play the melody note and the harmony note together on a piano or app, then separately. Hum each one. When you can hear the gap between them, it is easier to place your voice."),
+  ("h2","Use a drone or a track"),
+  ("p","Hold a single steady note and sing your line against it. Then sing against a recorded melody. The drone shows you how your note sits, and the track trains you to stay on your own line."),
+  ("h2","Match vowels and timing"),
+  ("p","Harmony blends when both singers use the same vowel shapes and start and end together. Agree on the words and the breaths before you sing."),
+  ("h2","Keep the volume balanced"),
+  ("p","The harmony line should support the melody, not cover it. Sing slightly softer than the melody at first and adjust by listening."),
+  ("h2","Harmony in Arabic music"),
+  ("p","Much traditional Arabic music is sung in unison with the instrument rather than in chords, so harmony skills are often built on top of strong listening and pitch. Both help whatever style you sing.")],
+ "ar":[("h2","اسمع المسافة قبل أن تغنيها"),
+  ("p","شغّل نغمة اللحن ونغمة الهارموني معاً على البيانو أو تطبيق ثم كلاً على حدة. دندن بكل منهما. حين تسمع الفاصل بينهما يسهل وضع صوتك."),
+  ("h2","استخدم نغمة ثابتة أو مساراً"),
+  ("p","أمسك نغمة واحدة ثابتة وغنِّ سطرك فوقها. ثم غنِّ فوق لحن مسجل. النغمة الثابتة تُريك موضع نغمتك، والمسار يدرّبك على البقاء في سطرك."),
+  ("h2","وحّد الحروف الصوتية والتوقيت"),
+  ("p","يتمازج الهارموني حين يستخدم المغنيان أشكال الحروف نفسها ويبدآن وينتهيان معاً. اتفقا على الكلمات وأماكن التنفس قبل الغناء."),
+  ("h2","وازن بين مستويي الصوت"),
+  ("p","سطر الهارموني يدعم اللحن ولا يغطيه. غنِّ بصوت أخفض قليلاً من اللحن في البداية ثم عدّل بالاستماع."),
+  ("h2","الهارموني في الموسيقى العربية"),
+  ("p","كثير من الموسيقى العربية التقليدية يُغنّى بصوت واحد مع الآلة لا بأجواب، ولذلك تُبنى مهارات الهارموني غالباً على استماع قوي ودرجة صوتية سليمة. وكلاهما يفيد في أي نمط تغنيه.")]},
+}
+_pw75=_HW2.write
+class _Cap75:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write75(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw75(s,t)
+    cap=_Cap75(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw75(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s75=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s75 in _DEEP75 and '<p class="cta">' in out:
+        parts=[]
+        for tag,txt in _DEEP75[_s75]["ar" if _a else "en"]:
+            parts.append("<%s>%s</%s>"%(tag,txt,tag))
+        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+    return s.f.write(out)
+_HW2.write=_write75
