@@ -490,3 +490,97 @@ def _write75(s,t):
         out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
     return s.f.write(out)
 _HW2.write=_write75
+
+# --- Batch 76: online piano lessons for teens, online drum lessons for teens, how to sing in a choir ---
+P["online-piano-lessons-for-teens"]=("Online Piano Lessons for Teens","دروس بيانو أونلاين للمراهقين","Online piano lessons for teens: play the music you like","دروس بيانو أونلاين للمراهقين: اعزف الموسيقى التي تحبها",
+ "Online piano lessons for teens: one-to-one lessons with reading, chords and songs teens like, in Arabic or English, from home.",
+ "دروس بيانو أونلاين للمراهقين: دروس فردية مع قراءة وأجواب وأغانٍ يحبها المراهقون، بالعربية أو الإنجليزية، من البيت.",
+ ["Teens often want to play the songs they hear every day. Lessons start with simple versions of music they like, so motivation stays high while the basics are built.",
+  "Reading notes and playing chords are taught side by side. Short exercises build finger strength and a steady rhythm without long, tiring sessions.",
+  "Lessons are one-to-one and online, so a teen can learn from home without travel. A keyboard or piano and a phone or laptop on a stand are enough for the teacher to see the hands.",
+  "A small task each week keeps practice regular and progress easy to see. Students who are also busy with school can set a pace that fits.",
+  "Parents are welcome to sit in or ask for updates. Lessons are in Arabic or English.",
+  "Moha has 10 years of teaching experience. Ask for availability and the current rate when you book."],
+ ["يريد المراهقون غالباً عزف الأغاني التي يسمعونها كل يوم. تبدأ الدروس بنسخ بسيطة من موسيقى يحبونها، فتبقى الحماسة عالية بينما تُبنى الأساسيات.",
+  "تُدرَّس قراءة النوتة وعزف الأجواب جنباً إلى جنب. تمارين قصيرة تبني قوة الأصابع وإيقاعاً ثابتاً دون جلسات طويلة مرهقة.",
+  "الدروس فردية وأونلاين، فيتعلم المراهق من البيت دون تنقّل. تكفي لوحة مفاتيح أو بيانو وهاتف أو حاسوب على حامل ليرى المدرّس اليدين.",
+  "مهمة صغيرة كل أسبوع تُبقي التدريب منتظماً وتجعل التقدم سهل الملاحظة. والطلاب المنشغلون بالدراسة يمكنهم اختيار وتيرة تناسبهم.",
+  "يُرحَّب بجلوس أولياء الأمور أو سؤالهم عن المستجدات. الدروس بالعربية أو الإنجليزية.",
+  "لدى محمد ناصر 10 سنوات من خبرة التدريس. اسأل عن المواعيد المتاحة وعن السعر الحالي عند الحجز."])
+P["online-drum-lessons-for-teens"]=("Online Drum Lessons for Teens","دروس درامز أونلاين للمراهقين","Online drum lessons for teens: start playing real grooves","دروس درامز أونلاين للمراهقين: ابدأ بإيقاعات حقيقية",
+ "Online drum lessons for teens: one-to-one lessons with grooves, rhythm reading and songs teens like, in Arabic or English, from home.",
+ "دروس درامز أونلاين للمراهقين: دروس فردية مع إيقاعات وقراءة إيقاع وأغانٍ يحبها المراهقون، بالعربية أو الإنجليزية، من البيت.",
+ ["Teens learn the drums fastest when they are playing along with music they like. Lessons start with posture, grip and a steady beat, then move to simple grooves within the first weeks.",
+  "Fills, dynamics and basic rhythm reading are added in small steps. Short exercises on a practice pad build control without needing a full kit at home.",
+  "Lessons are one-to-one and online, so a teen can learn from home without travel. A pad or a kit and a phone or laptop on a stand let the teacher see the hands and feet.",
+  "A small task each week keeps practice regular. Quiet practice on a pad is a good option for homes where noise is a concern.",
+  "Parents are welcome to sit in or ask for updates. Lessons are in Arabic or English.",
+  "Moha has 10 years of teaching experience. Ask for availability and the current rate when you book."],
+ ["يتعلم المراهقون الدرامز بأسرع ما يكون حين يعزفون مع موسيقى يحبونها. تبدأ الدروس بالجلسة والإمساك بالعصا وضربة ثابتة، ثم تنتقل إلى إيقاعات بسيطة خلال الأسابيع الأولى.",
+  "تُضاف الفواصل والتدرج في القوة وقراءة الإيقاع الأساسية بخطوات صغيرة. تمارين قصيرة على لوحة تدريب تبني التحكم دون الحاجة إلى طقم كامل في البيت.",
+  "الدروس فردية وأونلاين، فيتعلم المراهق من البيت دون تنقّل. لوحة أو طقم وهاتف أو حاسوب على حامل يتيح للمدرّس رؤية اليدين والقدمين.",
+  "مهمة صغيرة كل أسبوع تُبقي التدريب منتظماً. والتدريب الهادئ على اللوحة خيار جيد للبيوت التي يهمها الضجيج.",
+  "يُرحَّب بجلوس أولياء الأمور أو سؤالهم عن المستجدات. الدروس بالعربية أو الإنجليزية.",
+  "لدى محمد ناصر 10 سنوات من خبرة التدريس. اسأل عن المواعيد المتاحة وعن السعر الحالي عند الحجز."])
+ART["how-to-sing-in-a-choir"]=("How to Sing in a Choir","كيف تغني في كورال","How to sing in a choir","كيف تغني في كورال",
+ "How to sing in a choir: listen to the people around you, blend your tone, know your part, watch the conductor and look after your voice.",
+ "كيف تغني في كورال: استمع إلى من حولك، ومزج صوتك مع الآخرين، واعرف دورك، وراقب قائد الكورال، واعتنِ بصوتك.",
+ ["Singing in a choir is different from singing alone. The aim is one sound made by many voices, so listening matters as much as singing.",
+  "Listen to the people next to you. If you can hear your own voice standing out, you are probably too loud. Aim to hear the singers around you as clearly as yourself.",
+  "Blend your tone. Match the vowel shapes and the volume of the group. A bright or very heavy voice can pull the sound apart even when the notes are right.",
+  "Know your part. Learn your line well enough to sing it while others sing something different. Practise it alone, slowly, with a recording of your section if you have one.",
+  "Watch the conductor. Breaths, starts, endings and changes in volume are shown with the hands. Look up often and not only at the music.",
+  "Look after your voice. Warm up before rehearsal, drink water and rest if your voice feels tired. A long rehearsal is easier on a voice that has not been pushed.",
+  "A teacher can help with tone, pitch and reading your part. Moha works with singers online and in person in Cairo by arrangement."],
+ ["الغناء في كورال يختلف عن الغناء منفرداً. الهدف صوت واحد تصنعه أصوات كثيرة، فالاستماع يهمّ بقدر الغناء.",
+  "استمع إلى من بجانبك. إن سمعت صوتك بارزاً فربما تغني بصوت عالٍ. اجعل هدفك أن تسمع المغنين حولك بوضوح مثلما تسمع نفسك.",
+  "مزج صوتك. وحّد أشكال الحروف الصوتية ومستوى الصوت مع المجموعة. الصوت اللامع جداً أو الثقيل جداً قد يفكك الصوت الجماعي حتى لو كانت النغمات صحيحة.",
+  "اعرف دورك. تعلّم سطرك جيداً بحيث تغنيه بينما يغني الآخرون شيئاً مختلفاً. تدرب عليه وحدك ببطء، مع تسجيل لمجموعتك إن وُجد.",
+  "راقب قائد الكورال. الأنفاس والبدايات والنهايات وتغيرات القوة تُظهرها اليدان. ارفع نظرك كثيراً ولا تنظر إلى النوتة فقط.",
+  "اعتنِ بصوتك. سخّن صوتك قبل البروفة واشرب الماء وارتح إن شعرت بالتعب. والبروفة الطويلة أخف على صوت لم يُجهَد.",
+  "يمكن للمدرّس أن يساعد في جودة الصوت والدرجة وقراءة دورك. ويعمل محمد ناصر مع المغنين أونلاين وحضورياً في القاهرة بالاتفاق."])
+P["how-to-sing-in-a-choir"]=ART["how-to-sing-in-a-choir"]
+_LB_SLUGS|={"online-piano-lessons-for-teens","online-drum-lessons-for-teens"}
+_REL76={
+"online-piano-lessons-for-teens":_rl([("piano-lessons-for-teens","Piano lessons for teens","دروس البيانو للمراهقين"),("online-piano-lessons","Online piano lessons","دروس بيانو أونلاين"),("online-music-lessons-for-teens","Online music lessons for teens","دروس موسيقى أونلاين للمراهقين")]),
+"online-drum-lessons-for-teens":_rl([("drum-lessons-for-teens","Drum lessons for teens","دروس الدرامز للمراهقين"),("online-drum-lessons","Online drum lessons","دروس درامز أونلاين"),("online-music-lessons-for-teens","Online music lessons for teens","دروس موسيقى أونلاين للمراهقين")]),
+"how-to-sing-in-a-choir":_rl([("how-to-sing-harmony","How to sing harmony","كيف تغني الهارموني"),("how-to-sing-in-tune","How to sing in tune","كيف تغني بدرجة صحيحة"),("how-to-sing-in-a-band","How to sing in a band","كيف تغني مع فرقة")]),
+}
+_XL76={"piano-lessons-for-teens":(' · <a href="/online-piano-lessons-for-teens/">Online piano lessons for teens</a>',' · <a href="/ar/online-piano-lessons-for-teens/">دروس بيانو أونلاين للمراهقين</a>',"online-piano-lessons-for-teens/"),
+"drum-lessons-for-teens":(' · <a href="/online-drum-lessons-for-teens/">Online drum lessons for teens</a>',' · <a href="/ar/online-drum-lessons-for-teens/">دروس درامز أونلاين للمراهقين</a>',"online-drum-lessons-for-teens/"),
+"how-to-sing-harmony":(' · <a href="/how-to-sing-in-a-choir/">How to sing in a choir</a>',' · <a href="/ar/how-to-sing-in-a-choir/">كيف تغني في كورال</a>',"how-to-sing-in-a-choir/"),
+"how-to-sing-in-a-band":(' · <a href="/how-to-sing-in-a-choir/">How to sing in a choir</a>',' · <a href="/ar/how-to-sing-in-a-choir/">كيف تغني في كورال</a>',"how-to-sing-in-a-choir/")}
+_pw76=_HW2.write
+class _Cap76:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write76(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw76(s,t)
+    cap=_Cap76(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw76(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s76=_pth[:-11] if _pth.endswith("/index.html") else ""
+    _has=("Related:" in out) or ("صفحات ذات صلة" in out)
+    if _s76 in _REL76 and not _has:
+        _en,_ar=_REL76[_s76]
+        out=out.replace("</main>",(_ar if _a else _en)+"</main>",1)
+    elif _s76 in _XL76 and _has and _XL76[_s76][2] not in out:
+        _x=_XL76[_s76][1 if _a else 0]
+        _i=out.find("</p>",max(out.rfind("Related:"),out.rfind("صفحات ذات صلة")))
+        if _i>0:
+            out=out[:_i]+_x+out[_i:]
+    if _s76 in ("online-piano-lessons-for-teens","online-drum-lessons-for-teens"):
+        out=out.replace("From $20 per hour internationally, 600 EGP per hour in Egypt and 50 AED or SAR per hour in the Gulf.","Ask for the current rate when you book.")
+        out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
+    return s.f.write(out)
+_HW2.write=_write76
