@@ -584,3 +584,72 @@ def _write76(s,t):
         out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
     return s.f.write(out)
 _HW2.write=_write76
+
+# --- Depth edit 77: practise singing quietly at home + protect your voice when you talk all day ---
+_DEEP77={
+"how-to-practise-singing-quietly-at-home":{
+ "en":[("h2","Mouthing and marking"),
+  ("p","When you cannot make sound, mouth the words and tap the rhythm. Mark the breaths and the hard spots in your music. This is real practice, and it saves time later."),
+  ("h2","Think the sound"),
+  ("p","Silent practice works better when you imagine the pitch and the tone clearly. Hear the line in your head, then check it against a recording."),
+  ("h2","Use a recording to check"),
+  ("p","Sing softly into your phone, then listen back. Quiet singing still shows pitch and timing problems, so you can fix them without raising the volume."),
+  ("h2","Find a place to be loud"),
+  ("p","Once a week, look for a place where you can sing at full volume, such as a lesson, a rehearsal room or an outdoor spot. Moha teaches online and in person in Cairo by arrangement, and a lesson is a good place to test the quiet work at full strength.")],
+ "ar":[("h2","حرّك الشفاه ودوّن"),
+  ("p","حين لا تستطيع إصدار الصوت، حرّك شفتيك بالكلمات واضرب الإيقاع بيدك. دوّن أماكن التنفس والمواضع الصعبة في نوتتك. هذا تدريب حقيقي ويوفر الوقت لاحقاً."),
+  ("h2","تخيّل الصوت"),
+  ("p","التدريب الصامت يعمل أفضل حين تتخيل الدرجة والنبرة بوضوح. اسمع السطر في رأسك ثم قارنه بتسجيل."),
+  ("h2","استخدم تسجيلاً للتحقق"),
+  ("p","غنِّ بهدوء في هاتفك ثم استمع. الغناء الهادئ يُظهر أيضاً مشكلات الدرجة والتوقيت، فيمكنك إصلاحها دون رفع الصوت."),
+  ("h2","ابحث عن مكان لترفع فيه صوتك"),
+  ("p","مرة في الأسبوع ابحث عن مكان تستطيع فيه الغناء بكامل القوة، مثل درس أو غرفة بروفة أو مكان في الهواء الطلق. ويدرّس محمد ناصر أونلاين وحضورياً في القاهرة بالاتفاق، والدرس مكان جيد لتجربة التدريب الهادئ بكامل القوة.")]},
+"how-to-protect-your-voice-when-you-talk-all-day":{
+ "en":[("h2","Plan your day around your voice"),
+  ("p","If you know a long talking day is coming, keep the evening before quiet and sleep well. Put the longest or loudest sessions early, when the voice is fresh, and leave recovery time after them."),
+  ("h2","Speak at an easy pitch"),
+  ("p","Many people raise their pitch when they are tired or nervous. Notice where your voice sits when you are relaxed and come back to it. A slightly lower, steady pitch is easier to keep up for hours."),
+  ("h2","Use a microphone when the room is big"),
+  ("p","In a large room or a class of many students, a microphone saves your voice. It is easier to speak normally into a microphone than to push your voice to fill the room."),
+  ("h2","Pause on purpose"),
+  ("p","Short pauses help the audience as well as your voice. Build them into your talk or lesson, and take a sip of water when you do."),
+  ("h2","Notice early signs"),
+  ("p","A dry or tickly throat, a voice that cracks or a need to clear the throat often are early signs of tiredness. Rest at that point rather than pushing through.")],
+ "ar":[("h2","نظّم يومك حول صوتك"),
+  ("p","إن كنت تعلم أن يوماً طويلاً من الكلام قادم، فاجعل المساء السابق هادئاً ونم جيداً. ضع أطول الجلسات أو أعلاها صوتاً في الصباح حين يكون الصوت نشيطاً، واترك وقتاً للراحة بعدها."),
+  ("h2","تكلم بدرجة مريحة"),
+  ("p","كثيرون يرفعون درجة صوتهم حين يتعبون أو يتوترون. لاحظ أين يقع صوتك وأنت مرتاح وعد إليه. درجة أخفض قليلاً وثابتة أسهل في الاستمرار لساعات."),
+  ("h2","استخدم ميكروفوناً في القاعات الكبيرة"),
+  ("p","في قاعة كبيرة أو صف فيه طلاب كثيرون يحمي الميكروفون صوتك. التكلم بصوت طبيعي في ميكروفون أسهل من دفع صوتك لملء القاعة."),
+  ("h2","توقف عن قصد"),
+  ("p","الوقفات القصيرة تفيد الجمهور كما تفيد صوتك. ضعها في حديثك أو درسك واشرب رشفة ماء عندها."),
+  ("h2","انتبه للعلامات المبكرة"),
+  ("p","جفاف الحلق أو الشعور بالدغدغة أو تشقق الصوت أو الحاجة المتكررة إلى التنحنح علامات مبكرة على التعب. ارتح عندها بدل أن تدفع صوتك.")]},
+}
+_pw77=_HW2.write
+class _Cap77:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write77(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw77(s,t)
+    cap=_Cap77(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw77(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s77=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s77 in _DEEP77 and '<p class="cta">' in out:
+        parts=[]
+        for tag,txt in _DEEP77[_s77]["ar" if _a else "en"]:
+            parts.append("<%s>%s</%s>"%(tag,txt,tag))
+        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+    return s.f.write(out)
+_HW2.write=_write77
