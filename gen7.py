@@ -653,3 +653,97 @@ def _write77(s,t):
         out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
     return s.f.write(out)
 _HW2.write=_write77
+
+# --- Batch 78: online oud lessons for teens, online drum lessons for kids, how to deal with stage fright ---
+P["online-oud-lessons-for-teens"]=("Online Oud Lessons for Teens","دروس عود أونلاين للمراهقين","Online oud lessons for teens: learn the oud from home","دروس عود أونلاين للمراهقين: تعلّم العود من البيت",
+ "Online oud lessons for teens: one-to-one lessons with technique, maqam and songs, in Arabic or English, from home.",
+ "دروس عود أونلاين للمراهقين: دروس فردية مع تقنية ومقام وأغانٍ، بالعربية أو الإنجليزية، من البيت.",
+ ["The oud is a good instrument for teens who want to play Arabic music, and lessons online make it possible wherever they live.",
+  "The first lessons cover how to hold the oud, how to use the pick and how to tune. Then the student learns simple maqam scales and short melodies, so the music starts early.",
+  "Songs the teen knows and likes come in early, which keeps practice interesting. Listening and playing back by ear are part of every lesson.",
+  "Lessons are one-to-one and online, so there is no travel. An oud and a phone or laptop on a stand are enough for the teacher to see the hands.",
+  "A small task each week keeps practice regular. Parents are welcome to sit in or ask for updates. Lessons are in Arabic or English.",
+  "Moha has 10 years of teaching experience. Ask for availability and the current rate when you book."],
+ ["العود آلة مناسبة للمراهقين الذين يريدون عزف الموسيقى العربية، والدروس أونلاين تتيح ذلك أينما عاشوا.",
+  "تغطي الدروس الأولى طريقة حمل العود واستخدام الريشة والدوزنة. ثم يتعلم الطالب سلالم مقامية بسيطة وألحاناً قصيرة، فتبدأ الموسيقى مبكراً.",
+  "تدخل الأغاني التي يعرفها المراهق ويحبها مبكراً، فيبقى التدريب ممتعاً. والاستماع والعزف بالسماع جزء من كل درس.",
+  "الدروس فردية وأونلاين، فلا تنقّل. عود وهاتف أو حاسوب على حامل يكفيان ليرى المدرّس اليدين.",
+  "مهمة صغيرة كل أسبوع تُبقي التدريب منتظماً. يُرحَّب بجلوس أولياء الأمور أو سؤالهم عن المستجدات. الدروس بالعربية أو الإنجليزية.",
+  "لدى محمد ناصر 10 سنوات من خبرة التدريس. اسأل عن المواعيد المتاحة وعن السعر الحالي عند الحجز."])
+P["online-drum-lessons-for-kids"]=("Online Drum Lessons for Kids","دروس درامز أونلاين للأطفال","Online drum lessons for kids: rhythm, games and first grooves","دروس درامز أونلاين للأطفال: إيقاع وألعاب وأولى الإيقاعات",
+ "Online drum lessons for kids: one-to-one lessons with rhythm games, practice-pad exercises and first grooves, in Arabic or English.",
+ "دروس درامز أونلاين للأطفال: دروس فردية مع ألعاب إيقاع وتمارين على لوحة تدريب وأولى الإيقاعات، بالعربية أو الإنجليزية.",
+ ["Kids enjoy the drums because they can make music from the first lesson. Lessons start with clapping, counting and simple rhythm games, then move to the sticks.",
+  "A practice pad is enough at the beginning, and it is quiet. Short exercises teach a good grip, a steady beat and then the first simple grooves.",
+  "Lessons are short and varied so children stay interested. A song the child likes is added early, so playing along feels like a reward.",
+  "Lessons are one-to-one and online, so there is no travel. A parent can sit nearby, and a phone or laptop on a stand lets the teacher see the child's hands.",
+  "A small task each week keeps practice easy to follow. Lessons are in Arabic or English.",
+  "Moha has 10 years of teaching experience. Ask for availability and the current rate when you book."],
+ ["يستمتع الأطفال بالدرامز لأنهم يصنعون الموسيقى منذ الدرس الأول. تبدأ الدروس بالتصفيق والعدّ وألعاب إيقاع بسيطة ثم تنتقل إلى العصي.",
+  "تكفي لوحة تدريب في البداية وهي هادئة. تمارين قصيرة تعلّم الإمساك الصحيح وضربة ثابتة ثم أولى الإيقاعات البسيطة.",
+  "الدروس قصيرة ومتنوعة ليبقى الأطفال مهتمين. وتُضاف أغنية يحبها الطفل مبكراً، فيصبح العزف معها مكافأة.",
+  "الدروس فردية وأونلاين، فلا تنقّل. يمكن لأحد الوالدين الجلوس قريباً، وهاتف أو حاسوب على حامل يتيح للمدرّس رؤية يدي الطفل.",
+  "مهمة صغيرة كل أسبوع تجعل التدريب سهل المتابعة. الدروس بالعربية أو الإنجليزية.",
+  "لدى محمد ناصر 10 سنوات من خبرة التدريس. اسأل عن المواعيد المتاحة وعن السعر الحالي عند الحجز."])
+ART["how-to-deal-with-stage-fright"]=("How to Deal with Stage Fright","كيف تتعامل مع رهبة المسرح","How to deal with stage fright","كيف تتعامل مع رهبة المسرح",
+ "How to deal with stage fright: prepare well, breathe slowly, start with a clear first line, perform for small audiences first and keep going after mistakes.",
+ "كيف تتعامل مع رهبة المسرح: استعد جيداً، وتنفّس ببطء، وابدأ بسطر أول واضح، وغنِّ أمام جمهور صغير أولاً، وواصل بعد الأخطاء.",
+ ["Nerves before a performance are normal. They show that it matters to you. The aim is not to remove them but to work with them.",
+  "Prepare well. A song you know deeply is easier to sing under pressure. Rehearse the whole performance, including how you walk in and how you finish.",
+  "Breathe slowly. A few slow breaths out before you start settle the body. Long, low breaths work better than quick, high ones.",
+  "Know your first line. The start is the hardest moment. Rehearse the first line until it is automatic, and the rest tends to follow.",
+  "Perform for small audiences first. Sing for one or two people, then a few more. Each time you sing for someone, the next time feels more normal.",
+  "Keep going after a mistake. Most listeners will not notice, and the ones who do care more about how you carry on. Move on to the next phrase.",
+  "Moha works with singers on preparation, performance and nerves, online or in person in Cairo by arrangement."],
+ ["التوتر قبل الأداء أمر طبيعي. فهو يدل على أن الأمر يهمّك. الهدف ليس إزالته بل العمل معه.",
+  "استعد جيداً. الأغنية التي تعرفها بعمق أسهل في الغناء تحت الضغط. تمرّن على الأداء كاملاً، بما فيه الدخول والنهاية.",
+  "تنفّس ببطء. بضعة أنفاس بطيئة زفيراً قبل أن تبدأ تهدّئ الجسم. الأنفاس الطويلة المنخفضة أفضل من السريعة العالية.",
+  "اعرف سطرك الأول. البداية هي اللحظة الأصعب. تمرّن على السطر الأول حتى يصبح تلقائياً، وغالباً يتبعه الباقي.",
+  "غنِّ أمام جمهور صغير أولاً. غنِّ لشخص أو اثنين ثم لعدد أكبر قليلاً. في كل مرة تغني فيها لأحد تبدو المرة التالية أكثر طبيعية.",
+  "واصل بعد الخطأ. أغلب المستمعين لن ينتبهوا، ومن ينتبه يهتم بكيفية مواصلتك أكثر. انتقل إلى العبارة التالية.",
+  "ويعمل محمد ناصر مع المغنين على التحضير والأداء والتوتر، أونلاين أو حضورياً في القاهرة بالاتفاق."])
+P["how-to-deal-with-stage-fright"]=ART["how-to-deal-with-stage-fright"]
+_LB_SLUGS|={"online-oud-lessons-for-teens","online-drum-lessons-for-kids"}
+_REL78={
+"online-oud-lessons-for-teens":_rl([("oud-lessons-for-teens","Oud lessons for teens","دروس العود للمراهقين"),("online-oud-lessons","Online oud lessons","دروس عود أونلاين"),("online-music-lessons-for-teens","Online music lessons for teens","دروس موسيقى أونلاين للمراهقين")]),
+"online-drum-lessons-for-kids":_rl([("drum-lessons-for-kids","Drum lessons for kids","دروس درامز للأطفال"),("online-drum-lessons","Online drum lessons","دروس درامز أونلاين"),("how-to-practice-drums-at-home","How to practice drums at home","كيف تتدرب على الدرامز في البيت")]),
+"how-to-deal-with-stage-fright":_rl([("performance-preparation-for-singers","Performance preparation for singers","التحضير للأداء على المسرح للمغنين"),("how-to-prepare-for-a-singing-competition","How to prepare for a singing competition","كيف تستعد لمسابقة غناء"),("how-to-warm-up-your-voice","How to warm up your voice","كيف تسخّن صوتك قبل الغناء")]),
+}
+_XL78={"oud-lessons-for-teens":(' · <a href="/online-oud-lessons-for-teens/">Online oud lessons for teens</a>',' · <a href="/ar/online-oud-lessons-for-teens/">دروس عود أونلاين للمراهقين</a>',"online-oud-lessons-for-teens/"),
+"drum-lessons-for-kids":(' · <a href="/online-drum-lessons-for-kids/">Online drum lessons for kids</a>',' · <a href="/ar/online-drum-lessons-for-kids/">دروس درامز أونلاين للأطفال</a>',"online-drum-lessons-for-kids/"),
+"performance-preparation-for-singers":(' · <a href="/how-to-deal-with-stage-fright/">How to deal with stage fright</a>',' · <a href="/ar/how-to-deal-with-stage-fright/">كيف تتعامل مع رهبة المسرح</a>',"how-to-deal-with-stage-fright/"),
+"how-to-prepare-for-a-singing-competition":(' · <a href="/how-to-deal-with-stage-fright/">How to deal with stage fright</a>',' · <a href="/ar/how-to-deal-with-stage-fright/">كيف تتعامل مع رهبة المسرح</a>',"how-to-deal-with-stage-fright/")}
+_pw78=_HW2.write
+class _Cap78:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write78(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw78(s,t)
+    cap=_Cap78(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw78(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s78=_pth[:-11] if _pth.endswith("/index.html") else ""
+    _has=("Related:" in out) or ("صفحات ذات صلة" in out)
+    if _s78 in _REL78 and not _has:
+        _en,_ar=_REL78[_s78]
+        out=out.replace("</main>",(_ar if _a else _en)+"</main>",1)
+    elif _s78 in _XL78 and _has and _XL78[_s78][2] not in out:
+        _x=_XL78[_s78][1 if _a else 0]
+        _i=out.find("</p>",max(out.rfind("Related:"),out.rfind("صفحات ذات صلة")))
+        if _i>0:
+            out=out[:_i]+_x+out[_i:]
+    if _s78 in ("online-oud-lessons-for-teens","online-drum-lessons-for-kids"):
+        out=out.replace("From $20 per hour internationally, 600 EGP per hour in Egypt and 50 AED or SAR per hour in the Gulf.","Ask for the current rate when you book.")
+        out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
+    return s.f.write(out)
+_HW2.write=_write78
