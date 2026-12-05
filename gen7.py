@@ -747,3 +747,76 @@ def _write78(s,t):
         out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
     return s.f.write(out)
 _HW2.write=_write78
+
+# --- Depth edit 79: learn a new song quickly + sing with a backing track ---
+_DEEP79={
+"how-to-learn-a-new-song-quickly":{
+ "en":[("h2","Understand the words first"),
+  ("p","Read the lyrics as you would read a short story. Know what each verse says and how the chorus answers it. Words you understand are much easier to remember."),
+  ("h2","Use a lyric sheet and a pencil"),
+  ("p","Write the lyrics out, mark the breaths and underline the words that are hard to sing. A marked sheet turns a vague idea of the song into a plan."),
+  ("h2","Learn the ending early"),
+  ("p","Many singers know the beginning well and fumble the end. Learn the last chorus and the final line in the first session, not at the end of your practice."),
+  ("h2","Use short sessions"),
+  ("p","Ten focused minutes, two or three times a day, work better than one long hour. Stop when you are tired, since mistakes practised while tired become habits."),
+  ("h2","Record and check"),
+  ("p","After a few days, record the song and compare it with the original. Note the lines that still need work and start the next session with them.")],
+ "ar":[("h2","افهم الكلمات أولاً"),
+  ("p","اقرأ الكلمات كما تقرأ قصة قصيرة. اعرف ما يقوله كل مقطع وكيف يجيب عليه اللازمة. الكلمات التي تفهمها أسهل كثيراً في الحفظ."),
+  ("h2","استخدم ورقة الكلمات وقلماً"),
+  ("p","اكتب الكلمات ودوّن أماكن التنفس وضع خطاً تحت الكلمات الصعبة في الغناء. الورقة المعلَّمة تحوّل فكرة غامضة عن الأغنية إلى خطة."),
+  ("h2","تعلّم النهاية مبكراً"),
+  ("p","كثير من المغنين يعرفون البداية جيداً ويتعثرون في النهاية. تعلّم اللازمة الأخيرة والسطر الأخير في الجلسة الأولى لا في آخر تدريبك."),
+  ("h2","استخدم جلسات قصيرة"),
+  ("p","عشر دقائق مركزة، مرتين أو ثلاثاً في اليوم، أفضل من ساعة طويلة واحدة. توقف حين تتعب، فالأخطاء التي تتكرر أثناء التعب تصبح عادات."),
+  ("h2","سجّل وتحقق"),
+  ("p","بعد بضعة أيام سجّل الأغنية وقارنها بالأصل. دوّن الأسطر التي ما زالت تحتاج عملاً وابدأ بها الجلسة التالية.")]},
+"how-to-sing-with-a-backing-track":{
+ "en":[("h2","Choose a clean track"),
+  ("p","Pick a track with a clear beat and without a lead vocal. A very busy mix makes it harder to hear pitch and timing."),
+  ("h2","Use headphones while you learn"),
+  ("p","Headphones let you hear the track clearly at a low volume, so you do not push your voice to compete with speakers. At a performance, ask for the same balance in the monitor."),
+  ("h2","Mark the cues"),
+  ("p","Write the time or the bar where each section begins. If you lose your place during a performance, those marks help you rejoin."),
+  ("h2","Plan the start and the end"),
+  ("p","Decide how the track starts and how it ends, and agree this with whoever plays it. A clear nod or count avoids a late start and a hanging finish."),
+  ("h2","Check the sound before you sing"),
+  ("p","Before the performance, run the first and last lines with the actual equipment. It takes a minute and removes most surprises.")],
+ "ar":[("h2","اختر مساراً نظيفاً"),
+  ("p","اختر مساراً بإيقاع واضح ودون صوت غناء رئيسي. المزيج المزدحم جداً يصعّب سماع الدرجة والتوقيت."),
+  ("h2","استخدم سماعات أثناء التعلم"),
+  ("p","السماعات تتيح لك سماع المسار بوضوح بصوت منخفض، فلا تدفع صوتك لتنافس السماعات الخارجية. وفي الحفل اطلب التوازن نفسه في مكبر المراقبة."),
+  ("h2","دوّن الإشارات"),
+  ("p","اكتب الوقت أو الميزان الذي يبدأ عنده كل مقطع. وإن ضاع مكانك أثناء الأداء ساعدتك هذه العلامات على العودة."),
+  ("h2","خطط للبداية والنهاية"),
+  ("p","قرر كيف يبدأ المسار وكيف ينتهي واتفق على ذلك مع من يشغّله. إيماءة أو عدّ واضح يتجنب بداية متأخرة ونهاية معلّقة."),
+  ("h2","اختبر الصوت قبل أن تغني"),
+  ("p","قبل الأداء جرّب السطر الأول والأخير بالمعدات الفعلية. يستغرق ذلك دقيقة ويزيل معظم المفاجآت.")]},
+}
+_pw79=_HW2.write
+class _Cap79:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write79(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw79(s,t)
+    cap=_Cap79(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw79(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s79=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s79 in _DEEP79 and '<p class="cta">' in out:
+        parts=[]
+        for tag,txt in _DEEP79[_s79]["ar" if _a else "en"]:
+            parts.append("<%s>%s</%s>"%(tag,txt,tag))
+        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+    return s.f.write(out)
+_HW2.write=_write79
