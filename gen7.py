@@ -820,3 +820,97 @@ def _write79(s,t):
         out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
     return s.f.write(out)
 _HW2.write=_write79
+
+# --- Batch 80: online piano lessons for busy adults, online singing lessons for teens, how to improve your sight-singing ---
+P["online-piano-lessons-for-busy-adults"]=("Online Piano Lessons for Busy Adults","دروس بيانو أونلاين للبالغين المشغولين","Online piano lessons for busy adults: progress in short sessions","دروس بيانو أونلاين للبالغين المشغولين: تقدّم بجلسات قصيرة",
+ "Online piano lessons for busy adults: one-to-one, flexible lessons and short practice plans that fit a full schedule, in Arabic or English.",
+ "دروس بيانو أونلاين للبالغين المشغولين: دروس فردية مرنة وخطط تدريب قصيرة تناسب جدولاً مزدحماً، بالعربية أو الإنجليزية.",
+ ["Work, family and travel leave little free time. Piano lessons for busy adults are built around short, regular practice rather than long sessions.",
+  "Each lesson ends with a small plan: ten to fifteen minutes a day, with a clear goal for each session. Progress comes from doing a little often.",
+  "Lessons are one-to-one and online, so there is no travel time. A keyboard or piano at home and a phone or laptop on a stand are enough.",
+  "You choose the music. Moha picks pieces and songs at your level, so the limited time you have goes to music you enjoy.",
+  "Lesson times can be arranged around your schedule. Lessons are in Arabic or English.",
+  "Moha has 10 years of teaching experience. Ask for availability and the current rate when you book."],
+ ["العمل والأسرة والسفر لا تترك وقتاً حراً كثيراً. ودروس البيانو للبالغين المشغولين مبنية على تدريب قصير منتظم لا على جلسات طويلة.",
+  "ينتهي كل درس بخطة صغيرة: عشر إلى خمس عشرة دقيقة يومياً مع هدف واضح لكل جلسة. التقدم يأتي من القليل المتكرر.",
+  "الدروس فردية وأونلاين، فلا وقت للتنقل. تكفي لوحة مفاتيح أو بيانو في البيت وهاتف أو حاسوب على حامل.",
+  "أنت تختار الموسيقى. يختار محمد ناصر قطعاً وأغاني بمستواك، فيذهب وقتك المحدود إلى موسيقى تستمتع بها.",
+  "يمكن ترتيب مواعيد الدروس بما يناسب جدولك. الدروس بالعربية أو الإنجليزية.",
+  "لدى محمد ناصر 10 سنوات من خبرة التدريس. اسأل عن المواعيد المتاحة وعن السعر الحالي عند الحجز."])
+P["online-singing-lessons-for-teens"]=("Online Singing Lessons for Teens","دروس غناء أونلاين للمراهقين","Online singing lessons for teens: technique, songs and confidence","دروس غناء أونلاين للمراهقين: تقنية وأغانٍ وثقة",
+ "Online singing lessons for teens: one-to-one lessons with breathing, pitch, song choice and confidence, in Arabic or English, from home.",
+ "دروس غناء أونلاين للمراهقين: دروس فردية مع التنفس والدرجة الصوتية واختيار الأغاني والثقة، بالعربية أو الإنجليزية، من البيت.",
+ ["Teens often start singing for fun and want to sound better. Lessons build a safe, steady technique and use songs the student already likes.",
+  "Moha covers breathing, warm-ups, pitch and tone in short exercises. Teen voices change, so lessons stay gentle and avoid pushing high or loud.",
+  "Song choice matters. The teacher helps pick songs that fit the voice, in Arabic or English, in styles such as pop, soul and musical theatre.",
+  "Performing in front of someone can feel hard at first. Lessons build confidence step by step, from singing for the teacher to preparing for a school event.",
+  "Lessons are one-to-one and online, so a teen can learn from home. Parents are welcome to sit in or ask for updates.",
+  "Moha has 10 years of teaching experience. Ask for availability and the current rate when you book."],
+ ["غالباً يبدأ المراهقون الغناء للمتعة ويريدون أن يبدو صوتهم أفضل. تبني الدروس تقنية آمنة وثابتة وتستخدم أغاني يحبها الطالب أصلاً.",
+  "يغطي محمد ناصر التنفس والتسخين والدرجة الصوتية والنبرة بتمارين قصيرة. وأصوات المراهقين تتغير، لذا تبقى الدروس لطيفة وتتجنب الدفع للأعلى أو للأقوى.",
+  "اختيار الأغنية مهم. يساعد المدرّس في اختيار أغانٍ تناسب الصوت، بالعربية أو الإنجليزية، في أنماط مثل البوب والسول والمسرح الغنائي.",
+  "قد يكون الغناء أمام أحد صعباً في البداية. تبني الدروس الثقة خطوة بخطوة، من الغناء للمدرّس إلى التحضير لحدث مدرسي.",
+  "الدروس فردية وأونلاين، فيتعلم المراهق من البيت. يُرحَّب بجلوس أولياء الأمور أو سؤالهم عن المستجدات.",
+  "لدى محمد ناصر 10 سنوات من خبرة التدريس. اسأل عن المواعيد المتاحة وعن السعر الحالي عند الحجز."])
+ART["how-to-improve-your-sight-singing"]=("How to Improve Your Sight-Singing","كيف تحسّن الغناء من النوتة","How to improve your sight-singing","كيف تحسّن الغناء من النوتة",
+ "How to improve your sight-singing: read the rhythm first, find the key, sing intervals, use a steady pulse and practise a little every day.",
+ "كيف تحسّن الغناء من النوتة: اقرأ الإيقاع أولاً، وحدّد المقام، وغنِّ المسافات، واستخدم نبضاً ثابتاً، وتدرّب قليلاً كل يوم.",
+ ["Sight-singing means singing a melody from written music the first time you see it. It is a skill, and it improves with short, regular practice.",
+  "Read the rhythm first. Clap or tap the rhythm while counting out loud before you sing any notes. Rhythm mistakes are the most common reason a line falls apart.",
+  "Find the key and the starting note. Look at the key signature, sing the scale up and down, and find the first note before you begin.",
+  "Look for patterns. Notice steps, skips and repeated notes. Scan the line for the largest jump and prepare it before you reach it.",
+  "Keep a steady pulse. Do not stop to fix mistakes. If you slip, keep the beat and rejoin on the next strong beat, as you would in a group.",
+  "Practise a little every day. Five minutes with a new, easy melody each day is better than one long session. Choose lines slightly below your level so you can keep going.",
+  "A teacher can pick material at the right level. Moha teaches sight-singing online and in person in Cairo by arrangement."],
+ ["الغناء من النوتة يعني غناء لحن من الموسيقى المكتوبة عند أول رؤية له. إنه مهارة تتحسن بتدريب قصير منتظم.",
+  "اقرأ الإيقاع أولاً. صفّق أو اضرب الإيقاع مع العدّ بصوت عالٍ قبل أن تغني أي نغمة. أخطاء الإيقاع هي أكثر سبب لانهيار السطر.",
+  "حدّد المقام ونغمة البداية. انظر إلى علامات المقام وغنِّ السلم صعوداً ونزولاً وابحث عن النغمة الأولى قبل أن تبدأ.",
+  "ابحث عن الأنماط. لاحظ الخطوات والقفزات والنغمات المكررة. امسح السطر بحثاً عن أكبر قفزة وتهيأ لها قبل أن تصل إليها.",
+  "حافظ على نبض ثابت. لا تتوقف لتصحيح الأخطاء. إن أخطأت فحافظ على الإيقاع وعد مع الضربة القوية التالية كما في المجموعة.",
+  "تدرّب قليلاً كل يوم. خمس دقائق مع لحن جديد وسهل كل يوم أفضل من جلسة واحدة طويلة. اختر أسطراً أدنى قليلاً من مستواك لتستمر.",
+  "يمكن للمدرّس اختيار مادة بالمستوى المناسب. ويدرّس محمد ناصر الغناء من النوتة أونلاين وحضورياً في القاهرة بالاتفاق."])
+P["how-to-improve-your-sight-singing"]=ART["how-to-improve-your-sight-singing"]
+_LB_SLUGS|={"online-piano-lessons-for-busy-adults","online-singing-lessons-for-teens"}
+_REL80={
+"online-piano-lessons-for-busy-adults":_rl([("piano-lessons-for-busy-adults","Piano lessons for busy adults","دروس بيانو للبالغين المشغولين"),("online-piano-lessons-for-adults","Online piano lessons for adults","دروس بيانو أونلاين للبالغين"),("online-piano-lessons","Online piano lessons","دروس بيانو أونلاين")]),
+"online-singing-lessons-for-teens":_rl([("singing-lessons-for-teens","Singing lessons for teens","دروس غناء للمراهقين"),("online-singing-lessons","Online singing lessons","دروس غناء أونلاين"),("online-music-lessons-for-teens","Online music lessons for teens","دروس موسيقى أونلاين للمراهقين")]),
+"how-to-improve-your-sight-singing":_rl([("online-sight-singing-lessons","Online sight-singing lessons","دروس الغناء من النوتة أونلاين"),("how-to-read-music-for-beginners","How to read music for beginners","كيف تقرأ النوتة الموسيقية"),("online-ear-training-lessons","Online ear training lessons","دروس تدريب الأذن أونلاين")]),
+}
+_XL80={"piano-lessons-for-busy-adults":(' · <a href="/online-piano-lessons-for-busy-adults/">Online piano lessons for busy adults</a>',' · <a href="/ar/online-piano-lessons-for-busy-adults/">دروس بيانو أونلاين للبالغين المشغولين</a>',"online-piano-lessons-for-busy-adults/"),
+"singing-lessons-for-teens":(' · <a href="/online-singing-lessons-for-teens/">Online singing lessons for teens</a>',' · <a href="/ar/online-singing-lessons-for-teens/">دروس غناء أونلاين للمراهقين</a>',"online-singing-lessons-for-teens/"),
+"online-sight-singing-lessons":(' · <a href="/how-to-improve-your-sight-singing/">How to improve your sight-singing</a>',' · <a href="/ar/how-to-improve-your-sight-singing/">كيف تحسّن الغناء من النوتة</a>',"how-to-improve-your-sight-singing/"),
+"how-to-read-music-for-beginners":(' · <a href="/how-to-improve-your-sight-singing/">How to improve your sight-singing</a>',' · <a href="/ar/how-to-improve-your-sight-singing/">كيف تحسّن الغناء من النوتة</a>',"how-to-improve-your-sight-singing/")}
+_pw80=_HW2.write
+class _Cap80:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write80(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw80(s,t)
+    cap=_Cap80(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw80(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s80=_pth[:-11] if _pth.endswith("/index.html") else ""
+    _has=("Related:" in out) or ("صفحات ذات صلة" in out)
+    if _s80 in _REL80 and not _has:
+        _en,_ar=_REL80[_s80]
+        out=out.replace("</main>",(_ar if _a else _en)+"</main>",1)
+    elif _s80 in _XL80 and _has and _XL80[_s80][2] not in out:
+        _x=_XL80[_s80][1 if _a else 0]
+        _i=out.find("</p>",max(out.rfind("Related:"),out.rfind("صفحات ذات صلة")))
+        if _i>0:
+            out=out[:_i]+_x+out[_i:]
+    if _s80 in ("online-piano-lessons-for-busy-adults","online-singing-lessons-for-teens"):
+        out=out.replace("From $20 per hour internationally, 600 EGP per hour in Egypt and 50 AED or SAR per hour in the Gulf.","Ask for the current rate when you book.")
+        out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
+    return s.f.write(out)
+_HW2.write=_write80
