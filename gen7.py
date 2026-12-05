@@ -914,3 +914,76 @@ def _write80(s,t):
         out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
     return s.f.write(out)
 _HW2.write=_write80
+
+# --- Depth edit 81: stop running out of breath + how to sing in a choir ---
+_DEEP81={
+"how-to-stop-running-out-of-breath-when-singing":{
+ "en":[("h2","Do not hold the breath in"),
+  ("p","Some singers take a big breath and then lock it in. Holding adds tension and the air leaves in a rush. Breathe in, then start the sound at once, with a steady, easy flow."),
+  ("h2","Choose an easier tempo while you practise"),
+  ("p","A song taken too slowly asks for longer lines than your breath can manage yet. Practise at a tempo where each phrase fits one comfortable breath, then slow down as the breath grows."),
+  ("h2","Count the length of your phrases"),
+  ("p","Time how long you can sing on a hiss or a single note, then compare it with the longest phrase in your song. Knowing the gap tells you where you need an extra breath and where you need practice."),
+  ("h2","Keep the sound easy"),
+  ("p","Pushing the voice uses air faster. A light, free tone uses less air than a forced one, so a relaxed sound often gives you longer phrases with no extra effort."),
+  ("h2","Build the habit slowly"),
+  ("p","Breath control improves over weeks, not days. Add a little length each week and stop if you feel dizzy or strained.")],
+ "ar":[("h2","لا تحبس النَّفَس"),
+  ("p","بعض المغنين يأخذون نفساً كبيراً ثم يحبسونه. الحبس يضيف توتراً ويخرج الهواء مندفعاً. استنشق ثم ابدأ الصوت فوراً بتدفق ثابت وسهل."),
+  ("h2","اختر إيقاعاً أسهل أثناء التدرب"),
+  ("p","الأغنية البطيئة جداً تطلب جملاً أطول مما يتحمله نَفَسك الآن. تدرب بإيقاع تتسع فيه كل عبارة لنَفَس مريح واحد، ثم أبطئ مع نمو نَفَسك."),
+  ("h2","احسب طول عباراتك"),
+  ("p","قِس كم تستطيع أن تغني على صوت هسهسة أو نغمة واحدة، ثم قارنه بأطول عبارة في أغنيتك. معرفة الفرق تخبرك أين تحتاج نَفَساً إضافياً وأين تحتاج تدريباً."),
+  ("h2","اجعل الصوت سهلاً"),
+  ("p","دفع الصوت يستهلك الهواء أسرع. النبرة الخفيفة الحرة تستهلك هواءً أقل من المجهدة، فالصوت المسترخي غالباً يعطيك عبارات أطول دون جهد إضافي."),
+  ("h2","ابنِ العادة ببطء"),
+  ("p","يتحسن التحكم بالنَّفَس على مدى أسابيع لا أيام. أضف طولاً صغيراً كل أسبوع وتوقف إن شعرت بدوار أو إجهاد.")]},
+"how-to-sing-in-a-choir":{
+ "en":[("h2","Come to rehearsal prepared"),
+  ("p","Listen to your part before the rehearsal and learn the words. The time in the room is then used for blending, not for learning notes."),
+  ("h2","Mark your score"),
+  ("p","Use a pencil to mark breaths, dynamics and the conductor's changes the moment they are given. A marked score saves the same correction coming up again."),
+  ("h2","Sing softer than you think"),
+  ("p","In a group, a little less volume often gives a better blend. If you can pick out your own voice in the sound, bring it down a little."),
+  ("h2","Count your rests"),
+  ("p","Rests are part of the music. Count them, stay ready and come in together with the section."),
+  ("h2","Be a good section member"),
+  ("p","Arrive on time, stay quiet while the conductor talks to another section and ask your section leader when you are unsure. A choir sounds good when everyone does these small things.")],
+ "ar":[("h2","احضر البروفة وأنت مستعد"),
+  ("p","استمع إلى دورك قبل البروفة وتعلّم الكلمات. فيُستخدم الوقت في القاعة للتمازج لا لتعلّم النغمات."),
+  ("h2","دوّن على نوتتك"),
+  ("p","استخدم قلماً لتدوين أماكن التنفس والتدرج في القوة وتعديلات قائد الكورال لحظة إعطائها. النوتة المدوَّنة توفر تكرار التصحيح نفسه."),
+  ("h2","غنِّ بصوت أخفض مما تظن"),
+  ("p","في المجموعة، صوت أخفض قليلاً يعطي غالباً تمازجاً أفضل. إن استطعت تمييز صوتك وسط الصوت الجماعي فاخفضه قليلاً."),
+  ("h2","عُدّ فترات الصمت"),
+  ("p","فترات الصمت جزء من الموسيقى. عُدّها وابقَ مستعداً وادخل مع المجموعة معاً."),
+  ("h2","كن عضواً جيداً في مجموعتك"),
+  ("p","احضر في الموعد واصمت حين يتحدث القائد إلى مجموعة أخرى واسأل قائد مجموعتك حين لا تكون متأكداً. يبدو الكورال جيداً حين يفعل الجميع هذه الأمور الصغيرة.")]},
+}
+_pw81=_HW2.write
+class _Cap81:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write81(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw81(s,t)
+    cap=_Cap81(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw81(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s81=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s81 in _DEEP81 and '<p class="cta">' in out:
+        parts=[]
+        for tag,txt in _DEEP81[_s81]["ar" if _a else "en"]:
+            parts.append("<%s>%s</%s>"%(tag,txt,tag))
+        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+    return s.f.write(out)
+_HW2.write=_write81
