@@ -327,3 +327,97 @@ def _write73(s,t):
         out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
     return s.f.write(out)
 _HW2.write=_write73
+
+# --- Batch 74: online drum lessons for adults, online guitar lessons for teens, how to practice oud at home ---
+P["online-drum-lessons-for-adults"]=("Online Drum Lessons for Adults","دروس درامز أونلاين للبالغين","Online drum lessons for adults: learn at your own pace","دروس درامز أونلاين للبالغين: تعلّم بوتيرتك",
+ "Online drum lessons for adults: one-to-one lessons for beginners and returners, grooves, rhythm and songs you like, in Arabic or English.",
+ "دروس درامز أونلاين للبالغين: دروس فردية للمبتدئين والعائدين، وإيقاعات وقراءة إيقاع وأغانٍ تحبها، بالعربية أو الإنجليزية.",
+ ["Adults often start the drums to play along with music they love or to pick it up again after years. Lessons are built around that goal and around the time you have.",
+  "You begin with posture, grip and a steady beat, then learn simple grooves and fills. Rhythm reading is introduced slowly, with short exercises you can repeat at home.",
+  "You choose the music. Moha picks songs at your level, so practice stays interesting.",
+  "Lessons are one-to-one and online, so there is no travel. A practice pad or a drum kit works, and a phone or laptop on a stand lets the teacher see your hands and feet.",
+  "Beginners and adults returning after a break are both welcome. You set the pace with the teacher.",
+  "Moha has 10 years of teaching experience. Lessons are in Arabic or English. Ask for availability and the current rate when you book."],
+ ["يبدأ البالغون الدرامز غالباً ليعزفوا مع موسيقى يحبونها أو ليعودوا إليه بعد سنوات. والدروس مبنية على هذا الهدف وعلى الوقت المتاح لك.",
+  "تبدأ بالجلسة والإمساك بالعصا وضربة ثابتة، ثم تتعلم إيقاعات وفواصل بسيطة. تُقدَّم قراءة الإيقاع ببطء مع تمارين قصيرة يمكنك تكرارها في البيت.",
+  "أنت تختار الموسيقى. يختار محمد ناصر أغاني بمستواك فيبقى التدريب ممتعاً.",
+  "الدروس فردية وأونلاين، فلا تنقّل. تصلح لوحة تدريب أو طقم درامز، وهاتف أو حاسوب على حامل يتيح للمدرّس رؤية يديك وقدميك.",
+  "المبتدئون والبالغون العائدون بعد انقطاع كلهم مرحّب بهم. وتحدد الوتيرة مع المدرّس.",
+  "لدى محمد ناصر 10 سنوات من خبرة التدريس. الدروس بالعربية أو الإنجليزية. اسأل عن المواعيد المتاحة وعن السعر الحالي عند الحجز."])
+P["online-guitar-lessons-for-teens"]=("Online Guitar Lessons for Teens","دروس جيتار أونلاين للمراهقين","Online guitar lessons for teens: play the songs you like","دروس جيتار أونلاين للمراهقين: اعزف الأغاني التي تحبها",
+ "Online guitar lessons for teens: one-to-one lessons with chords, rhythm and songs teens like, in Arabic or English, from home.",
+ "دروس جيتار أونلاين للمراهقين: دروس فردية مع أجواب وإيقاع وأغانٍ يحبها المراهقون، بالعربية أو الإنجليزية، من البيت.",
+ ["Teens learn best when they are playing music they care about. Lessons start with a few chords and a simple strumming pattern so the first songs come quickly.",
+  "Moha mixes songs the student picks with exercises for chord changes, rhythm and listening. Theory comes in small pieces, when it helps the song.",
+  "Lessons are one-to-one and online, so a teen can learn from home without travel. A guitar and a phone or laptop on a stand are enough.",
+  "Short, regular practice works better than one long session. The teacher gives a small task each week so progress is easy to see.",
+  "Parents are welcome to sit in or ask for updates. Lessons are in Arabic or English.",
+  "Moha has 10 years of teaching experience. Ask for availability and the current rate when you book."],
+ ["يتعلم المراهقون أفضل حين يعزفون موسيقى تهمهم. تبدأ الدروس ببضعة أجواب ونمط ضرب بسيط لتأتي الأغاني الأولى سريعاً.",
+  "يمزج محمد ناصر بين أغانٍ يختارها الطالب وتمارين لتبديل الأجواب والإيقاع والاستماع. وتأتي النظرية قطعاً صغيرة حين تفيد الأغنية.",
+  "الدروس فردية وأونلاين، فيتعلم المراهق من البيت دون تنقّل. جيتار وهاتف أو حاسوب على حامل يكفيان.",
+  "التدريب القصير المنتظم أفضل من جلسة واحدة طويلة. يعطي المدرّس مهمة صغيرة كل أسبوع ليسهل رؤية التقدم.",
+  "يُرحَّب بجلوس أولياء الأمور أو سؤالهم عن المستجدات. الدروس بالعربية أو الإنجليزية.",
+  "لدى محمد ناصر 10 سنوات من خبرة التدريس. اسأل عن المواعيد المتاحة وعن السعر الحالي عند الحجز."])
+ART["how-to-practice-oud-at-home"]=("How to Practice the Oud at Home","كيف تتدرب على العود في البيت","How to practice the oud at home","كيف تتدرب على العود في البيت",
+ "How to practice the oud at home: set up a simple space, tune first, keep sessions short, work on the right hand and listen to recordings.",
+ "كيف تتدرب على العود في البيت: جهّز مكاناً بسيطاً، وابدأ بالدوزنة، واجعل الجلسات قصيرة، واعمل على اليد اليمنى، واستمع إلى تسجيلات.",
+ ["Practising the oud at home works best with a small routine you can repeat. A short session every day is better than a long one once a week.",
+  "Set up a simple space. Sit comfortably with the oud resting well, keep the pick and a tuner or reference note nearby, and put the phone out of reach.",
+  "Tune first. An out-of-tune oud trains the ear badly. Take a minute to tune before you play.",
+  "Start with the right hand. Play an open string slowly with an even pick stroke, then add simple patterns. A steady right hand makes everything else easier.",
+  "Work on one short phrase from a maqam. Play it slowly, listen to a recording of it, then play it again from memory.",
+  "Keep a record. Note what you worked on and what felt hard, so the next session starts from there.",
+  "A teacher can check your posture, pick grip and tuning. Moha teaches the oud online and in person in Cairo by arrangement."],
+ ["التدرب على العود في البيت يعمل أفضل بروتين صغير يمكنك تكراره. جلسة قصيرة كل يوم أفضل من جلسة طويلة مرة في الأسبوع.",
+  "جهّز مكاناً بسيطاً. اجلس براحة وليكن العود مستقراً، واجعل الريشة وجهاز الدوزنة أو نغمة مرجعية قريبة، وأبعد الهاتف عن متناولك.",
+  "ابدأ بالدوزنة. العود غير المضبوط يدرّب الأذن تدريباً سيئاً. خذ دقيقة لتضبطه قبل العزف.",
+  "ابدأ باليد اليمنى. اعزف وتراً مفتوحاً ببطء بضربة ريشة متساوية، ثم أضف أنماطاً بسيطة. اليد اليمنى الثابتة تسهّل كل شيء آخر.",
+  "اعمل على عبارة قصيرة من مقام. اعزفها ببطء واستمع إلى تسجيل لها ثم اعزفها من الذاكرة.",
+  "احتفظ بسجل. دوّن ما عملت عليه وما كان صعباً لتبدأ الجلسة التالية من هناك.",
+  "يمكن للمدرّس أن يراجع جلستك وإمساكك للريشة ودوزنتك. ويدرّس محمد ناصر العود أونلاين وحضورياً في القاهرة بالاتفاق."])
+P["how-to-practice-oud-at-home"]=ART["how-to-practice-oud-at-home"]
+_LB_SLUGS|={"online-drum-lessons-for-adults","online-guitar-lessons-for-teens"}
+_REL74={
+"online-drum-lessons-for-adults":_rl([("drum-lessons-for-adults","Drum lessons for adults","دروس الدرامز للكبار"),("online-drum-lessons","Online drum lessons","دروس درامز أونلاين"),("drum-lessons-for-busy-adults","Drum lessons for busy adults","دروس درامز للبالغين المشغولين")]),
+"online-guitar-lessons-for-teens":_rl([("guitar-lessons-for-teens","Guitar lessons for teens","دروس الجيتار للمراهقين"),("online-guitar-lessons","Online guitar lessons","دروس جيتار أونلاين"),("online-music-lessons-for-teens","Online music lessons for teens","دروس موسيقى أونلاين للمراهقين")]),
+"how-to-practice-oud-at-home":_rl([("how-to-tune-an-oud","How to tune an oud","كيف تضبط العود"),("oud-practice-plan-maqam-and-taqsim","Oud practice plan: maqam and taqsim","خطة تدريب العود: المقام والتقسيم"),("oud-for-beginners","Oud for beginners","العود للمبتدئين")]),
+}
+_XL74={"online-drum-lessons":(' · <a href="/online-drum-lessons-for-adults/">Online drum lessons for adults</a>',' · <a href="/ar/online-drum-lessons-for-adults/">دروس درامز أونلاين للبالغين</a>',"online-drum-lessons-for-adults/"),
+"guitar-lessons-for-teens":(' · <a href="/online-guitar-lessons-for-teens/">Online guitar lessons for teens</a>',' · <a href="/ar/online-guitar-lessons-for-teens/">دروس جيتار أونلاين للمراهقين</a>',"online-guitar-lessons-for-teens/"),
+"how-to-tune-an-oud":(' · <a href="/how-to-practice-oud-at-home/">How to practice the oud at home</a>',' · <a href="/ar/how-to-practice-oud-at-home/">كيف تتدرب على العود في البيت</a>',"how-to-practice-oud-at-home/"),
+"oud-for-beginners":(' · <a href="/how-to-practice-oud-at-home/">How to practice the oud at home</a>',' · <a href="/ar/how-to-practice-oud-at-home/">كيف تتدرب على العود في البيت</a>',"how-to-practice-oud-at-home/")}
+_pw74=_HW2.write
+class _Cap74:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write74(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw74(s,t)
+    cap=_Cap74(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw74(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s74=_pth[:-11] if _pth.endswith("/index.html") else ""
+    _has=("Related:" in out) or ("صفحات ذات صلة" in out)
+    if _s74 in _REL74 and not _has:
+        _en,_ar=_REL74[_s74]
+        out=out.replace("</main>",(_ar if _a else _en)+"</main>",1)
+    elif _s74 in _XL74 and _has and _XL74[_s74][2] not in out:
+        _x=_XL74[_s74][1 if _a else 0]
+        _i=out.find("</p>",max(out.rfind("Related:"),out.rfind("صفحات ذات صلة")))
+        if _i>0:
+            out=out[:_i]+_x+out[_i:]
+    if _s74 in ("online-drum-lessons-for-adults","online-guitar-lessons-for-teens"):
+        out=out.replace("From $20 per hour internationally, 600 EGP per hour in Egypt and 50 AED or SAR per hour in the Gulf.","Ask for the current rate when you book.")
+        out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
+    return s.f.write(out)
+_HW2.write=_write74
