@@ -156,3 +156,101 @@ def _write71(s,t):
         out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
     return s.f.write(out)
 _HW2.write=_write71
+
+# --- Batch 72: online guitar lessons for adults, online oud lessons for adults, how to prepare for a singing competition ---
+P["online-guitar-lessons-for-adults"]=("Online Guitar Lessons for Adults","دروس جيتار أونلاين للبالغين","Online guitar lessons for adults: start or restart at your pace","دروس جيتار أونلاين للبالغين: ابدأ أو عُد بوتيرتك",
+ "Online guitar lessons for adults: one-to-one lessons for beginners and returners, chords, rhythm and songs you like, in Arabic or English.",
+ "دروس جيتار أونلاين للبالغين: دروس فردية للمبتدئين والعائدين، وأجواب وإيقاع وأغانٍ تحبها، بالعربية أو الإنجليزية.",
+ ["Adults often come to the guitar with a clear wish: to play a few songs, accompany their own singing or finally pick it up again. Lessons are built around that wish.",
+  "You start with the chords and the strumming patterns that open the most songs, then add new ones as you go. Short exercises keep the fingers moving without long, tiring sessions.",
+  "You choose the music. Moha picks versions at your level, whether you like pop, soul or something else.",
+  "Lessons are one-to-one and online, so there is no travel. A guitar and a phone or laptop on a stand are enough for the teacher to see your hands.",
+  "Beginners and adults returning after years away are both welcome. You set the pace with the teacher.",
+  "Moha has 10 years of teaching experience. Lessons are in Arabic or English. Ask for availability and the current rate when you book."],
+ ["غالباً يأتي البالغون إلى الجيتار برغبة واضحة: أن يعزفوا بضع أغانٍ أو يرافقوا غناءهم أو يعودوا إليه أخيراً. والدروس مبنية على هذه الرغبة.",
+  "تبدأ بالأجواب وأنماط الضرب التي تفتح أكبر عدد من الأغاني، ثم تضيف غيرها تدريجياً. تمارين قصيرة تبقي الأصابع تتحرك دون جلسات طويلة مرهقة.",
+  "أنت تختار الموسيقى. يختار محمد ناصر نسخاً بمستواك، سواء أحببت البوب أو السول أو غيرهما.",
+  "الدروس فردية وأونلاين، فلا تنقّل. جيتار وهاتف أو حاسوب على حامل يكفيان ليرى المدرّس يديك.",
+  "المبتدئون والبالغون العائدون بعد سنوات كلهم مرحّب بهم. وتحدد الوتيرة مع المدرّس.",
+  "لدى محمد ناصر 10 سنوات من خبرة التدريس. الدروس بالعربية أو الإنجليزية. اسأل عن المواعيد المتاحة وعن السعر الحالي عند الحجز."])
+P["online-oud-lessons-for-adults"]=("Online Oud Lessons for Adults","دروس عود أونلاين للبالغين","Online oud lessons for adults: learn the oud at your pace","دروس عود أونلاين للبالغين: تعلّم العود بوتيرتك",
+ "Online oud lessons for adults: one-to-one lessons for beginners and returners, technique, maqam and songs, in Arabic or English.",
+ "دروس عود أونلاين للبالغين: دروس فردية للمبتدئين والعائدين، وتقنية ومقام وأغانٍ، بالعربية أو الإنجليزية.",
+ ["Many adults want to learn the oud because they love the sound and the music it carries. Lessons start where you are and move at a pace that fits your week.",
+  "The first lessons cover how to hold the oud, how to use the pick and how to tune. Then you learn simple maqam scales and short phrases, so you hear and play the music early.",
+  "Songs you know come in early. Playing a melody you love keeps practice interesting and shows how the maqam works.",
+  "Lessons are one-to-one and online, so there is no travel. An oud and a phone or laptop on a stand are enough for the teacher to see your hands.",
+  "Beginners and adults who stopped years ago are both welcome. You set the pace with the teacher.",
+  "Moha has 10 years of teaching experience. Lessons are in Arabic or English. Ask for availability and the current rate when you book."],
+ ["يريد كثير من البالغين تعلم العود لأنهم يحبون صوته والموسيقى التي يحملها. تبدأ الدروس من حيث أنت وتسير بوتيرة تناسب أسبوعك.",
+  "تغطي الدروس الأولى طريقة حمل العود واستخدام الريشة والدوزنة. ثم تتعلم سلالم مقامية بسيطة وعبارات قصيرة، فتسمع الموسيقى وتعزفها مبكراً.",
+  "الأغاني التي تعرفها تدخل مبكراً. عزف لحن تحبه يُبقي التدريب ممتعاً ويُظهر كيف يعمل المقام.",
+  "الدروس فردية وأونلاين، فلا تنقّل. عود وهاتف أو حاسوب على حامل يكفيان ليرى المدرّس يديك.",
+  "المبتدئون والبالغون الذين توقفوا منذ سنوات كلهم مرحّب بهم. وتحدد الوتيرة مع المدرّس.",
+  "لدى محمد ناصر 10 سنوات من خبرة التدريس. الدروس بالعربية أو الإنجليزية. اسأل عن المواعيد المتاحة وعن السعر الحالي عند الحجز."])
+ART["how-to-prepare-for-a-singing-competition"]=("How to Prepare for a Singing Competition","كيف تستعد لمسابقة غناء","How to prepare for a singing competition","كيف تستعد لمسابقة غناء",
+ "How to prepare for a singing competition: choose the right song, know the rules, rehearse the performance, look after your voice and manage nerves.",
+ "كيف تستعد لمسابقة غناء: اختر الأغنية المناسبة، واعرف القواعد، وتمرّن على الأداء، واعتنِ بصوتك، وتحكّم في التوتر.",
+ ["A competition is a short performance under pressure, so preparation matters as much as talent. A clear plan makes the day calmer.",
+  "Read the rules first. Check the time limit, whether you sing with a track or live accompaniment and what the judges look for. Choose your song after that, not before.",
+  "Pick a song that shows your voice at its best, not the hardest song you know. A song you can sing well ten times in a row is a better choice than one you can sing well once.",
+  "Rehearse the whole performance. Practise walking in, starting, singing the song at the right length and finishing. Record yourself and listen back.",
+  "Sing it for people before the day. A family member or friend is enough. It shows you how the song feels when someone is watching.",
+  "Look after your voice. Sleep, drink water and avoid pushing it in the days before. Warm up before you go on.",
+  "Plan for nerves. Slow breathing before you start and a clear first line help you begin well. Moha works with singers on song choice, performance and voice care, online or in person in Cairo by arrangement."],
+ ["المسابقة أداء قصير تحت الضغط، فالتحضير يهمّ بقدر الموهبة. والخطة الواضحة تجعل اليوم أهدأ.",
+  "اقرأ القواعد أولاً. تحقق من الوقت المسموح وهل ستغني مع مسار جاهز أو عزف حي وما الذي ينظر إليه الحكّام. ثم اختر أغنيتك بعد ذلك لا قبله.",
+  "اختر أغنية تُظهر صوتك في أحسن حالاته لا أصعب أغنية تعرفها. أغنية تستطيع أداءها جيداً عشر مرات متتالية أفضل من أغنية تؤديها جيداً مرة واحدة.",
+  "تمرّن على الأداء كاملاً. تدرّب على الدخول والبداية وغناء الأغنية بالمدة المناسبة والنهاية. سجّل نفسك واستمع.",
+  "غنِّ أمام الناس قبل اليوم المحدد. يكفي فرد من العائلة أو صديق. يُريك ذلك كيف تبدو الأغنية حين يراقبك أحد.",
+  "اعتنِ بصوتك. نم جيداً واشرب الماء وتجنب إجهاده في الأيام السابقة. سخّن صوتك قبل أن تصعد.",
+  "خطط للتوتر. التنفس البطيء قبل البدء وسطر أول واضح يساعدانك على بداية جيدة. ويعمل محمد ناصر مع المغنين على اختيار الأغنية والأداء والعناية بالصوت، أونلاين أو حضورياً في القاهرة بالاتفاق."])
+P["how-to-prepare-for-a-singing-competition"]=ART["how-to-prepare-for-a-singing-competition"]
+_LB_SLUGS|={"online-guitar-lessons-for-adults","online-oud-lessons-for-adults"}
+def _rl(items):
+    en="<p>Related: "+" · ".join('<a href="/%s/">%s</a>'%(s,e) for s,e,a in items)+"</p>"
+    ar="<p>صفحات ذات صلة: "+" · ".join('<a href="/ar/%s/">%s</a>'%(s,a) for s,e,a in items)+"</p>"
+    return (en,ar)
+_REL72={
+"online-guitar-lessons-for-adults":_rl([("guitar-lessons-for-adults","Guitar lessons for adults","دروس الجيتار للكبار"),("online-guitar-lessons","Online guitar lessons","دروس جيتار أونلاين"),("guitar-lessons-for-busy-adults","Guitar lessons for busy adults","دروس جيتار للبالغين المشغولين")]),
+"online-oud-lessons-for-adults":_rl([("oud-lessons-for-adults","Oud lessons for adults","دروس العود للكبار"),("online-oud-lessons","Online oud lessons","دروس عود أونلاين"),("oud-lessons-for-busy-adults","Oud lessons for busy adults","دروس عود للبالغين المشغولين")]),
+"how-to-prepare-for-a-singing-competition":_rl([("how-to-choose-a-song-for-an-audition","How to choose a song for an audition","كيف تختار أغنية للاختبار"),("performance-preparation-for-singers","Performance preparation for singers","التحضير للأداء على المسرح للمغنين"),("how-to-warm-up-your-voice","How to warm up your voice","كيف تسخّن صوتك قبل الغناء")]),
+}
+_XL72={"online-guitar-lessons":(' · <a href="/online-guitar-lessons-for-adults/">Online guitar lessons for adults</a>',' · <a href="/ar/online-guitar-lessons-for-adults/">دروس جيتار أونلاين للبالغين</a>',"online-guitar-lessons-for-adults/"),
+"online-oud-lessons":(' · <a href="/online-oud-lessons-for-adults/">Online oud lessons for adults</a>',' · <a href="/ar/online-oud-lessons-for-adults/">دروس عود أونلاين للبالغين</a>',"online-oud-lessons-for-adults/"),
+"how-to-choose-a-song-for-an-audition":(' · <a href="/how-to-prepare-for-a-singing-competition/">How to prepare for a singing competition</a>',' · <a href="/ar/how-to-prepare-for-a-singing-competition/">كيف تستعد لمسابقة غناء</a>',"how-to-prepare-for-a-singing-competition/"),
+"performance-preparation-for-singers":(' · <a href="/how-to-prepare-for-a-singing-competition/">How to prepare for a singing competition</a>',' · <a href="/ar/how-to-prepare-for-a-singing-competition/">كيف تستعد لمسابقة غناء</a>',"how-to-prepare-for-a-singing-competition/")}
+_pw72=_HW2.write
+class _Cap72:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write72(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw72(s,t)
+    cap=_Cap72(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw72(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s72=_pth[:-11] if _pth.endswith("/index.html") else ""
+    _has=("Related:" in out) or ("صفحات ذات صلة" in out)
+    if _s72 in _REL72 and not _has:
+        _en,_ar=_REL72[_s72]
+        out=out.replace("</main>",(_ar if _a else _en)+"</main>",1)
+    elif _s72 in _XL72 and _has and _XL72[_s72][2] not in out:
+        _x=_XL72[_s72][1 if _a else 0]
+        _i=out.find("</p>",max(out.rfind("Related:"),out.rfind("صفحات ذات صلة")))
+        if _i>0:
+            out=out[:_i]+_x+out[_i:]
+    if _s72 in ("online-guitar-lessons-for-adults","online-oud-lessons-for-adults"):
+        out=out.replace("From $20 per hour internationally, 600 EGP per hour in Egypt and 50 AED or SAR per hour in the Gulf.","Ask for the current rate when you book.")
+        out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
+    return s.f.write(out)
+_HW2.write=_write72
