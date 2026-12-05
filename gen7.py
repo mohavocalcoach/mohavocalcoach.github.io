@@ -254,3 +254,76 @@ def _write72(s,t):
         out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
     return s.f.write(out)
 _HW2.write=_write72
+
+# --- Depth edit 73: how to sing in tune + sing louder without strain ---
+_DEEP73={
+"how-to-sing-in-tune":{
+ "en":[("h2","Hear the difference between sharp and flat"),
+  ("p","A sharp note is slightly too high and a flat note slightly too low. Play a reference and sing a little above and a little below it on purpose. Hearing the wrong versions makes the right one easier to find."),
+  ("h2","Think the note before you sing it"),
+  ("p","Many pitch problems start before the first sound. Imagine the note, the vowel and the breath, then sing. A singer who guesses the start usually has to slide into the note."),
+  ("h2","Vowels and pitch"),
+  ("p","A tight or changing vowel can pull the pitch. Keep the vowel shape the same through the note and let the jaw stay loose."),
+  ("h2","Intervals, not only single notes"),
+  ("p","Once single notes are steady, practise the step between two notes, then a third, then a fifth. Singing intervals against a drone shows how each note sits against the ground note."),
+  ("h2","Be patient with your ear"),
+  ("p","The ear and the voice improve together, usually in small steps over weeks. Short daily practice with a reference works better than one long session. If a note keeps going flat or sharp in the same place, a teacher can help find the cause.")],
+ "ar":[("h2","اسمع الفرق بين النغمة العالية والمنخفضة"),
+  ("p","النغمة العالية أعلى قليلاً من المطلوب والمنخفضة أخفض قليلاً. شغّل نغمة مرجعية وغنِّ فوقها قليلاً وتحتها قليلاً عن قصد. سماع النسخ الخاطئة يجعل الصحيحة أسهل إيجاداً."),
+  ("h2","فكّر في النغمة قبل أن تغنيها"),
+  ("p","كثير من مشكلات الدرجة الصوتية تبدأ قبل أول صوت. تخيّل النغمة والحرف الصوتي والنفَس، ثم غنِّ. المغني الذي يخمّن البداية يضطر عادة إلى الانزلاق نحو النغمة."),
+  ("h2","الحروف الصوتية والدرجة"),
+  ("p","الحرف الصوتي المشدود أو المتغير قد يسحب الدرجة. حافظ على شكل الحرف نفسه طوال النغمة واترك الفك مرتخياً."),
+  ("h2","المسافات الموسيقية لا النغمات المفردة فقط"),
+  ("p","حين تثبت النغمات المفردة تدرّب على الخطوة بين نغمتين ثم الثالثة ثم الخامسة. غناء المسافات مع نغمة ثابتة يُظهر كيف تقف كل نغمة أمام نغمة الأساس."),
+  ("h2","اصبر على أذنك"),
+  ("p","تتحسن الأذن والصوت معاً، عادة بخطوات صغيرة على مدى أسابيع. التدريب اليومي القصير مع مرجع أفضل من جلسة واحدة طويلة. وإن ظلت نغمة تنخفض أو ترتفع في المكان نفسه فيمكن للمدرّس أن يساعد في إيجاد السبب.")]},
+"how-to-sing-with-more-power-without-straining":{
+ "en":[("h2","Power is not the same as volume"),
+  ("p","A sound can be loud and still thin, or fairly quiet and still full. Aim for a sound that is full and easy first. Volume often follows."),
+  ("h2","Vowels carry the sound"),
+  ("p","Open vowels such as ah and oh carry more easily than closed ones. If a word feels stuck, check whether the vowel is wide enough and the jaw is loose."),
+  ("h2","Do not push on high notes"),
+  ("p","On a high note the instinct is to push harder. Try the opposite: stay light, keep the breath moving and let the sound grow over a few repeats."),
+  ("h2","Rest is part of training"),
+  ("p","Voices build strength like other muscles, with rest in between. Keep sessions short, stop if anything hurts and take a day off after a heavy one."),
+  ("h2","Check with a recording"),
+  ("p","Record the same phrase at medium and stronger levels and compare. If the stronger one sounds tight or sharp, go back a step. Moha works on this with singers, online or in person in Cairo by arrangement.")],
+ "ar":[("h2","القوة ليست مثل مستوى الصوت"),
+  ("p","قد يكون الصوت عالياً ورفيعاً، وقد يكون هادئاً وممتلئاً. اطلب صوتاً ممتلئاً وسهلاً أولاً. والعلو غالباً يأتي بعد ذلك."),
+  ("h2","الحروف الصوتية تحمل الصوت"),
+  ("p","الحروف المفتوحة مثل آ وأو تنتقل بسهولة أكبر من المغلقة. إن بدت كلمة عالقة فتحقق من أن الحرف واسع بما يكفي وأن الفك مرتخٍ."),
+  ("h2","لا تدفع في النغمات العالية"),
+  ("p","في النغمة العالية يكون الميل إلى الدفع أكثر. جرّب العكس: ابقَ خفيفاً واجعل النفَس يتحرك ودع الصوت ينمو عبر بضع تكرارات."),
+  ("h2","الراحة جزء من التدريب"),
+  ("p","يكتسب الصوت قوته كما تكتسبها العضلات، مع راحة بين الجلسات. اجعل الجلسات قصيرة وتوقف إن آلمك شيء وخذ يوم راحة بعد جلسة ثقيلة."),
+  ("h2","تحقق بتسجيل"),
+  ("p","سجّل العبارة نفسها بمستوى متوسط وبمستوى أقوى وقارن. إن بدا الأقوى مشدوداً أو حاداً فارجع خطوة. ويعمل محمد ناصر على ذلك مع المغنين، أونلاين أو حضورياً في القاهرة بالاتفاق.")]},
+}
+_pw73=_HW2.write
+class _Cap73:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write73(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw73(s,t)
+    cap=_Cap73(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw73(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s73=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s73 in _DEEP73 and '<p class="cta">' in out:
+        parts=[]
+        for tag,txt in _DEEP73[_s73]["ar" if _a else "en"]:
+            parts.append("<%s>%s</%s>"%(tag,txt,tag))
+        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+    return s.f.write(out)
+_HW2.write=_write73
