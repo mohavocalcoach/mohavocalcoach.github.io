@@ -671,3 +671,83 @@ def _write105(s,t):
             out=out[:_i]+_parts+out[_i:]
     return s.f.write(out)
 _HW2.write=_write105
+
+# --- Batch 106 (2026-12-06): new pages guitar-lessons-for-returning-adults and music-lessons-for-homeschooled-children, guide how-to-count-in-and-start-a-song ---
+P["guitar-lessons-for-returning-adults"]=("Guitar Lessons for Adults Returning to Guitar", "دروس جيتار للبالغين العائدين إلى العزف", "Guitar lessons for adults returning to guitar: the chords that come back, clean changes and songs you can play again", "دروس جيتار للبالغين العائدين إلى العزف: الكوردات التي تعود، والتغييرات النظيفة، وأغانٍ تعزفها من جديد", "Most adults who played guitar as teenagers still remember the shapes and have lost the timing. Lessons start by finding out what stayed, then rebuild the changes, the strumming and a small set of songs you can play from beginning to end. One-to-one, online or in person in Cairo by arrangement, in Arabic or English.", "معظم البالغين الذين عزفوا الجيتار في المراهقة يتذكرون الأشكال وقد فقدوا التوقيت. تبدأ الدروس بمعرفة ما بقي، ثم تعيد بناء التغييرات والضرب ومجموعة صغيرة من الأغانٍ التي تعزفها من أولها إلى آخرها. فردية، أونلاين أو حضورياً في القاهرة بالترتيب، بالعربية أو الإنجليزية.", ["The shapes come back, the timing does not. Fingers find the chords again within a week, while strumming and changes stay uneven for much longer. That is the normal order, and it decides what the first lessons work on.", "Clean changes before speed. A change that is slow and silent is worth more than a fast one with buzzing strings, and the change, not the chord, is what most returning players actually need to practise.", "Three chords and one song in the first month. A song built on chords you already know, played slowly and in time, rebuilds everything at once and gives the practice a purpose.", "Strumming is its own skill and it needs a metronome. Most returning players strum from memory of a song rather than from the beat; one hand tapping the pulse while the other strums fixes in a week what months of playing along does not.", "Barre chords are where adult hands need patience. A barre that buzzes is usually thumb position and pressure rather than weak fingers, and it improves with short daily attempts instead of one long session.", "Choose songs you will play for people. If the aim is a family gathering, a campfire or accompanying a singer, the repertoire should be songs of three or four chords, and practice should include singing while playing.", "Moha has 10 years of teaching experience, including years of music teaching in international schools. Ask for availability and the current rate when you book."], ["الأشكال تعود والتوقيت لا. تجد الأصابع الكوردات مرة أخرى في أسبوع، بينما يبقى الضرب والتغييرات غير متساوية وقتاً أطول. وهذا هو الترتيب الطبيعي، وهو ما يحدد على ماذا تعمل الدروس الأولى.", "تغيير نظيف قبل السرعة. التغيير البطيء الصامت أفضل من تغيير سريع بأوتار طنّانة، والتغيير لا الكورد هو ما يحتاج معظم العائدين أن يتدربوا عليه فعلاً.", "ثلاثة كوردات وأغنية واحدة في الشهر الأول. الأغنية المبنية على كوردات تعرفها، معزوفة ببطء وفي الوقت، تعيد بناء كل شيء مرة واحدة وتمنح التدريب غاية.", "الضرب مهارة قائمة بذاتها ويحتاج مترونوم. معظم العائدين يضربون من ذاكرة الأغنية لا من النبض؛ ويد تطرق النبض والأخرى تضرب تصلح في أسبوع ما لا يصلحه العزف مع التسجيل شهوراً.", "الكوردات المسدودة (باريه) هي حيث تحتاج اليد البالغة صبراً. الباريه الذي يطنّ سببه عادةً موضع الإبهام والضغط لا ضعف الأصابع، ويتحسن بمحاولات قصيرة يومية بدل جلسة طويلة.", "اختر أغانٍ ستعزفها للناس. فإن كان الهدف مناسبة عائلية أو سمراً أو مصاحبة مغنٍّ، فالريبرتوار ينبغي أن يكون أغانٍ بثلاثة أو أربعة كوردات، والتدريب ينبغي أن يشمل الغناء مع العزف.", "لدى محمد ناصر 10 سنوات من خبرة التدريس، منها سنوات في تدريس الموسيقى بمدارس دولية. اسأل عن المواعيد المتاحة وعن السعر الحالي عند الحجز."])
+P["music-lessons-for-homeschooled-children"]=("Music Lessons for Homeschooled Children", "دروس موسيقى للأطفال في التعليم المنزلي", "Music lessons for homeschooled children: daytime slots and one-to-one lessons in piano, guitar, oud, drums, theory or singing", "دروس موسيقى للأطفال في التعليم المنزلي: مواعيد نهارية ودروس فردية في البيانو والجيتار والعود والدرامز والنظرية والغناء", "Homeschooling families usually have the daytime free and the timetable full. Music fits into that day: one-to-one lessons in the morning or early afternoon, a short practice routine that becomes part of the school work, and a subject that can be recorded like any other. Online or in person in Cairo by arrangement, in Arabic or English.", "الأسر التي تعلّم أطفالها في البيت يكون النهار عندها فارغاً والجدول ممتلئاً. الموسيقى تناسب ذلك اليوم: دروس فردية صباحاً أو في أول العصر، وروتين تدريب قصير يصبح جزءاً من العمل الدراسي، ومادة يمكن تسجيلها كأي مادة أخرى. أونلاين أو حضورياً في القاهرة بالترتيب، بالعربية أو الإنجليزية.", ["Lessons inside the school day, not after it. A lesson at ten in the morning is easier to protect than one at six in the evening, and children working in a home routine usually concentrate better before lunch.", "One instrument to start, chosen with the child. Piano, guitar, oud, drums or singing: the first instrument should be the one the child reaches for without being asked, because practice is the part that has to happen at home.", "A practice routine written into the timetable. Fifteen minutes at the same point every day, treated like any other subject, works better than an hour at the weekend.", "Theory and listening count as lessons too. Music theory and ear training can fill a slot of their own, and they are the parts that carry over to exams and to other subjects later.", "Progress can be recorded. Pieces learned, recordings made and theory covered can be written down each month, which is useful for families who keep a record of what was studied.", "Siblings can share the hour. Two short lessons back to back in the same slot keep the day simple, and each child still gets one-to-one attention.", "Moha has 10 years of teaching experience, including years of music teaching in international schools. Ask for availability and the current rate when you book."], ["الدروس داخل اليوم الدراسي لا بعده. درس في العاشرة صباحاً أسهل في الحفاظ عليه من درس في السادسة مساءً، والأطفال في روتين منزلي يركزون عادةً أفضل قبل الغداء.", "آلة واحدة للبداية، تُختار مع الطفل. بيانو أو جيتار أو عود أو درامز أو غناء: الآلة الأولى ينبغي أن تكون التي يمدّ الطفل يده إليها بلا طلب، لأن التدريب هو الجزء الذي يجب أن يحدث في البيت.", "روتين تدريب مكتوب في الجدول. خمس عشرة دقيقة في الوقت نفسه كل يوم، تُعامل كأي مادة أخرى، أفضل من ساعة في نهاية الأسبوع.", "النظرية والاستماع دروس أيضاً. يمكن أن تملأ النظرية الموسيقية والتدريب السمعي موعداً خاصاً بهما، وهما الجزء الذي ينتقل إلى الاختبارات وإلى مواد أخرى لاحقاً.", "يمكن تسجيل التقدم. القطع المتعلمة والتسجيلات والنظرية المنجزة يمكن كتابتها كل شهر، وهذا مفيد للأسر التي تحتفظ بسجل لما دُرس.", "الأشقاء يمكنهم تقاسم الساعة. درسان قصيران متتاليان في الموعد نفسه يبقيان اليوم بسيطاً، ويحصل كل طفل على انتباه فردي.", "لدى محمد ناصر 10 سنوات من خبرة التدريس، منها سنوات في تدريس الموسيقى بمدارس دولية. اسأل عن المواعيد المتاحة وعن السعر الحالي عند الحجز."])
+ART["how-to-count-in-and-start-a-song"]=("How to Count In and Start a Song", "كيف تعدّ وتبدأ الأغنية", "How to count in and start a song: the tempo, the count-in and the first note landing on the beat", "كيف تعدّ وتبدأ الأغنية: السرعة والعدّ وأول نغمة تقع على النبض", "A song starts before the first note. The tempo is decided, the count-in is given, and everyone lands together on the same beat. A singer starting alone or with a backing track makes the same three decisions, and they take about ten seconds.", "الأغنية تبدأ قبل النغمة الأولى. تُحدد السرعة، ويُعطى العدّ، ويقع الجميع معاً على النبض نفسه. والمغني الذي يبدأ وحده أو مع تسجيل مصاحب يتخذ القرارات الثلاثة نفسها، ولا تستغرق نحو عشر ثوانٍ.", ["Decide the tempo before you count. Sing the first line in your head at the speed you want, then count at that speed. A count-in that is faster or slower than the song is worse than no count-in at all.", "Give one full bar, not two beats. Four beats at a steady pulse is enough for a band, and it lets everyone hear the tempo before they have to play. Add a pickup only if the players need one.", "Say the numbers out loud. One, two, three, four, in the language the room is working in, at an even pulse, with the fourth beat leading into the first note rather than landing with it.", "The first note lands on beat one, not on the fourth count. The commonest mistake is starting the phrase on the last number of the count-in; practise counting four and then waiting one silent beat before singing.", "With a backing track, count with the track, not after it. Listen to the first bar, join the count on the second, and start singing on the bar where the melody begins. Counting through the intro keeps you from entering early.", "Mark the entry in the lyric. Write the beat number above the word where you come in, and the count-in stops being a guess. Singers who mark entries do not miss them in performance.", "Practise starting five times in a row. Starting is a skill of its own: begin the song five times without singing past the first line, and check each time that the tempo and the entry matched. Five good starts in a row is what a performance needs."], ["حدد السرعة قبل أن تعدّ. غنِّ السطر الأول في ذهنك بالسرعة التي تريدها، ثم عدّ بتلك السرعة. والعدّ الأسرع أو الأبطأ من الأغنية أسوأ من عدم العدّ أصلاً.", "أعطِ مازورة كاملة لا نبضتين. أربعة نبضات على نبض ثابت تكفي للفرقة، وتسمح للجميع بسماع السرعة قبل أن يعزفوا. وأضف نغمة تمهيدية فقط إن كان العازفون يحتاجونها.", "قل الأرقام بصوت مسموع. واحد، اثنان، ثلاثة، أربعة، باللغة التي تعمل بها الغرفة، على نبض متساوٍ، والنبضة الرابعة تقود إلى النغمة الأولى ولا تقع معها.", "أول نغمة تقع على النبضة الأولى لا على العدّة الرابعة. وأشيع خطأ أن تبدأ العبارة على آخر رقم في العدّ؛ تدرّب على العدّ إلى أربعة ثم الانتظار نبضة صامتة واحدة قبل الغناء.", "مع التسجيل المصاحب، عدّ مع المقطع لا بعده. استمع إلى المازورة الأولى، وانضم إلى العدّ في الثانية، وابدأ الغناء في المازورة التي يبدأ فيها اللحن. والعدّ بصوت مسموع خلال المقدمة يمنعك من الدخول مبكراً.", "علّم موضع الدخول في الكلمات. اكتب رقم النبضة فوق الكلمة التي تدخل عندها، فيتوقف العدّ عن أن يكون تخميناً. والمغنون الذين يعلّمون المداخل لا يخطئونها في الأداء.", "تدرّب على البداية خمس مرات متتالية. البداية مهارة قائمة بذاتها: ابدأ الأغنية خمس مرات دون أن تغني بعد السطر الأول، وتحقق في كل مرة أن السرعة والدخول كانا متطابقين. خمس بدايات جيدة متتالية هي ما يحتاجه الأداء."])
+P["how-to-count-in-and-start-a-song"]=ART["how-to-count-in-and-start-a-song"]
+_LB_SLUGS|={"guitar-lessons-for-returning-adults","music-lessons-for-homeschooled-children"}
+_REL106={
+"guitar-lessons-for-returning-adults":_rl([("guitar-lessons-for-adults","Guitar lessons for adults","دروس جيتار للبالغين"),("guitar-for-beginners","Guitar for beginners","الجيتار للمبتدئين"),("how-to-practice-guitar-for-beginners","How to practise guitar for beginners","كيف تتدرب على الجيتار للمبتدئين")]),
+"music-lessons-for-homeschooled-children":_rl([("music-lessons-for-children","Music lessons for children","دروس موسيقى للأطفال"),("music-lessons-for-kids-how-to-start","Music lessons for kids: how to start","دروس الموسيقى للأطفال: كيف تبدأ"),("how-to-choose-a-first-instrument-for-a-child","How to choose a first instrument for a child","كيف تختار أول آلة لطفلك")]),
+"how-to-count-in-and-start-a-song":_rl([("how-to-sing-with-a-backing-track","How to sing with a backing track","كيف تغني مع تسجيل مصاحب"),("how-to-sing-in-a-band","How to sing in a band","كيف تغني مع فرقة"),("how-to-count-rhythm","How to count rhythm","كيف تعدّ الإيقاع")]),
+}
+_XL106={
+"guitar-lessons-for-adults":('guitar-lessons-for-returning-adults','Guitar lessons for adults returning to guitar','دروس جيتار للبالغين العائدين إلى العزف'),
+"guitar-for-beginners":('guitar-lessons-for-returning-adults','Guitar lessons for adults returning to guitar','دروس جيتار للبالغين العائدين إلى العزف'),
+"how-to-practice-guitar-for-beginners":('guitar-lessons-for-returning-adults','Guitar lessons for adults returning to guitar','دروس جيتار للبالغين العائدين إلى العزف'),
+"guitar-clean-chord-changes-and-barre-chords":('guitar-lessons-for-returning-adults','Guitar lessons for adults returning to guitar','دروس جيتار للبالغين العائدين إلى العزف'),
+"music-lessons-for-children":('music-lessons-for-homeschooled-children','Music lessons for homeschooled children','دروس موسيقى للأطفال في التعليم المنزلي'),
+"music-lessons-for-kids-how-to-start":('music-lessons-for-homeschooled-children','Music lessons for homeschooled children','دروس موسيقى للأطفال في التعليم المنزلي'),
+"how-to-choose-a-first-instrument-for-a-child":('music-lessons-for-homeschooled-children','Music lessons for homeschooled children','دروس موسيقى للأطفال في التعليم المنزلي'),
+"how-to-build-a-practice-routine-for-kids":('music-lessons-for-homeschooled-children','Music lessons for homeschooled children','دروس موسيقى للأطفال في التعليم المنزلي'),
+"how-to-sing-with-a-backing-track":('how-to-count-in-and-start-a-song','How to count in and start a song','كيف تعدّ وتبدأ الأغنية'),
+"how-to-sing-in-a-band":('how-to-count-in-and-start-a-song','How to count in and start a song','كيف تعدّ وتبدأ الأغنية'),
+"how-to-count-rhythm":('how-to-count-in-and-start-a-song','How to count in and start a song','كيف تعدّ وتبدأ الأغنية'),
+"performance-preparation-for-singers":('how-to-count-in-and-start-a-song','How to count in and start a song','كيف تعدّ وتبدأ الأغنية'),
+}
+_pw106=_HW2.write
+class _Cap106:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _link106(out,slug,en,ar,is_ar):
+    if slug+"\"" in out or slug+"/" in out:
+        return out
+    if is_ar:
+        _p=out.rfind("\u0635\u0641\u062d\u0627\u062a \u0630\u0627\u062a \u0635\u0644\u0629")
+    else:
+        _p=out.rfind("Related:")
+    if _p>0:
+        _i=out.find("</p>",_p)
+        if _i>0:
+            _x=(' \u00b7 <a href="/ar/%s/">%s</a>'%(slug,ar)) if is_ar else (' \u00b7 <a href="/%s/">%s</a>'%(slug,en))
+            return out[:_i]+_x+out[_i:]
+    _h=out.find("\u0627\u0642\u0631\u0623 \u0623\u064a\u0636\u0627\u064b") if is_ar else out.find("Related guides")
+    if _h<0: _h=out.find("Related guides")
+    if _h<0: _h=out.find("\u0627\u0642\u0631\u0623 \u0623\u064a\u0636\u0627\u064b")
+    if _h>0:
+        _u=out.find("</ul>",_h)
+        if _u>0:
+            _li=('<li><a href="https://mohavocalcoach.github.io/ar/%s/">%s</a></li>'%(slug,ar)) if is_ar else ('<li><a href="https://mohavocalcoach.github.io/%s/">%s</a></li>'%(slug,en))
+            return out[:_u]+_li+out[_u:]
+    return out
+def _write106(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw106(s,t)
+    cap=_Cap106(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw106(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    _has=("Related:" in out) or ("\u0635\u0641\u062d\u0627\u062a \u0630\u0627\u062a \u0635\u0644\u0629" in out)
+    if _s in _REL106 and not _has:
+        _en,_ar=_REL106[_s]
+        out=out.replace("</main>",(_ar if _a else _en)+"</main>",1)
+    elif _s in _XL106:
+        _slug,_en,_ar=_XL106[_s]
+        out=_link106(out,_slug,_en,_ar,_a)
+    if _s in ("guitar-lessons-for-returning-adults","music-lessons-for-homeschooled-children"):
+        import re as _re106
+        out=_re106.sub(r"From \$20 per hour internationally[^<]*", "Ask for the current rate when you book.", out)
+        out=out.replace('من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.', "اسأل عن السعر الحالي عند الحجز.")
+    return s.f.write(out)
+_HW2.write=_write106
