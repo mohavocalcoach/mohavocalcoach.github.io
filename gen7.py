@@ -1102,3 +1102,61 @@ def _post84():
         except Exception: pass
     print("post84 ok")
 _atexit84.register(_post84)
+
+# --- Batch 85 (2026-12-06): online guitar for beginners, online singing for adults, how to record your singing at home ---
+P["online-guitar-lessons-for-beginners"]=('Online Guitar Lessons for Beginners', 'دروس جيتار أونلاين للمبتدئين', 'Online guitar lessons for beginners: first chords, clean changes, strumming and simple songs', 'دروس جيتار أونلاين للمبتدئين: أول الكوردات وتغييرها بنظافة والضرب وأغانٍ بسيطة', 'Online guitar lessons for beginners: one-to-one lessons on first chords, clean changes, strumming and real songs, in Arabic or English, from home.', 'دروس جيتار أونلاين للمبتدئين: دروس فردية في أول الكوردات وتغييرها بنظافة والضرب وأغانٍ حقيقية، بالعربية أو الإنجليزية من البيت.', ['Beginners usually want to play a song as soon as possible. Lessons start with the few chords that song needs, then build the rest around them.', 'You learn to hold the guitar, place your fingers without buzzing, and change chords cleanly. Those three things make the first month much easier.', 'Strumming comes early. A simple pattern on two chords already sounds like music, and it keeps practice interesting.', 'You need a guitar that stays in tune and a quiet room. A phone or laptop with a camera is enough for the lesson.', 'Lessons are one-to-one and online, in Arabic or English, and can follow the songs and styles you like.', 'Moha has 10 years of teaching experience. Ask for availability and the current rate when you book.'], ['غالباً يريد المبتدئ أن يعزف أغنية بأسرع ما يمكن. تبدأ الدروس بالكوردات القليلة التي تحتاجها تلك الأغنية ثم يُبنى الباقي حولها.', 'تتعلم كيف تحمل الجيتار وتضع أصابعك بلا طنين وتغيّر الكوردات بنظافة. هذه الثلاثة تجعل الشهر الأول أسهل بكثير.', 'الضرب يأتي مبكراً. نمط بسيط على كوردين يبدو موسيقى بالفعل، ويجعل التدريب ممتعاً.', 'تحتاج جيتاراً يبقى مضبوطاً وغرفة هادئة. ويكفي هاتف أو حاسوب بكاميرا للدرس.', 'الدروس فردية وأونلاين، بالعربية أو الإنجليزية، ويمكن أن تتبع الأغاني والأنماط التي تحبها.', 'لدى محمد ناصر 10 سنوات من خبرة التدريس. اسأل عن المواعيد المتاحة وعن السعر الحالي عند الحجز.'])
+P["online-singing-lessons-for-adults"]=('Online Singing Lessons for Adults', 'دروس غناء أونلاين للبالغين', 'Online singing lessons for adults: breathing, pitch and repertoire for grown-up voices', 'دروس غناء أونلاين للبالغين: التنفس والدرجة والريبرتوار لأصوات الكبار', 'Online singing lessons for adults: one-to-one work on breathing, pitch, tone and songs that suit your voice, in Arabic or English.', 'دروس غناء أونلاين للبالغين: عمل فردي على التنفس والدرجة والنبرة وأغانٍ تناسب صوتك، بالعربية أو الإنجليزية.', ['Adults often come back to singing after years away, or start for the first time. Lessons are built for an adult voice, without treating you like a child.', 'Breathing and support come first: how to take a quiet breath and how to use it without pushing the throat.', 'Pitch and tone follow. Short exercises train the ear and the voice together, and you hear the change in your own recordings.', 'The repertoire is yours: pop, jazz, musical theatre and soul, or Arabic songs, in a key that suits your voice.', 'Lessons are one-to-one and online, so they fit around work. You need a quiet room and headphones.', 'Moha has 10 years of teaching experience and has worked as a voice coach at the opera. Ask for availability and the current rate when you book.'], ['كثير من البالغين يعودون إلى الغناء بعد سنوات، أو يبدأون للمرة الأولى. الدروس مبنية لصوت بالغ، بلا معاملة طفولية.', 'التنفس والدعم أولاً: كيف تأخذ نفساً هادئاً وكيف تستخدمه بلا دفع الحلق.', 'ثم تأتي الدرجة والنبرة. تمارين قصيرة تدرّب الأذن والصوت معاً، وتسمع التغيّر في تسجيلاتك.', 'الريبرتوار لك: بوب وجاز ومسرح موسيقي وسول، أو أغانٍ عربية، بمقام يناسب صوتك.', 'الدروس فردية وأونلاين، فتناسب العمل. تحتاج غرفة هادئة وسماعات.', 'لدى محمد ناصر 10 سنوات من خبرة التدريس، وقد عمل كمدرب صوت في الأوبرا. اسأل عن المواعيد المتاحة وعن السعر الحالي عند الحجز.'])
+ART["how-to-record-your-singing-at-home"]=('How to Record Your Singing at Home', 'كيف تسجّل غناءك في البيت', 'How to record your singing at home', 'كيف تسجّل غناءك في البيت', 'How to record your singing at home: a quiet room, sensible phone placement, one honest take, and how to listen back so it helps.', 'كيف تسجّل غناءك في البيت: غرفة هادئة، ووضع مناسب للهاتف، وتسجيل واحد صادق، وكيف تسمعه ليخدمك.', ['Recording yourself is the fastest way to hear what a teacher hears: pitch, timing, breath and where the tone changes.', 'Choose a quiet room with soft surfaces. Curtains, a bed and a carpet absorb reflections; a bathroom or a tiled kitchen does the opposite.', "Place the phone or microphone at mouth height, about a hand's width away and slightly to the side, so the hard consonants do not hit it straight on.", 'Record one honest take, from the start to the end, without stopping to fix things. Then listen back once without judging and once with a pencil.', 'Listen for three things only: pitch, timing and breath. Write down the bars where each one slipped, then practise only those bars.', "Keep the files. A recording from a month ago next to today's is the clearest proof that the work is paying off."], ['تسجيل نفسك أسرع طريق لتسمع ما يسمعه المدرّب: الدرجة والإيقاع والنفس وموضع تغيّر النبرة.', 'اختر غرفة هادئة بأسطح طرية. الستائر والسرير والسجادة تمتصّ الانعكاسات، أما الحمّام أو المطبخ المبلّط فالعكس.', 'ضع الهاتف أو الميكروفون في ارتفاع الفم، على مسافة كف تقريباً وإلى الجانب قليلاً، حتى لا تضربه الحروف الشديدة مباشرة.', 'سجّل مرة واحدة صادقة من البداية إلى النهاية بلا توقف لتصحيح شيء. ثم استمع مرة بلا حكم ومرة بقلم في يدك.', 'استمع لثلاثة أشياء فقط: الدرجة والإيقاع والنفس. اكتب المازورات التي اختل فيها كل منها، ثم تدرّب على تلك المازورات وحدها.', 'احتفظ بالملفات. تسجيل من شهر مضى بجانب تسجيل اليوم أوضح دليل على أن العمل يؤتي ثماره.'])
+P["how-to-record-your-singing-at-home"]=ART["how-to-record-your-singing-at-home"]
+_LB_SLUGS|={"online-guitar-lessons-for-beginners","online-singing-lessons-for-adults"}
+_REL85={
+"online-guitar-lessons-for-beginners":_rl([("guitar-for-beginners","Guitar for beginners","الجيتار للمبتدئين"),("online-guitar-lessons","Online guitar lessons","دروس جيتار أونلاين"),("how-to-practice-guitar-for-beginners","How to practise guitar for beginners","كيف تتدرب على الجيتار للمبتدئين")]),
+"online-singing-lessons-for-adults":_rl([("singing-lessons-for-adults-who-cannot-sing","Singing lessons for adults who think they cannot sing","دروس غناء للبالغين الذين يظنون أنهم لا يستطيعون الغناء"),("online-singing-lessons","Online singing lessons","دروس غناء أونلاين"),("breathing-techniques-for-singers","Breathing techniques for singers","تقنيات التنفس للمغنين")]),
+"how-to-record-your-singing-at-home":_rl([("online-singing-lessons","Online singing lessons","دروس غناء أونلاين"),("how-to-sing-high-notes","How to sing high notes","كيف تغني النغمات العالية"),("vocal-health-tips-for-singers","Vocal health tips for singers","نصائح لصحة الصوت للمغنين")]),
+}
+_XL85={
+"guitar-for-beginners":(' · <a href="/online-guitar-lessons-for-beginners/">Online guitar lessons for beginners</a>',' · <a href="/ar/online-guitar-lessons-for-beginners/">دروس جيتار أونلاين للمبتدئين</a>',"online-guitar-lessons-for-beginners/"),
+"online-guitar-lessons":(' · <a href="/online-guitar-lessons-for-beginners/">Online guitar lessons for beginners</a>',' · <a href="/ar/online-guitar-lessons-for-beginners/">دروس جيتار أونلاين للمبتدئين</a>',"online-guitar-lessons-for-beginners/"),
+"singing-lessons-for-adults-who-cannot-sing":(' · <a href="/online-singing-lessons-for-adults/">Online singing lessons for adults</a>',' · <a href="/ar/online-singing-lessons-for-adults/">دروس غناء أونلاين للبالغين</a>',"online-singing-lessons-for-adults/"),
+"online-singing-lessons":(' · <a href="/online-singing-lessons-for-adults/">Online singing lessons for adults</a>',' · <a href="/ar/online-singing-lessons-for-adults/">دروس غناء أونلاين للبالغين</a>',"online-singing-lessons-for-adults/"),
+}
+_XL85.update({
+"how-to-sing-high-notes":(' · <a href="/how-to-record-your-singing-at-home/">How to record your singing at home</a>',' · <a href="/ar/how-to-record-your-singing-at-home/">كيف تسجّل غناءك في البيت</a>',"how-to-record-your-singing-at-home/"),
+"vocal-health-tips-for-singers":(' · <a href="/how-to-record-your-singing-at-home/">How to record your singing at home</a>',' · <a href="/ar/how-to-record-your-singing-at-home/">كيف تسجّل غناءك في البيت</a>',"how-to-record-your-singing-at-home/"),
+"how-to-practice-singing-quietly-at-home":(' · <a href="/how-to-record-your-singing-at-home/">How to record your singing at home</a>',' · <a href="/ar/how-to-record-your-singing-at-home/">كيف تسجّل غناءك في البيت</a>',"how-to-record-your-singing-at-home/"),
+})
+_pw85=_HW2.write
+class _Cap85:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write85(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw85(s,t)
+    cap=_Cap85(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw85(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s85=_pth[:-11] if _pth.endswith("/index.html") else ""
+    _has=("Related:" in out) or ("\u0635\u0641\u062d\u0627\u062a \u0630\u0627\u062a \u0635\u0644\u0629" in out)
+    if _s85 in _REL85 and not _has:
+        _en,_ar=_REL85[_s85]
+        out=out.replace("</main>",(_ar if _a else _en)+"</main>",1)
+    elif _s85 in _XL85 and _has and _XL85[_s85][2] not in out:
+        _x=_XL85[_s85][1 if _a else 0]
+        _i=out.find("</p>",max(out.rfind("Related:"),out.rfind("\u0635\u0641\u062d\u0627\u062a \u0630\u0627\u062a \u0635\u0644\u0629")))
+        if _i>0:
+            out=out[:_i]+_x+out[_i:]
+    if _s85 in ("online-guitar-lessons-for-beginners","online-singing-lessons-for-adults"):
+        import re as _re85
+        out=_re85.sub(r"From \$20 per hour internationally[^<]*", "Ask for the current rate when you book.", out)
+        out=out.replace('من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.', "اسأل عن السعر الحالي عند الحجز.")
+    return s.f.write(out)
+_HW2.write=_write85
