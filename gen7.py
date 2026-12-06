@@ -1436,3 +1436,9 @@ def _write92(s,t):
         out=out.replace('من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.', "اسأل عن السعر الحالي عند الحجز.")
     return s.f.write(out)
 _HW2.write=_write92
+
+# --- Batch 92b: gen7.py has reached the web-editor size limit; later batches go in gen8.py ---
+try:
+    exec(open("gen8.py",encoding="utf-8").read())
+except FileNotFoundError:
+    pass
