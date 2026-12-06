@@ -126,3 +126,5 @@
 - 09:30 Depth edit: "How to stop running out of breath when singing" and "How to sing in a choir" expanded EN+AR (not holding the breath, easier tempo, counting phrase length, easy sound, slow build; prepared rehearsal, marking the score, softer singing, counting rests, section habits). Price-free, confirmed facts only, no names. Site is 414 URLs.
 
 - 2026-12-05 11:18 Cairo: Batch 82 (technical): unique titles for 4 duplicate pairs (/vocal-coach/, /ar/online-piano-lessons/, /ar/online-oud-lessons/ and the home pair), new HTML site map /site-map/ and /ar/site-map/. Actions success, live 200, IndexNow 200. Full crawl of 414 URLs: all 200, no noindex, canonicals match.
+
+- 2026-12-06 06:30 Cairo: Batch 83 (depth edit): /faq/ and /ar/faq/ gained 9 more real Q&As plus FAQPage JSON-LD built from the visible Q&A; the opera line on the FAQ pages corrected to past tense (EN + AR); /online-vs-private-singing-lessons/ and its Arabic page gained 4 sections. Price-free, confirmed facts only, no names. Actions success, 4 pages live 200, full crawl 416 URLs 0 problems, IndexNow 200 on Bing and Yandex.
