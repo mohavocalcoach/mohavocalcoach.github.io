@@ -751,3 +751,64 @@ def _write106(s,t):
         out=out.replace('من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.', "اسأل عن السعر الحالي عند الحجز.")
     return s.f.write(out)
 _HW2.write=_write106
+
+# --- Batch 107 (2026-12-06): depth sections for how-to-sing-better and ear-training-for-beginners ---
+_DEEP107={
+"how-to-sing-better":{"en":[
+  ["Find the weakest link before you practise","Most singers work on the thing they enjoy, which is usually tone. Record one phrase, listen once for breath, once for pitch and once for tone, and decide which of the three is holding the others back. That one gets the first ten minutes of every session for a month."],
+  ["Change one thing at a time","Two changes at once make it impossible to know which one worked. Give a single change a week: one vowel, one breath point, one volume. At the end of the week, the recording from the start of it tells you whether to keep it."],
+  ["Practise the joins, not the notes","Singers rehearse the notes they can already sing and hope the difficult moment fixes itself. The work is in the joins: the step into the chorus, the end of a long phrase, the move between registers. Take four notes either side of the join and sing only those."],
+  ["Learn to sing quietly","A phrase at half volume exposes everything that volume hides: the breath that runs out, the note that goes flat, the throat that tightens. If a phrase is clean quietly it will be clean loudly; the reverse is not true."],
+  ["Copy one singer closely, then stop","Imitating a recording note for note is the fastest way to learn what a good voice does with a phrase. Choose one phrase, copy it exactly, then sing it again in your own way. Copying is a lesson, not a style; singers who only copy end up with a voice that belongs to someone else."],
+  ["Judge it monthly, not daily","The voice changes slowly and unevenly, and a bad Tuesday says nothing. Keep one recording a week of the same phrase and compare this month with last month rather than today with yesterday. Three months of weekly recordings is enough evidence to see which practice is working."]],
+ "ar":[
+  ["اعرف أضعف حلقة قبل أن تتدرب","معظم المغنين يعملون على ما يستمتعون به، وهو النبرة عادة. سجّل عبارة واحدة، واستمع مرة للنفس ومرة للدرجة ومرة للنبرة، وقرر أي الثلاث يشدّ الأخريين. وتلك الواحدة تأخذ أول عشر دقائق من كل جلسة لمدة شهر."],
+  ["غيّر شيئاً واحداً في المرة","تغييران معاً يجعلان معرفة أيّهما نجح مستحيلة. امنح التغيير الواحد أسبوعاً: مدّ واحد، أو موضع نفس واحد، أو شدة واحدة. وفي نهاية الأسبوع يخبرك تسجيل بدايته هل تحتفظ به."],
+  ["تدرّب على الوصلات لا على النغمات","المغنون يتدربون على النغمات التي يستطيعون غناءها أصلاً ويأملون أن تُصلح اللحظة الصعبة نفسها. والعمل في الوصلات: الخطوة إلى الكورس، ونهاية عبارة طويلة، والانتقال بين المناطق. خذ أربع نغمات على كل جانب من الوصلة وغنِّها وحدها."],
+  ["تعلّم الغناء بهدوء","غناء عبارة بنصف الصوت يكشف كل ما يخفيه الصوت العالي: النفس الذي ينفد، والنغمة التي تهبط، والحلق الذي يشدّ. فإن كانت العبارة نظيفة بهدوء ستكون نظيفة بعلوّ، والعكس غير صحيح."],
+  ["قلّد مغنياً واحداً بدقة ثم توقف","تقليد تسجيل نغمة بنغمة أسرع طريق لتعلّم ما يفعله صوت جيد بعبارة. اختر عبارة واحدة، وقلّدها تماماً، ثم غنِّها بطريقتك. فالتقليد درس لا أسلوب؛ والمغنون الذين يقلّدون فقط ينتهون بصوت يخصّ غيرهم."],
+  ["احكم شهرياً لا يومياً","الصوت يتغيّر ببطء وبشكل غير متساوٍ، وثلاثاء سيئ لا يعني شيئاً. احتفظ بتسجيل واحد أسبوعياً للعبارة نفسها، وقارن هذا الشهر بالشهر الماضي لا اليوم بأمس. وثلاثة أشهر من التسجيلات الأسبوعية دليل كافٍ لرؤية أي تدريب يعمل."]]},
+"ear-training-for-beginners":{"en":[
+  ["Sing it back before you name it","Naming an interval is the last step, not the first. Hear two notes, hum the second one, and only then decide what the distance was. Ears trained by singing rather than by labelling keep working when the labels are forgotten in a performance."],
+  ["One interval a week","Take a single interval, a fifth for example, and spend a week finding it: in songs you know, between two notes on your instrument, in your own singing. Add the next interval only when the first is instant. Six weeks of this covers the intervals most music uses."],
+  ["Keep a drone under the note","Hearing whether a note belongs to the key is easier with the home note sounding underneath. Play a drone and sing a note against it; the note will feel settled, tense or wrong, and that feeling is what harmony is built on. Five minutes of this is worth more than a page of theory."],
+  ["Clap the rhythm before you sing it","Rhythm and pitch are heard separately at first. Clap a short pattern, count it out loud, then sing it on one note, and only then add the melody. Beginners who skip this step can hear the notes and still lose the beat."],
+  ["Calibrate by contrast","If two notes sound identical, the gap is too small for your ear today. Play the same note twice, then a half step apart, then a whole step, and notice the moment the difference appears. The ear learns by comparing, not by repeating."],
+  ["Test yourself on a real song","Apps measure accuracy on single notes, which is not the same as hearing music. Take a song you know, sing the first line from memory, then play it on an instrument and hear where you were. That gap is the honest measure of your ear this month."]],
+ "ar":[
+  ["غنِّها قبل أن تسمّيها","تسمية المسافة هي الخطوة الأخيرة لا الأولى. اسمع نغمتين، ودندن الثانية، وبعدها فقط قرر ما كانت المسافة. والأذن المدرَّبة بالغناء لا بالتسمية تبقى عاملة حين تُنسى الأسماء في الأداء."],
+  ["مسافة واحدة في الأسبوع","خذ مسافة واحدة، الخامسة مثلاً، واقضِ أسبوعاً في إيجادها: في أغانٍ تعرفها، وبين نغمتين على آلتك، وفي غنائك أنت. ولا تضف المسافة التالية حتى تصبح الأولى فورية. وستة أسابيع من هذا تغطي المسافات التي تستخدمها معظم الموسيقى."],
+  ["أبقِ درجة ثابتة تحت النغمة","سماع هل تنتمي النغمة إلى المقام أسهل ونغمة القرار تعمل تحتها. شغّل درجة ثابتة وغنِّ نغمة معها؛ وستبدو النغمة مستقرة أو مشدودة أو خاطئة، وهذا الإحساس هو ما يُبنى عليه الانسجام. وخمس دقائق من هذا أفضل من صفحة نظرية."],
+  ["اطرق الإيقاع قبل أن تغنيه","الإيقاع والدرجة يُسمعان منفصلين في البداية. اطرق نمطاً قصيراً، وعُدّه بصوت مسموع، ثم غنِّه على نغمة واحدة، وبعدها فقط أضف اللحن. والمبتدئون الذين يتخطون هذه الخطوة يسمعون النغمات ويفقدون النبض."],
+  ["اضبط أذنك بالمقارنة","إن بدت نغمتان متطابقتين فالمسافة أصغر من أن تسمعها أذنك اليوم. اعزف النغمة نفسها مرتين، ثم بمسافة نصف درجة، ثم بدرجة كاملة، ولاحظ اللحظة التي يظهر فيها الفرق. فالأذن تتعلم بالمقارنة لا بالتكرار."],
+  ["اختبر نفسك بأغنية حقيقية","التطبيقات تقيس الدقة على نغمات مفردة، وهذا ليس سماع موسيقى. خذ أغنية تعرفها، وغنِّ سطرها الأول من الذاكرة، ثم اعزفها على آلة واسمع أين كنت. تلك المسافة هي القياس الصادق لأذنك هذا الشهر."]]},
+}
+_pw107=_HW2.write
+class _Cap107:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write107(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw107(s,t)
+    cap=_Cap107(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw107(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s in _DEEP107:
+        _secs=_DEEP107[_s]["ar" if _a else "en"]
+        if _secs and _secs[0][0] not in out:
+            _parts="".join("<h2>%s</h2><p>%s</p>"%(_h,_p) for _h,_p in _secs)
+            _i=out.find('<p class="cta"')
+            if _i<0: _i=out.find("</main>")
+            out=out[:_i]+_parts+out[_i:]
+    return s.f.write(out)
+_HW2.write=_write107
