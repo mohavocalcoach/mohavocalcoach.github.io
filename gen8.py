@@ -610,3 +610,64 @@ def _write104b(s,t):
             out=out[:_u]+_li+out[_u:]
     return s.f.write(out)
 _HW2.write=_write104b
+
+# --- Batch 105 (2026-12-06): depth sections for the riffs-and-runs guide and the belting guide ---
+_DEEP105={
+"how-to-sing-riffs-and-runs":{"en":[
+  ["Map the run before you sing it","A run is a shape, not a shower of notes. Write the notes down as steps from the first one (up a step, up another, down a third) and mark the two or three notes that carry the run. Singing from a map means a wrong note is a wrong step you can find, instead of a blur you cannot repair."],
+  ["Make the top note comfortable first","The highest note of a run decides whether the whole run sounds even, because that is where the throat tightens and the air runs short. Find it on its own, sing it until it is easy, then approach it from the note below. A run built downwards from a comfortable top note is even almost by itself."],
+  ["Join two notes, then three","Slow separate notes are only the first stage. Take the first two notes and sing them as one movement, then add the third, then the fourth, and only then put the whole run together. Each stage should sound smooth before the next is added; jumping from separate notes straight to the full run is what makes it sound like a scale exercise."],
+  ["Keep the consonants out of the run","A consonant in the middle of a run chops it into pieces and pushes the pitch around. Keep one vowel through the whole run, and put any consonant at the start of the phrase or after the run has finished. If the words demand a consonant inside it, make it as light as the language allows."],
+  ["Learn from recordings, slowly","Take a run you like from a recording, slow the track down without changing the pitch, and copy it one note at a time. Copying by ear teaches the shape and the timing together, which reading a transcription does not. Then sing it at the original speed and hear what the slow version did not prepare you for."],
+  ["Test the run at performance tempo","A run that is clean at half speed can still fall apart at the speed of the song. Once it is even slowly, sing it at the real tempo three times and record it. If it collapses, the problem is usually the breath or the top note rather than the notes themselves, and the fix is another week at a tempo in between."]],
+ "ar":[
+  ["ارسم اللفّة قبل أن تغنيها","اللفّة شكل لا وابل من النغمات. اكتب النغمات كدرجات من الأولى (درجة لأعلى، وأخرى، ثم ثالثة لأسفل) وعلّم النغمتين أو الثلاث التي تحمل اللفّة. والغناء من خريطة يجعل النغمة الخاطئة درجة خاطئة يمكن إيجادها، لا ضباباً لا يمكن إصلاحه."],
+  ["اجعل أعلى نغمة مريحة أولاً","أعلى نغمة في اللفّة هي ما يحدد هل تبدو اللفّة كلها متساوية، لأن الحلق هو ما يشدّ فيه والنفس يقصر. اعثر عليها وحدها، وغنِّها حتى تصبح سهلة، ثم اقترب منها من النغمة التي تحتها. واللفّة المبنية نزولاً من أعلى نغمة مريحة تكون متساوية تقريباً من نفسها."],
+  ["اجمع نغمتين ثم ثلاثاً","النغمات المفردة البطيئة مرحلة أولى فقط. خذ النغمتين الأوليين وغنِّهما حركة واحدة، ثم أضف الثالثة، ثم الرابعة، وبعدها فقط اجمع اللفّة كلها. وكل مرحلة ينبغي أن تبدو سلسة قبل إضافة التالية؛ والقفز من النغمات المفردة إلى اللفّة كاملة هو ما يجعلها تبدو تمرين سلم."],
+  ["أبعد الحروف عن اللفّة","الحرف في وسط اللفّة يقطعها قطعاً ويدفع الدرجة هنا وهناك. أبقِ مدّاً واحداً في اللفّة كلها، وضع أي حرف في بداية العبارة أو بعد انتهاء اللفّة. وإن فرضت الكلمات حرفاً في وسطها فاجعله أخفّ ما تسمح به اللغة."],
+  ["تعلّم من التسجيلات ببطء","خذ لفّة تحبها من تسجيل، وأبطئ المقطع دون تغيير الدرجة، وقلّدها نغمة نغمة. والتقليد بالأذن يعلّم الشكل والتوقيت معاً، وهذا ما لا تفعله قراءة تفريغ مكتوب. ثم غنِّها بالسرعة الأصلية واسمع ما لم يهيئك له الأداء البطيء."],
+  ["اختبر اللفّة بسرعة الأداء","اللفّة النظيفة بنصف السرعة قد تتفكك بسرعة الأغنية. متى صارت متساوية ببطء، غنِّها بالسرعة الحقيقية ثلاث مرات وسجّلها. فإن انهارت فالمشكلة عادةً في النفس أو في أعلى نغمة لا في النغمات نفسها، والحل أسبوع آخر بسرعة بين السرعتين."]]},
+"how-to-belt-safely":{"en":[
+  ["Decide which kind of belt the line needs","A long belted note held over a chord change and a short shout at the end of a phrase are different jobs. The held note needs steady support and a vowel that does not close; the short one needs a quick breath before it and no attempt to make it bigger than it is. Practise each one the way it is actually sung."],
+  ["The breath before the belt matters more than the belt","A big gasping breath raises the shoulders, tightens the neck and puts the pressure in the wrong place before the note has started. Take a quiet breath into the lower ribs, low and unhurried, and start the belt from that. Singers who fix the breath often find the belt stops hurting without any other change."],
+  ["Keep the ring at the front of the face","A belt that sounds loud inside your own head but dull in the room is usually sitting at the back. Aim the sound towards the hard ridge behind the top teeth, keep the mouth tall and the cheeks lifted slightly, and the same volume carries further with less work in the throat."],
+  ["Practise at sixty percent and save the top","Rehearsing a belted chorus at full volume all week is how singers arrive at the performance with nothing left. Mark the belt at sixty percent in rehearsal, with the shape and the timing correct, and use the full volume only in the last run-through and on the night."],
+  ["Approach the belt from the notes below it","A belt that arrives from nowhere sounds like a shout. The three or four notes before it should already be leaning forward, with the same support and the same vowel colour, so the belt is the top of a line rather than a jump. Practise the phrase from two notes below the belt note, not from the belt note itself."],
+  ["Judge it on a recording, and rest the day after","The room you rehearse in lies about volume: a small room makes a belt sound enormous and a carpeted one makes it sound thin. Record one chorus on a phone, listen for harshness rather than size, and after a heavy belting session give the voice a quieter day. Roughness that is still there two mornings in a row is a reason to rest the voice, and one that lasts more than two weeks is a reason to see a doctor."]],
+ "ar":[
+  ["حدد نوع الصيحة التي تحتاجها العبارة","نغمة ممسوكة طويلة فوق تغيّر كورد، وصيحة قصيرة في نهاية عبارة، عملان مختلفان. الممسوكة تحتاج دعماً ثابتاً ومدّاً لا ينغلق؛ والقصيرة تحتاج نفساً سريعاً قبلها وألا تحاول أن تكون أكبر مما هي. تدرّب على كل واحدة بالطريقة التي تُغنى بها فعلاً."],
+  ["النفس قبل الصيحة أهم من الصيحة","النفس الكبير اللهاث يرفع الكتفين ويشدّ الرقبة ويضع الضغط في المكان الخطأ قبل أن تبدأ النغمة. خذ نفساً هادئاً إلى الأضلاع السفلى، منخفضاً وبلا عجلة، وابدأ الصيحة منه. والمغنون الذين يصلحون النفس يجدون الألم يتوقف بلا أي تغيير آخر."],
+  ["أبقِ الرنين في مقدمة الوجه","الصيحة التي تبدو عالية في رأسك وباهتة في القاعة تجلس عادةً في الخلف. وجّه الصوت إلى الحاجز الصلب خلف الأسنان العلوية، وأبقِ الفم طويلاً والخدين مرفوعين قليلاً، فيحمل المستوى نفسه أبعد بمجهود أقل في الحلق."],
+  ["تدرّب على ستين في المئة واحفظ القمة","تكرار كورس مصيح بكامل الصوت طوال الأسبوع هو كيف يصل المغنون إلى الحفلة بلا شيء متبقٍ. علّم الصيحة على ستين في المئة في التمرين، بالشكل والتوقيت الصحيحين، واستخدم الصوت الكامل في التجربة الأخيرة وفي الليلة فقط."],
+  ["اقترب من الصيحة من النغمات التي تحتها","الصيحة التي تأتي من العدم تبدو صرخة. النغمات الثلاث أو الأربع قبلها ينبغي أن تكون مائلة إلى الأمام أصلاً، بالدعم نفسه ولون المدّ نفسه، حتى تكون الصيحة قمة سطر لا قفزة. تدرّب على العبارة من درجتين تحت نغمة الصيحة لا من الصيحة نفسها."],
+  ["احكم عليها من تسجيل، وأرح الصوت في اليوم التالي","الغرفة التي تتمرن فيها تكذب في الصوت: غرفة صغيرة تجعل الصيحة تبدو هائلة، وغرفة مفروشة تجعلها تبدو رقيقة. سجّل كورساً واحداً على الهاتف، واستمع إلى الخشونة لا إلى الحجم، وبعد جلسة صياح ثقيلة امنح الصوت يوماً أهدأ. والخشونة التي تبقى صباحين متتاليين سبب لإراحة الصوت، والتي تستمر أكثر من أسبوعين سبب لمراجعة طبيب."]]},
+}
+_pw105=_HW2.write
+class _Cap105:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write105(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw105(s,t)
+    cap=_Cap105(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw105(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s in _DEEP105:
+        _secs=_DEEP105[_s]["ar" if _a else "en"]
+        if _secs and _secs[0][0] not in out:
+            _parts="".join("<h2>%s</h2><p>%s</p>"%(_h,_p) for _h,_p in _secs)
+            _i=out.find('<p class="cta"')
+            if _i<0: _i=out.find("</main>")
+            out=out[:_i]+_parts+out[_i:]
+    return s.f.write(out)
+_HW2.write=_write105
