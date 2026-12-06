@@ -1032,3 +1032,46 @@ def _write82(s,t):
         out=out.replace("</main>",lk+"</main>",1)
     return s.f.write(out)
 _HW2.write=_write82
+
+# --- Batch 83 (2026-12-06): depth edit on /faq/ and /online-vs-private-singing-lessons/, FAQPage schema, opera past tense on FAQ ---
+import json as _json83, re as _re83, html as _html83
+_FAQ83={"en":[["Do you teach in Arabic and English?", "Yes. Lessons are in Arabic or English, whichever you prefer."], ["Can I start with one lesson?", "Yes. Email mmohanaser@gmail.com and say what you want to work on. You can take one lesson before deciding whether to continue."], ["What do I need for an online lesson?", "A phone, tablet or laptop with a camera, a stable internet connection, wired headphones if you have them, and a quiet room. For piano, a keyboard at home is enough to start. For oud or guitar, use your own instrument."], ["Do you teach children?", "Yes, children as well as adults. A parent is welcome to sit in on the first lesson."], ["Which styles do you teach?", "Pop, jazz, musical theatre and soul for singers, and Arabic singing and maqam for singers and oud players."], ["Can a lesson focus on one goal?", "Yes. Many students come with a specific aim: an audition, a competition, a song they need to perform, or a voice problem they want to solve."], ["How long is a lesson?", "Lessons are booked by the hour."], ["Do you teach music theory?", "Yes. Music theory and ear training are part of lessons where they help, and they can be the main subject if you want."], ["Where are you based?", "In Cairo, Egypt. Lessons are online worldwide, and in-person lessons in Cairo are by arrangement."]],"ar":[["هل تدرّس بالعربية والإنجليزية؟", "نعم. الدروس بالعربية أو الإنجليزية كما تفضّل."], ["هل أستطيع أن أبدأ بدرس واحد؟", "نعم. راسل mmohanaser@gmail.com واذكر ما تريد العمل عليه، ويمكنك أن تأخذ درساً واحداً قبل أن تقرر المتابعة."], ["ماذا أحتاج لدرس أونلاين؟", "هاتف أو جهاز لوحي أو حاسوب بكاميرا، وإنترنت ثابت، وسماعات سلكية إن توفرت، وغرفة هادئة. ولدروس البيانو تكفي لوحة مفاتيح في البيت، ولدروس العود أو الجيتار استخدم آلتك."], ["هل تدرّس الأطفال؟", "نعم، الأطفال والكبار. ويمكن لولي الأمر أن يحضر الدرس الأول."], ["أي الأنماط تدرّس؟", "البوب والجاز والمسرح الموسيقي والسول للمغنين، والغناء العربي والمقامات للمغنين وعازفي العود."], ["هل يمكن أن يتركّز الدرس على هدف واحد؟", "نعم. كثير من الطلاب يأتون بهدف محدد: اختبار أو مسابقة أو أغنية يحتاجون تقديمها، أو مشكلة في الصوت يريدون حلها."], ["كم مدة الدرس؟", "الدروس تُحجز بالساعة."], ["هل تدرّس النظريات الموسيقية؟", "نعم. النظريات والتدريب السمعي جزء من الدروس حين يفيدان، ويمكن أن يكونا المادة الأساسية إن أردت."], ["أين تعمل؟", "في القاهرة، مصر. الدروس أونلاين في أي مكان، والدروس الحضورية في القاهرة بالترتيب."]]}
+_DEEP83={"online-vs-private-singing-lessons":{"en":[["What you need at home", "A quiet room, a stable connection and a phone, tablet or laptop with a camera. Wired headphones help you hear your own voice and the teacher's playing without echo. For piano lessons a keyboard at home is enough to start, and for oud or guitar you use your own instrument."], ["How feedback works when the teacher is not in the room", "The teacher hears your voice through the microphone and sees your posture and breathing on the camera. Lessons follow the same shape as a lesson in the room: a warm-up, one technical goal, then a song or piece where you apply it. The teacher stops you at the first thing that needs fixing, shows it, and you repeat it until it holds."], ["When in-person is the better choice", "A teacher in the same room hears the full sound of your voice without a microphone and can see you from every side. If you already have a good teacher near you, in-person lessons are a real advantage. In Cairo, in-person lessons are available by arrangement."], ["Questions to ask before you book", "Ask whether the lesson is one-to-one, which language it is in, how long it lasts, what you need to prepare and how the lessons are booked. Clear answers to these five questions tell you more about a teacher than a long list of claims."]],"ar":[["ما تحتاجه في البيت", "غرفة هادئة وإنترنت ثابت وهاتف أو جهاز لوحي أو حاسوب بكاميرا. والسماعات السلكية تساعدك على سماع صوتك وعزف المدرّب بلا صدى. ولدروس البيانو تكفي لوحة مفاتيح في البيت، ولدروس العود أو الجيتار تستخدم آلتك."], ["كيف تصل الملاحظات وأنت بعيد", "يسمع المدرّب صوتك عبر الميكروفون ويرى وضع جسمك وتنفسك من الكاميرا. ويسير الدرس كما في القاعة: تسخين، ثم هدف تقني واحد، ثم أغنية أو قطعة تطبق عليها. ويوقفك المدرّب عند أول ما يحتاج تصحيحاً، ويوضحه، وتعيده حتى يثبت."], ["متى يكون الحضور أفضل", "المدرّب في القاعة نفسها يسمع الصوت كاملاً بلا ميكروفون ويراك من كل جهة. فإن كان لديك مدرّب جيد قريب منك فالحضور ميزة حقيقية. وفي القاهرة تتوفر الدروس الحضورية بالترتيب."], ["أسئلة تسألها قبل الحجز", "اسأل: هل الدرس فردي؟ وبأي لغة؟ وكم مدته؟ وماذا تحتاج أن تجهّز؟ وكيف تُحجز الدروس؟ الإجابات الواضحة عن هذه الأسئلة الخمسة تخبرك عن المدرّب أكثر من قائمة طويلة من الادعاءات."]]}}
+_pw83=_HW2.write
+class _Cap83:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write83(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw83(s,t)
+    cap=_Cap83(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw83(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s83=_pth[:-11] if _pth.endswith("/index.html") else ("index" if _pth=="index.html" else "")
+    _lang="ar" if _a else "en"
+    if _s83=="faq":
+        _nd="".join("<details><summary>%s</summary><p>%s</p></details>"%(_html83.escape(q),_html83.escape(a)) for q,a in _FAQ83[_lang])
+        _i=out.rfind("</details>")
+        if _i!=-1: out=out[:_i+10]+_nd+out[_i+10:]
+        if _a: out=out.replace("والعمل كمدرب صوت أوبرالي","وقد عمل كمدرب صوت أوبرالي")
+        else: out=out.replace("and working as an opera voice coach","and has worked as an opera voice coach")
+        _items=_re83.findall(r"<details><summary>(.*?)</summary><p>(.*?)</p></details>",out,_re83.S)
+        _faq={"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":_html83.unescape(q),"acceptedAnswer":{"@type":"Answer","text":_html83.unescape(_re83.sub("<[^>]+>","",a))}} for q,a in _items]}
+        out=out.replace("</head>",'<script type="application/ld+json">'+_json83.dumps(_faq,ensure_ascii=False)+'</script></head>',1)
+    elif "<h1>Online vs in-person singing lessons" in out or "<h1>\u062f\u0631\u0648\u0633 \u0627\u0644\u063a\u0646\u0627\u0621 \u0623\u0648\u0646\u0644\u0627\u064a\u0646" in out:
+        _d83=_DEEP83["online-vs-private-singing-lessons"]["ar" if "\u062f\u0631\u0648\u0633 \u0627\u0644\u063a\u0646\u0627\u0621 \u0623\u0648\u0646\u0644\u0627\u064a\u0646" in out else "en"]
+        _parts="".join("<h2>%s</h2><p>%s</p>"%(tag,txt) for tag,txt in _d83)
+        _j=out.find("<h2>",out.find("<main"))
+        if _j!=-1: out=out[:_j]+_parts+out[_j:]
+        else: out=out.replace("</main>",_parts+"</main>",1)
+    return s.f.write(out)
+_HW2.write=_write83
