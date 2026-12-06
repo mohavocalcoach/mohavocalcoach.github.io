@@ -812,3 +812,90 @@ def _write107(s,t):
             out=out[:_i]+_parts+out[_i:]
     return s.f.write(out)
 _HW2.write=_write107
+
+# --- Batch 108 (2026-12-07): new page oud-lessons-for-returning-players, guides how-to-build-a-setlist and how-to-deal-with-a-morning-voice ---
+P["oud-lessons-for-returning-players"]=("Oud Lessons for Players Returning to the Oud", "دروس عود للعائدين إلى العزف", "Oud lessons for players returning to the oud: the risha, the maqam positions and the pieces you half remember", "دروس عود للعائدين إلى العزف: الريشة ومواضع المقامات والقطع التي تتذكر نصفها", "Players who stopped for years usually find the risha again within a week and lose the maqam positions within the first month. Lessons start from the pieces you half remember, rebuild the right hand, and put the maqamat back in order. One-to-one, online or in person in Cairo by arrangement, in Arabic or English.", "من توقف عن العود سنوات يجد الريشة عادةً في أسبوع ويفقد مواضع المقامات في الشهر الأول. تبدأ الدروس من القطع التي تتذكر نصفها، وتعيد بناء اليد اليمنى، وترتّب المقامات من جديد. فردية، أونلاين أو حضورياً في القاهرة بالترتيب، بالعربية أو الإنجليزية.", ["The right hand comes back first. The risha is a physical habit and it returns quickly, but the evenness between the up and down strokes is what was lost, and it comes back with slow single-string work rather than with pieces.", "Start from a piece you half remember. A piece you once played is the fastest way back in, because your ear already knows where it goes; the lesson fills in the positions your fingers have forgotten.", "Put the maqamat back in order. Most returning players remember fragments of five or six maqamat and confuse the ajnas inside them. One maqam a week, on the open strings and then on the positions, sorts them out.", "Tuning and string height matter more now. An oud that has sat unplayed for years usually needs new strings and a check of the action; a high action tires the left hand in twenty minutes and is often mistaken for lost technique.", "A sama'i and a taqsim are different work. The sama'i teaches you to keep a rhythm cycle; the taqsim teaches you to move between ajnas without a pulse. Returning players usually need the first to steady the hand and the second to free the ear, so both belong in the plan.", "Play with a drone and record once a week. The drone holds the tonic while you find the positions, and a weekly recording shows whether the risha is evening out, which is hard to hear while you are playing.", "Moha has 10 years of teaching experience, including years of music teaching in international schools. Ask for availability and the current rate when you book."], ["تعود اليد اليمنى أولاً. الريشة عادة جسدية تعود سريعاً، لكن ما فُقد هو تساوي الضربة الصاعدة والنازلة، ويعود بعمل بطيء على وتر واحد لا بالقطع.", "ابدأ من قطعة تتذكر نصفها. القطعة التي عزفتها يوماً أسرع طريق للعودة، لأن أذنك تعرف إلى أين تمضي؛ والدرس يملأ المواضع التي نسيتها أصابعك.", "أعد ترتيب المقامات. معظم العائدين يتذكرون شذرات من خمسة أو ستة مقامات ويخلطون بين الأجناس داخلها. مقام واحد في الأسبوع، على الأوتار المفتوحة ثم على المواضع، يرتبها.", "الضبط وارتفاع الأوتار صارا أهم الآن. العود الذي بقي بلا عزف سنوات يحتاج عادةً أوتاراً جديدة وفحصاً لارتفاعها؛ والارتفاع العالي يُتعب اليد اليسرى في عشرين دقيقة ويُظنّ خطأً أنه فقدان مهارة.", "السماعي والتقسيم عملان مختلفان. السماعي يعلّمك الحفاظ على دورة إيقاعية؛ والتقسيم يعلّمك الانتقال بين الأجناس بلا نبض. والعائد يحتاج الأول عادةً لتثبيت اليد والثاني لتحرير الأذن، فكلاهما له مكان في الخطة.", "اعزف مع درجة ثابتة وسجّل مرة كل أسبوع. الدرجة الثابتة تحمل القرار وأنت تبحث عن المواضع، والتسجيل الأسبوعي يُظهر هل تتساوى الريشة، وهذا يصعب سماعه أثناء العزف.", "لدى محمد ناصر 10 سنوات من خبرة التدريس، منها سنوات في تدريس الموسيقى بمدارس دولية. اسأل عن المواعيد المتاحة وعن السعر الحالي عند الحجز."])
+ART["how-to-build-a-setlist"]=("How to Build a Set List", "كيف تبني قائمة أغانٍ لوصلة", "How to build a set list: keys, energy, rests and an order that works in a real room", "كيف تبني قائمة أغانٍ لوصلة: المقامات والطاقة والراحات وترتيب يعمل في القاعة", "A set list is not a list of your favourite songs. It is an order that keeps a voice healthy and a room listening, and it is decided by keys, by energy and by where the rests go.", "قائمة الأغاني ليست قائمة بأغانيك المفضلة. إنها ترتيب يحفظ الصوت ويُبقي القاعة منصتة، ويحدده المقام والطاقة ومواضع الراحة.", ["Start from the key, not the title. Write the key beside every song. Two songs in the same key next to each other sound like one long song, and a run of high keys tires the voice before the middle of the set.", "Open with something you could sing half asleep. The first song is a warm-up in public: comfortable, familiar, and in a key below your ceiling. The hardest song belongs at number three or four, not at number one.", "Plan the energy curve. Two or three songs up, one down, then up again. A set that stays loud has nowhere left to go, and a set that stays quiet loses the room; the contrast is what people remember.", "Put a rest where the voice needs it. A song in a lower key, an instrumental, or a spoken introduction buys three or four minutes of recovery without the audience noticing. Plan it before the voice asks for it.", "Keep the last two songs for what you can sing when tired. By the end of a set the voice is at its most used, so the closing songs should be comfortable and well known rather than the highest thing you can do.", "Time the set and then cut one song. A set that runs long loses its ending; rehearse the whole thing with a clock, then remove one song so there is room for a late start or a repeated chorus.", "Write it down and keep the version that worked. The list that survived a real room is worth more than a better one on paper, so note the keys, the order and the two songs you dropped."], ["ابدأ بالمقام لا بالعنوان. اكتب المقام بجانب كل أغنية. أغنيتان في المقام نفسه متتاليتان تبدوان أغنية طويلة واحدة، وتتابع مقامات عالية يُتعب الصوت قبل منتصف الوصلة.", "افتتح بشيء تستطيع غناءه وأنت نصف نائم. الأغنية الأولى تسخين أمام الناس: مريحة ومألوفة وفي مقام تحت سقفك. وأصعب أغنية مكانها الثالث أو الرابع لا الأول.", "خطّط منحنى الطاقة. أغنيتان أو ثلاث صاعدة، ثم واحدة هابطة، ثم صاعدة مرة أخرى. الوصلة التي تبقى عالية لا يبقى أمامها مكان، والتي تبقى هادئة تفقد القاعة؛ والتضاد هو ما يتذكره الناس.", "ضع راحة حيث يحتاجها الصوت. أغنية بمقام أخفض، أو مقطوعة، أو مقدمة كلامية، تشتري ثلاث أو أربع دقائق من الراحة دون أن يلاحظ الجمهور. خطّط لها قبل أن يطلبها الصوت.", "احفظ الأغنيتين الأخيرتين لما تستطيع غناءه وأنت متعب. في نهاية الوصلة يكون الصوت في أكثر حالاته استخداماً، فأغاني الختام ينبغي أن تكون مريحة ومألوفة لا أعلى ما تستطيعه.", "قِس الوصلة بالوقت ثم احذف أغنية. الوصلة التي تطول تفقد نهايتها؛ تدرّب على كل شيء بساعة، ثم احذف أغنية ليبقى متسع لبداية متأخرة أو كورس معاد.", "اكتبها واحفظ النسخة التي نجحت. القائمة التي صمدت في قاعة حقيقية أفضل من قائمة أجمل على الورق، فدوّن المقامات والترتيب والأغنيتين اللتين حذفتهما."])
+P["how-to-build-a-setlist"]=ART["how-to-build-a-setlist"]
+ART["how-to-deal-with-a-morning-voice"]=("How to Deal With a Morning Voice", "كيف تتعامل مع صوت الصباح", "How to deal with a morning voice: why it sits lower, a short warm-up, and when not to push it", "كيف تتعامل مع صوت الصباح: لماذا يكون أخفض، وتسخين قصير، ومتى لا تدفعه", "Almost every voice is lower and rougher in the first hour of the day. The vocal folds hold fluid overnight and the voice needs gentle use to come back, which is why a morning rehearsal is a different problem from an evening one.", "معظم الأصوات أخفض وأخشن في الساعة الأولى من اليوم. تحتفظ الطيات الصوتية بسوائل أثناء الليل ويحتاج الصوت استخداماً لطيفاً ليعود، ولهذا يكون تمرين الصباح مشكلة مختلفة عن تمرين المساء.", ["It is fluid, not damage. The voice sits lower in the morning because the folds are slightly swollen with fluid that drains as you use them. A voice that is a tone lower at eight and back to normal by eleven is behaving normally.", "Talk before you sing. Ten minutes of ordinary conversation, or reading aloud, does more for a morning voice than any exercise. Singing first thing, before the speaking voice has settled, is what makes the top feel unreliable.", "Use a gentle glide, not a scale. A soft hum sliding up and down, and a lip trill, move the voice without pressing it. Two or three minutes of that, then a slow arpeggio on a comfortable vowel, is enough to start.", "Do not test the top note in the first hour. If a high note is not there at nine in the morning, that tells you about the hour, not about your voice. Warm up, work in the middle, and test the top later if the session needs it.", "Water first, and no clearing the throat. Throat clearing bangs the folds together, which is the opposite of what a stiff morning voice needs; sip water and swallow instead, or hum to release it.", "For a morning performance, start earlier than you think. Give the voice about ninety minutes from waking to singing in public: talk, shower, warm up gently, and sing a few phrases of the actual song before the soundcheck rather than during it.", "A voice that is still rough at midday, or that has been like this for more than two weeks, is not a morning voice. It is worth seeing a doctor before the next rehearsal."], ["إنه سائل لا تلف. الصوت يكون أخفض صباحاً لأن الطيات متورمة قليلاً بسائل ينصرف مع الاستخدام. والصوت الأخفض بدرجة في الثامنة والعائد إلى طبيعته في الحادية عشرة يتصرف بشكل طبيعي.", "تحدّث قبل أن تغني. عشر دقائق من كلام عادي، أو القراءة بصوت مسموع، تفعل لصوت الصباح أكثر من أي تمرين. والغناء أول شيء، قبل أن يستقر صوت الكلام، هو ما يجعل الأعلى غير موثوق.", "استخدم انزلاقاً لطيفاً لا سلماً. دندنة خفيفة تصعد وتهبط، وطرقة شفاه، تحرّكان الصوت بلا ضغط. دقيقتان أو ثلاث من ذلك، ثم أربيجيو بطيء على مدّ مريح، تكفي للبداية.", "لا تختبر أعلى نغمة في الساعة الأولى. فإن لم تكن النغمة العالية موجودة في التاسعة صباحاً، فهذا يخبرك عن الساعة لا عن صوتك. سخّن واعمل في الوسط واختبر الأعلى لاحقاً إن احتاجت الجلسة ذلك.", "ماء أولاً، وبلا تنظيف للحلق. تنظيف الحلق يضرب الطيات إحداها بالأخرى، وهذا عكس ما يحتاجه صوت صباحي متيبس؛ ارتشف ماء وابتلع، أو دندن لتحريره.", "لأداء صباحي، ابدأ أبكر مما تظن. امنح الصوت نحو تسعين دقيقة من الاستيقاظ إلى الغناء أمام الناس: تحدّث، واستحم، وسخّن بلطف، وغنِّ عبارات من الأغنية نفسها قبل فحص الصوت لا خلاله.", "الصوت الذي يبقى أخشن في منتصف النهار، أو الذي كان كذلك أكثر من أسبوعين، ليس صوت صباح؛ ويستحق مراجعة طبيب قبل التمرين التالي."])
+P["how-to-deal-with-a-morning-voice"]=ART["how-to-deal-with-a-morning-voice"]
+_LB_SLUGS|={"oud-lessons-for-returning-players"}
+_REL108={
+"oud-lessons-for-returning-players":_rl([("oud-lessons-for-adults","Oud lessons for adults","دروس عود للبالغين"),("oud-for-beginners","Oud for beginners","العود للمبتدئين"),("how-to-tune-an-oud","How to tune an oud","كيف تضبط العود")]),
+"how-to-build-a-setlist":_rl([("singing-for-weddings-and-events","Singing for weddings and events","الغناء في الأعراس والمناسبات"),("how-to-sing-with-a-backing-track","How to sing with a backing track","كيف تغني مع تسجيل مصاحب"),("performance-preparation-for-singers","Performance preparation for singers","التحضير للأداء للمغنين")]),
+"how-to-deal-with-a-morning-voice":_rl([("how-to-warm-up-your-voice","How to warm up your voice","كيف تسخّن صوتك"),("vocal-health-tips-for-singers","Vocal health tips for singers","نصائح لصحة الصوت للمغنين"),("how-to-sing-with-a-cold","How to sing with a cold","كيف تغني وأنت مصاب بالزكام")]),
+}
+_XL108={
+"oud-lessons-for-adults":('oud-lessons-for-returning-players','Oud lessons for players returning to the oud','دروس عود للعائدين إلى العزف'),
+"oud-lessons-for-busy-adults":('oud-lessons-for-returning-players','Oud lessons for players returning to the oud','دروس عود للعائدين إلى العزف'),
+"how-to-tune-an-oud":('oud-lessons-for-returning-players','Oud lessons for players returning to the oud','دروس عود للعائدين إلى العزف'),
+"oud-practice-plan-maqam-and-taqsim":('oud-lessons-for-returning-players','Oud lessons for players returning to the oud','دروس عود للعائدين إلى العزف'),
+"singing-for-weddings-and-events":('how-to-build-a-setlist','How to build a set list','كيف تبني قائمة أغانٍ لوصلة'),
+"how-to-sing-with-a-backing-track":('how-to-build-a-setlist','How to build a set list','كيف تبني قائمة أغانٍ لوصلة'),
+"performance-preparation-for-singers":('how-to-build-a-setlist','How to build a set list','كيف تبني قائمة أغانٍ لوصلة'),
+"how-to-sing-in-a-band":('how-to-build-a-setlist','How to build a set list','كيف تبني قائمة أغانٍ لوصلة'),
+"how-to-warm-up-your-voice":('how-to-deal-with-a-morning-voice','How to deal with a morning voice','كيف تتعامل مع صوت الصباح'),
+"vocal-health-tips-for-singers":('how-to-deal-with-a-morning-voice','How to deal with a morning voice','كيف تتعامل مع صوت الصباح'),
+"how-to-sing-with-a-cold":('how-to-deal-with-a-morning-voice','How to deal with a morning voice','كيف تتعامل مع صوت الصباح'),
+"voice-care-for-singers":('how-to-deal-with-a-morning-voice','How to deal with a morning voice','كيف تتعامل مع صوت الصباح'),
+}
+_pw108=_HW2.write
+class _Cap108:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _link108(out,slug,en,ar,is_ar):
+    if slug+"/" in out:
+        return out
+    if is_ar:
+        _p=out.rfind("\u0635\u0641\u062d\u0627\u062a \u0630\u0627\u062a \u0635\u0644\u0629")
+    else:
+        _p=out.rfind("Related:")
+    if _p>0:
+        _i=out.find("</p>",_p)
+        if _i>0:
+            _x=(' \u00b7 <a href="/ar/%s/">%s</a>'%(slug,ar)) if is_ar else (' \u00b7 <a href="/%s/">%s</a>'%(slug,en))
+            return out[:_i]+_x+out[_i:]
+    _h=out.find("\u0627\u0642\u0631\u0623 \u0623\u064a\u0636\u0627\u064b") if is_ar else out.find("Related guides")
+    if _h<0: _h=out.find("Related guides")
+    if _h<0: _h=out.find("\u0627\u0642\u0631\u0623 \u0623\u064a\u0636\u0627\u064b")
+    if _h>0:
+        _u=out.find("</ul>",_h)
+        if _u>0:
+            _li=('<li><a href="https://mohavocalcoach.github.io/ar/%s/">%s</a></li>'%(slug,ar)) if is_ar else ('<li><a href="https://mohavocalcoach.github.io/%s/">%s</a></li>'%(slug,en))
+            return out[:_u]+_li+out[_u:]
+    return out
+def _write108(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw108(s,t)
+    cap=_Cap108(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw108(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    _has=("Related:" in out) or ("\u0635\u0641\u062d\u0627\u062a \u0630\u0627\u062a \u0635\u0644\u0629" in out)
+    if _s in _REL108 and not _has:
+        _en,_ar=_REL108[_s]
+        out=out.replace("</main>",(_ar if _a else _en)+"</main>",1)
+    elif _s in _XL108:
+        _slug,_en,_ar=_XL108[_s]
+        out=_link108(out,_slug,_en,_ar,_a)
+    if _s=="oud-lessons-for-returning-players":
+        import re as _re108
+        out=_re108.sub(r"From \$20 per hour internationally[^<]*", "Ask for the current rate when you book.", out)
+        out=out.replace('من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.', "اسأل عن السعر الحالي عند الحجز.")
+    return s.f.write(out)
+_HW2.write=_write108
+
+# --- Batch 108b: gen8.py is approaching the web-editor size limit; later batches go in gen9.py ---
+try:
+    exec(open("gen9.py",encoding="utf-8").read())
+except FileNotFoundError:
+    pass
