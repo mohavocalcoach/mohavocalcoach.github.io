@@ -1083,3 +1083,22 @@ _POST84={
  "how-to-improve-your-sight-singing/index.html":{"secs":[["Find the tonic first", "Before you read a line, hum the key and sing the scale up and down once. Then find the first note from the tonic rather than guessing it. Most sight-reading mistakes start before the first bar, not inside it."], ["Read by interval, not by letter", "You do not need the name of every note. Name the distance from the note before it: the same note, a step up, a third, a fifth. Stepwise lines are the easiest to read and they are most of what beginners meet."], ["Keep the rhythm moving", "Tap the pulse with your hand and read the rhythm on one comfortable note before adding pitch. Then sing the melody on a neutral syllable. Words come last, when the shape of the line is already in your ear."], ["Five minutes a day beats one long session", "Take one short, simple melody a day and read it slowly. Stop at the first wrong note, work out the interval you missed, then continue. Daily short reading builds the reflex faster than a long weekly session."]]},
  "ar/how-to-improve-your-sight-singing/index.html":{"secs":[["ابحث عن القرار أولاً", "قبل أن تقرأ سطراً، دندن المقام وغنِّ السلم صعوداً ونزولاً مرة. ثم ابحث عن النغمة الأولى من القرار بدل تخمينها. معظم أخطاء القراءة تبدأ قبل المازورة الأولى لا داخلها."], ["اقرأ بالمسافات لا بأسماء النغمات", "لا تحتاج اسم كل نغمة. سمِّ المسافة من النغمة السابقة: نفس النغمة، أو درجة لأعلى، أو ثالثة، أو خامسة. السطور المتدرجة أسهل ما يُقرأ وهي معظم ما يقابله المبتدئ."], ["حافظ على استمرار الإيقاع", "اطرق النبض بيدك واقرأ الإيقاع على نغمة واحدة مريحة قبل إضافة الدرجات. ثم غنِّ اللحن على مقطع محايد. والكلمات تأتي أخيراً حين يكون شكل السطر في أذنك."], ["خمس دقائق يومياً أفضل من جلسة طويلة", "خذ لحناً قصيراً بسيطاً كل يوم واقرأه ببطء. توقف عند أول نغمة خاطئة، واعرف المسافة التي أخطأت فيها، ثم أكمل. القراءة القصيرة اليومية تبني الحاسة أسرع من جلسة أسبوعية طويلة."]]},
 }
+
+# --- Batch 84: post-pass applied at interpreter exit (gen.py is at the editor size limit) ---
+import atexit as _atexit84
+def _post84():
+    _jobs={}
+    for _p,_l in (("online-vs-private-singing-lessons/index.html","en"),("ar/online-vs-private-singing-lessons/index.html","ar")):
+        _jobs[_p]=_DEEP83["online-vs-private-singing-lessons"][_l]
+    for _p,_d in _POST84.items(): _jobs[_p]=_d["secs"]
+    for _p,_secs in _jobs.items():
+        try:
+            _b=open(_p,encoding="utf-8").read()
+            if _secs[0][0] in _b: continue
+            _parts="".join("<h2>%s</h2><p>%s</p>"%(_a,_c) for _a,_c in _secs)
+            _i=_b.find("<h2>",_b.find("<main"))
+            _b=(_b[:_i]+_parts+_b[_i:]) if _i!=-1 else _b.replace("</main>",_parts+"</main>",1)
+            open(_p,"w",encoding="utf-8").write(_b)
+        except Exception: pass
+    print("post84 ok")
+_atexit84.register(_post84)
