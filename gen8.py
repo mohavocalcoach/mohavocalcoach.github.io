@@ -392,3 +392,36 @@ def _write100(s,t):
         out=out.replace('من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.', "اسأل عن السعر الحالي عند الحجز.")
     return s.f.write(out)
 _HW2.write=_write100
+
+# --- Batch 101 (2026-12-06): depth sections for the home-recording guide and the mawwal guide ---
+_POST101={
+ "how-to-record-your-singing-at-home/index.html":{"secs":[
+  ["Start with the phone you already have","A modern phone records well enough to show you pitch, timing and breath, which is what practice needs. A separate microphone and interface only become worth the money when you can already hear the difference between two takes on the phone, so record for a month before buying anything."],
+  ["Set the level before you sing","Sing the loudest line once, check the meter, and lower the input until the loudest note sits near the top without ever reaching it. A recording that clips cannot be fixed afterwards, and a recording that is too quiet can be turned up. Two minutes of setting the level saves a whole take."],
+  ["Keep the distance the same","The distance between mouth and microphone changes the tone more than the microphone does. Choose a hand's width, slightly to the side of the mouth, and mark it with a chair, a stand or a strip of tape on the floor so every take is recorded from the same place and can be compared."],
+  ["Record two takes, and label them honestly","Make one take you do not stop, and a second where you fix what went wrong. Name them so you can tell which is which. Most singers only keep the fixed one, and then cannot hear what the problem actually was a month later."],
+  ["Listen twice, in two different ways","Listen once on headphones with your eyes closed and no judgement, then once on a small speaker while following the lyric. Headphones show pitch and breath, a small speaker shows timing and whether the words are clear. Writing down two timestamps from each pass is enough."],
+  ["Build an archive you will actually use","One folder, one file name pattern with the date and the song, and nothing else in it. Recording the same eight bars on the first of every month for a year gives you twelve files that prove whether the practice is working, which no single take can show."]]},
+ "ar/how-to-record-your-singing-at-home/index.html":{"secs":[
+  ["ابدأ بالهاتف الذي تملكه","الهاتف الحديث يسجّل بما يكفي لإظهار الدرجة والإيقاع والنفس، وهذا ما يحتاجه التدريب. والميكروفون المنفصل وواجهة الصوت لا يستحقان التكلفة إلا حين تستطيع بالفعل سماع الفرق بين تسجيلين على الهاتف، فسجّل شهراً قبل أن تشتري شيئاً."],
+  ["اضبط المستوى قبل أن تغني","غنِّ أعلى سطر مرة واحدة، وانظر إلى المؤشر، واخفض الدخل حتى تقع أعلى نغمة قريباً من القمة دون أن تصلها. والتسجيل الذي يتشوّه لا يُصلح بعدها، والتسجيل الخافت يمكن رفعه. دقيقتان في ضبط المستوى توفّران تسجيلاً كاملاً."],
+  ["أبقِ المسافة ثابتة","المسافة بين الفم والميكروفون تغيّر لون الصوت أكثر من الميكروفون نفسه. اختر مسافة كف، وتميل قليلاً إلى جانب الفم، وعلّمها بكرسي أو حامل أو شريط لاصق على الأرض، حتى يُسجَّل كل أداء من الموضع نفسه ويمكن مقارنته."],
+  ["سجّل تسجيلين وسمِّهما بصدق","اعمل تسجيلاً لا تتوقف فيه، وثانياً تصلح فيه ما أخطأت. وسمِّهما بحيث تعرف أيهما أي. ومعظم المغنين يحتفظون بالمصلَّح وحده، ثم لا يستطيعون سماع المشكلة الحقيقية بعد شهر."],
+  ["استمع مرتين وبطريقتين مختلفتين","استمع مرة بسماعات وبعينين مغمضتين وبلا حكم، ثم مرة على سماعة صغيرة وأنت تتابع الكلمات. السماعات تُظهر الدرجة والنفس، والسماعة الصغيرة تُظهر الإيقاع وهل الكلمات واضحة. ويكفي أن تكتب وقتين من كل مرة."],
+  ["ابنِ أرشيفاً تستخدمه فعلاً","مجلد واحد، ونمط تسمية واحد فيه التاريخ واسم الأغنية، ولا شيء آخر. وتسجيل المازورات الثماني نفسها في أول كل شهر لمدة سنة يمنحك اثني عشر ملفاً تُثبت هل التدريب يعمل، وهذا ما لا يُظهره تسجيل واحد."]]},
+ "how-to-sing-a-mawwal/index.html":{"secs":[
+  ["Find a line worth repeating","A mawwal lives on one line of words, so the line has to carry weight: a sentence about loss, distance, longing or patience. Take a line from a mawwal you already know, or a line of poetry, and say it aloud as speech first. If it does not land when spoken, no ornament will rescue it."],
+  ["Let the words choose the maqam","Read the line and decide whether it feels heavy, hopeful or bitter, then pick the maqam that matches. Bayati and Saba carry weight, Rast and Nahawand are more neutral, Hijaz is bright and sharp. Singing the line in two maqamat, one after the other, is the fastest way to hear which one the words belong to."],
+  ["Say the line before you decorate it","Sing the first statement on the home note and the notes nearest it, with no ornament at all, and hold the last note until it stops feeling short. Only then decide where the first turn goes. A mawwal that starts decorated has nowhere left to travel."],
+  ["Three ornaments are enough","A turn at the end of the phrase, a slide into the note that carries the meaning, and a short descent that lands on the home note. Three, used in three different places, sound like a considered performance; ten used everywhere sound like an exercise."],
+  ["Hold the note longer than feels comfortable","The characteristic moment of a mawwal is a note held while the listener waits, and it is the part singers cut first when they are nervous. Practise holding the last note of the line for two breaths longer than you think is needed, with a drone underneath, and notice how the room changes."],
+  ["Practise with a drone and record every attempt","Without bars or a band, the tonic is what keeps the maqam steady, so keep a drone on the home note while practising. Record three attempts in a week and listen for which ornament you repeat by habit; the fourth attempt is where you replace it with something the words asked for."]]},
+ "ar/how-to-sing-a-mawwal/index.html":{"secs":[
+  ["اعثر على سطر يستحق التكرار","الموال يعيش على سطر واحد من الكلمات، فيجب أن يحمل السطر ثقلاً: جملة عن الفقد أو البعاد أو الشوق أو الصبر. خذ سطراً من موال تعرفه، أو سطراً من الشعر، وقله بصوت مسموع كلاماً أولاً. فإن لم يصل كلاماً فلن ينقذه أي زخرف."],
+  ["دع الكلمات تختار المقام","اقرأ السطر وحدد هل يبدو ثقيلاً أو راجياً أو مُرّاً، ثم اختر المقام الموافق. فالبياتي والصبا يحملان الثقل، والراست والنهاوند أقرب إلى الحياد، والحجاز مشرق حاد. وغناء السطر في مقامين، واحداً بعد الآخر، أسرع طريق لسماع أيهما تنتمي إليه الكلمات."],
+  ["قل السطر قبل أن تزخرفه","غنِّ القول الأول على القرار وعلى أقرب النغمات إليه، بلا أي زخرف، وأمسك النغمة الأخيرة حتى تتوقف عن أن تبدو قصيرة. وبعدها فقط قرر أين يقع أول لفّة. والموال الذي يبدأ مزخرفاً لا يبقى أمامه مكان يسافر إليه."],
+  ["ثلاث زخارف تكفي","لفّة في نهاية العبارة، وانزلاق إلى النغمة التي تحمل المعنى، ونزول قصير يستقر على القرار. ثلاثة في ثلاثة مواضع مختلفة تبدو أداءً مدروساً؛ وعشرة في كل مكان تبدو تمريناً."],
+  ["أمسك النغمة أطول مما يبدو مريحاً","لحظة الموال المميزة نغمة تُمسك والمستمع ينتظر، وهي أول ما يحذفه المغني حين يتوتر. تدرّب على إمساك النغمة الأخيرة في السطر نفسين أطول مما تظن لازماً، مع درجة ثابتة تحتها، ولاحظ كيف تتغير القاعة."],
+  ["تدرّب مع درجة ثابتة وسجّل كل محاولة","بلا مازورات ولا فرقة، القرار هو ما يثبّت المقام، فأبقِ درجة ثابتة على نغمة القرار أثناء التدريب. سجّل ثلاث محاولات في الأسبوع واستمع إلى أي زخرف تكرره بالعادة؛ والمحاولة الرابعة هي التي تستبدله بشيء طلبته الكلمات."]]},
+}
+_POST84.update(_POST101)
