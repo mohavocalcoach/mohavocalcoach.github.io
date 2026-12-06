@@ -440,16 +440,3 @@ try:
     im.save("og-card.png",optimize=True); print("og-card ok")
 except Exception as e: print("og-card skipped",e)
 open("404.html","w",encoding="utf-8").write(f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Page not found | {BRAND}</title><meta name="robots" content="noindex"><style>body{{font-family:system-ui,sans-serif;background:#12182b;color:#f3e6bf;text-align:center;padding:4rem 1rem}}a{{color:#c9a227}}</style></head><body><h1>Page not found / الصفحة غير موجودة</h1><p><a href="{BASE}/">Home</a> | <a href="{BASE}/online-lessons/">Lessons</a> | <a href="{BASE}/blog/">Guides</a> | <a href="{BASE}/ar/">العربية</a></p></body></html>')
-
-# --- Batch 83 post-pass: depth sections for the online-vs-private guide (runs after all pages are written) ---
-try:
-    for _pp,_ll in (("online-vs-private-singing-lessons/index.html","en"),("ar/online-vs-private-singing-lessons/index.html","ar")):
-        _b=open(_pp,encoding="utf-8").read()
-        _mk="What you need at home" if _ll=="en" else "ما تحتاجه في البيت"
-        if _mk in _b: continue
-        _parts="".join("<h2>%s</h2><p>%s</p>"%(_t,_x) for _t,_x in _DEEP83["online-vs-private-singing-lessons"][_ll])
-        _i=_b.find("<h2>",_b.find("<main"))
-        _b=(_b[:_i]+_parts+_b[_i:]) if _i!=-1 else _b.replace("</main>",_parts+"</main>",1)
-        open(_pp,"w",encoding="utf-8").write(_b)
-    print("depth83 ok")
-except Exception as _e: print("depth83 skipped",_e)
