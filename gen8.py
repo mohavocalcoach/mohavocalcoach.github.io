@@ -90,3 +90,36 @@ def _write94(s,t):
         out=out.replace('من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.', "اسأل عن السعر الحالي عند الحجز.")
     return s.f.write(out)
 _HW2.write=_write94
+
+# --- Batch 95 (2026-12-06): depth sections for the oud home-practice guide and the cracking-voice guide ---
+_POST95={
+ "how-to-practice-oud-at-home/index.html":{"secs":[
+  ["A twenty-minute session that fits a real day","Warm up two minutes on open strings, five on the right hand with one pattern, eight on one phrase of a maqam, and five playing something you enjoy. If a day is short, keep the warm-up and the phrase and drop the rest; a session that happens beats a session that is planned well."],
+  ["Keep the instrument where you can see it","An oud in a case in another room is an oud that gets played twice a week. A stand in the corner of the room you sit in, away from direct sun and away from a radiator, makes the difference between practice being a decision and being a habit."],
+  ["Practise the right hand on its own","Most of the oud's sound comes from the right hand, and it improves fastest when the left hand is not involved. Play one open string with an even stroke for two minutes, then double strokes, then a simple pattern, and listen for the pick hitting the string at the same angle every time."],
+  ["Slow enough to hear the maqam","Half speed is not a punishment. At a slow tempo you can hear whether the quarter tones land where they should, whether the note before a slide is steady, and whether the phrase has a shape. Speed hides all three, which is why a phrase played fast can sound finished and be wrong."],
+  ["Record one phrase a week","Use the phone, record the same phrase every week, and keep the files. The ear adapts to its own playing and stops noticing small improvements; a recording from four weeks ago is the only reliable measure of whether the practice is working."],
+  ["When the strings and the instrument need attention","Change strings when the tone goes dull or the oud will not hold tuning through a session, and change one course at a time. If a peg slips, seat it by pushing inwards while turning. Very dry air and sudden temperature changes move the wood, so keep the oud away from air conditioning and from a window in direct sun."]]},
+ "ar/how-to-practice-oud-at-home/index.html":{"secs":[
+  ["جلسة عشرين دقيقة تناسب يوماً حقيقياً","سخّن دقيقتين على الأوتار المفتوحة، وخمساً على اليد اليمنى بنمط واحد، وثمانياً على عبارة واحدة من مقام، وخمساً تعزف فيها شيئاً تحبه. وإن كان اليوم قصيراً فأبقِ التسخين والعبارة وأسقط الباقي؛ جلسة تحدث أفضل من جلسة مخططة بإتقان."],
+  ["أبقِ الآلة حيث تراها","العود في حقيبته في غرفة أخرى هو عود يُعزف مرتين في الأسبوع. حامل في زاوية الغرفة التي تجلس فيها، بعيداً عن الشمس المباشرة وعن المدفأة، يصنع الفرق بين تدريب يكون قراراً وتدريب يكون عادة."],
+  ["تدرّب على اليد اليمنى وحدها","معظم صوت العود يأتي من اليد اليمنى، وهي تتحسن أسرع حين لا تشارك اليد اليسرى. اعزف وتراً مفتوحاً واحداً بضربة متساوية دقيقتين، ثم ضربات مزدوجة، ثم نمطاً بسيطاً، واستمع هل تلمس الريشة الوتر بالزاوية نفسها كل مرة."],
+  ["ببطء يكفي لسماع المقام","نصف السرعة ليس عقاباً. في الإيقاع البطيء تسمع هل تقع أرباع النغمات حيث يجب، وهل النغمة قبل الانزلاق ثابتة، وهل للعبارة شكل. والسرعة تخفي الثلاثة، ولهذا قد تبدو عبارة تُعزف سريعاً منتهية وهي خاطئة."],
+  ["سجّل عبارة واحدة كل أسبوع","استخدم الهاتف، وسجّل العبارة نفسها كل أسبوع، واحتفظ بالملفات. الأذن تتعوّد على عزفها وتتوقف عن ملاحظة التحسن الصغير؛ وتسجيل من أربعة أسابيع مضت هو المقياس الموثوق الوحيد لهل يعمل التدريب."],
+  ["حين تحتاج الأوتار والآلة إلى عناية","غيّر الأوتار حين تصير النبرة باهتة أو حين لا يبقى العود مضبوطاً طول جلسة، وغيّر زوجاً واحداً في المرة. وإن انزلق مفتاح فثبّته بدفعه إلى الداخل أثناء الإدارة. والهواء الجاف جداً وتغيّر الحرارة المفاجئ يحرّكان الخشب، فأبعد العود عن التكييف وعن نافذة في الشمس المباشرة."]]},
+ "how-to-deal-with-a-cracking-voice-while-singing/index.html":{"secs":[
+  ["Find the exact note where it breaks","Sing a slow slide up on one vowel and stop at the note that cracks. Write it down. Most singers find the crack lives in a small zone of two or three notes, not across the whole range, and knowing where it is turns a vague problem into a practice target."],
+  ["What to practise on the two notes either side","Spend a week on the notes either side of the break, connected and quiet, before you try the break itself. When both sides are stable, sing across it slowly on a hum. The crack usually disappears as a side effect of the notes around it becoming reliable."],
+  ["Volume is the first thing to change","Almost every crack that appears on a high note in a song is a volume problem, not a range problem. Sing the same line at half volume and see whether the crack survives. If it does not, the fix is a plan for where to keep the volume down, not more pushing."],
+  ["The crack that only appears in performance","A voice that is smooth in practice and cracks on stage is telling you about breath, not about technique. Adrenaline raises the shoulders and shortens the breath, which changes the pressure under the note. Practise the phrase standing up, after a short run or a flight of stairs, to rehearse the state you will actually be in."],
+  ["What to do in the moment","If it cracks on stage, do not try to fix it with more air. Take the next phrase slightly quieter and slightly lower in effort, and let the voice settle before the next high note. Audiences hear a recovery far less than they hear a singer fighting the voice."],
+  ["When it is not a technique problem","A crack that comes with pain, with a voice that is hoarse the next morning, or with a loss of range that lasts more than two weeks is a reason to see a doctor before a singing teacher. Rest, water and sleep fix fatigue; they do not fix a voice that is injured."]]},
+ "ar/how-to-deal-with-a-cracking-voice-while-singing/index.html":{"secs":[
+  ["اعرف النغمة التي ينكسر عندها بالضبط","غنِّ انزلاقاً بطيئاً صاعداً على مدّ واحد وتوقف عند النغمة التي تنكسر. اكتبها. أغلب المغنين يجدون الكسرة في منطقة صغيرة من نغمتين أو ثلاث لا في المدى كله، ومعرفة موضعها تحوّل مشكلة غامضة إلى هدف تدريب."],
+  ["على ماذا تتدرّب في النغمتين حولها","اقضِ أسبوعاً على النغمتين حول الكسرة، موصولتين وبهدوء، قبل أن تجرب الكسرة نفسها. ومتى ثبت الجانبان، غنِّ عبر الكسرة ببطء على الطنين. والكسرة تختفي عادة نتيجةً لثبات النغمات حولها."],
+  ["الشدة أول ما تغيّره","كل كسرة تقريباً تظهر في نغمة عالية داخل أغنية هي مشكلة شدة لا مشكلة مدى. غنِّ السطر نفسه بنصف الشدة وانظر هل تبقى الكسرة. فإن لم تبق، فالحل خطة لخفض الشدة لا مزيد من الدفع."],
+  ["الكسرة التي تظهر في الأداء فقط","صوت سلس في التدريب وينكسر على المسرح يخبرك عن النفس لا عن التقنية. الأدرينالين يرفع الكتفين ويقصر النفس، وهذا يغيّر الضغط تحت النغمة. تدرّب على العبارة واقفاً، بعد جري قصير أو صعود سلالم، لتعيد تمثيل الحالة التي ستكون فيها."],
+  ["ما تفعله في اللحظة","إن انكسر الصوت على المسرح فلا تحاول إصلاحه بهواء أكثر. خذ العبارة التالية أخفض قليلاً في الشدة والمجهود، ودع الصوت يستقر قبل النغمة العالية التالية. والجمهور يسمع الاستعادة أقل بكثير من سماعه مغنياً يصارع صوته."],
+  ["حين لا تكون المشكلة تقنية","الكسرة التي تأتي مع ألم، أو مع صوت خشن في الصباح التالي، أو مع فقدان مدى يستمر أكثر من أسبوعين، سبب لزيارة طبيب قبل مدرّب غناء. الراحة والماء والنوم تصلح التعب، ولا تصلح صوتاً مصاباً."]]},
+}
+_POST84.update(_POST95)
