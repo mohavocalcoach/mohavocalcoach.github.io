@@ -613,3 +613,64 @@ def _write118(s,t):
             out=out[:_i]+_parts+out[_i:]
     return s.f.write(out)
 _HW2.write=_write118
+
+# --- Batch 119 (2026-12-07): depth sections for the Cairo drums-teacher page and the pop vocal coach page ---
+_DEEP119={
+"drums-teacher-cairo":{"en":[
+  ["What to buy before the first lesson","A pair of 5A sticks and a practice pad cover the first month, and a metronome app on the phone covers the rest. Earplugs are not optional once a kit is involved, because a rehearsal room is loud enough to do permanent damage. A kit can wait until there is somewhere to play it, and an electronic kit is the usual answer in a flat."],
+  ["Reading drum charts and learning songs by ear","Both are needed, and they are learned together. A chart gives the form: how many bars of verse, where the chorus starts, where the stop is. The ear gives the feel and the fills. A drummer who only reads plays the chart and misses the song; one who only plays by ear loses the place in an unfamiliar arrangement."],
+  ["What a drummer is actually for in a band","The job is time, then everything else. That means a backbeat the band can lean on, fills that announce the next section rather than decorate the current one, and an ending everyone lands on together. Drummers who fill every gap make the band sound unsure of where it is."],
+  ["Seat height, posture and the drummer's body","The seat is high enough that the hips sit above the knees, the back stays straight without being stiff, and the pedals are reached without stretching. Wrists stay loose and the stroke comes from the wrist and fingers rather than the shoulder. Most drumming injuries are posture and volume habits, not accidents."],
+  ["Playing along to real songs in the first month","A recorded song teaches feel better than a metronome, and most players can start within weeks if the tempo is slowed down. Learn the form first, count the sections, then play the simplest version of the groove and add one thing at a time. Playing a whole song roughly teaches more than playing one bar perfectly."],
+  ["Preparing for a first gig or a school concert","A first gig needs a set list with the tempo written next to each song, a count-in everyone agrees on, and a decision about which fills to drop when the nerves arrive. Simplify rather than risk: a plain groove played confidently holds a band together better than an ambitious one that falls apart."]],
+ "ar":[
+  ["ما تشتريه قبل الدرس الأول","طقم عصي 5A ووسادة تدريب يغطيان الشهر الأول، وتطبيق مترونوم على الهاتف يغطي الباقي. وسدادات الأذن ليست اختيارية حين يدخل الطقم في الصورة، لأن غرفة البروفة أعلى من أن تمر بلا أذى دائم. والطقم يمكن أن ينتظر حتى يوجد مكان للعزف، والطقم الإلكتروني هو الحل المعتاد في شقة."],
+  ["قراءة شارتات الدرامز وتعلم الأغاني بالأذن","الاثنان مطلوبان ويُتعلمان معاً. والشارت يعطي الشكل: كم باراً في المقطع، وأين يبدأ الكورس، وأين التوقف. والأذن تعطي الإحساس والتزويقات. والعازف الذي يقرأ فقط يعزف الشارت وتضيع منه الأغنية؛ والذي يعزف بالأذن فقط يفقد موضعه في توزيع غير مألوف."],
+  ["ما وظيفة عازف الدرامز فعلاً في الفرقة","الوظيفة الوقت أولاً ثم كل شيء بعده. أي ضربة خلفية تستند إليها الفرقة، وتزويقات تعلن المقطع التالي لا تزيّن الحالي، ونهاية يهبط عليها الجميع معاً. والعازفون الذين يملؤون كل فراغ يجعلون الفرقة تبدو غير واثقة من موضعها."],
+  ["ارتفاع الكرسي والوقفة وجسد العازف","الكرسي عالٍ بما يجعل الحوض أعلى من الركبتين، والظهر مستقيم دون تصلب، والدواسات تُنال بلا تمدد. والرسغان مرتاحان والضربة من الرسغ والأصابع لا من الكتف. ومعظم إصابات العازفين عادات وقفة وشدة لا حوادث."],
+  ["العزف مع أغانٍ حقيقية في الشهر الأول","الأغنية المسجلة تعلّم الإحساس أفضل من المترونوم، ومعظم العازفين يستطيعون البدء في أسابيع إن أُبطئت السرعة. تعلّم الشكل أولاً، وعدّ المقاطع، ثم اعزف أبسط صورة للجروف وأضف شيئاً واحداً في المرة. وعزف أغنية كاملة بشكل متوسط يعلم أكثر من عزف بار واحد بإتقان."],
+  ["الاستعداد لأول حفل أو حفل مدرسي","أول حفل يحتاج قائمة أغانٍ مكتوباً بجانبها السرعة، وعدّاً افتتاحياً يتفق عليه الجميع، وقراراً بأي التزويقات تُلغى حين يصل التوتر. بسّط بدل أن تخاطر: جروف بسيط يُعزف بثقة يحمل الفرقة أفضل من طموح يتفرط."]]},
+"pop-vocal-coach":{"en":[
+  ["The recorded voice and the live voice are two different jobs","A studio vocal is built from several takes, tuned, and heard on speakers at a volume the singer controls. A live vocal is one take in a room with a band and no second chance. Singers who practise only for the studio arrive at a gig with no stamina, and singers who only gig sound unrehearsed on a recording."],
+  ["Choosing the register for the chorus","The chorus is where a pop song lives, and where it sits decides whether the singer survives the third verse. A chorus in the mix can be sung eight times a night; a chorus shouted in the chest cannot. The lift at the end is a change of intensity, not necessarily a change of notes."],
+  ["Breath is part of the sound","Pop records keep the breath, and that is deliberate: it makes the voice sound close. Live, the same breath has to be planned, because a gasp in the middle of a phrase that worked on the record sounds like an accident in a room. Mark the breaths on the lyric sheet and keep them in the same place every time."],
+  ["Ad-libs belong at the end","An ad-lib is a reward for the listener, not a decoration for the first verse. The usual shape is plain through the first chorus, one small change in the second, and the freedom in the last chorus and the outro. Singers who ad-lib from the first line have nowhere left to go."],
+  ["Learning the song from the record, not the karaoke track","Karaoke versions are often in a different key, at a different tempo, with a different arrangement, and a singer who learns from one arrives at a lesson with the wrong map. Learn from the original recording, then transpose deliberately with the teacher if the key does not suit the voice."],
+  ["Pop in Arabic and pop in English are not the same habit","English pop rewards a conversational delivery and consonants that land on the beat; Arabic pop carries tarab phrasing, longer vowels and ornament that the listener expects. A singer who moves between them has to decide which habit is running the phrase, rather than mixing both by accident."]],
+ "ar":[
+  ["الصوت المسجل والصوت الحاضر وظيفتان مختلفتان","غناء الاستوديو يُبنى من عدة تسجيلات ويُضبط ويُسمع على سماعات بشدة يتحكم بها المغني. والغناء الحاضر تسجيل واحد في غرفة مع فرقة وبلا فرصة ثانية. والمغنون الذين يتدربون للاستوديو فقط يصلون إلى الحفل بلا تحمّل، والذين يغنون حفلات فقط يبدون غير مجهزين في التسجيل."],
+  ["اختيار المساحة للكورس","الكورس هو حيث تعيش أغنية البوب، وموضعه يحدد هل يصمد المغني حتى المقطع الثالث. فكورس في الميكس يُغنى ثماني مرات في الليلة؛ وكورس يُصرخ من الصدر لا. والصعود في النهاية تغيير في الشدة لا بالضرورة تغيير في النغمات."],
+  ["النفس جزء من الصوت","تسجيلات البوب تحتفظ بالنفس، وهذا مقصود: يجعل الصوت قريباً. وفي الحفل يجب تخطيط النفس نفسه، لأن شهقة في منتصف عبارة نجحت في التسجيل تبدو خطأً في غرفة. علّم الأنفاس في ورقة الكلمات وأبقها في الموضع نفسه كل مرة."],
+  ["الأدليب في النهاية","الأدليب مكافأة للمستمع لا زينة للمقطع الأول. والشكل المعتاد: بسيط في الكورس الأول، وتغيير صغير في الثاني، والحرية في الكورس الأخير والخاتمة. والمغنون الذين يرتجلون من أول سطر لا يبقى لهم مكان يذهبون إليه."],
+  ["تعلّم الأغنية من التسجيل الأصلي لا من الكاريوكي","نسخ الكاريوكي غالباً بمقام مختلف وسرعة مختلفة وتوزيع مختلف، ومن يتعلم منها يصل إلى الدرس بخريطة خاطئة. تعلّم من التسجيل الأصلي، ثم انقل المقام بقرار مع المدرّب إن لم يناسب صوتك."],
+  ["البوب بالعربية والبوب بالإنجليزية عادتان مختلفتان","البوب الإنجليزي يكافئ الأداء الحواري والحروف الساكنة التي تقع على الضربة؛ والبوب العربي يحمل صياغة الطرب والمدود الطويلة والزخرفة التي ينتظرها المستمع. ومن ينتقل بينهما عليه أن يقرر أي عادة تقود العبارة، لا أن يخلط الاثنين بالخطأ."]]},
+}
+_pw119=_HW2.write
+class _Cap119:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write119(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw119(s,t)
+    cap=_Cap119(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw119(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s in _DEEP119:
+        _secs=_DEEP119[_s]["ar" if _a else "en"]
+        if _secs and _secs[0][0] not in out:
+            _parts="".join("<h2>%s</h2><p>%s</p>"%(_h,_p) for _h,_p in _secs)
+            _i=out.find('<p class="cta"')
+            if _i<0: _i=out.find("</main>")
+            out=out[:_i]+_parts+out[_i:]
+    return s.f.write(out)
+_HW2.write=_write119
