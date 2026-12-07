@@ -913,3 +913,71 @@ def _write123(s,t):
             out=out[:_i]+_parts+out[_i:]
     return s.f.write(out)
 _HW2.write=_write123
+
+# --- Batch 124 (2026-12-07): depth edit on three thin guides ---
+_DEEP124={
+"how-to-build-a-setlist":{"en":[
+["Start from what the room asks for","A set list is not built in a room with good light; it is built for the room you will sing in. Ask the organiser three things before you choose a single song: how long the set is, whether there is a break, and whether there is a sound check. A forty-minute support slot and a two-hour wedding want different lists, and a list built for the wrong one fails no matter how good the songs are."],
+["Build in blocks, not one long list","Group the songs into three or four blocks of three or four songs. Each block has its own small arc: an opening song, one that lifts, one that settles. Blocks are also where the practical changes happen, so put the instrument change, the key change or the moment you speak at a block edge rather than in the middle of a run."],
+["The key map, and the two-song rule","Write the key next to every song and look at the page as a map. Two songs in the same key in a row sound like one song, and two high keys in a row spend the voice before the middle of the set. If a song only works a tone higher, ask whether it belongs in this set at all rather than pushing it on the night."],
+["Where the talking goes","A sentence between songs buys twenty seconds of recovery and covers the noise of a guitar being retuned. Keep it to one sentence about the song you are about to sing, not five about the room. Singers who talk too much lose the audience; singers who say nothing at all leave them waiting through every change."],
+["Rehearse the transitions, not only the songs","Most sets fall apart between songs, not inside them. Practise starting the next song cold, straight after applause, with no count-in from anyone. Then run the whole set once in order with a clock, and once starting from the hardest entry. If both runs hold, the list is ready."]],
+"ar":[
+["ابدأ مما تطلبه القاعة","قائمة الأغاني لا تُبنى في غرفة إنارتها جيدة، بل لما ستغنيه في القاعة. اسأل المنظّم ثلاثة أشياء قبل أن تختار أغنية واحدة: كم دقيقة المجموعة؟ وهل هناك استراحة؟ وهل هناك فحص صوت قبلها؟ مجموعة قصيرة في حفل تأسيسي وحفل زفاف من ساعتين يريدان قائمتين مختلفتين، والقائمة المبنية للقاعة الخطأ تفشل مهما كانت الأغاني جيدة."],
+["ابنِ مجموعات لا قائمة واحدة طويلة","قسّم الأغاني إلى ثلاث أو أربع مجموعات، في كل منها ثلاث أو أربع أغانٍ. ولكل مجموعة قوسها الصغير: أغنية افتتاح، وأخرى ترفع، وأخرى تهدأ. والمجموعات هي أيضاً مواضع التغيير العملي، فضع تغيير الآلة أو تغيير المقام أو لحظة الكلام عند حدّ مجموعة لا في وسط وصلة متصلة."],
+["خريطة المقامات وقاعدة الأغنيتين","اكتب المقام بجانب كل أغنية وانظر إلى الصفحة كخريطة. أغنيتان بالمقام نفسه على التوالي تبدوان أغنية واحدة طويلة، ومقامان عاليان على التوالي يستهلكان الصوت قبل منتصف المجموعة. وإن كانت أغنية لا تعمل إلا بدرجة أعلى، فاسأل هل مكانها في هذه المجموعة أصلاً بدل أن تدفعها في الليلة."],
+["أين يقع الكلام","جملة واحدة بين الأغاني تشتري عشرين ثانية من الراحة وتغطي صوت ضبط الجيتار. اجعلها جملة واحدة عن الأغنية التي ستغنيها، لا خمساً عن القاعة. ومن يتكلم كثيراً يفقد الجمهور، ومن لا يقول شيئاً يتركه ينتظر في كل تغيير."],
+["تدرّب على الانتقالات لا على الأغاني وحدها","معظم المجموعات تتفكك بين الأغاني لا داخلها. تدرّب على بدء الأغنية التالية بارداً، بعد التصفيق مباشرة، بلا عدٍّ من أحد. ثم نفّذ المجموعة كاملة مرة بالترتيب مع ساعة، ومرة أخرى تبدأ من أصعب مدخل فيها. فإن صمد التنفيذان فالقائمة جاهزة."]]},
+"how-to-count-in-and-start-a-song":{"en":[
+["Counting when someone else starts","If the band, the pianist or the backing track leads, your job is not to count out loud but to know which bar you enter. Count silently with the music and mark the bar number in the lyric. Singers who wait for a signal they never agreed on are the ones who come in late."],
+["Pickups, and songs that start before the first bar","Many melodies begin on the last beat or two before the bar line. Count the full bar anyway and let the pickup fall where it falls: one, two, three, four, and the phrase starts on the fourth. Practise the count with the pickup out loud until the entry stops feeling early."],
+["A tempo you can trust","Nerves push the count faster, which is why a count-in taken from the breath is usually too quick. Tap the pulse on your chest or thigh for a bar before you count, and check it against a metronome in rehearsal so you know what the right speed feels like in the body rather than on paper."],
+["When the count-in goes wrong","If the tempo comes out wrong or someone misses the entry, keep the pulse going and fix it on the next bar line instead of stopping. A restart costs the room's attention and is harder to recover from than a bar that arrived slightly early. Nod the new tempo and carry on."],
+["Practising entries with a metronome","Set the metronome, sing only the first line, and stop. Do it five times at the same tempo, then five times ten per cent slower, then five faster. Entries fail under pressure because they were never practised on their own; five clean starts in a row are worth more than a full run-through."]],
+"ar":[
+["العدّ حين يبدأ غيرك","إن كانت الفرقة أو عازف البيانو أو التسجيل المرافق هو من يبدأ، فمهمتك ليست العدّ بصوت عالٍ بل معرفة المازورة التي تدخل فيها. عُدّ في سرّك مع الموسيقى واكتب رقم المازورة في كلمات الأغنية. ومن ينتظر إشارة لم يُتفق عليها هو من يدخل متأخراً."],
+["المقدمات والأغاني التي تبدأ قبل المازورة الأولى","كثير من الألحان يبدأ على الضربة الأخيرة أو الضربتين قبل خط المازورة. عُدّ المازورة كاملة على أي حال ودع المقدمة تقع حيث تقع: واحد، اثنان، ثلاثة، أربعة، وتبدأ الجملة على الرابعة. تدرّب على العدّ مع المقدمة بصوت مسموع حتى يتوقف المدخل عن أن يبدو مبكراً."],
+["إيقاع تثق به","التوتر يدفع العدّ أسرع، ولهذا يكون العدّ المأخوذ من النفَس عادة أسرع من اللازم. اقرع النبض على صدرك أو فخذك مازورة قبل أن تعدّ، وقارنه بالمترونوم في التدريب حتى تعرف كيف يبدو السرعة الصحيحة في الجسم لا على الورق."],
+["حين يفسد العدّ","إن خرج الإيقاع خاطئاً أو فات أحدهم المدخل، فأبقِ النبض مستمراً وأصلح الأمر عند خط المازورة التالي بدل أن تتوقف. إعادة البدء تكلّفك انتباه القاعة ويصعب تعويضها أكثر من مازورة جاءت مبكرة قليلاً. أومئ بالإيقاع الجديد وامضِ."],
+["تدريب المداخل مع المترونوم","اضبط المترونوم وغنِّ السطر الأول فقط ثم توقف. افعلها خمس مرات بالإيقاع نفسه، ثم خمساً أبطأ بعشرة في المئة، ثم خمساً أسرع. المداخل تفشل تحت الضغط لأنها لم تُتدرَّب وحدها قط؛ خمس بدايات نظيفة متتالية أنفع من تنفيذ كامل مرة واحدة."]]},
+"how-to-deal-with-a-morning-voice":{"en":[
+["Why the morning voice sits lower","Overnight the vocal folds collect fluid, and the voice sits a tone or two lower until that fluid moves. Dry air from air conditioning, sleeping with the mouth open and a late heavy meal all make it more noticeable. None of that is damage, and treating it as damage is what makes singers push a voice that only needed ten minutes."],
+["A ten-minute routine, in order","Drink water first, then talk for a few minutes, then hum gently up and down, then a lip trill, then a slow arpeggio on a comfortable vowel, then one phrase of the song you are going to sing. The order matters: the speaking voice settles the folds before any singing asks them to work."],
+["Early rehearsals and morning performances","For anything before noon, wake earlier than you think you need to. Ninety minutes from waking to singing gives the voice time to arrive, and it lets you keep the first songs low and save the top of the range for later in the set rather than testing it at nine in the morning."],
+["What makes it worse","A late meal, alcohol the night before, a dry room, and shouting over noise all leave the voice stiffer in the morning. So does clearing the throat, which bangs the folds together; sip water and swallow instead. If a morning voice is normal for you, the night before is where it is decided."],
+["When it is not a morning voice","A voice that is still rough at midday, or that has stayed rough for more than two weeks, is not the ordinary morning voice. See a doctor, and do the same if speaking hurts, if the voice disappears, or if breathing feels difficult. Those are questions for a doctor, not for a warm-up."]],
+"ar":[
+["لماذا يكون صوت الصباح أخفض","خلال الليل تتجمع سوائل على الطيات الصوتية، فيجلس الصوت درجة أو درجتين أخفض حتى تتحرك تلك السوائل. والهواء الجاف من التكييف، والنوم بفم مفتوح، ووجبة ثقيلة متأخرة، كلها تجعل ذلك أوضح. ولا شيء من هذا تلف، والتعامل معه كأنه تلف هو ما يدفع المغني إلى الضغط على صوت لم يكن يحتاج إلا عشر دقائق."],
+["روتين عشر دقائق بالترتيب","اشرب الماء أولاً، ثم تحدث بضع دقائق، ثم همهم بهدوء صعوداً وهبوطاً، ثم أطلق شفتيك (lip trill)، ثم أرجحة بطيئة على حرف مريح، ثم جملة واحدة من الأغنية التي ستغنيها. والترتيب مهم: صوت الكلام يهدّئ الطيات قبل أن يطلب منها الغناء أن تعمل."],
+["التدريبات والحفلات الصباحية","لأي شيء قبل الظهر، استيقظ أبكر مما تظن أنك تحتاج. تسعون دقيقة من الاستيقاظ إلى الغناء تعطي الصوت وقتاً ليصل، وتتيح لك أن تبقي الأغاني الأولى منخفضة وتدّخر أعلى المساحة لما بعد منتصف المجموعة بدل أن تختبرها في التاسعة صباحاً."],
+["ما يزيده سوءاً","الوجبة المتأخرة، والكحول في الليلة السابقة، والغرفة الجافة، والصراخ فوق الضجيج، كلها تترك الصوت أكثر تيبساً في الصباح. وكذلك تنخيع الحلق، لأنه يضرب الطيات بعضها ببعض؛ ارتشف الماء وازدرع بدلاً منه. وإن كان صوت الصباح أمراً معتاداً عندك، فالليلة السابقة هي حيث يُحسم."],
+["حين لا يكون صوت الصباح صوت صباح","الصوت الذي يبقى خشنًا في منتصف النهار، أو الذي بقي خشناً أكثر من أسبوعين، ليس صوت الصباح المعتاد. راجع طبيباً، وافعل الشيء نفسه إن كان الكلام مؤلماً، أو غاب الصوت، أو صعُب التنفس. هذه أسئلة للطبيب لا لتمرين تسخين."]]}}
+_pw124=_HW2.write
+class _Cap124:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write124(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw124(s,t)
+    cap=_Cap124(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw124(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s in _DEEP124:
+        _secs=_DEEP124[_s]["ar" if _a else "en"]
+        if _secs and _secs[0][0] not in out:
+            _parts="".join("<h2>%s</h2><p>%s</p>"%(_h,_p) for _h,_p in _secs)
+            _i=out.find('<p class="cta"')
+            if _i<0: _i=out.find("</main>")
+            out=out[:_i]+_parts+out[_i:]
+    return s.f.write(out)
+_HW2.write=_write124
