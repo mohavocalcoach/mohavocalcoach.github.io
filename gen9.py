@@ -491,3 +491,64 @@ def _write116(s,t):
             out=out[:_i]+_parts+out[_i:]
     return s.f.write(out)
 _HW2.write=_write116
+
+# --- Batch 117 (2026-12-07): depth sections for the Cairo oud-teacher page and the musical-theatre vocal-coach page ---
+_DEEP117={
+"oud-teacher-cairo":{"en":[
+  ["The oud has no frets: how the left hand finds the note","Nothing on the neck tells the finger where to stop, so the note is found by ear and then checked against a drone or an open string. Small paper markers help for the first weeks and should come off, because a student who reads the markers never learns to hear the position. The check is simple: play the note, sing it, play it again."],
+  ["Holding the risha and the first strokes","The risha sits between the thumb and the side of the index finger, with only a few millimetres showing. The movement comes from the wrist, not the elbow, and the first exercises are all down strokes on one string, slowly, until the sound is even. Speed added before evenness is the most common thing that has to be undone later."],
+  ["Moving up the neck: positions and the thumb","The thumb stays behind the neck and slides as the hand moves, so the fingers keep the same curve in every position. Students check intonation by playing the same note on two strings and listening for the beat between them. Moving up the neck is easier than most beginners expect, and playing in tune up there is harder."],
+  ["Building a taqsim from two bars","A taqsim is not a free improvisation with no shape. Start low, state a short phrase, repeat it with one change, rest on the tonic, then climb and let the phrases get longer. Playing two bars well and varying them teaches more than ten minutes of wandering, and the rests are part of the music."],
+  ["Playing with a singer","An oud player with a singer leaves space: the voice carries the melody, and the oud answers at the ends of phrases rather than competing with them. That means playing more quietly than feels natural, watching where the singer breathes, and knowing the melody well enough to follow a singer who phrases it differently on the night."],
+  ["What six months of oud lessons looks like for an adult beginner","The first month is holding the instrument, the risha and the tuning; the second adds simple melodies by ear. By six months a student usually has two or three maqamat they can hear and use, a short taqsim of their own, and one song they can play with a recording. Adults move faster than children at the start because they can direct their own practice."]],
+ "ar":[
+  ["العود بلا دساتير: كيف تجد اليد اليسرى النغمة","لا شيء على الرقبة يخبر الإصبع أين يتوقف، فالنغمة تُوجد بالأذن ثم تُفحص مقابل درون أو وتر مفتوح. والعلامات الورقية الصغيرة تساعد في الأسابيع الأولى ويجب أن تُزال، لأن الطالب الذي يقرأ العلامات لا يتعلم سماع الموضع. والفحص بسيط: اعزف النغمة، وغنِّها، واعزفها مرة أخرى."],
+  ["مسك الريشة وأول الضربات","الريشة تجلس بين الإبهام وجانب السبابة، ولا يظهر منها إلا ملليمترات قليلة. والحركة من الرسغ لا من المرفق، والتمارين الأولى كلها ضربات لأسفل على وتر واحد، ببطء، حتى يتساوى الصوت. والسرعة المضافة قبل التساوي أكثر ما يُضطر الطالب إلى إلغائه لاحقاً."],
+  ["الصعود على الرقبة: المواضع والإبهام","يبقى الإبهام خلف الرقبة وينزلق مع حركة اليد، فتحافظ الأصابع على انحنائها في كل موضع. ويفحص الطالب الضبط بعزف النغمة نفسها على وترين والاستماع إلى التضارب بينهما. والصعود على الرقبة أسهل مما يتوقع معظم المبتدئين، والضبط في الأعلى أصعب."],
+  ["بناء تقاسيم من مازورتين","التقسيم ليس ارتجالاً حراً بلا شكل. ابدأ منخفضاً، وقل عبارة قصيرة، وأعدها بتغيير واحد، واسترح على الأصل، ثم اصعد ودع العبارات تطول. وعزف مازورتين جيداً وتنويعهما يعلم أكثر من عشر دقائق من التيه، والسكتات جزء من الموسيقى."],
+  ["العزف مع مغنٍّ","عازف العود مع مغنٍّ يترك المساحة: الصوت يحمل اللحن، والعود يجيب في نهايات العبارات لا ينافسها. وهذا يعني العزف بهدوء أكثر مما يبدو طبيعياً، ومراقبة أين يتنفس المغني، ومعرفة اللحن بما يكفي لمتابعة من يصوغه بطريقة مختلفة في الليلة نفسها."],
+  ["كيف تبدو ستة أشهر من دروس العود للبالغ المبتدئ","الشهر الأول مسك الآلة والريشة والضبط؛ والثاني يضيف ألحاناً بسيطة بالأذن. وبعد ستة أشهر يكون للطالب عادةً مقامان أو ثلاثة يسمعها ويستخدمها، وتقسيم قصير من صنعه، وأغنية واحدة يعزفها مع تسجيل. والبالغ يتقدم أسرع من الطفل في البداية لأنه يستطيع توجيه تدريبه بنفسه."]]},
+"musical-theatre-vocal-coach":{"en":[
+  ["What musical-theatre singing asks for that pop does not","A pop singer can stay in one dynamic for a whole song; a musical-theatre song usually has to carry a scene, which means clear diction at speed, a controlled mix that can move up and down within a phrase, and a belt that only arrives when the story needs it. The technique is the same voice, used with much less margin."],
+  ["The thirty-two-bar cut and the sixteen-bar cut","Auditions almost never hear a whole song. A cut is chosen so that it starts in the middle of the story, shows two contrasting things, and ends on a button that gives the panel a reason to look up. Cutting well is a skill in itself, and it is usually done with a teacher who knows what the panel is listening for."],
+  ["Acting the song: who you are singing to","Every musical-theatre song is addressed to someone: a person in the room, someone absent, or the audience. Deciding that before the first note changes the breathing, the eye line and where the phrase lands. Students who sing the song beautifully and cannot answer that question usually do not get the callback."],
+  ["Diction in English when it is not your first language","Non-native singers lose consonants at speed before they lose vowels. The practical work is the final consonant of each word, the stress inside the line, and one accent decision made early and kept: a mixed accent reads as uncertain, and a consistent one reads as a choice."],
+  ["Stamina for a show week","Eight shows a week is a different job from one concert. The warm-up happens before every show rather than once, the loudest song is marked in rehearsal, and the recovery days are protected. Singers who treat a show week like a series of auditions lose the voice by Thursday."],
+  ["Singing while moving","Choreography takes the breath the song needs, so the breath has to be planned around the movement rather than in the phrase. Mark the steps while singing slowly, find where the breath fits, then add speed. A performer who can sing the song standing still and not while walking has practised the wrong thing."]],
+ "ar":[
+  ["ما يطلبه غناء المسرح الغنائي ولا يطلبه البوب","مغني البوب يستطيع البقاء على شدة واحدة في الأغنية كلها؛ وأغنية المسرح الغنائي عليها عادةً أن تحمل مشهداً، أي نطقاً واضحاً في السرعة، وميكساً مضبوطاً يصعد ويهبط داخل العبارة، وبيلت لا يأتي إلا حين يحتاجه الحدث. والتقنية هي الصوت نفسه، لكن بهامش أقل بكثير."],
+  ["المقطع المختصر: اثنان وثلاثون باراً أو ستة عشر","الاختبارات لا تسمع أغنية كاملة تقريباً أبداً. والمقطع يُختار ليبدأ في منتصف الحكاية، ويُظهر شيئين متضادين، وينتهي بنهاية تعطي اللجنة سبباً للنظر. وقطع المقطع مهارة في نفسه، ويُنجز عادةً مع مدرّب يعرف ما تسمعه اللجنة."],
+  ["تمثيل الأغنية: لمن تغني","كل أغنية في المسرح الغنائي موجهة إلى أحد: شخص في الغرفة، أو شخص غائب، أو الجمهور. وتحديد ذلك قبل النغمة الأولى يغيّر التنفس وخط النظر وموضع انتهاء العبارة. والطالب الذي يغني الأغنية بجمال ولا يستطيع الإجابة عن هذا السؤال لا يصل عادةً إلى الاختبار الثاني."],
+  ["النطق بالإنجليزية حين لا تكون لغتك الأولى","غير الناطقين يفقدون الحروف الساكنة في السرعة قبل أن يفقدوا الحركات. والعمل العملي هو الحرف الأخير في كل كلمة، والتشديد داخل السطر، وقرار واحد في اللهجة يُتخذ مبكراً ويُحافظ عليه: اللهجة المختلطة تُقرأ تردداً، والمتسقة تُقرأ اختياراً."],
+  ["التحمل في أسبوع عروض","ثمانية عروض في الأسبوع عمل مختلف عن حفل واحد. والتسخين قبل كل عرض لا مرة واحدة، وأعلى أغنية تُعلَّم بالتحفّظ في البروفة، وأيام الراحة تُحمى. والمغنون الذين يتعاملون مع أسبوع العروض كسلسلة اختبارات يفقدون الصوت يوم الخميس."],
+  ["الغناء مع الحركة","الكوريغرافيا تأخذ النفس الذي تحتاجه الأغنية، فيجب تخطيط النفس حول الحركة لا داخل العبارة فقط. علّم الخطوات وأنت تغني ببطء، وابحث عن موضع النفس، ثم أضف السرعة. والفنان الذي يستطيع غناء الأغنية واقفاً ولا يستطيعها وهو يمشي تدرّب على الشيء الخطأ."]]},
+}
+_pw117=_HW2.write
+class _Cap117:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write117(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw117(s,t)
+    cap=_Cap117(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw117(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s in _DEEP117:
+        _secs=_DEEP117[_s]["ar" if _a else "en"]
+        if _secs and _secs[0][0] not in out:
+            _parts="".join("<h2>%s</h2><p>%s</p>"%(_h,_p) for _h,_p in _secs)
+            _i=out.find('<p class="cta"')
+            if _i<0: _i=out.find("</main>")
+            out=out[:_i]+_parts+out[_i:]
+    return s.f.write(out)
+_HW2.write=_write117
