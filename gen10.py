@@ -647,3 +647,72 @@ def _write139(s,t):
         out=_link139(out,_slug,_en,_ar,_a)
     return s.f.write(out)
 _HW2.write=_write139
+
+# --- Batch 140 (2026-12-07): depth edits on /vocal-coach-for-auditions/, /singing-lessons-for-beginners/, /how-to-prepare-for-a-singing-competition/ ---
+_DEEP140={
+"vocal-coach-for-auditions":{"en":[
+["What an audition actually tests","An audition is not a test of who sings best in the abstract. It asks one question: can this person do this job, in this room, on this day, with these people. That is why the strongest voice in the waiting area does not always get the part, and why the preparation that matters is choices rather than scales: the right cut, the right key, a start that lands in the first five seconds, and a person the panel can imagine working with for six weeks."],
+["Choose the cut, not the song","Most auditions give you sixteen or thirty-two bars. Pick the bars that show what the voice does, which is almost never the opening verse, and start where the character and the range are already visible. Avoid cuts that need a long build before they mean anything, and avoid ending on a note you can only reach on a good day. Bring a second, contrasting cut prepared to the same standard, because panels ask for it more often than singers expect."],
+["Read the brief before you read the song list","The brief tells you the range, the style, the language, whether they want belt or legit, whether it is live or a self-tape, and how long you have. A beautifully sung piece that ignores the brief reads as a singer who did not read the email. If the brief asks for a pop song in Arabic, a classical aria in perfect Italian answers a different question. Answering the brief is not a compromise; it is the skill being tested."],
+["Prepare the accompaniment, not only your line","Know your key and be able to state it plainly, have a chart in the format the panel expects, and have a backing track you have actually rehearsed with rather than one you found an hour before. If a pianist takes it slower than your recording, the singer who can follow is the one who looks professional. Practise the song at two tempos and in a key a tone lower than your favourite, so a change in the room is an adjustment rather than a collapse."],
+["What to do in the room","Say your name and the piece clearly, breathe, and start when you are ready rather than when the silence becomes uncomfortable. If you make a mistake, keep going: stopping and restarting costs more than the wrong note did. If the panel gives you a note and asks you to try again, take the note exactly as given, without explaining why you did it the other way, because that exchange is the part of the audition that is really about working together."]],
+"ar":[
+["ما تختبره التجربة فعلاً","التجربة ليست اختباراً لمن يغني أفضل في المطلق. إنها تطرح سؤالاً واحداً: هل يستطيع هذا الشخص أداء هذا العمل، في هذه القاعة، في هذا اليوم، مع هؤلاء الناس. ولهذا لا يحصل صاحب الصوت الأقوى في غرفة الانتظار على الدور دائماً، ولهذا يكون التحضير المفيد اختيارات لا سلالم صوتية: المقطع الصحيح، والمقام الصحيح، وبداية تصل في الخمس ثوانٍ الأولى، وشخص يستطيع اللجنة تخيّل العمل معه ستة أسابيع."],
+["اختر المقطع لا الأغنية","معظم التجارب تعطيك ستة عشر أو اثنين وثلاثين مازورة. اختر المازورات التي تُظهر ما يفعله الصوت، وهي ليست الكوبليه الافتتاحي غالباً، وابدأ حيث تكون الشخصية والمساحة ظاهرتين بالفعل. وتجنب المقاطع التي تحتاج بناءً طويلاً قبل أن تعني شيئاً، وتجنب الانتهاء على درجة لا تصلها إلا في يوم جيد. واحضر مقطعاً ثانياً مختلفاً محضّراً بالمستوى نفسه، لأن اللجان تطلبه أكثر مما يتوقع المغنيون."],
+["اقرأ التعليمات قبل قائمة الأغاني","التعليمات تخبرك بالمساحة والأسلوب واللغة، وهل يريدون صوتاً قوياً أو أوبرالياً، وهل التجربة مباشرة أم تسجيل ذاتي، وكم لديك من الوقت. والقطعة المغناة بجمال والتي تتجاهل التعليمات تُقرأ كمغنٍّ لم يقرأ الرسالة. وإن طلبت التعليمات أغنية بوب بالعربية، فالأغنية الكلاسيكية بالإيطالية تجيب عن سؤال آخر. وطاعة التعليمات ليست تنازلاً؛ إنها المهارة التي تُختبر."],
+["حضّر المصاحبة لا خطك فقط","اعرف مقامك وكن قادراً على قوله بوضوح، واحضر النوتة بالشكل الذي تتوقعه اللجنة، واحضر تسجيلاً مصاحباً تدربت عليه فعلاً لا واحداً وجدته قبل ساعة. وإن أخذ العازف إيقاعاً أبطأ من تسجيلك، فالمغني الذي يستطيع المتابعة هو من يبدو محترفاً. تدرّب على الأغنية بإيقاعين وبمقام أخفض بدرجة من المفضل عندك، حتى يكون التغيير في القاعة تعديلاً لا انهياراً."],
+["ما تفعله في القاعة","قل اسمك والقطعة بوضوح، وتنفس، وابدأ حين تكون جاهزاً لا حين يصبح الصمت محرجاً. وإن أخطأت، أكمل: التوقف وإعادة البداية يكلفان أكثر من النغمة الخاطئة. وإن أعطتك اللجنة ملاحظة وطلبت إعادة المحاولة، خذ الملاحظة كما هي دون أن تشرح لماذا فعلت العكس، لأن هذا التبادل هو الجزء من التجربة الذي يتعلق فعلاً بالعمل معاً."]]},
+"singing-lessons-for-beginners":{"en":[
+["What the first lesson actually contains","A first lesson with a complete beginner is not an audition and it is not a lecture. It is a short conversation about what you want to sing and why, then hearing you sing something you already know, then one or two things to work on that you can feel before you leave. You should come out knowing what to practise and what it is supposed to sound like, not with a list of everything wrong with your voice."],
+["You do not have to sing well to start","The reason most adults wait years is the belief that lessons are for people who already sing. It is the other way round: beginners are the ordinary case, and a teacher who only enjoys polished students is not the teacher for a first lesson. Being unable to match a pitch yet is a starting point, not a verdict, and it is one of the fastest things to change with a few weeks of short practice."],
+["What to bring and what to prepare","Bring one song you like and can sing some of, water at room temperature, and nothing else. You do not need to warm up before the lesson, learn theory first, or prepare an explanation of your voice. For online lessons, a phone or laptop with a camera, headphones if you have them, and a room where you can hear yourself are enough; the rest is the teacher's problem to solve."],
+["How fast a beginner moves","The first month is mostly listening and breath: hearing yourself while you sing, matching a note on purpose, and holding a phrase without the throat closing. Songs come quickly after that, and most beginners are singing a simple song end to end within six to eight weeks of weekly lessons with practice in between. Nobody moves at the same speed, and comparing your second month with someone else's second year is the fastest way to quit."],
+["Practising between lessons as a beginner","Ten to fifteen minutes, most days, with one goal per session, is more useful than an hour at the weekend. Warm up for three minutes, work on the one thing from the lesson, then sing something you enjoy as a reward rather than a test. Record thirty seconds once a week and keep the files: beginners hear progress badly in the moment and clearly over a month."]],
+"ar":[
+["ما يحتويه الدرس الأول فعلاً","الدرس الأول مع مبتدئ تماماً ليس اختباراً ولا محاضرة. إنه حديث قصير عما تريد غناءه ولماذا، ثم سماعك تغني شيئاً تعرفه بالفعل، ثم شيء أو شيئان للعمل عليهما تستطيع الإحساس بهما قبل أن تخرج. ويجب أن تخرج عارفاً ما ستتدرب عليه وكيف يجب أن يبدو صوته، لا بقائمة بكل ما هو خطأ في صوتك."],
+["لا يلزمك أن تغني جيداً لتبدأ","سبب انتظار معظم الكبار سنوات هو الاعتقاد أن الدروس لمن يغنون بالفعل. والواقع عكس ذلك: المبتدئون هم الحالة العادية، والمدرّب الذي يستمتع فقط بالطلاب المصقولين ليس مدرّب الدرس الأول. وعدم القدرة على مجاراة درجة بعد هو نقطة بداية لا حكم نهائي، وهو من أسرع ما يتغير بأسابيع قليلة من التدريب القصير."],
+["ماذا تحضر وماذا تحضّر","أحضر أغنية واحدة تحبها وتستطيع غناء جزء منها، وماءً بدرجة حرارة الغرفة، ولا شيء آخر. لا تحتاج إحماءً قبل الدرس، ولا تعلّم نظرية أولاً، ولا تحضير شرح لصوتك. وللدروس أونلاين يكفي هاتف أو حاسوب بكاميرا، وسماعات إن وُجدت، وغرفة تسمع فيها نفسك؛ والباقي مسؤولية المدرّب أن يحله."],
+["كم يتقدم المبتدئ","الشهر الأول في معظمه سمع ونفس: سماع نفسك أثناء الغناء، ومجاراة درجة بقصد، والإمساك بجملة دون أن ينغلق الحلق. والأغاني تأتي سريعاً بعد ذلك، ومعظم المبتدئين يغنون أغنية بسيطة من أولها إلى آخرها خلال ستة إلى ثمانية أسابيع من دروس أسبوعية مع تدريب بينها. ولا أحد يتقدم بالسرعة نفسها، ومقارنة شهرك الثاني بسنة غيرك الثانية أسرع طريق للتوقف."],
+["التدريب بين الدروس للمبتدئ","من عشر إلى خمس عشرة دقيقة في معظم الأيام، بهدف واحد في كل جلسة، أنفع من ساعة نهاية الأسبوع. أحِمْ صوتك ثلاث دقائق، واعمل على الشيء الواحد من الدرس، ثم غنِّ شيئاً تحبه كمكافأة لا كاختبار. وسجّل ثلاثين ثانية مرة في الأسبوع واحفظ الملفات: المبتدئ يسمع تقدمه بشكل سيئ في اللحظة وبشكل واضح على مدى شهر."]]},
+"how-to-prepare-for-a-singing-competition":{"en":[
+["Choose the song for the room and the clock","A competition is not a concert. Read the time limit, the age or level category, whether there is a backing track or a pianist, and what the judges say they score, then choose a song that fits all of it. A three-minute limit means a song with an edit, not a long song rushed. If there is a category for your own language or style, a song that shows you as you actually sing beats a piece chosen to look difficult."],
+["Work backwards from the date","Six weeks out, choose and cut the song and sing it for someone who will tell you the truth. Four weeks out, have it memorised and start full run-throughs standing up. Two weeks out, rehearse the parts nobody rehearses: walking on, the introduction, the ending, and what you do in the two seconds after the last note. The week of the competition is for light work and sleep, not for learning anything new."],
+["Rehearse the whole thing, not the hard part","Singers rehearse the difficult phrase until it is perfect and the rest of the song until it is familiar. The judges hear the whole song, and they notice the parts you have not decided about. Do complete run-throughs, standing, with the real accompaniment, in the clothes and shoes you will wear, and do at least one in front of a person. Two clean run-throughs a week beat daily half-rehearsals."],
+["Manage the voice across the day","Competition days are long, and most singers lose their voice to the waiting room rather than the stage: singing along with others, talking loudly over a full hall, and warming up too hard and too early. Warm up twenty minutes before your slot, not two hours, keep the top notes for the stage, drink water at room temperature, and if the throat is dry use steam rather than ice. Save your loudest notes for the performance itself."],
+["After the result","Whatever the result, ask for the judges' comments in writing if the competition offers them, and read them for the pattern rather than the sting: two comments about the same thing are worth acting on, one comment is an opinion. If you did not place, the useful question is what the people who did place had in common, which is usually clarity and calm rather than range. Then choose the next thing to work on in a lesson, while the memory of the stage is still fresh."]],
+"ar":[
+["اختر الأغنية للقاعة وللوقت","المسابقة ليست حفلاً. اقرأ الحد الزمني والفئة العمرية أو المستوى، وهل هناك تسجيل مصاحب أم عازف، وما تقول اللجنة إنها تقيّمه، ثم اختر أغنية تناسب ذلك كله. وحدّ ثلاث دقائق يعني أغنية معدّلة لا أغنية طويلة مستعجلة. وإن وُجدت فئة للغتك أو أسلوبك، فأغنية تُظهرك كما تغني فعلاً أفضل من قطعة مختارة لتبدو صعبة."],
+["اعمل بالعكس من التاريخ","قبل ستة أسابيع، اختر الأغنية وعدّل مقطعها وغنِّها لمن سيصدقك القول. وقبل أربعة أسابيع، احفظها وابدأ التدريب الكامل وقوفاً. وقبل أسبوعين، تدرّب على ما لا يتدرب عليه أحد: الدخول، والمقدمة، والنهاية، وما تفعله في الثانيتين بعد النغمة الأخيرة. وأسبوع المسابقة للعمل الخفيف والنوم، لا لتعلّم شيء جديد."],
+["تدرّب على العمل كله لا على الجزء الصعب","المغنون يتدربون على العبارة الصعبة حتى تصبح مثالية، وعلى بقية الأغنية حتى تصبح مألوفة. واللجنة تسمع الأغنية كلها، وتلاحظ الأجزاء التي لم تحسمها. أدِّ تدريبات كاملة، وقوفاً، مع المصاحبة الحقيقية، وبالملابس والحذاء الذي سترتديه، ومرة على الأقل أمام شخص. تدريبان نظيفان في الأسبوع أفضل من أنصاف تدريبات يومية."],
+["دبّر صوتك على مدار اليوم","أيام المسابقات طويلة، ومعظم المغنين يفقدون صوتهم في غرفة الانتظار لا على المسرح: الغناء مع الآخرين، والكلام بصوت عالٍ فوق قاعة ممتلئة، والإحماء بقوة ومبكراً جداً. أحِمْ صوتك قبل موعدك بعشرين دقيقة لا بساعتين، واحفظ الطبقات العالية للمسرح، واشرب ماءً بدرجة حرارة الغرفة، وإن جفّ الحلق فاستخدم البخار لا الثلج. واحفظ أعلى نغماتك للعرض نفسه."],
+["بعد النتيجة","أياً كانت النتيجة، اطلب ملاحظات اللجنة مكتوبة إن كانت المسابقة تتيحها، واقرأها بحثاً عن النمط لا عن الجرح: ملاحظتان عن الشيء نفسه تستحقان العمل عليه، وملاحظة واحدة رأي. وإن لم تتأهل، فالسؤال المفيد هو ما المشترك بين من تأهلوا، وهو عادةً الوضوح والهدوء لا المساحة. ثم اختر الشيء التالي للعمل عليه في درس، وذاكرة المسرح لا تزال طازجة."]]},
+}
+_pw140=_HW2.write
+class _Cap140:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write140(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw140(s,t)
+    cap=_Cap140(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw140(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s in _DEEP140:
+        _secs=_DEEP140[_s]["ar" if _a else "en"]
+        if _secs and _secs[0][0] not in out:
+            _parts="".join("<h2>%s</h2><p>%s</p>"%(_h,_p) for _h,_p in _secs)
+            _i=out.rfind('<p class="cta"')
+            if _i<0: _i=out.find("</main>")
+            out=out[:_i]+_parts+out[_i:]
+    return s.f.write(out)
+_HW2.write=_write140
