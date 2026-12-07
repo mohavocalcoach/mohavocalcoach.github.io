@@ -801,3 +801,55 @@ def _write121(s,t):
             out=out[:_i]+_parts+out[_i:]
     return s.f.write(out)
 _HW2.write=_write121
+
+# --- Batch 122 (2026-12-07): rebuild the HTML site map from the full page list (was frozen at batch 82) ---
+import html as _html122
+_pw122=_HW2.write
+class _Cap122:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _href122(slug,ar):
+    base="/ar/" if ar else "/"
+    if slug=="index": return base
+    return base+slug+"/"
+def _li122(slugs,ar):
+    rows=[]
+    for s in slugs:
+        try: t=P[s][1] if ar else P[s][0]
+        except Exception: continue
+        if not isinstance(t,str) or not t.strip(): continue
+        rows.append((t.strip().lower(),'<li><a href="%s">%s</a></li>'%(_href122(s,ar),_html122.escape(t.strip()))))
+    rows.sort()
+    return "<ul>"+"".join(r[1] for r in rows)+"</ul>"
+_META122=["about","contact","faq","testimonials","blog"]
+def _sm122(ar):
+    guides=[s for s in ART if s!="site-map"]
+    meta=[s for s in _META122 if s in P]
+    serv=[s for s in P if s not in ART and s not in _META122]
+    if ar:
+        return ("<h2>صفحات الموقع</h2>"+_li122(meta,True)+
+                "<h2>الدروس والخدمات</h2>"+_li122(serv,True)+
+                "<h2>الأدلة والمقالات</h2>"+_li122(guides,True)+
+                '<p><a href="/site-map/">Site map in English</a></p>')
+    return ("<h2>Site pages</h2>"+_li122(meta,False)+
+            "<h2>Lessons and services</h2>"+_li122(serv,False)+
+            "<h2>Guides and articles</h2>"+_li122(guides,False)+
+            '<p><a href="/ar/site-map/">خريطة الموقع بالعربية</a></p>')
+def _write122(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw122(s,t)
+    cap=_Cap122(); cap.buf=None
+    _o=s.f; s.f=cap
+    try: _pw122(s,t)
+    finally: s.f=_o
+    out=cap.buf if isinstance(cap.buf,str) else t
+    end=out.find("</ul><p class=\"cta\">")
+    if end!=-1:
+        start=out.rfind("<ul>",0,end)
+        if start!=-1:
+            _pth=str(getattr(s,"_p","")).replace("\\","/")
+            _ar=_pth.startswith("ar/") or "/ar/" in _pth
+            out=out[:start]+_sm122(_ar)+out[end+5:]
+    return s.f.write(out)
+_HW2.write=_write122
