@@ -204,3 +204,71 @@ def _write133(s,t):
             out=out[:_i]+_parts+out[_i:]
     return s.f.write(out)
 _HW2.write=_write133
+
+# --- Batch 134 (2026-12-07): depth edit on /how-to-sing-in-a-duo-or-small-group/, /how-to-choose-a-first-instrument-for-a-child/, /how-to-sing-in-a-choir/ ---
+_DEEP134={
+"how-to-sing-in-a-duo-or-small-group":{"en":[
+["Blend starts with vowels, not volume","Two singers can be perfectly in tune and still sound wrong together because they are shaping the vowel differently. Agree the vowel on the word you hold longest and sing it the same way, then the tuning takes care of itself. When a pair sounds sour, the first thing to check is the mouth shape, not the notes."],
+["When one voice is much stronger than the other","The stronger singer has to do the adjusting, not the weaker one. Take the balance down to the level where the quieter voice is comfortable and let the pair be quieter than either would be alone. A duo at seventy per cent volume sounds better than a duo where one singer is at full strength and the other is pushing to keep up."],
+["Rehearse slowly and with no backing track","Once a week, sing the song slower than performance tempo with nothing playing. Without a track there is nothing to hide behind: you hear the tuning, the breath and the timing as they really are. Do it once, fix one thing, then put the track back on."],
+["What to do when one of you makes a mistake","Do not stop and do not look at each other. Keep the rhythm going, come back in at the next line, and let the other singer carry the moment. An audience notices a shared glance far more than a wrong note, and a pair that recovers without a flinch sounds more professional than a pair that never makes a mistake."],
+["When to add a third voice, and when not to","Add a third voice only when the third line is secure on its own and the three of you have rehearsed it together more than once. A third singer who is unsure makes the blend worse than a duo, and it pulls the tuning of the two that were working. Two clean voices beat three uncertain ones."]],
+"ar":[
+["الانسجام يبدأ من الحروف الصوتية لا من مستوى الصوت","قد يكون مغنيان مضبوطين تماماً ويبدو صوتهما خطأ معاً لأنهما يشكّلان الحرف الصوتي بطريقتين مختلفتين. اتفقا على الحرف في الكلمة التي تُمسك أطول مدة وغنّياه بالطريقة نفسها، فيتولى الضبط نفسه. وحين يبدو الصوتان ناشزين فأول ما يُفحص شكل الفم لا النغمات."],
+["حين يكون صوت أقوى بكثير من الآخر","الأقوى هو من يعدّل لا الأضعف. أنزلا التوازن إلى المستوى الذي يكون فيه الصوت الأهدأ مرتاحاً، ودعا الثنائي أهدأ مما يكون كل واحد وحده. وثنائي بسبعين في المئة من الصوت يبدو أفضل من ثنائي أحدهما بكامل قوته والآخر يدفع ليلحق."],
+["تدرّبا ببطء وبدون مسار موسيقي","مرة كل أسبوع، غنّيا الأغنية أبطأ من سرعة الأداء ولا شيء يعمل في الخلفية. وبدون مسار لا شيء يُخفي وراءه: تسمعان الضبط والنفس والتوقيت كما هي فعلاً. افعلاها مرة، وأصلحا شيئاً واحداً، ثم أعيدا المسار."],
+["ماذا تفعلان إن أخطأ أحدكما","لا تتوقفا ولا ينظر أحدكما إلى الآخر. أبقيا الإيقاع ماشياً، وارجعا في السطر التالي، ودعا الآخر يحمل اللحظة. والجمهور يلاحظ نظرة متبادلة أكثر بكثير من نغمة خاطئة، والثنائي الذي يستدرك دون ارتباك يبدو أكثر احترافية من ثنائي لا يخطئ أبداً."],
+["متى تضيفان صوتاً ثالثاً ومتى لا","أضيفا صوتاً ثالثاً فقط حين يكون الخط الثالث مضموناً وحده، وتكونوا قد تدرّبتم عليه معاً أكثر من مرة. والصوت الثالث غير الواثق يجعل الانسجام أسوأ من الثنائي، ويسحب ضبط الصوتين الذين كانا يعملان. وصوتان نظيفان أفضل من ثلاثة غير مؤكدة."]]},
+"how-to-choose-a-first-instrument-for-a-child":{"en":[
+["Ask what the lessons will actually need","The instrument has to fit the way the child will learn. Online lessons need an instrument the camera can see and the microphone can hear clearly: piano and guitar work easily, drums need a pad or an electronic kit and headphones. A beautiful instrument that cannot be heard on a lesson call is the wrong first instrument."],
+["Size matters more than the name on it","A child's guitar that is too big teaches tension that takes a year to undo, and a keyboard at the wrong height teaches a collapsed wrist. Ask for the size that matches the child's age and reach, and check it in person: the child should be able to hold the instrument without reaching or hunching."],
+["Buy less than you think for the first three months","A practice pad before a kit, a keyboard before a piano, a borrowed oud before a bought one. The first three months are for finding out whether the child wants this, and an expensive instrument does not make a beginner practise more. Upgrade when the habit is real, not before."],
+["What the child should be able to do alone at home","Before lessons start, make sure the child can set the instrument up, switch it on, and put it away without help. A child who needs an adult for every step practises less, and the ten minutes between other things is where the progress happens. Independence at the instrument is part of learning the instrument."],
+["The room, the neighbours and the time of day","Decide where the instrument will live and when it can be played before it arrives. Drums need a time of day that will not start a dispute, piano needs a wall and a corner that stays free, and a guitar needs somewhere it can stay out of its case. An instrument that has to be unpacked from a cupboard is played far less."]],
+"ar":[
+["اسأل ماذا تحتاج الدروس فعلاً","يجب أن تناسب الآلة طريقة تعلّم الطفل. الدروس أونلاين تحتاج آلة تراها الكاميرا ويسمعها الميكروفون بوضوح: البيانو والجيتار سهلان، والدرامز تحتاج بادة أو طقماً إلكترونياً وسماعات. والآلة الجميلة التي لا تُسمع في درس أونلاين هي الآلة الأولى الخطأ."],
+["المقاس أهم من الاسم المكتوب عليها","جيتار الطفل الأكبر من مقاسه يعلّم شداً يحتاج سنة ليُفك، والكيبورد على ارتفاع خاطئ يعلّم رسغاً منهاراً. اطلب المقاس الذي يناسب عمر الطفل ومدى يده، وتحقق منه بنفسك: يجب أن يستطيع الطفل حمل الآلة دون تمدد أو تقوّس."],
+["اشترِ أقل مما تظن في الثلاثة أشهر الأولى","بادَة قبل الطقم، وكيبورد قبل بيانو، وعود مستعار قبل عود مشترى. فالثلاثة أشهر الأولى لمعرفة هل يريد الطفل هذا، والآلة الغالية لا تجعل المبتدئ يتدرب أكثر. طوّر الآلة حين تصبح العادة حقيقية لا قبل ذلك."],
+["ما يجب أن يستطيع الطفل فعله وحده في البيت","قبل أن تبدأ الدروس، تأكد أن الطفل يستطيع تركيب الآلة وتشغيلها وإرجاعها دون مساعدة. والطفل الذي يحتاج شخصاً كبيراً في كل خطوة يتدرب أقل، والعشر دقائق بين الأشياء هي حيث يحدث التقدم. والاستقلال في الآلة جزء من تعلم الآلة."],
+["الغرفة والجيران ووقت اليوم","حددا أين ستعيش الآلة ومتى يمكن العزف قبل أن تصل. فالدرامز تحتاج وقتاً في اليوم لا يفتح خلافاً، والبيانو يحتاج حائطاً وزاوية تبقى فارغة، والجيتار يحتاج مكاناً يبقى خارج حقيبته. والآلة التي تُخرج من خزانة كل مرة تُعزف أقل بكثير."]]},
+"how-to-sing-in-a-choir":{"en":[
+["Learn your part away from the rehearsal","Rehearsal is for putting the parts together, not for learning the notes. Take a recording of your own line, learn it at home until you can sing it while doing something else, then arrive able to hold it against the other sections. A singer who is still finding the notes in rehearsal cannot listen to anyone else."],
+["Watch the conductor's hand, not their face","The beat lives in the hand and the entry lives in the breath before it. Watch the hand at the start and at every change of tempo, and use the corner of your eye for the rest. Singers who watch the face lose the beat by a fraction, and a whole section losing it by a fraction is heard."],
+["Find your section and stay in it","In a choir you sing the part you were given, even on the days you could sing higher. The middle of the sound is what the choir is missing when a singer moves, and a section with one voice leaving and returning is never in tune. If you think the part is wrong for you, ask the conductor after rehearsal, not during the phrase."],
+["Blend by matching the voice next to you","Listen to the singer on your left and match their vowel and their volume rather than singing your own version well. A choir is one sound made of many, and the loudest voice in a section is heard as a mistake even when it is the most accurate. Blend is a listening skill, not a vocal one."],
+["Singing in Arabic and in English in the same choir","Diction changes with the language, and the two need different habits: Arabic runs on long vowels and connected consonants, English on shorter vowels and clearer final consonants. If the choir sings in a script you do not read easily, write the words in your own letters above the line and learn the meaning of the phrase. You cannot shape a word you do not understand."]],
+"ar":[
+["تعلّم خطك بعيداً عن البروفة","البروفة لجمع الأصوات لا لتعلّم النغمات. خذ تسجيلاً لخطك أنت، وتعلمه في البيت حتى تستطيع غناءه وأنت تفعل شيئاً آخر، ثم احضر قادراً على الإمساك به أمام بقية المجموعات. والمغني الذي ما زال يبحث عن النغمات في البروفة لا يستطيع الإنصات إلى أحد."],
+["راقب يد القائد لا وجهه","الضربة في اليد والمدخل في النفس التي قبلها. راقب اليد في البداية وفي كل تغيّر في السرعة، واستخدم طرف عينك لبقية الوقت. ومن يراقبون الوجه يفقدون الضربة بكسر صغير، ومجموعة كاملة تفقدها بكسر صغير تُسمع."],
+["اعرف مجموعتك وابقَ فيها","في الكورال تغني الخط الذي أُعطي لك، حتى في الأيام التي تستطيع فيها الغناء أعلى. ووسط الصوت هو ما يفقده الكورال حين ينتقل مغنٍّ، والمجموعة التي يخرج منها صوت ويعود ليست مضبوطة أبداً. وإن كنت تظن أن الخط غير مناسب لك فاسأل القائد بعد البروفة لا في منتصف العبارة."],
+["انسجم بمجاراة الصوت الذي بجانبك","أنصت إلى المغني على يسارك وجارِ حرفه الصوتي ومستوى صوته بدل أن تغني نسختك أنت بشكل جيد. الكورال صوت واحد من كثيرين، وأعلى صوت في المجموعة يُسمع كخطأ حتى لو كان الأكثر دقة. والانسجام مهارة إنصات لا مهارة صوت."],
+["الغناء بالعربية والإنجليزية في الكورال نفسه","النطق يتغير مع اللغة، والاثنتان تحتاجان عادات مختلفة: العربية تسير على حروف علة طويلة وحروف ساكنة متصلة، والإنجليزية على حروف علة أقصر وسواكن أواخر أوضح. وإن كان الكورال يغني بخط لا تقرأه بسهولة فاكتب الكلمات بحروفك فوق السطر وتعلّم معنى العبارة. لا تستطيع تشكيل كلمة لا تفهمها."]]}}
+_pw134=_HW2.write
+class _Cap134:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write134(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw134(s,t)
+    cap=_Cap134(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw134(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s in _DEEP134:
+        _secs=_DEEP134[_s]["ar" if _a else "en"]
+        if _secs and _secs[0][0] not in out:
+            _parts="".join("<h2>%s</h2><p>%s</p>"%(_h,_p) for _h,_p in _secs)
+            _i=out.find('<p class="cta"')
+            if _i<0: _i=out.find("</main>")
+            out=out[:_i]+_parts+out[_i:]
+    return s.f.write(out)
+_HW2.write=_write134
