@@ -1253,3 +1253,59 @@ def _write128(s,t):
             out=out[:_i]+_parts+out[_i:]
     return s.f.write(out)
 _HW2.write=_write128
+
+# --- Batch 129 (2026-12-07): depth edit on /about/ and /kids-singing-lessons-cairo/ ---
+_DEEP129={
+"about":{"en":[
+["How lessons are planned","Every student starts with a conversation about what they want: a song they need to sing, an audition with a date, a voice that tires too quickly, or simply the wish to sing in tune. From that, a plan is built backwards from the goal, with one thing worked on at a time. Nothing is added until the previous step holds without effort."],
+["What a lesson looks like","A lesson opens with a short warm-up suited to the voice in front of him, then one technical goal, then a song where that goal is applied. It ends with two or three things to practise before the next lesson. Recordings are used often, because a student hears progress in a recording that they cannot feel in the moment."],
+["Arabic and English, and the repertoire in between","Lessons run in Arabic or English, whichever the student prefers. Arabic repertoire brings maqam, diction and tarab into the work; English-language material brings a different approach to consonants and phrasing. Singers working on both often find that the two need different habits, and the lessons treat them as different skills rather than one."],
+["Subjects and instruments","He teaches singing and vocal coaching, piano, oud, guitar, drums and music theory, and prepares students for auditions, performances and exams. Singers often add piano or theory to support their singing, and instrumentalists sometimes add singing. Lessons are one-to-one, for children and adults, from complete beginners to working musicians."],
+["Where lessons happen","Lessons are online for students anywhere, on a phone, tablet or laptop with a camera and a quiet room. In-person lessons in Cairo are by arrangement: the time and place are agreed with each student, and there is no public studio to visit. Students in Cairo who travel during the year often keep the same slot online while they are away."]],
+"ar":[
+["كيف تُخطَّط الدروس","كل طالب يبدأ بحديث عمّا يريده: أغنية يحتاج أن يغنيها، أو اختبار له تاريخ، أو صوت يتعب بسرعة، أو مجرد الرغبة في الغناء بدرجة صحيحة. من ذلك تُبنى خطة بالعكس من الهدف، بعمل شيء واحد في كل مرة. ولا يُضاف شيء قبل أن يثبت ما قبله بلا جهد."],
+["كيف يبدو الدرس","يفتتح الدرس بتسخين قصير يناسب الصوت الحاضر، ثم هدف تقني واحد، ثم أغنية يُطبَّق فيها ذلك الهدف. وينتهي بشيئين أو ثلاثة يتدرب عليها الطالب قبل الدرس التالي. والتسجيلات تُستخدم كثيراً، لأن الطالب يسمع في التسجيل تقدماً لا يحسّه في اللحظة."],
+["العربية والإنجليزية والريبرتوار بينهما","الدروس بالعربية أو الإنجليزية كما يفضّل الطالب. والريبرتوار العربي يُدخل المقام والنطق والطرب في العمل؛ والمادة الإنجليزية تُدخل تعاملاً مختلفاً مع الحروف الساكنة وصياغة الجمل. ومن يعملون بالاثنين يجدون غالباً أن كلاً منهما يحتاج عادات مختلفة، وتُعامَل هنا كمهارتين لا كمهارة واحدة."],
+["المواد والآلات","يدرّس الغناء والتدريب الصوتي، والبيانو، والعود، والجيتار، والدرامز، والنظريات الموسيقية، ويعدّ الطلاب للاختبارات والعروض والامتحانات. والمغنون يضيفون البيانو أو النظريات لدعم غنائهم، والعازفون يضيفون الغناء أحياناً. والدروس فردية، للأطفال والكبار، من المبتدئ التام إلى الموسيقي العامل."],
+["أين تحدث الدروس","الدروس أونلاين للطلاب في أي مكان، على هاتف أو جهاز لوحي أو حاسوب بكاميرا وغرفة هادئة. والدروس الحضورية في القاهرة بالترتيب: يُتفق على الوقت والمكان مع كل طالب، ولا يوجد استوديو عام تزوره. والطلاب في القاهرة الذين يسافرون خلال السنة يبقون غالباً على الموعد نفسه أونلاين وهم بعيدون."]]},
+"kids-singing-lessons-cairo":{"en":[
+["What a first lesson with a child covers","The first lesson is mostly play with a purpose: humming, copying short phrases, finding out which notes the child can already match, and singing a song they know. No child is asked to sing alone in front of a stranger in the first ten minutes. By the end of the hour the teacher knows the range, the ear and the habits, and the child has sung more than they noticed."],
+["How long a child can work","Even when the slot is an hour, the work inside it is broken into short activities with changes of pace, because a child's attention lasts minutes rather than an hour. Five minutes of singing, then a rhythm game, then a song, then listening. A lesson that keeps a child moving teaches more than one that asks them to sit still and repeat."],
+["Practice at home that a child will do","Ten minutes, four times a week, is the target for a child. A parent can help by keeping the time fixed and by not correcting during practice; the lesson is where corrections happen. Singing along to a recording at home counts as practice, and it is often the part children enjoy enough to repeat without being asked."],
+["School performances, choirs and assemblies","Many children come because of a school performance, a choir place or an assembly solo with a date attached. In that case the lessons work on the specific song, the entry, the breathing and where to look, and the plan is built backwards from the date. A child who has prepared one performance properly usually wants the next one."],
+["Online lessons for children in Cairo","Online lessons work well for children when the camera shows the child from the waist up and the room is quiet. A parent nearby helps with the setup and stays out of the singing. Lessons are in Arabic or English, and the same teacher and plan continue if the family travels or moves within Cairo."]],
+"ar":[
+["ما يغطيه الدرس الأول مع الطفل","الدرس الأول أغلبه لعب له هدف: همهمة، وتقليد جمل قصيرة، ومعرفة أي النغمات يستطيع الطفل مجاراتها أصلاً، وغنائه أغنية يعرفها. ولا يُطلب من طفل أن يغني وحده أمام غريب في أول عشر دقائق. وبنهاية الساعة يكون المدرّب قد عرف المساحة والأذن والعادات، ويكون الطفل قد غنّى أكثر مما لاحظ."],
+["كم يستطيع الطفل أن يعمل","حتى لو كانت المدة ساعة، فالعمل داخلها مقسّم إلى أنشطة قصيرة بتغيير في الإيقاع، لأن انتباه الطفل دقائق لا ساعة. خمس دقائق غناء، ثم لعبة إيقاع، ثم أغنية، ثم إنصات. والدرس الذي يبقي الطفل متحركاً يعلّم أكثر من درس يطلب منه الجلوس والتكرار."],
+["تدريب في البيت يفعله الطفل","عشر دقائق، أربع مرات في الأسبوع، هو الهدف للطفل. وولي الأمر يساعد بتثبيت الوقت وبعدم التصحيح أثناء التدريب؛ فالدرس هو مكان التصحيح. والغناء مع تسجيل في البيت يُحتسب تدريباً، وهو غالباً الجزء الذي يستمتع به الأطفال بما يكفي لتكراره بلا طلب."],
+["الحفلات المدرسية والكورال والطابور الصباحي","كثير من الأطفال يأتون بسبب حفل مدرسي أو مكان في الكورال أو غناء منفرد في طابور له تاريخ محدد. في هذه الحالة تعمل الدروس على الأغنية نفسها، والمدخل، والتنفس، وأين ينظر، وتُبنى الخطة بالعكس من التاريخ. والطفل الذي أعدّ عرضاً واحداً بشكل صحيح يريد العرض التالي عادة."],
+["الدروس أونلاين للأطفال في القاهرة","الدروس أونلاين تناسب الأطفال حين تُظهر الكاميرا الطفل من الوسط إلى الأعلى وتكون الغرفة هادئة. ووجود ولي الأمر قريباً يساعد في التجهيز ويبقى بعيداً عن الغناء. والدروس بالعربية أو الإنجليزية، والمدرّب والخطة نفساهما يستمران إن سافرت الأسرة أو انتقلت داخل القاهرة."]]}}
+_pw129=_HW2.write
+class _Cap129:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write129(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw129(s,t)
+    cap=_Cap129(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw129(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s in _DEEP129:
+        _secs=_DEEP129[_s]["ar" if _a else "en"]
+        if _secs and _secs[0][0] not in out:
+            _parts="".join("<h2>%s</h2><p>%s</p>"%(_h,_p) for _h,_p in _secs)
+            _i=out.find('<p class="cta"')
+            if _i<0: _i=out.find("</main>")
+            out=out[:_i]+_parts+out[_i:]
+    return s.f.write(out)
+_HW2.write=_write129
