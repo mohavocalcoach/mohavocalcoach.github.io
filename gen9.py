@@ -369,3 +369,64 @@ def _write114(s,t):
             out=out[:_i]+_parts+out[_i:]
     return s.f.write(out)
 _HW2.write=_write114
+
+# --- Batch 115 (2026-12-07): depth sections for the vocal-coach-in-Egypt page and the Cairo piano-teacher page ---
+_DEEP115={
+"vocal-coach-egypt":{"en":[
+  ["What a vocal coach does that a singing teacher does not","A singing teacher builds technique over months: breathing, pitch, registers, reading. A vocal coach works on the job in front of you, usually a song, an audition or a run of performances, and the question is what to change this week. In practice the same person does both, and most students need the technical work first and the coaching after it."],
+  ["Coaching for work that is not singing","Presenting, voice-over, teaching and a long day of calls all use the same instrument under different rules. The work is usually stamina and clarity rather than range: speaking at a volume that survives a room, ending sentences without letting the voice drop, and recovering between recordings. Moha has trained TV presenters and voice-over artists alongside singers."],
+  ["Coaching a singer in the middle of a run of shows","When the voice has to work five nights in a row, coaching changes shape: the aim is reliability rather than progress. That means knowing which songs cost the most, moving them earlier in the set, planning where the talking between songs sits, and protecting the days off. A coach who adds new technique mid-run is adding risk."],
+  ["Arabic and English in the same lesson","Students in Egypt often want an Arabic song and an English one in the same lesson, and the technical vocabulary is easier in one language than the other. Lessons switch as needed: the explanation in the language that is clearer, the singing in the language of the song. Little is lost, because the demonstration carries most of it."],
+  ["Students outside Cairo","Lessons are online, so a student in Alexandria, in the Delta, in Upper Egypt or in the Gulf works with the same teacher as someone in Cairo. The only thing that changes is the hour, and Cairo time is close enough to the Gulf and Europe for an evening slot to work. In-person lessons are in Cairo only, by arrangement."],
+  ["A beginner and a working singer need different coaching","A beginner needs habits before repertoire: how to breathe, where to place a note, how to practise without hurting the voice. A working singer already has habits and needs them to hold under pressure: monitoring, set length, recovery, and a plan for the week the voice is tired. The same lesson format serves both, but the first three months look nothing alike."]],
+ "ar":[
+  ["ما يفعله مدرب الصوت ولا يفعله مدرّب الغناء","مدرّب الغناء يبني التقنية على مدى شهور: التنفس والدرجات والمساحات والقراءة. ومدرب الصوت يعمل على مهمة محددة أمامك، غالباً أغنية أو اختبار أو سلسلة حفلات، والسؤال هو ما يتغير هذا الأسبوع. وفي الواقع يقوم الشخص نفسه بالاثنين، ومعظم الطلاب يحتاجون العمل التقني أولاً والتدريب العملي بعده."],
+  ["تدريب على أعمال ليست الغناء","التقديم والتعليق الصوتي والتدريس ويوم طويل من المكالمات كلها تستخدم الآلة نفسها بقواعد مختلفة. والعمل عادةً على التحمّل والوضوح لا على المدى: الكلام بشدة تصمد في قاعة، وإنهاء الجمل دون أن يهبط الصوت، والتعافي بين التسجيلات. وقد درّب محمد ناصر مذيعي تلفزيون ومعلّقي صوت إلى جانب المغنين."],
+  ["تدريب مغنٍّ في منتصف سلسلة حفلات","حين يجب أن يعمل الصوت خمس ليالٍ متتالية يتغير شكل التدريب: الهدف الثبات لا التقدم. أي معرفة الأغاني الأكثر تكلفة، وتقديمها في بداية الوصل، وتحديد موضع الكلام بين الأغاني، وحماية أيام الراحة. والمدرب الذي يضيف تقنية جديدة في منتصف السلسلة يضيف خطراً."],
+  ["العربية والإنجليزية في الدرس نفسه","طلاب مصر يريدون غالباً أغنية عربية وأخرى إنجليزية في الدرس نفسه، والمصطلح التقني أسهل في لغة منه في الأخرى. والدرس يتبدل بين اللغتين حسب الحاجة: الشرح باللغة الأوضح، والغناء بلغة الأغنية. ولا يضيع كثير، لأن الأداء نفسه يحمل معظم المعنى."],
+  ["طلاب خارج القاهرة","الدروس أونلاين، فطالب في الإسكندرية أو الدلتا أو الصعيد أو الخليج يعمل مع المدرّب نفسه الذي يعمل مع طالب في القاهرة. والشيء الوحيد الذي يتغير هو الساعة، وتوقيت القاهرة قريب بما يكفي من الخليج وأوروبا ليناسب موعداً مسائياً. والدروس الحضورية في القاهرة فقط، بالاتفاق."],
+  ["المبتدئ والمغني المحترف يحتاجان تدريباً مختلفاً","المبتدئ يحتاج عادات قبل الأغاني: كيف يتنفس، وأين يضع النغمة، وكيف يتدرب دون أن يؤذي صوته. والمغني المحترف لديه عادات أصلاً ويحتاجها أن تصمد تحت الضغط: المراقبة، وطول الوصل، والتعافي، وخطة للأسبوع الذي يكون فيه الصوت متعباً. والشكل نفسه يخدم الاثنين، لكن أول ثلاثة أشهر لا تتشابه."]]},
+"piano-teacher-cairo":{"en":[
+  ["What you actually need to start at home","A keyboard with full-size keys and touch sensitivity is enough for the first year, and sixty-one keys covers most beginner pieces. A pedal and a solid stand matter more than the brand, and an acoustic piano at home is better if it is in tune. A teacher can hear in the first lesson whether the instrument is holding the student back."],
+  ["Reading and playing by ear, taught together","Reading is slower to start and pays off for years; playing by ear is faster and keeps a child interested. Lessons usually run both: a short reading exercise, then a piece learned by ear or from a chord chart. A student who only reads cannot join a band, and one who only plays by ear stalls at the pieces that need the two hands doing different things."],
+  ["Arabic songs on a fixed-pitch instrument","The piano cannot play the quarter tones that carry a maqam, so an Arabic song is chosen for one that does not depend on them, or the nearest note is used and the melody still works. Students who want to play the songs they grew up with usually start there, and the reading follows because they want it to."],
+  ["What parents arrange for a child's lessons","A keyboard at home that is not in a room the child only enters to sleep, ten minutes a day rather than an hour on Friday, and sitting with a young beginner for the first few weeks. Parents do not need to read music; they need to make the ten minutes happen. Lessons for children are shorter and end with something the child can play for someone."],
+  ["Fitting exam or school work into lessons","If there is a school music exam, a graded exam or a school show, bring the syllabus and the date to the first lesson. The weekly plan then works backwards from it: the pieces first, with the scales and sight-reading fitted around them. Without the date, lessons drift towards whatever is enjoyable that week."],
+  ["When a longer lesson is worth it","Thirty minutes suits a young beginner and an adult starting from nothing. Forty-five minutes to an hour becomes worth it once the student practises regularly and the lesson has more than one thing to cover, usually after six to twelve months. Paying for a longer lesson before there is practice to fill it buys fatigue."]],
+ "ar":[
+  ["ما تحتاجه فعلاً للبدء في البيت","كيبورد بمفاتيح بحجم كامل وحساسية للضغط يكفي للسنة الأولى، وواحد وستون مفتاحاً يغطي معظم قطع المبتدئين. والدواسة والحامل الثابت أهم من اسم الماركة، والبيانو الأكوستيك في البيت أفضل إن كان مضبوطاً. والمدرّب يسمع في الدرس الأول هل الآلة تعيق الطالب."],
+  ["القراءة والعزف بالأذن، يُدرَّسان معاً","القراءة أبطأ في البداية وتُثمر سنوات؛ والعزف بالأذن أسرع ويُبقي الطفل مهتماً. والدروس تجمع الاثنين عادةً: تمرين قراءة قصير، ثم قطعة تُتعلَّم بالأذن أو من ورقة كوردات. والطالب الذي يقرأ فقط لا يستطيع العزف مع فرقة، والذي يعزف بالأذن فقط يتوقف عند القطع التي تحتاج اليدين إلى فعل شيئين مختلفين."],
+  ["الأغاني العربية على آلة ثابتة الدرجات","البيانو لا يستطيع أداء أرباع الدرجة التي يحملها المقام، فتُختار الأغنية العربية بحيث لا تعتمد عليها، أو تُستخدم أقرب نغمة ويظل اللحن مقبولاً. والطلاب الذين يريدون عزف الأغاني التي نشأوا عليها يبدأون بها عادةً، وتأتي القراءة بعدها لأنهم يريدونها."],
+  ["ما يرتبه الأهل لدروس الطفل","كيبورد في البيت لا في غرفة لا يدخلها الطفل إلا للنوم، وعشر دقائق يومياً لا ساعة يوم الجمعة، والجلوس مع المبتدئ الصغير في الأسابيع الأولى. ولا يحتاج الأهل إلى قراءة النوتة؛ يحتاجون إلى أن تحدث العشر دقائق. ودروس الأطفال أقصر وتنتهي بشيء يعزفه الطفل لأحد."],
+  ["إدخال الامتحان أو عمل المدرسة في الدروس","إن كان هناك امتحان موسيقى مدرسي أو امتحان معتمد أو حفل مدرسي، فأحضر المنهج والتاريخ إلى الدرس الأول. والخطة الأسبوعية تُبنى بعدهما: القطع أولاً، والسلالم والقراءة من النظرة الأولى حولها. وبلا التاريخ تنزلق الدروس إلى ما هو ممتع في ذلك الأسبوع."],
+  ["متى يستحق الدرس الأطول","نصف ساعة تناسب المبتدئ الصغير والبالغ الذي يبدأ من الصفر. وأربعون دقيقة إلى ساعة تصبح مستحقة حين يتدرب الطالب بانتظام ويكون في الدرس أكثر من شيء واحد، عادةً بعد ستة إلى اثني عشر شهراً. والدفع لدرس أطول قبل وجود تدريب يملؤه يشتري تعباً."]]},
+}
+_pw115=_HW2.write
+class _Cap115:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write115(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw115(s,t)
+    cap=_Cap115(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw115(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s in _DEEP115:
+        _secs=_DEEP115[_s]["ar" if _a else "en"]
+        if _secs and _secs[0][0] not in out:
+            _parts="".join("<h2>%s</h2><p>%s</p>"%(_h,_p) for _h,_p in _secs)
+            _i=out.find('<p class="cta"')
+            if _i<0: _i=out.find("</main>")
+            out=out[:_i]+_parts+out[_i:]
+    return s.f.write(out)
+_HW2.write=_write115
