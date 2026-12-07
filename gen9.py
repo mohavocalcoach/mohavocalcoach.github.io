@@ -1,3 +1,4 @@
+
 # --- Batch 109 (2026-12-07): depth sections for the recording-session guide and the first-lesson guide ---
 _DEEP109={
 "how-to-prepare-for-a-recording-session":{"en":[
@@ -58,3 +59,64 @@ def _write109(s,t):
             out=out[:_i]+_parts+out[_i:]
     return s.f.write(out)
 _HW2.write=_write109
+
+# --- Batch 110 (2026-12-07): depth sections for the different-language guide and the warm-down guide ---
+_DEEP110={
+"how-to-sing-in-a-different-language":{"en":[
+  ["Write the lyric in letters you can read at speed","A transliteration you can read without stopping is worth more than a correct phonetic transcription you have to decode. Write the line the way it sounds to you, mark the stressed syllable in each word, and read it aloud twice before you sing it."],
+  ["Mark the stress, not only the sounds","Word stress carries meaning in most languages, and a line sung with the wrong stress sounds foreign even when every vowel is right. Say the line with the stress exaggerated, then sing it keeping that shape, and the accent usually falls into place."],
+  ["Learn two words at a time","A whole verse learned as one block is hard to hold and easy to lose under pressure. Learn it in pairs of words, each pair with its meaning, then join the pairs. The joins are where memory fails, so practise the joins on their own."],
+  ["Sing the translation once, in your own language","Before you perform the song, sing or speak the literal translation once. The emotion you find in your own language carries into the original, and an audience hears intention before it hears pronunciation."],
+  ["Use one native recording as the model","Five recordings of the same song give five slightly different targets and the ear averages them into something that belongs to nobody. Choose one recording, copy it closely, and only then listen to others for interpretation."],
+  ["The accent shows up when you are tired","Under pressure the sounds you practised hardest are the first to slip. That is not a reason to practise faster; it is a reason to keep the two hardest sounds in the warm-up, slowly, for months after the song feels finished."]],
+ "ar":[
+  ["اكتب الكلمات بحروف تقرأها بسرعة","كتابة صوتية تقرأها بلا توقف أنفع من تفريغ صوتي دقيق تحتاج إلى فكّه. اكتب السطر كما يبدو لك، وعلّم المقطع المشدد في كل كلمة، واقرأه بصوت مسموع مرتين قبل أن تغنيه."],
+  ["علّم التشديد لا الأصوات فقط","تشديد الكلمات يحمل المعنى في معظم اللغات، والسطر المغنى بتشديد خاطئ يبدو أجنبياً حتى لو كان كل مدّ صحيحاً. قل السطر بتشديد مبالغ فيه، ثم غنِّه محافظاً على ذلك الشكل، وستستقر اللكنة عادةً."],
+  ["تعلّم كلمتين في المرة","المقطع كله ككتلة واحدة صعب الحفظ ويسهل ضياعه تحت الضغط. تعلّمه كأزواج من الكلمات، كل زوج بمعناه، ثم اجمع الأزواج. والوصلات هي حيث تفشل الذاكرة، فتدرّب على الوصلات وحدها."],
+  ["غنِّ الترجمة مرة بلغتك","قبل أن تؤدي الأغنية، غنِّ أو قل الترجمة الحرفية مرة. والإحساس الذي تجده بلغتك ينتقل إلى الأصل، والجمهور يسمع النية قبل أن يسمع النطق."],
+  ["استخدم تسجيلاً أصلياً واحداً كنموذج","خمسة تسجيلات للأغنية نفسها تعطي خمسة أهداف مختلفة قليلاً، وتأخذ الأذن متوسطها إلى شيء لا يخص أحداً. اختر تسجيلاً واحداً وقلّده بدقة، وبعدها فقط استمع إلى غيره للتفسير."],
+  ["اللكنة تظهر حين تكون متعباً","تحت الضغط تكون الأصوات التي تدربت عليها أكثر هي أول ما ينزلق. وهذا ليس سبباً للتدرب أسرع؛ بل سبب لإبقاء أصعب صوتين في التسخين، ببطء، شهوراً بعد أن تصبح الأغنية جاهزة."]]},
+"how-to-warm-down-your-voice":{"en":[
+  ["Give the voice twenty quiet minutes before the noisy room","The damage after a session usually happens in the hour after it: a loud bar, a car with the windows down, a phone call in a busy street. Twenty minutes of quiet, or quiet speech, before the noise is the simplest part of a warm-down and the one most often skipped."],
+  ["Finish the rehearsal with something easy","The last thing the voice does sets how it feels an hour later. End on a mid-range song sung comfortably rather than on the biggest number of the night, and the folds come back to speech on their own."],
+  ["The speaking voice carries the same load","A day of teaching, presenting or taking calls works the voice as hard as a rehearsal. The same descending hums and a minute of quiet speech in the car before going home are enough, and they do not require singing at all."],
+  ["Sleep is the real warm-down","The folds recover overnight, which is why a late loud set followed by an early alarm is the actual cause of next-morning hoarseness. Moving the set earlier or the alarm later does more than any exercise done afterwards."],
+  ["What to do the morning after","If the voice is rough, hum gently on a descending slide, sip water, and do not test the top note to see whether it is back. Testing it is what turns a tired voice into a strained one, and the answer is not available before eleven anyway."],
+  ["How to tell the warm-down worked","A voice that has warmed down properly is back to its normal speaking sound within an hour. One that takes until the afternoon, or that is still rough the next morning, is telling you the session was too long, too loud or too high."]],
+ "ar":[
+  ["امنح الصوت عشرين دقيقة هادئة قبل الغرفة الصاخبة","الضرر بعد الجلسة يحدث عادةً في الساعة التي تليها: بار صاخب، أو سيارة بنوافذ مفتوحة، أو مكالمة في شارع مزدحم. عشرون دقيقة من الهدوء أو الكلام الهادئ قبل الضجيج أبسط جزء في التبريد وأكثره إهمالاً."],
+  ["أنهِ التمرين بشيء سهل","آخر ما يفعله الصوت هو ما يحدد حاله بعد ساعة. أنهِ بأغنية في الوسط مغناة بارتياح لا بأكبر رقم في الليلة، فتعود الطيات إلى الكلام من نفسها."],
+  ["صوت الكلام يحمل الحمل نفسه","يوم من التدريس أو التقديم أو المكالمات يُتعب الصوت كتمرين. والدندنات الهابطة نفسها ودقيقة كلام هادئ في السيارة قبل العودة تكفي، ولا تحتاج غناءً أصلاً."],
+  ["النوم هو التبريد الحقيقي","تتعافى الطيات أثناء الليل، ولهذا فإن وصلة عالية متأخرة ومنبهاً مبكراً هما السبب الفعلي للبحة في الصباح التالي. وتقديم الوصلة أو تأخير المنبه يفعل أكثر من أي تمرين بعده."],
+  ["ماذا تفعل في الصباح التالي","إن كان الصوت أخشن، دندن بلطف على انزلاق هابط، وارتشف ماء، ولا تختبر أعلى نغمة لترى هل عادت. فاختبارها هو ما يحوّل صوتاً متعباً إلى صوت مجهد، والجواب غير متاح قبل الحادية عشرة على أي حال."],
+  ["كيف تعرف أن التبريد نجح","الصوت الذي بُرّد جيداً يعود إلى صوته الكلامي الطبيعي في غضون ساعة. أما الذي يحتاج إلى العصر، أو يبقى أخشن في الصباح التالي، فيخبرك أن الجلسة كانت أطول أو أعلى أو أعلى صوتاً من اللازم."]]},
+}
+_pw110=_HW2.write
+class _Cap110:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write110(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw110(s,t)
+    cap=_Cap110(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw110(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s in _DEEP110:
+        _secs=_DEEP110[_s]["ar" if _a else "en"]
+        if _secs and _secs[0][0] not in out:
+            _parts="".join("<h2>%s</h2><p>%s</p>"%(_h,_p) for _h,_p in _secs)
+            _i=out.find('<p class="cta"')
+            if _i<0: _i=out.find("</main>")
+            out=out[:_i]+_parts+out[_i:]
+    return s.f.write(out)
+_HW2.write=_write110
