@@ -341,3 +341,72 @@ def _write135(s,t):
     out=out.replace("ومعرفة أيها أيها","ومعرفة الفرق")
     return s.f.write(out)
 _HW2.write=_write135
+
+# --- Batch 136 (2026-12-07): depth edit on /vocal-warm-up-routine-for-intermediate-singers/, /how-to-build-a-practice-routine-for-kids/, /how-to-memorise-lyrics/ ---
+_DEEP136={
+"vocal-warm-up-routine-for-intermediate-singers":{"en":[
+["Five minutes before a lesson, twenty before a show","A lesson warm-up only has to wake the voice up: humming, a few slides, one easy phrase. A performance needs more, because the voice has to be ready to be loud in a room it has never sung in. Arrive early enough to warm up, then sing two lines in the space itself so the first song is not the first time you hear yourself there."],
+["The warm-up that reaches the middle of the voice","The break in the voice is where most intermediate singers get stuck, and it needs its own exercise rather than more scales at the top. Use lip trills and small slow sirens through the break, quiet and without pressing, then a five-note pattern that crosses it. If the break gets worse during the warm-up, you are pushing it, not warming it."],
+["What to do on a day the voice is not there","Some days the voice is flat, the top is fuzzy and nothing responds. Shorten the warm-up, sing lower, and do not chase the missing note. A voice that is not there today usually comes back after a quiet evening and a night's sleep; a voice pushed through a bad day often takes a week."],
+["Warm down as well as up","After a loud set or a long lesson, five minutes of gentle descending humming and quiet speech brings the voice back towards rest. Shouting across a noisy room afterwards undoes the warm-down in one minute, and it is the commonest reason a singer wakes up hoarse after a good gig."],
+["Keep a short log so you stop guessing","Write four things after each warm-up: what you did, how long, how the voice felt at the start and how it felt at the end. After a month the log tells you which exercise suits your voice before a show and which one leaves it tired, and that is information no general routine can give you."]],
+"ar":[
+["خمس دقائق قبل الدرس وعشرون قبل العرض","إحماء الدرس يحتاج فقط أن يوقظ الصوت: همهمة، وبعض الانزلاقات، وعبارة سهلة. أما العرض فيحتاج أكثر، لأن الصوت يجب أن يكون جاهزاً ليرتفع في غرفة لم يغنِّ فيها من قبل. اصل مبكراً بما يكفي للإحماء، ثم غنِّ سطرين في المكان نفسه حتى لا تكون الأغنية الأولى أول مرة تسمع فيها نفسك هناك."],
+["الإحماء الذي يصل إلى وسط الصوت","الانكسار في الصوت هو حيث يتعثر معظم المتوسطين، ويحتاج تمريناً خاصاً به لا سلالم أكثر في الأعلى. استخدم تمارين الشفاه والانزلاقات البطيئة الصغيرة عبر الانكسار، بهدوء ودون ضغط، ثم نمطاً من خمس نغمات يعبره. وإن ساء الانكسار أثناء الإحماء فأنت تدفعه لا تسخّنه."],
+["ماذا تفعل في يوم غائب الصوت","بعض الأيام يكون الصوت مسطحاً والقمة ضبابية ولا شيء يستجيب. اختصر الإحماء، وغنِّ أخفض، ولا تطارد النغمة الغائبة. والصوت الغائب اليوم يعود عادةً بعد مساء هادئ وليلة نوم؛ والصوت المدفوع خلال يوم سيئ يأخذ أسبوعاً غالباً."],
+["برّد الصوت كما سخّنته","بعد وصلة عالية أو درس طويل، خمس دقائق من همهمة هابطة لطيفة وكلام هادئ تعيد الصوت نحو الراحة. والصراخ في غرفة صاخبة بعدها يلغي التبريد في دقيقة، وهو أشيع سبب لاستيقاظ مغنٍّ بأجش صوت بعد حفلة جيدة."],
+["احتفظ بسجل قصير حتى تتوقف عن التخمين","اكتب أربعة أشياء بعد كل إحماء: ماذا فعلت، وكم المدة، وكيف كان الصوت في البداية وكيف صار في النهاية. وبعد شهر يخبرك السجل أي تمرين يناسب صوتك قبل العرض وأي تمرين يتركه متعباً، وهذه معلومة لا يعطيها أي روتين عام."]]},
+"how-to-build-a-practice-routine-for-kids":{"en":[
+["Same time, same place, before the thing they love","Practice sticks when it happens at a fixed time and in a fixed place, and it sticks far better when it comes before something the child wants rather than after homework. Ten minutes before the game, every day, is worth more than thirty minutes promised for the weekend, and the child stops negotiating because the time is not a decision any more."],
+["Practice that looks like play","A child will repeat something that feels like a game: recording themselves and listening back, singing to a parent as an audience, counting repetitions with buttons moved from one cup to another, or playing a note and asking the parent to guess it. The same exercise done as a worksheet is refused and done as a game is repeated, and the repetitions are the point."],
+["What to do about a missed week","When a week is lost to illness or travel, restart at half the usual length rather than doubling up to catch up. Doubling is what turns a missed week into a child who does not want to go back. The instrument does not forget in seven days, and the habit is easier to rebuild than the enthusiasm."],
+["When the child says they want to stop","Ask what part they want to stop, because the answer is rarely the instrument: it is the scales, the piece, the lesson time or the audience. Give it two more weeks with the disliked part changed, and if the child still wants to stop, stop. A child who is allowed to stop at the right moment often comes back; one who is made to continue usually does not."],
+["Ask the teacher for the practice plan in writing","Three items, no more: what to practise, how many times, and what it should sound like. A parent who knows the plan can help for ten minutes without teaching, and a child who can tick three things off finishes instead of drifting. If the plan is not written down, ask for it at the end of the lesson, in front of the child."]],
+"ar":[
+["الوقت نفسه والمكان نفسه وقبل الشيء الذي يحبه","التدريب يثبت حين يحدث في وقت ثابت ومكان ثابت، ويثبت أكثر بكثير حين يأتي قبل شيء يريده الطفل لا بعد الواجبات. عشر دقائق قبل اللعبة، كل يوم، أنفع من ثلاثين دقيقة موعودة نهاية الأسبوع، والطفل يتوقف عن التفاوض لأن الوقت لم يبقَ قراراً."],
+["تدريب يشبه اللعب","الطفل يعيد ما يشبه اللعبة: يسجل نفسه ويسمع، أو يغني لولي الأمر كجمهور، أو يعد التكرارات بنقل أزرار من كوب إلى آخر، أو يعزف نغمة ويطلب من ولي الأمر تخمينها. والتمرين نفسه بورقة يُرفض، وباللعبة يُعاد، والتكرار هو المقصود."],
+["ماذا تفعل إذا ضاع أسبوع","حين يضيع أسبوع بسبب مرض أو سفر، ابدأ من نصف المدة المعتادة بدل مضاعفتها للحاق. فالمضاعفة هي ما يحوّل أسبوعاً ضائعاً إلى طفل لا يريد العودة. والآلة لا تنسى في سبعة أيام، والعادة أسهل في إعادة البناء من الحماس."],
+["حين يقول الطفل إنه يريد التوقف","اسأل عن أي جزء يريد التوقف، فالجواب نادراً ما يكون الآلة: إنه السلالم، أو القطعة، أو وقت الدرس، أو الجمهور. امنحه أسبوعين آخرين مع تغيير الجزء المكروه، وإن أراد التوقف بعدها فتوقف. والطفل الذي يُسمح له بالتوقف في اللحظة الصحيحة يعود غالباً؛ والذي يُجبر على الاستمرار لا يعود عادةً."],
+["اطلب خطة التدريب من المدرّب مكتوبة","ثلاثة بنود لا أكثر: ماذا يتدرب، وكم مرة، وكيف يجب أن يبدو الصوت. وولي الأمر الذي يعرف الخطة يستطيع المساعدة عشر دقائق دون أن يعلّم، والطفل الذي يستطيع تعليم ثلاثة بنود ينتهي بدل أن يتيه. وإن لم تكن الخطة مكتوبة فاطلبها نهاية الدرس وأمام الطفل."]]},
+"how-to-memorise-lyrics":{"en":[
+["Write the words out by hand once","Copying the lyric by hand, then checking it against the original, does something reading it ten times does not. The hand slows the eye down and forces attention to every line, and the errors you make while copying show you exactly which lines you have been singing without reading."],
+["Learn the first line of every verse cold","Memory fails at entrances, not in the middle of a line. Learn the opening words of each verse until they arrive without being called, and the rest of the verse tends to follow. Most singers who blank on stage blank on the first line of a verse they know perfectly well once it has started."],
+["Say the words as speech before you sing them","Speak the lyric in the rhythm of ordinary speech, then in the rhythm of the song, then sing it. Singing hides unclear words behind the melody, and a line you cannot say you cannot really remember. It also shows you which words you have been mumbling since the first listen."],
+["Start from the last verse on purpose","Practise beginning at the second verse, the bridge and the last line, not only at the top. A song known only from the beginning is known in one direction, and a single distraction in performance leaves you with nowhere to restart. If you can start anywhere, you know the song."],
+["What to do when you blank on stage","Keep the melody going on a hum, keep the rhythm, and come back in at the next line you are sure of. The band covers a missing line; the one thing an audience remembers is a singer who stops. A blank is a small event if you keep moving, and a large one if you freeze."]],
+"ar":[
+["اكتب الكلمات بيدك مرة واحدة","نسخ الكلمات بيدك ثم مقارنتها بالأصل يفعل ما لا تفعله قراءتها عشر مرات. فاليد تبطئ العين وتفرض الانتباه على كل سطر، والأخطاء التي ترتكبها أثناء النسخ تريك بالضبط أي السطور كنت تغنيها دون أن تقرأها."],
+["تعلّم أول سطر في كل مقطع حفظاً تاماً","الذاكرة تفشل عند المداخل لا في منتصف السطر. تعلّم كلمات البداية في كل مقطع حتى تأتي دون استدعاء، ويتبعها بقية المقطع عادةً. ومعظم من ينسون على المسرح ينسون أول سطر في مقطع يعرفونه تماماً بعد أن يبدأ."],
+["قل الكلمات كلاماً قبل أن تغنيها","قل الكلمات بإيقاع الكلام العادي، ثم بإيقاع الأغنية، ثم غنّها. فالغناء يخفي الكلمات غير الواضحة وراء اللحن، والسطر الذي لا تستطيع قوله لا تستطيع تذكره فعلاً. ويكشف لك أيضاً الكلمات التي كنت تدندنها بشكل غير واضح منذ أول سماع."],
+["ابدأ من المقطع الأخير بقصد","تدرّب على البدء من المقطع الثاني، ومن الجسر، ومن السطر الأخير، لا من الأعلى فقط. فالأغنية المعروفة من بدايتها فقط معروفة في اتجاه واحد، وأي تشتيت في الأداء يتركك بلا مكان تعيد منه. وإن كنت تستطيع البدء من أي مكان فأنت تعرف الأغنية."],
+["ماذا تفعل حين تنسى على المسرح","أبقِ اللحن بالهمهمة، وأبقِ الإيقاع، وارجع في السطر التالي الذي أنت واثق منه. والفرقة تغطي سطراً ناقصاً؛ والشيء الوحيد الذي يتذكره الجمهور هو مغنٍّ توقف. والنسيان حدث صغير إن واصلت التحرك، وكبير إن تجمدت."]]}}
+_pw136=_HW2.write
+class _Cap136:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write136(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw136(s,t)
+    cap=_Cap136(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw136(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s in _DEEP136:
+        _secs=_DEEP136[_s]["ar" if _a else "en"]
+        if _secs and _secs[0][0] not in out:
+            _parts="".join("<h2>%s</h2><p>%s</p>"%(_h,_p) for _h,_p in _secs)
+            _i=out.find('<p class="cta"')
+            if _i<0: _i=out.find("</main>")
+            out=out[:_i]+_parts+out[_i:]
+    out=out.replace("ومعرفة أيها أيها","ومعرفة الفرق")
+    return s.f.write(out)
+_HW2.write=_write136
