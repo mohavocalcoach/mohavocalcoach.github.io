@@ -552,3 +552,64 @@ def _write117(s,t):
             out=out[:_i]+_parts+out[_i:]
     return s.f.write(out)
 _HW2.write=_write117
+
+# --- Batch 118 (2026-12-07): depth sections for the singing-teacher-in-Egypt page and the jazz vocal coach page ---
+_DEEP118={
+"singing-teacher-egypt":{"en":[
+  ["Repertoire: Arabic classics, tarab and modern pop in the same course","Most students in Egypt arrive with three kinds of song: an old tarab piece they grew up hearing, a modern pop song they sing at home, and something in English. All three can sit in the same course, because the technique underneath is shared and the differences are in style, diction and where the emotion sits. The teacher's job is to order them so the hardest one arrives when the voice can carry it."],
+  ["Preparing for a school or university performance","A school show or a university event usually gives four to six weeks. That is enough to make one song reliable: the key chosen early, the breaths marked, the first line rehearsed more than the rest, and two full run-throughs in front of someone. Students who change the song two weeks before the date are the ones who freeze."],
+  ["Preparing for a band audition or a televised competition","An audition asks for something different from a performance: two contrasting songs, cut short, sung in a room with no warm-up and a panel that has heard forty people already. The work is choosing cuts that show range without risk, warming up before arriving, and being able to start again if the panel asks for a different key."],
+  ["Singing in Arabic and English with the same technique","The technique does not change between the two languages, but the vowels do, and the consonants take different amounts of the breath. Arabic runs on long open vowels and emphatic consonants; English closes vowels and stacks consonants at the ends of words. Singers who work in both usually find one language exposes a habit the other hides."],
+  ["Voice care through an Egyptian summer","Air conditioning dries a voice faster than heat does, and a day of shouting over traffic or at a wedding costs more than a lesson gains. The practical habits are unglamorous: water through the day rather than at the lesson, a voice kept at speaking volume in noisy places, and a quiet ten minutes before singing rather than after."],
+  ["How long before singing in front of people","Three to six months of weekly lessons and regular practice is a realistic first target for singing one song to a small audience, and a year before a full set feels comfortable. The number depends far more on practice between lessons than on talent, and a student who practises twenty minutes five days a week moves faster than one who sings for two hours on Friday."]],
+ "ar":[
+  ["المخزون الغنائي: الطرب والكلاسيكيات والبوب الحديث في المسار نفسه","معظم الطلاب في مصر يصلون بثلاثة أنواع من الأغاني: قطعة طرب قديمة نشأوا على سماعها، وأغنية بوب حديثة يغنونها في البيت، وشيء بالإنجليزية. والثلاثة تجلس في المسار نفسه، لأن التقنية تحتها مشتركة والفرق في الأسلوب والنطق وموضع الإحساس. ومهمة المدرّب ترتيبها بحيث تصل الأصعب حين يستطيع الصوت حملها."],
+  ["الاستعداد لحفل مدرسي أو جامعي","الحفل المدرسي أو المناسبة الجامعية يعطيان عادةً أربعة إلى ستة أسابيع. وهذا يكفي لجعل أغنية واحدة موثوقة: المقام يُختار مبكراً، والأنفاس تُعلَّم، وأول سطر يُتدرَّب عليه أكثر من الباقي، وتجربتان كاملتان أمام أحد. والطلاب الذين يغيّرون الأغنية قبل الموعد بأسبوعين هم الذين يتجمدون."],
+  ["الاستعداد لاختبار فرقة أو مسابقة غنائية تلفزيونية","الاختبار يطلب شيئاً مختلفاً عن الحفل: أغنيتان متضادتان، مقطوعتان، تُغنيان في غرفة بلا تسخين وأمام لجنة سمعت أربعين قبلك. والعمل هو اختيار مقاطع تُظهر المدى بلا مخاطرة، والتسخين قبل الوصول، والقدرة على البدء من جديد إن طلبت اللجنة مقاماً آخر."],
+  ["الغناء بالعربية والإنجليزية بالتقنية نفسها","التقنية لا تتغير بين اللغتين، لكن الحركات تتغير، والحروف الساكنة تأخذ من النفس بمقادير مختلفة. والعربية تسير على حركات طويلة مفتوحة وحروف مفخمة؛ والإنجليزية تغلق الحركات وتكدّس الحروف في نهايات الكلمات. والمغنون الذين يعملون في اللغتين يجدون عادةً أن إحداهما تكشف عادة تخفيها الأخرى."],
+  ["العناية بالصوت في صيف مصري","التكييف يجفف الصوت أسرع من الحرارة، ويوم من الصياح فوق ضجيج الطريق أو في فرح يكلف أكثر مما يكسبه درس. والعادات العملية غير مبهرة: ماء على مدار اليوم لا عند الدرس، وصوت يبقى بشدة الكلام في الأماكن الصاخبة، وعشر دقائق هادئة قبل الغناء لا بعده."],
+  ["كم من الوقت قبل الغناء أمام الناس","ثلاثة إلى ستة أشهر من دروس أسبوعية وتدريب منتظم هدف أول واقعي لغناء أغنية واحدة أمام جمهور صغير، وسنة قبل أن تصير وصلة كاملة مريحة. والرقم يعتمد على التدريب بين الدروس أكثر بكثير من الموهبة، والطالب الذي يتدرب عشرين دقيقة خمسة أيام في الأسبوع يتقدم أسرع من الذي يغني ساعتين يوم الجمعة."]]},
+"jazz-vocal-coach":{"en":[
+  ["Swing is a feel, not a rhythm written on the page","A jazz chart looks like any other chart; the swing comes from where the notes sit against the ride cymbal, and it is learned by singing with recordings rather than by counting. The practical start is singing a simple melody with a triplet feel and letting the second note of each pair arrive late. Too late is a different style, and too even is not jazz at all."],
+  ["Learning a standard in the right key","Standards are written in keys that suit instruments, not voices, so a singer transposes them. That means choosing the key first, then learning the melody in it, and telling the pianist rather than discovering the mismatch at the gig. A key that sits a tone lower often makes the last chorus possible where the printed key makes it a fight."],
+  ["Scat singing: start with two syllables","Scat begins as rhythm, not as a display of notes. Two syllables, one short phrase, three notes, repeated with one change, is enough for a first chorus. Singers who try to improvise fast lines before they can swing a simple one sound busy rather than musical, and the audience hears the difference immediately."],
+  ["Improvising over a twelve-bar blues","The blues is the cheapest place to learn to improvise because the form is fixed and forgiving. Learn the form, sing the first four bars as a call, answer in the next four, and leave the last four for the band. Space is what makes an improvised chorus sound intentional, and it is the first thing beginners fill in."],
+  ["Singing with a small jazz group","There are no monitors and no walls of sound: a jazz trio plays at a volume where the voice has to blend rather than cut through. That means knowing the form well enough to signal the ending, listening to the bass for the root, and agreeing the arrangement out loud before the count-in rather than during the tune."],
+  ["What jazz training does for other styles","The habits jazz asks for travel: keeping time without a click, hearing the harmony under a melody, changing a phrase at the last moment and still landing together, and improvising an ending. Pop, soul and musical-theatre singers who spend a few months on jazz usually come back with better timing and less fear of the unplanned."]],
+ "ar":[
+  ["السوينج إحساس لا إيقاع مكتوب","نوتة الجاز تبدو كنوتة أي موسيقى أخرى؛ والسوينج يأتي من موضع النغمات مقابل سنجة الإيقاع، ويُتعلم بالغناء مع التسجيلات لا بالعد. والبداية العملية غناء لحن بسيط بإحساس التثليث مع تأخير النغمة الثانية في كل زوج قليلاً. والتأخير الزائد أسلوب آخر، والتساوي التام ليس جازاً أصلاً."],
+  ["تعلّم المعيار في المقام الصحيح","المعايير مكتوبة في مقامات تناسب الآلات لا الأصوات، فالمغني ينقلها. أي اختيار المقام أولاً، ثم تعلم اللحن فيه، وإبلاغ العازف بدلاً من اكتشاف الخلاف في الحفل. والمقام الأدنى بدرجة يجعل الكورس الأخير ممكناً حيث يجعله المقام المطبوع صراعاً."],
+  ["السكات: ابدأ بمقطعين صوتيين","السكات يبدأ إيقاعاً لا استعراضاً للنغمات. مقطعان صوتيان، وعبارة قصيرة، وثلاث نغمات، تُعاد بتغيير واحد، تكفي لكورس أول. والمغنون الذين يحاولون ارتجال خطوط سريعة قبل أن يسوّنغوا عبارة بسيطة يبدون مزدحمين لا موسيقيين، والجمهور يسمع الفرق فوراً."],
+  ["الارتجال على blues من اثني عشر باراً","البلوز أرخص مكان لتعلم الارتجال لأن الشكل ثابت ومتسامح. تعلّم الشكل، وغنِّ الأربعة الأولى نداءً، وأجب في الأربعة التالية، واترك الأربعة الأخيرة للفرقة. والمساحة هي ما يجعل الكورس المرتجل يبدو مقصوداً، وهي أول ما يملؤه المبتدئون."],
+  ["الغناء مع مجموعة جاز صغيرة","لا مونيتورات ولا جدار صوت: الثلاثي يعزف بشدة تجعل الصوت يمتزج لا يخترق. وهذا يعني معرفة الشكل بما يكفي للإشارة إلى النهاية، والاستماع إلى الباس لمعرفة الأصل، والاتفاق على التوزيع بصوت مسموع قبل العد لا أثناء القطعة."],
+  ["ما يفعله تدريب الجاز بالأنماط الأخرى","عادات الجاز تسافر: الحفاظ على الوقت بلا نقر، وسماع الهارموني تحت اللحن، وتغيير العبارة في اللحظة الأخيرة والوصول معاً، وارتجال نهاية. ومغنو البوب والسول والمسرح الغنائي الذين يقضون شهوراً في الجاز يعودون عادةً بتوقيت أفضل وخوف أقل من غير المخطط."]]},
+}
+_pw118=_HW2.write
+class _Cap118:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write118(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw118(s,t)
+    cap=_Cap118(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw118(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s in _DEEP118:
+        _secs=_DEEP118[_s]["ar" if _a else "en"]
+        if _secs and _secs[0][0] not in out:
+            _parts="".join("<h2>%s</h2><p>%s</p>"%(_h,_p) for _h,_p in _secs)
+            _i=out.find('<p class="cta"')
+            if _i<0: _i=out.find("</main>")
+            out=out[:_i]+_parts+out[_i:]
+    return s.f.write(out)
+_HW2.write=_write118
