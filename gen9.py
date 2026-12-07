@@ -181,3 +181,69 @@ def _write111(s,t):
             out=out[:_i]+_parts+out[_i:]
     return s.f.write(out)
 _HW2.write=_write111
+
+# --- Batch 112 (2026-12-07): new guide how-to-sing-in-a-duo-or-small-group ---
+ART["how-to-sing-in-a-duo-or-small-group"]=("How to Sing in a Duo or a Small Group", "كيف تغني في ثنائي أو مجموعة صغيرة", "How to sing in a duo or small group: who takes the melody, which key fits both voices, and how to rehearse without a conductor", "كيف تغني في ثنائي أو مجموعة صغيرة: من يأخذ اللحن، وأي مقام يناسب الصوتين، وكيف تتدرب بلا قائد", "A duo is not a small choir and not two soloists singing at once. Someone has to carry the melody, the key has to suit both voices, and the breathing has to be planned together, which is why two good soloists can sound worse together than either does alone.", "الثنائي ليس جوقة صغيرة ولا منفردين يغنيان معاً. لا بد أن يحمل أحدهم اللحن، وأن يناسب المقام الصوتين، وأن يُخطط النفس معاً، ولهذا قد يبدو منفردان جيدان معاً أسوأ مما يبدو كل منهما وحده.", ["Decide who carries the melody, song by song. The default should be the voice the song sits best in, not the one who usually sings lead; swapping the melody between songs also rests one voice while the other works.", "Choose keys that suit both voices, not one. Take the song down until the higher voice is comfortable, then check the lower voice has not fallen below its speaking level. If neither key works, the song is wrong for the pair rather than for the singers.", "Write the arrangement on one page. Who sings the first verse, where the harmony enters, who takes the last chorus, where the unaccompanied moment is. A duo that decides this in rehearsal spends the rehearsal deciding instead of singing.", "Breathe together, not at the same moment by accident. Two singers breathing at different points sounds unsteady even when both are in tune; mark one breath per phrase and take it together, and the pair sounds twice as confident.", "Rehearse the entrances and the endings, not the middle. Most duo mistakes are in who comes in after the instrumental and who finishes last; the middle of the song tends to look after itself.", "Balance by listening to the other voice. If you can hear yourself louder than your partner, you are too loud; a pair sounds best when each singer hears the other slightly better than they hear themselves.", "One microphone and two singers is a different skill. Either share it with the melody singer closest to the capsule and the harmony singer angled in, or use two microphones and keep the same distance as in rehearsal. Decide before the soundcheck, not during the first song.", "Rehearse with the same number of people you will perform with. A duo that always rehearses with a third person listening, or with a backing track that will not be there, has prepared for a different performance."], ["حددا من يحمل اللحن، أغنية بأغنية. والأصل أن يكون الصوت الذي تستقر فيه الأغنية أفضل، لا من يغني عادةً اللحن؛ وتبديل اللحن بين الأغاني يريح صوتاً بينما يعمل الآخر.", "اختارا مقاماً يناسب الصوتين لا صوتاً واحداً. أنزلا الأغنية حتى يصبح الصوت الأعلى مرتاحاً، ثم تحققا أن الصوت الأخفض لم يهبط تحت مستوى كلامه. فإن لم يناسب أي مقام فالأغنية خاطئة للثنائي لا للمغنيين.", "اكتبا التوزيع في صفحة واحدة. من يغني المقطع الأول، وأين يدخل الهارموني، ومن يأخذ الكورس الأخير، وأين اللحظة بلا مصاحبة. والثنائي الذي يقرر هذا في التمرين يقضي التمرين في القرار بدل الغناء.", "تنفسا معاً لا بالصدفة. مغنيان يتنفسان في موضعين مختلفين يبدوان غير ثابتين حتى لو كانا مضبوطين؛ علّما نفساً واحداً في كل عبارة وخذاه معاً، فيبدو الثنائي أكثر ثقة بالضعف.", "تدرّبا على المداخل والنهايات لا على الوسط. معظم أخطاء الثنائي في من يدخل بعد المقطوعة ومن ينتهي أخيراً؛ ووسط الأغنية يعتني بنفسه عادةً.", "وازنا بالاستماع إلى الصوت الآخر. فإن سمعت نفسك أعلى من شريكك فأنت أعلى من اللازم؛ والثنائي يبدو أفضل حين يسمع كل مغنٍّ الآخر أوضح قليلاً من نفسه.", "ميكروفون واحد ومغنيان مهارة مختلفة. إما أن تتشاركاه والمغني صاحب اللحن أقرب إلى الكبسولة والآخر مائل، أو تستخدما ميكروفونين وتحافظا على المسافة نفسها كما في التمرين. قررا قبل فحص الصوت لا خلال الأغنية الأولى.", "تدرّبا بعدد الأشخاص نفسه الذي ستؤديان أمامه. الثنائي الذي يتدرب دائماً بحضور شخص ثالث، أو مع تسجيل مصاحب لن يكون موجوداً، استعد لأداء مختلف."])
+P["how-to-sing-in-a-duo-or-small-group"]=ART["how-to-sing-in-a-duo-or-small-group"]
+_LB_SLUGS|={"how-to-sing-in-a-duo-or-small-group"}
+_REL112={
+"how-to-sing-in-a-duo-or-small-group":_rl([("how-to-sing-harmony","How to sing harmony","كيف تغني هارموني"),("how-to-sing-in-a-choir","How to sing in a choir","كيف تغني في جوقة"),("how-to-sing-in-a-band","How to sing in a band","كيف تغني مع فرقة")]),
+}
+_XL112={
+"how-to-sing-harmony":('how-to-sing-in-a-duo-or-small-group','How to sing in a duo or small group','كيف تغني في ثنائي أو مجموعة صغيرة'),
+"how-to-sing-in-a-choir":('how-to-sing-in-a-duo-or-small-group','How to sing in a duo or small group','كيف تغني في ثنائي أو مجموعة صغيرة'),
+"how-to-sing-in-a-band":('how-to-sing-in-a-duo-or-small-group','How to sing in a duo or small group','كيف تغني في ثنائي أو مجموعة صغيرة'),
+"singing-for-weddings-and-events":('how-to-sing-in-a-duo-or-small-group','How to sing in a duo or small group','كيف تغني في ثنائي أو مجموعة صغيرة'),
+"how-to-sing-with-a-microphone":('how-to-sing-in-a-duo-or-small-group','How to sing in a duo or small group','كيف تغني في ثنائي أو مجموعة صغيرة'),
+"performance-preparation-for-singers":('how-to-sing-in-a-duo-or-small-group','How to sing in a duo or small group','كيف تغني في ثنائي أو مجموعة صغيرة'),
+}
+_pw112=_HW2.write
+class _Cap112:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _link112(out,slug,en,ar,is_ar):
+    if slug+"/" in out:
+        return out
+    if is_ar:
+        _p=out.rfind("\u0635\u0641\u062d\u0627\u062a \u0630\u0627\u062a \u0635\u0644\u0629")
+    else:
+        _p=out.rfind("Related:")
+    if _p>0:
+        _i=out.find("</p>",_p)
+        if _i>0:
+            _x=(' \u00b7 <a href="/ar/%s/">%s</a>'%(slug,ar)) if is_ar else (' \u00b7 <a href="/%s/">%s</a>'%(slug,en))
+            return out[:_i]+_x+out[_i:]
+    _h=out.find("\u0627\u0642\u0631\u0623 \u0623\u064a\u0636\u0627\u064b") if is_ar else out.find("Related guides")
+    if _h<0: _h=out.find("Related guides")
+    if _h<0: _h=out.find("\u0627\u0642\u0631\u0623 \u0623\u064a\u0636\u0627\u064b")
+    if _h>0:
+        _u=out.find("</ul>",_h)
+        if _u>0:
+            _li=('<li><a href="https://mohavocalcoach.github.io/ar/%s/">%s</a></li>'%(slug,ar)) if is_ar else ('<li><a href="https://mohavocalcoach.github.io/%s/">%s</a></li>'%(slug,en))
+            return out[:_u]+_li+out[_u:]
+    return out
+def _write112(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw112(s,t)
+    cap=_Cap112(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw112(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    _has=("Related:" in out) or ("\u0635\u0641\u062d\u0627\u062a \u0630\u0627\u062a \u0635\u0644\u0629" in out)
+    if _s in _REL112 and not _has:
+        _en,_ar=_REL112[_s]
+        out=out.replace("</main>",(_ar if _a else _en)+"</main>",1)
+    elif _s in _XL112:
+        _slug,_en,_ar=_XL112[_s]
+        out=_link112(out,_slug,_en,_ar,_a)
+    return s.f.write(out)
+_HW2.write=_write112
