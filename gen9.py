@@ -674,3 +674,69 @@ def _write119(s,t):
             out=out[:_i]+_parts+out[_i:]
     return s.f.write(out)
 _HW2.write=_write119
+
+# --- Batch 120 (2026-12-07): new guide how-to-recover-your-voice-after-shouting ---
+ART["how-to-recover-your-voice-after-shouting"]=("How to Recover Your Voice After Shouting", "كيف تستعيد صوتك بعد الصراخ", "How to recover your voice after shouting: the first day, why whispering does not help, water and steam, and when hoarseness needs a doctor", "كيف تستعيد صوتك بعد الصراخ: اليوم الأول، ولماذا لا يفيد الهمس، والماء والبخار، ومتى تحتاج البحة طبيباً", "A voice lost to shouting, at a match, a wedding, a concert or a night in a loud room, usually comes back within a few days if the day after is spent quietly. What decides the recovery is not a remedy but what you stop doing.", "الصوت المفقود بالصراخ، في مباراة أو فرح أو حفل أو ليلة في غرفة صاخبة، يعود عادةً في أيام إن قُضي اليوم التالي بهدوء. والذي يحدد التعافي ليس علاجاً بل ما تتوقف عنه.", ["The first twenty-four hours decide the week. The voice is swollen and the repair happens while you sleep, so the useful work is to stop adding damage: no shouting, no singing, no long conversations, and no trying to prove the voice is fine. Most voices that are lost for a week were lost on the second day, not the first.", "Whispering is not rest. A whisper makes the vocal folds work harder than quiet speech does, so the advice to rest the voice by whispering is backwards. Speak quietly, at a normal pitch, in short sentences, and let other people do the talking.", "Water through the day, and steam rather than ice. Sipping steadily does more than a large glass at once, and a hot shower or a bowl of steam adds moisture that a dry, air-conditioned room takes away. Nothing needs to be swallowed to coat the throat: the moisture that helps is the layer on the surface.", "Do not test the voice with a high note. Singers do this every hour to see whether the voice has come back, and each test irritates what is trying to heal. If a test is needed at all, hum one comfortable note once in the morning and leave it there.", "Stop clearing your throat. The hard clearing that feels necessary after shouting is what keeps the irritation going; swallowing, sipping water or humming gently does the same job without the impact. Long coughing fits are worth avoiding too, which is one more reason to stay out of smoky rooms.", "Return with five gentle minutes. When the voice feels close to normal, hum for a minute, add a lip trill, then a soft five-note scale, and stop while it still feels easy. Two days of that is better than one enthusiastic session that puts the swelling back.", "What is not a normal recovery. Hoarseness lasting more than two weeks, pain when speaking, a voice that disappears entirely, or any difficulty breathing needs a doctor rather than more rest. Nothing here is a diagnosis, and a singing teacher is the wrong person to guess at one.", "Shouting next time, without paying for it. At a match or a wedding the voice goes because the room is louder than a speaking voice can reach. Standing closer to the person, using the breath to support a louder sound for a few seconds rather than an hour, and drinking water before the throat is dry all cost less than a week of recovery."], ["أول أربع وعشرين ساعة تحدد الأسبوع. الصوت متورم والإصلاح يحدث أثناء النوم، فالعمل المفيد هو إيقاف الضرر الإضافي: لا صراخ، ولا غناء، ولا محادثات طويلة، ولا محاولة إثبات أن الصوت بخير. ومعظم الأصوات التي تُفقد أسبوعاً تُفقد في اليوم الثاني لا الأول.", "الهمس ليس راحة. الهمس يجعل الطيات الصوتية تعمل أكثر من الكلام الهادئ، فنصيحة إراحة الصوت بالهمس معكوسة. تكلم بهدوء وبدرجة طبيعية وبجمل قصيرة، ودع الآخرين يتكلمون.", "ماء على مدار اليوم، وبخار لا ثلج. الرشفات المنتظمة تفعل أكثر من كوب كبير مرة واحدة، والدش الساخن أو وعاء البخار يضيف رطوبة تسرقها الغرفة الجافة المكيفة. ولا حاجة لبلع شيء ليغطي الحلق: الرطوبة المفيدة هي الطبقة على السطح.", "لا تختبر الصوت بنغمة عالية. المغنون يفعلون ذلك كل ساعة ليعرفوا هل عاد الصوت، وكل اختبار يهيّج ما يحاول أن يشفى. وإن لزم اختبار فاطنّ نغمة مريحة واحدة مرة في الصباح واتركها.", "توقف عن تنحنح الحلق. التنحنح القوي الذي يبدو ضرورياً بعد الصراخ هو ما يُبقي التهيج مستمراً؛ والبلع أو رشفة ماء أو طنين لطيف يفعل الشيء نفسه بلا صدمة. ونوبات السعال الطويلة تستحق التجنب أيضاً، وهذا سبب آخر للبقاء بعيداً عن الغرف المدخنة.", "عودة بخمس دقائق لطيفة. حين يقترب الصوت من طبيعته، طنّ دقيقة، وأضف تمرين الشفتين، ثم سلماً خماسياً هادئاً، وتوقف وهو ما زال سهلاً. ويومان من ذلك أفضل من جلسة متحمسة واحدة تعيد التورم.", "ما ليس شفاءً طبيعياً. البحة التي تتجاوز أسبوعين، أو الألم عند الكلام، أو صوت يختفي تماماً، أو أي صعوبة في التنفس، تحتاج طبيباً لا مزيداً من الراحة. ولا شيء هنا تشخيص، ومدرّب الغناء آخر من يخمّن تشخيصاً.", "الصراخ في المرة القادمة بلا فاتورة. في المباراة أو الفرح يذهب الصوت لأن الغرفة أعلى من أن يصلها صوت الكلام. والاقتراب من الشخص، واستخدام النفس لصوت أعلى ثوانٍ لا ساعة، وشرب الماء قبل أن يجف الحلق، كلها تكلف أقل من أسبوع تعافٍ."])
+P["how-to-recover-your-voice-after-shouting"]=ART["how-to-recover-your-voice-after-shouting"]
+_LB_SLUGS|={"how-to-recover-your-voice-after-shouting"}
+_REL120={
+"how-to-recover-your-voice-after-shouting":_rl([("how-to-sing-with-a-cold","How to sing with a cold","كيف تغني وأنت مصاب بالزكام"),("vocal-health-tips-for-singers","Vocal health tips for singers","نصائح صحة الصوت للمغنين"),("how-to-protect-your-voice-when-you-talk-all-day","How to protect your voice when you talk all day","كيف تحمي صوتك حين تتكلم طوال اليوم")]),
+}
+_XL120={
+"how-to-sing-with-a-cold":('how-to-recover-your-voice-after-shouting','How to recover your voice after shouting','كيف تستعيد صوتك بعد الصراخ'),
+"vocal-health-tips-for-singers":('how-to-recover-your-voice-after-shouting','How to recover your voice after shouting','كيف تستعيد صوتك بعد الصراخ'),
+"voice-care-for-singers":('how-to-recover-your-voice-after-shouting','How to recover your voice after shouting','كيف تستعيد صوتك بعد الصراخ'),
+"how-to-protect-your-voice-when-you-talk-all-day":('how-to-recover-your-voice-after-shouting','How to recover your voice after shouting','كيف تستعيد صوتك بعد الصراخ'),
+"how-to-warm-down-your-voice":('how-to-recover-your-voice-after-shouting','How to recover your voice after shouting','كيف تستعيد صوتك بعد الصراخ'),
+"performance-preparation-for-singers":('how-to-recover-your-voice-after-shouting','How to recover your voice after shouting','كيف تستعيد صوتك بعد الصراخ'),
+}
+_pw120=_HW2.write
+class _Cap120:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _link120(out,slug,en,ar,is_ar):
+    if slug+"/" in out:
+        return out
+    if is_ar:
+        _p=out.rfind("صفحات ذات صلة")
+    else:
+        _p=out.rfind("Related:")
+    if _p>0:
+        _i=out.find("</p>",_p)
+        if _i>0:
+            _x=(' · <a href="/ar/%s/">%s</a>'%(slug,ar)) if is_ar else (' · <a href="/%s/">%s</a>'%(slug,en))
+            return out[:_i]+_x+out[_i:]
+    _h=out.find("اقرأ أيضاً") if is_ar else out.find("Related guides")
+    if _h<0: _h=out.find("Related guides")
+    if _h<0: _h=out.find("اقرأ أيضاً")
+    if _h>0:
+        _u=out.find("</ul>",_h)
+        if _u>0:
+            _li=('<li><a href="https://mohavocalcoach.github.io/ar/%s/">%s</a></li>'%(slug,ar)) if is_ar else ('<li><a href="https://mohavocalcoach.github.io/%s/">%s</a></li>'%(slug,en))
+            return out[:_u]+_li+out[_u:]
+    return out
+def _write120(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw120(s,t)
+    cap=_Cap120(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw120(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    _has=("Related:" in out) or ("صفحات ذات صلة" in out)
+    if _s in _REL120 and not _has:
+        _en,_ar=_REL120[_s]
+        out=out.replace("</main>",(_ar if _a else _en)+"</main>",1)
+    elif _s in _XL120:
+        _slug,_en,_ar=_XL120[_s]
+        out=_link120(out,_slug,_en,_ar,_a)
+    return s.f.write(out)
+_HW2.write=_write120
