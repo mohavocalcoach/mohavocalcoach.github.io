@@ -1391,3 +1391,9 @@ def _write130(s,t):
         out=_link130(out,_slug,_en,_ar,_a)
     return s.f.write(out)
 _HW2.write=_write130
+
+# --- Batch 131: gen9.py has reached the web-editor size limit; later batches go in gen10.py ---
+try:
+    exec(open("gen10.py",encoding="utf-8").read())
+except FileNotFoundError:
+    pass
