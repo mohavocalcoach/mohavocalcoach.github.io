@@ -871,3 +871,66 @@ def _write142(s,t):
         out=_link142(out,_slug,_en,_ar,_a)
     return s.f.write(out)
 _HW2.write=_write142
+
+# --- Batch 143 (2026-12-08): depth edits on /how-to-stop-running-out-of-breath-when-singing/, /how-to-protect-your-voice-when-you-talk-all-day/, /how-to-sing-with-expression/ ---
+_DEEP143={
+"how-to-stop-running-out-of-breath-when-singing":{"en":[
+["You are not short of air, you are using it too fast","Most singers who run out of breath in the middle of a phrase are not taking too little air in. They are letting it out faster than the phrase needs, often by pushing the first note, and then the throat closes to slow the leak and the phrase ends early. The fix is pacing rather than a bigger breath, which is why taking a huge breath before every line often makes the problem worse."],
+["Plan the breath around the phrase, not the bar","Mark the places in the lyric where the sentence breathes, the way a speaker would, and breathe there even if it means a shorter breath inside the bar. Never breathe in the middle of a word, and do not breathe on every bar line just because it is there. Singing the phrase slowly with no accompaniment shows where the real breath points are, and the song usually gives you more of them than you think."],
+["A quiet breath, not a gasp","A fast noisy gasp through the mouth lifts the shoulders, tightens the neck and dries the throat, and then the first note starts from a braced position. A quiet breath through the nose, or through the corners of the mouth when there is no time, keeps the throat open and the shoulders still. If your shoulders move when you breathe in, the breath is going to the wrong place."],
+["Support is steady pressure, not a held stomach","The instruction to hold the stomach in makes singers rigid, and a rigid middle releases air in jerks. The useful feeling is a slow, even release, like letting air out of a tyre rather than squeezing it out. Put a hand on the lower ribs and sing one long note: the ribs should stay wide while the air leaves, and the pressure should stay the same from the start of the note to the end."]],
+"ar":[
+["أنت لا تعاني نقص الهواء بل تصرفه أسرع","معظم من ينقطع نفسه في منتصف العبارة لا يأخذ هواءً أقل، بل يخرجه أسرع مما تحتاجه العبارة، غالباً بدفع النغمة الأولى، ثم ينغلق الحلق ليوقف التسريب فتنتهي العبارة مبكراً. والحل في توزيع النفس لا في شهيق أكبر، ولهذا يزيد الشهيق الكبير قبل كل سطر المشكلة غالباً."],
+["خطّط النفس حول العبارة لا حول المازورة","علّم المواضع التي يتنفس فيها السطر كما يتنفس المتحدث، وتنفس هناك حتى لو كان ذلك نفساً أقصر داخل المازورة. لا تتنفس في وسط كلمة، ولا تتنفس على كل خط مازورة لمجرد وجوده. وغناء العبارة ببطء بلا مصاحبة يكشف أين مواضع النفس الحقيقية، والأغنية تعطيك عادةً أكثر مما تظن."],
+["نفس هادئ لا شهقة","الشهقة السريعة الصاخبة من الفم ترفع الكتفين وتشد الرقبة وتجفف الحلق، ثم تبدأ النغمة الأولى من وضع مشدود. والنفس الهادئ من الأنف، أو من طرفي الفم حين لا يكون هناك وقت، يُبقي الحلق مفتوحاً والكتفين ساكنين. وإن تحرك كتفاك عند الشهيق فالهواء يذهب إلى المكان الخطأ."],
+["الدعم ضغط ثابت لا بطن ممسوكة","تعليمة «اسحب بطنك إلى الداخل» تجعل المغني متصلباً، والوسط المتصلب يخرج الهواء على دفعات. والإحساس المفيد إطلاق بطيء منتظم، كإخراج الهواء من إطار لا عصره. ضع يدك على الأضلاع السفلية وغنِّ نغمة طويلة: يجب أن تبقى الأضلاع واسعة والهواء يخرج، ويبقى الضغط نفسه من بداية النغمة إلى نهايتها."]]},
+"how-to-protect-your-voice-when-you-talk-all-day":{"en":[
+["The voice you use at work is the voice you sing with","Teachers, presenters, salespeople and anyone on calls all day use the same folds for eight hours that they ask to sing for an hour. A voice that is tired at six in the evening is a voice that will not do what you want in a lesson at seven, and the strain of a talking day is the most common reason a singer feels unreliable without being ill."],
+["Change how you talk, not only how much","Speaking at the very bottom of your range tires it faster than speaking a little higher, and so does projecting across a room without amplification. Stand or sit tall with the chin level rather than forward, keep the jaw free, and use a microphone or a raised voice that comes from breath rather than from the throat. Pauses are technique too: they rest the folds and they make people listen."],
+["Water, and the habits that dry the voice","Water through the day does more than water during the lesson, because the vocal folds are hydrated from the inside over hours. The habits that work against it are worth naming: a lot of coffee, dry air conditioning, smoke, and constant throat clearing, which is a small trauma repeated all day. Swallowing or taking a sip instead of clearing is a habit that can be learned in a week."],
+["Recovering after a heavy talking day","Twenty minutes of near-silence does more than an hour of whispering, and whispering is not rest: it strains the folds more than quiet speech. A warm shower gives steam without the risk of a kettle, and a quiet evening is the cheapest recovery there is. If the voice is hoarse the next morning, or hoarseness lasts more than two weeks, or speaking is painful, that is a doctor's question rather than a technique one."]],
+"ar":[
+["الصوت الذي تستخدمه في عملك هو صوتك في الغناء","المدرسون والمقدّمون ورجال البيع وكل من على الهاتف طوال اليوم يستخدمون الأوتار نفسها ثماني ساعات ثم يطلبون منها الغناء ساعة. والصوت المتعب في السادسة مساءً هو صوت لن يفعل ما تريده في درس في السابعة، وإجهاد يوم الكلام هو أشهر سبب لشعور المغني بأن صوته غير موثوق دون أن يكون مريضاً."],
+["غيّر طريقة الكلام لا كميته فقط","الكلام في أدنى مساحتك يتعب الصوت أسرع من الكلام أعلى قليلاً، وكذلك إسماع نفسك في غرفة بلا مكبر. قف أو اجلس مستقيماً والذقن في مستواها لا إلى الأمام، وأبقِ الفك حراً، واستخدم ميكروفوناً أو صوتاً مرتفعاً يأتي من النفس لا من الحلق. والوقفات تقنية أيضاً: تُريح الأوتار وتجعل الناس يستمعون."],
+["الماء والعادات التي تجفف الصوت","الماء على مدار اليوم يفعل أكثر من الماء أثناء الدرس، لأن الأوتار تترطب من الداخل على مدى ساعات. والعادات التي تعمل ضد ذلك تستحق التسمية: كثرة القهوة، وتكييف الهواء الجاف، والدخان، وتنظيف الحلق المتكرر، وهو جرح صغير يتكرر طوال اليوم. والبلع أو رشفة ماء بدل تنظيف الحلق عادة تُتعلم في أسبوع."],
+["التعافي بعد يوم كلام ثقيل","عشرون دقيقة من شبه الصمت تفعل أكثر من ساعة همس، والهمس ليس راحة: إنه يجهد الأوتار أكثر من الكلام الهادئ. والدش الدافئ يعطي بخاراً دون خطر الغلاية، والأمسية الهادئة أرخص تعافٍ موجود. وإن كان الصوت مبحوحاً في الصباح التالي، أو دامت البحّة أكثر من أسبوعين، أو صار الكلام مؤلماً، فذلك سؤال للطبيب لا للمدرّب."]]},
+"how-to-sing-with-expression":{"en":[
+["Expression is a set of decisions, not a feeling","Singers are often told to sing with feeling, which is not something anyone can do on purpose. What can be done on purpose is deciding where the phrase gets louder, where a consonant arrives late, where a note is held a beat longer than written, and which vowel colour carries the line. The feeling the listener hears is the result of those decisions, made in practice and repeated until they are reliable."],
+["Say the lyric as speech first","Read the words out loud as a sentence, with the stress where a speaker would put it, and notice which word your voice naturally lifts. Then sing the line and put the same stress on the same word, slightly louder or slightly longer. Singers who cannot find expression in a line usually have not decided which word in it matters, and the words are the map."],
+["Dynamics, the thing most singers never use","Plan two levels in a verse and one lift in the chorus, and write them into the lyric sheet as marks rather than leaving them to the moment. A song sung at one constant volume sounds flat no matter how well it is tuned, and the quiet parts are what make the loud parts sound loud. On a small stage the effect comes from contrast, not from the maximum volume you can produce."],
+["The body shows in the sound","A stiff body produces a stiff sound: shoulders up, jaw clenched and knees locked all shorten the breath and flatten the tone. Let the weight settle, keep the jaw free, and decide what your hands do before you perform rather than during. Movement that fights the breath, such as a big gesture on a long note, is worse than no movement at all."]],
+"ar":[
+["التعبير مجموعة قرارات لا شعور","يُقال للمغنين كثيراً «غنِّ بإحساس»، وهذا شيء لا يستطيع أحد فعله بقصد. أما ما يمكن فعله بقصد فهو تحديد أين ترتفع العبارة، وأين يتأخر الحرف، وأين تُمد النغمة ضربة أطول مما هو مكتوب، وأي لون حرف يحمل السطر. والإحساس الذي يسمعه المستمع نتيجة تلك القرارات، تُتخذ في التدريب وتُكرر حتى تصبح موثوقة."],
+["قل الكلمات كلاماً أولاً","اقرأ الكلمات بصوت عالٍ كجملة، بالتشديد الذي يضعه المتحدث، ولاحظ أي كلمة ترفعها طبيعياً. ثم غنِّ السطر وضع التشديد نفسه على الكلمة نفسها، أعلى قليلاً أو أطول قليلاً. ومن لا يجد تعبيراً في سطر لم يحدد عادة أي كلمة فيه مهمة، والكلمات هي الخريطة."],
+["الديناميكية، الشيء الذي لا يستخدمه معظم المغنين","خطّط لمستويين في الكوبليه وارتفاع واحد في الكورس، واكتبها على ورقة الكلمات كعلامات بدل تركها للحظة. والأغنية بمستوى صوت واحد تبدو مسطحة مهما كانت دقيقة الدرجات، والمقاطع الهادئة هي ما يجعل العالية تبدو عالية. وعلى مسرح صغير يأتي الأثر من التباين لا من أقصى صوت تستطيعه."],
+["الجسم يظهر في الصوت","الجسم المتصلب ينتج صوتاً متصلباً: الكتفان مرفوعان والفك مشدود والركبتان مقفلتان كلها تقصّر النفس وتُسطح اللون. دع الوزن يستقر، وأبقِ الفك حراً، وحدد ما ستفعله يداك قبل الأداء لا أثناءه. والحركة التي تعاند النفس، كإشارة كبيرة على نغمة طويلة، أسوأ من عدم الحركة."]]},
+}
+_pw143=_HW2.write
+class _Cap143:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write143(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw143(s,t)
+    cap=_Cap143(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw143(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s in _DEEP143:
+        _secs=_DEEP143[_s]["ar" if _a else "en"]
+        if _secs and _secs[0][0] not in out:
+            _parts="".join("<h2>%s</h2><p>%s</p>"%(_h,_p) for _h,_p in _secs)
+            _i=out.rfind('<p class="cta"')
+            if _i<0: _i=out.find("</main>")
+            out=out[:_i]+_parts+out[_i:]
+    return s.f.write(out)
+_HW2.write=_write143
