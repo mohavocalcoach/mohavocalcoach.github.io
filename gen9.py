@@ -1117,3 +1117,71 @@ def _write126(s,t):
             out=out[:_i]+_parts+out[_i:]
     return s.f.write(out)
 _HW2.write=_write126
+
+# --- Batch 127 (2026-12-07): depth edit on piano-teacher-egypt, oud-lessons-for-beginners, drum-lessons-for-busy-adults ---
+_DEEP127={
+"piano-teacher-egypt":{"en":[
+["What online piano lessons need on your side","A keyboard with 61 keys, a seat at the right height, and a camera angle that shows both your hands and the keys are enough to start. A phone on a stack of books works as well as a stand. Wired headphones help you hear the teacher's playing without echo, and a stable connection matters more than a good microphone."],
+["Lesson times across Egypt","Lessons run on Cairo time, which is the same clock in Alexandria, Mansoura, Asyut and Aswan. Most adults take an evening slot after work and most children take one after school, so the late afternoon fills first. Booking the same slot each week is what keeps practice steady, because the lesson stops moving around."],
+["Reading music and playing by ear together","Both are taught from the first month, in small amounts. Reading gives the student the notes and the rhythm exactly; the ear lets them hear when something is wrong and play a tune they know without the page. A student who only reads stalls on the first unfamiliar piece, and a student who only plays by ear never gets to the harder repertoire."],
+["When there is an exam or a school requirement","If a student is preparing for a school music requirement, a graded exam or a school performance, the pieces and the theory are planned around the syllabus they are following rather than around a generic course. Bring the requirements to the first lesson and the plan is built backwards from the date."],
+["What a parent in Egypt should expect","A keyboard at home, fifteen minutes of practice on most days, and a quiet room for the lesson are the three things that decide how fast a child moves. A parent is welcome in the first lesson. After that the lesson usually works better with the child alone, and the practice habit at home matters more than any single lesson."]],
+"ar":[
+["ما تحتاجه دروس البيانو أونلاين من جهتك","لوحة مفاتيح بـ61 مفتاحاً، ومقعد بالارتفاع الصحيح، وزاوية كاميرا تُظهر يديك والمفاتيح، تكفي للبداية. وهاتف على كومة كتب يؤدي عمل الحامل. والسماعات السلكية تساعدك على سماع عزف المدرّب بلا صدى، والاتصال الثابت أهم من ميكروفون جيد."],
+["مواعيد الدروس في أنحاء مصر","الدروس بتوقيت القاهرة، وهو التوقيت نفسه في الإسكندرية والمنصورة وأسيوط وأسوان. ومعظم الكبار يأخذون موعداً مسائياً بعد العمل، ومعظم الأطفال موعداً بعد المدرسة، لذا يمتلئ آخر العصر أولاً. والالتزام بالموعد نفسه كل أسبوع هو ما يبقي التدريب منتظماً، لأن الدرس يتوقف عن التنقل."],
+["القراءة من النوتة والعزف بالأذن معاً","يُدرَّسان من الشهر الأول وبكميات صغيرة. القراءة تعطي الطالب النغمات والإيقاع بالضبط، والأذن تمكّنه من سماع الخطأ ومن عزف لحن يعرفه بلا ورقة. والطالب الذي يقرأ فقط يتوقف عند أول قطعة غير مألوفة، والذي يعزف بالأذن فقط لا يصل إلى المتون الأصعب."],
+["حين يكون هناك امتحان أو مطلب مدرسي","إن كان الطالب يستعد لمطلب موسيقي مدرسي أو امتحان بمستوى أو حفل مدرسي، تُخطَّط القطع والنظريات حول المنهج الذي يتبعه لا حول مقرر عام. أحضر المتطلبات إلى الدرس الأول وتُبنى الخطة بالعكس من التاريخ."],
+["ما يتوقعه ولي الأمر في مصر","لوحة مفاتيح في البيت، وخمس عشرة دقيقة تدريب في معظم الأيام، وغرفة هادئة للدرس، هي الثلاثة التي تحدد سرعة تقدم الطفل. وولي الأمر مرحّب به في الدرس الأول. وبعد ذلك يسير الدرس عادة أفضل مع الطفل وحده، وعادة التدريب في البيت أهم من أي درس منفرد."]]},
+"oud-lessons-for-beginners":{"en":[
+["Choosing a first oud: what actually matters","The pegs must hold their tuning, the strings must sit at a workable height, and the bowl must be comfortable against your body. A modest instrument that holds its tuning is better for a beginner than an expensive one that slips every ten minutes. If you are buying, play an open string and listen: a dead or buzzing string tells you more than the decoration."],
+["The risha and an even stroke","The pick is held between thumb and index finger, with most of it showing, and the stroke comes from the wrist rather than the elbow. Practise down and up strokes on one open string until they sound the same. An even stroke on one note is worth more than a fast run with a ragged one."],
+["Finding notes without frets","The oud has no frets, so the ear and the hand have to agree. Use the open strings as anchors, tune by ear against a drone, and learn where the octave sits on each string before adding anything else. Ten minutes of slow, listened-to notes builds the position memory that a fretted instrument gives for free."],
+["Your first maqam should be one you have heard","Start with a maqam that already exists in music you listen to, so the ear recognises it before the fingers learn it. Learn the ajnas it is built from, then play a short phrase rather than a full scale. A beginner who can hear the difference between two maqams has learned more than one who can name ten."],
+["A practice routine that works without a teacher present","Fifteen minutes: tune, then open-string strokes for evenness, then one scale slowly with a drone, then one phrase from the piece you are working on, then record thirty seconds and listen. The recording is the part students skip and the part that makes the rest of the routine work."]],
+"ar":[
+["اختيار العود الأول: ما يهم فعلاً","المفاتيح يجب أن تحفظ ضبطها، والأوتار يجب أن تكون على ارتفاع قابل للعزف، والجسم (الطبق) يجب أن يكون مريحاً على جسمك. وعود متواضع يحفظ ضبطه أفضل للمبتدئ من عود غالٍ ينزلق ضبطه كل عشر دقائق. وإن كنت تشتري، اعزف وتراً مفتوحاً واستمع: وتر ميت أو يطنّ يخبرك أكثر من الزخرفة."],
+["الريشة وضربة متساوية","تُحمل الريشة بين الإبهام والسبابة ويظهر معظمها، والضربة تأتي من الرسغ لا من المرفق. تدرّب على الضربات النازلة والصاعدة على وتر مفتوح واحد حتى تبدو متشابهة. وضربة متساوية على نغمة واحدة أنفع من جملة سريعة بضربة مشوشة."],
+["إيجاد النغمات بلا علامات","العود بلا علامات (فرتات)، فالأذن واليد عليهما أن تتفقا. استخدم الأوتار المفتوحة كمراسٍ، واضبط بالأذن على نغمة مرجعية، وتعلّم أين تقع الجواب (الأوكتاف) على كل وتر قبل أن تضيف شيئاً. عشر دقائق من نغمات بطيئة ومسموعة تبني ذاكرة الموضع التي تعطيها الآلة ذات العلامات مجاناً."],
+["مقامك الأول يجب أن يكون مقاماً سمعته","ابدأ بمقام موجود أصلاً في موسيقى تسمعها، حتى تعرفه الأذن قبل أن تعرفه الأصابع. تعلّم الأجناس التي يُبنى منها، ثم اعزف جملة قصيرة لا سلماً كاملاً. والمبتدئ الذي يسمع الفرق بين مقامين تعلّم أكثر ممن يستطيع تسمية عشرة."],
+["روتين تدريب يعمل بلا مدرّب حاضر","خمس عشرة دقيقة: اضبط، ثم ضربات الأوتار المفتوحة للتساوي، ثم سلماً واحداً ببطء مع نغمة مرجعية، ثم جملة واحدة من القطعة التي تعمل عليها، ثم سجّل ثلاثين ثانية واستمع. والتسجيل هو الجزء الذي يتخطاه الطلاب وهو الذي يجعل بقية الروتين تعمل."]]},
+"drum-lessons-for-busy-adults":{"en":[
+["Fitting practice into a working week","Ten minutes before work and ten after dinner is a real week of practice. A pad on the desk means the kit is not a requirement and the neighbours are not a problem. Put the pad where you will see it; the drummers who improve are the ones whose practice tool is already out of the cupboard."],
+["What to do after a missed week","Come back one step slower rather than starting from the beginning again. Play the rudiment you had at half the tempo, check that the strokes are even, and raise it back over two sessions. Missing a week costs a little speed, not the work you did before it."],
+["Learning songs you actually like","Choose songs in four-four at a medium tempo, with a beat that repeats, and play along at eighty per cent speed rather than at full speed with mistakes. Playing a whole song at a slower tempo teaches the skill that matters most, which is keeping the form without stopping."],
+["Pad only, electronic kit or studio time","A pad covers grip, strokes and timing. An electronic kit adds foot independence and moving between surfaces, quietly. A studio hour or a friend's kit once a week adds the response of real drums, which nothing else copies. Most busy adults do best with the pad daily and one of the other two weekly."],
+["Measuring progress when time is short","Keep a note of the tempo you can hold for a minute on each rudiment, and record thirty seconds once a month. Two numbers, one recording. When the tempo stops rising for three weeks, change what you practise rather than practising more of the same."]],
+"ar":[
+["إدخال التدريب في أسبوع العمل","عشر دقائق قبل العمل وعشر بعد العشاء أسبوع تدريب حقيقي. ووسادة على المكتب تعني أن الطقم ليس شرطاً وأن الجيران ليسوا مشكلة. ضع الوسادة حيث تراها؛ وعازفو الدرامز الذين يتقدمون هم من أداتهم خارج الخزانة أصلاً."],
+["ما تفعله بعد أسبوع فائت","عُد بخطوة أبطأ لا من البداية. اعزف الرودمنت الذي كان معك بنصف السرعة، وتحقق أن الضربات متساوية، ثم ارفعها على مدى جلستين. والأسبوع الفائت يكلّف قليلاً من السرعة لا العمل الذي سبقه."],
+["تعلّم أغانٍ تحبها فعلاً","اختر أغاني على إيقاع رباعي بسرعة متوسطة، بإيقاع يتكرر، واعزف معها بثمانين في المئة من السرعة لا بالسرعة الكاملة مع الأخطاء. وعزف أغنية كاملة بسرعة أبطأ يعلّم المهارة الأهم، وهي حفظ الشكل بلا توقف."],
+["وسادة فقط، أو طقم إلكتروني، أو وقت في استوديو","الوسادة تغطي القبضة والضربات والتوقيت. والطقم الإلكتروني يضيف استقلال القدم والانتقال بين أسطح مختلفة بهدوء. وساعة في استوديو أو على طقم صديق مرة أسبوعياً تضيف استجابة الطبول الحقيقية التي لا يحاكيها غيرها. ومعظم المشغولين يوفقون بين وسادة يومياً وواحد من الاثنين أسبوعياً."],
+["قياس التقدم حين يكون الوقت ضيقاً","دوّن السرعة التي تستطيع الإبقاء عليها دقيقة في كل رودمنت، وسجّل ثلاثين ثانية مرة في الشهر. رقمان وتسجيل واحد. وحين تتوقف السرعة عن الارتفاع ثلاثة أسابيع، غيّر ما تتدرب عليه بدل أن تتدرب أكثر على الشيء نفسه."]]}}
+_pw127=_HW2.write
+class _Cap127:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write127(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw127(s,t)
+    cap=_Cap127(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw127(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s in _DEEP127:
+        _secs=_DEEP127[_s]["ar" if _a else "en"]
+        if _secs and _secs[0][0] not in out:
+            _parts="".join("<h2>%s</h2><p>%s</p>"%(_h,_p) for _h,_p in _secs)
+            _i=out.find('<p class="cta"')
+            if _i<0: _i=out.find("</main>")
+            out=out[:_i]+_parts+out[_i:]
+    return s.f.write(out)
+_HW2.write=_write127
