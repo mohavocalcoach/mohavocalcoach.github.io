@@ -1309,3 +1309,85 @@ def _write129(s,t):
             out=out[:_i]+_parts+out[_i:]
     return s.f.write(out)
 _HW2.write=_write129
+
+# --- Batch 130 (2026-12-07): new guides on lesson pricing/booking and returning to music as an adult ---
+ART["what-decides-the-price-of-music-lessons"]=("What decides the price of music lessons, and how booking works","ما الذي يحدد سعر دروس الموسيقى وكيف يتم الحجز","What decides the price of music lessons: what the rate pays for, what changes it, the questions to ask before you pay, and how a first lesson is booked","ما الذي يحدد سعر دروس الموسيقى: ما يدفعه السعر مقابله، وما يغيّره، والأسئلة قبل الدفع، وكيف يُحجز الدرس الأول","Lesson rates are the first thing most people ask about and the last thing anyone explains. This page sets out what a rate pays for, what makes two teachers charge differently for the same hour, and how a first lesson is booked, so the conversation starts with the right questions.", "سعر الدرس أول ما يسأل عنه معظم الناس وآخر ما يشرحه أحد. هذه الصفحة تبيّن ما يدفعه السعر مقابله، وما يجعل مدرّبين يختلفان في سعر الساعة نفسها، وكيف يُحجز الدرس الأول، حتى يبدأ الحديث بالأسئلة الصحيحة.", ["A rate is not only an hour. What you pay for is one-to-one time, the teacher's training and experience, the plan behind the lesson, and the preparation the teacher does between lessons for your songs and your goals. Two teachers with the same hourly figure can be doing very different amounts of work behind it.", "Training and experience move the number more than anything else. A teacher with a music education degree, years in classrooms and work with professional voices is not offering the same thing as someone teaching from a few videos, and the rate usually reflects that difference rather than the length of the lesson.", "What changes the rate within one teacher. Lesson length, how often you take lessons, whether the lesson is online or in person, and whether it is exam or audition preparation all change the number, because each one changes the amount of time and planning involved. A longer lesson is not simply two short ones.", "Ask for the current rate, in writing, before you commit. Rates change with the year, with the country the student is in and with the format, so a figure written on a page a year ago is a bad basis for a decision. A teacher who quotes you the rate and the terms in a message before the first lesson is giving you something you can compare.", "One lesson before a package. You should be able to take a single lesson and decide afterwards whether to continue. If a teacher wants payment for ten lessons before you have heard how they work, that is a reason to keep looking rather than a discount worth taking.", "Questions worth asking before you pay. Is the lesson one-to-one or shared? How long is it? What happens if you need to cancel or move a lesson? Will you leave each lesson knowing what to practise? Will the teacher send notes or a recording? Clear answers to those five tell you more than any price comparison.", "Paying across countries. Students in Egypt, the Gulf, the UK and the US often pay by different methods, and the currency can matter as much as the amount. Ask which method the teacher uses, whether there is a receipt, and whether the rate is quoted in your currency or theirs.", "What happens after you book. You send a message with what you want to work on, your level and the country you are in, you get the rate and the available times, and the first lesson starts from where you actually are rather than from a syllabus. Nothing needs to be bought in advance, and no instrument needs to be perfect before the first lesson."], ["السعر ليس ساعة فقط. ما تدفعه مقابله هو وقت فردي، وتدريب المدرّب وخبرته، والخطة التي وراء الدرس، والتحضير الذي يقوم به المدرّب بين الدروس لأغانيك وأهدافك. ومدرّبان بالرقم نفسه للساعة قد يقومان بقدرين مختلفين جداً من العمل خلفه.", "التدريب والخبرة يحركان الرقم أكثر من أي شيء آخر. مدرّب حاصل على إجازة في التربية الموسيقية، وله سنوات في الفصول، وعمل مع أصوات محترفة، لا يقدّم الشيء نفسه الذي يقدّمه من يعلّم من بضعة فيديوهات، والسعر يعكس هذا الفرق عادةً لا طول الدرس.", "ما يغيّر السعر عند المدرّب نفسه. مدة الدرس، وتكراره، وهل هو أونلاين أم حضورياً، وهل هو تحضير لامتحان أو اختبار، كلها تغيّر الرقم، لأن كلاً منها يغيّر الوقت والتحضير المطلوبين. والدرس الأطول ليس درسين قصيرين ببساطة.", "اطلب السعر الحالي مكتوباً قبل أن تلتزم. فالأسعار تتغير مع السنة ومع البلد الذي يقيم فيه الطالب ومع الصيغة، ورقم مكتوب على صفحة قبل سنة أساس سيئ للقرار. والمدرّب الذي يرسل لك السعر والشروط في رسالة قبل الدرس الأول يعطيك شيئاً يمكن مقارنته.", "درس واحد قبل أي باقة. يجب أن تستطيع أخذ درس واحد وتقرر بعده هل تتابع. وإن طلب المدرّب ثمن عشرة دروس قبل أن تسمع كيف يعمل، فهذا سبب للبحث عن غيره لا خصم يستحق القبول.", "أسئلة تستحق أن تُسأل قبل الدفع. هل الدرس فردي أم مشترك؟ وكم مدته؟ وماذا يحدث إن احتجت إلى إلغاء أو تأجيل؟ وهل ستخرج من كل درس عارفاً ما تتدرب عليه؟ وهل يرسل المدرّب ملاحظات أو تسجيلاً؟ الإجابات الواضحة عن هذه الخمسة تخبرك أكثر من أي مقارنة أسعار.", "الدفع بين البلدان. الطلاب في مصر والخليج وبريطانيا وأمريكا يدفعون غالباً بطرق مختلفة، والعملة قد تهم بقدر ما يهم المبلغ. اسأل عن الطريقة التي يستخدمها المدرّب، وهل هناك إيصال، وهل السعر بعملتك أم بعملته.", "ما يحدث بعد الحجز. ترسل رسالة بما تريد العمل عليه ومستواك والبلد الذي أنت فيه، وتصلك الأسعار والمواعيد المتاحة، ويبدأ الدرس الأول من حيث أنت فعلاً لا من مقرر. ولا شيء يجب شراؤه مسبقاً، ولا آلة يجب أن تكون مثالية قبل الدرس الأول."])
+P["what-decides-the-price-of-music-lessons"]=ART["what-decides-the-price-of-music-lessons"]
+
+ART["returning-to-music-as-an-adult"]=("Returning to music as an adult: what comes back first","العودة إلى الموسيقى في الكبر: ما يعود أولاً","Returning to music as an adult after years away: what comes back fast, what needs rebuilding, how to practise again, and how to start with a teacher","العودة إلى الموسيقى في الكبر بعد سنوات: ما يعود سريعاً، وما يحتاج بناءً جديداً، وكيف تتدرب من جديد، وكيف تبدأ مع مدرّب","Adults come back to music after ten, twenty or thirty years, usually with the same question: have I lost it? The honest answer is that some things come back in a week and others need months, and knowing which is which saves a year of frustration.", "يعود الكبار إلى الموسيقى بعد عشر أو عشرين أو ثلاثين سنة، وغالباً بالسؤال نفسه: هل فقدتها؟ والجواب الصادق أن بعض الأشياء تعود في أسبوع وبعضها يحتاج أشهراً، ومعرفة أيها أيها توفّر سنة من الإحباط.", ["What comes back first. The ear comes back quickly: most returning adults still hear when something is wrong, still recognise the tune, and often still remember the words. Repertoire memory also returns faster than expected, which is why a first lesson usually starts with a piece you played years ago rather than with a beginner's book.", "What has to be rebuilt. Stamina, small-muscle control and reading are the slow ones. Hands that used to move across an instrument need weeks to find the position again, and a voice that has not been used for singing needs a few weeks before it holds a phrase. Reading, if it was never strong, is where the real work is.", "Pick one instrument and one piece. The commonest mistake is restarting everything at once: singing, piano, theory and a new instrument in the same month. One instrument and one piece you can finish gives a result in a month, and a result is what keeps an adult going.", "How adults should practise. Fifteen to twenty minutes a day beats a long session at the weekend, and one goal per session beats wandering through pieces. Adults usually practise with more discipline than children and less patience; the discipline is an advantage if the goal is small enough.", "Starting again with a teacher. A returning adult does not need to begin at book one. The first lesson is a placement lesson: play or sing something you used to know, and let the teacher find what has stayed and what has gone. That single lesson is usually worth more than a month of guessing alone.", "If you played as a child, the old habits come back too. The tension in the shoulders, the way you held the instrument, the mistakes you made at twelve: they return with the repertoire. A teacher can spot them in one lesson, and fixing them is what makes playing feel easier than it did as a child.", "The voice changes with age, and that is normal. Range shifts, the top loses some ease, and the keys that suited you at twenty may not suit you now. That is a reason to choose different songs, not a reason to stop; most returning singers find the middle of the voice is stronger than it was.", "A first month that produces something. Choose a song or piece you can finish, record yourself at the start, and play it again after four weeks. The recording is the point: it shows progress that memory argues with, and it is what makes the second month easier to start than the first."], ["ما يعود أولاً. الأذن تعود سريعاً: معظم العائدين ما زالوا يسمعون الخطأ، وما زالوا يعرفون اللحن، وكثيراً ما يتذكرون الكلمات. وذاكرة الريبرتوار تعود أيضاً أسرع مما يُتوقع، ولهذا يبدأ الدرس الأول عادةً بقطعة عزفتها قبل سنوات لا بكتاب مبتدئين.", "ما يجب بناؤه من جديد. التحمل والتحكم في العضلات الصغيرة والقراءة هي الأبطأ. واليدان التي كانت تتحرك على آلة تحتاج أسابيع لتجد موضعها، والصوت الذي لم يُستخدم للغناء يحتاج أسابيع قبل أن يمسك جملة. والقراءة، إن لم تكن قوية يوماً، هي موضع العمل الحقيقي.", "اختر آلة واحدة وقطعة واحدة. أشيع خطأ هو إعادة البدء في كل شيء معاً: غناء وبيانو ونظريات وآلة جديدة في الشهر نفسه. آلة واحدة وقطعة تستطيع إنهاءها تعطيك نتيجة في شهر، والنتيجة هي ما يبقي الكبير ماضياً.", "كيف يتدرب الكبار. خمس عشرة إلى عشرين دقيقة يومياً أفضل من جلسة طويلة نهاية الأسبوع، وهدف واحد في الجلسة أفضل من التنقل بين القطع. والكبار يتدربون عادةً بانضباط أكبر من الأطفال وصبر أقل؛ والانضباط ميزة إن كان الهدف صغيراً بما يكفي.", "البدء من جديد مع مدرّب. العائد الكبير لا يحتاج أن يبدأ من الكتاب الأول. الدرس الأول درس تحديد مستوى: اعزف أو غنِّ شيئاً كنت تعرفه، ودع المدرّب يجد ما بقي وما ذهب. وهذا الدرس وحده أنفع عادةً من شهر من التخمين وحدك.", "إن عزفت في الصغر، فالعادات القديمة تعود أيضاً. الشد في الكتفين، وطريقة حمل الآلة، والأخطاء التي كنت تفعلها في الثانية عشرة: تعود مع الريبرتوار. والمدرّب يلاحظها في درس واحد، وتصحيحها هو ما يجعل العزف أسهل مما كان في الصغر.", "الصوت يتغير مع العمر، وهذا طبيعي. المساحة تنتقل، والقمة تفقد بعض السهولة، والمقامات التي ناسبتك في العشرين قد لا تناسبك الآن. وهذا سبب لاختيار أغانٍ مختلفة لا سبب للتوقف؛ ومعظم العائدين يجدون أن وسط الصوت أقوى مما كان.", "شهر أول ينتج شيئاً. اختر أغنية أو قطعة تستطيع إنهاءها، وسجّل نفسك في البداية، ثم اعزفها مرة أخرى بعد أربعة أسابيع. والتسجيل هو المقصود: يبيّن تقدماً تجادله الذاكرة، وهو ما يجعل الشهر الثاني أسهل بدءاً من الأول."])
+P["returning-to-music-as-an-adult"]=ART["returning-to-music-as-an-adult"]
+_LB_SLUGS|={"what-decides-the-price-of-music-lessons","returning-to-music-as-an-adult"}
+
+_REL130={
+"what-decides-the-price-of-music-lessons":_rl([("online-lessons","Online music lessons","دروس موسيقى أونلاين"),("how-to-choose-a-music-teacher","How to choose a music teacher","كيف تختار مدرّس موسيقى"),("how-to-prepare-for-your-first-singing-lesson","How to prepare for your first singing lesson","كيف تستعد لأول درس غناء")]),
+"returning-to-music-as-an-adult":_rl([("music-lessons-for-adults","Music lessons for adults","دروس موسيقى للكبار"),("singing-lessons-for-returning-adults","Singing lessons for returning adults","دروس غناء للعائدين إلى الغناء"),("piano-lessons-for-returning-adults","Piano lessons for returning adults","دروس بيانو للعائدين إلى العزف")]),
+}
+_XL130={
+"faq":('what-decides-the-price-of-music-lessons','What decides the price of music lessons','ما الذي يحدد سعر دروس الموسيقى'),
+"online-lessons":('what-decides-the-price-of-music-lessons','What decides the price of music lessons','ما الذي يحدد سعر دروس الموسيقى'),
+"singing-lessons":('what-decides-the-price-of-music-lessons','What decides the price of music lessons','ما الذي يحدد سعر دروس الموسيقى'),
+"how-to-choose-a-music-teacher":('what-decides-the-price-of-music-lessons','What decides the price of music lessons','ما الذي يحدد سعر دروس الموسيقى'),
+"how-to-prepare-for-your-first-singing-lesson":('what-decides-the-price-of-music-lessons','What decides the price of music lessons','ما الذي يحدد سعر دروس الموسيقى'),
+"piano-lessons-for-adults":('what-decides-the-price-of-music-lessons','What decides the price of music lessons','ما الذي يحدد سعر دروس الموسيقى'),
+}
+_XL130B={
+"music-lessons-for-adults":('returning-to-music-as-an-adult','Returning to music as an adult','العودة إلى الموسيقى في الكبر'),
+"singing-lessons-for-returning-adults":('returning-to-music-as-an-adult','Returning to music as an adult','العودة إلى الموسيقى في الكبر'),
+"piano-lessons-for-returning-adults":('returning-to-music-as-an-adult','Returning to music as an adult','العودة إلى الموسيقى في الكبر'),
+"guitar-lessons-for-returning-adults":('returning-to-music-as-an-adult','Returning to music as an adult','العودة إلى الموسيقى في الكبر'),
+"oud-lessons-for-returning-players":('returning-to-music-as-an-adult','Returning to music as an adult','العودة إلى الموسيقى في الكبر'),
+"singing-lessons-for-busy-adults":('returning-to-music-as-an-adult','Returning to music as an adult','العودة إلى الموسيقى في الكبر'),
+}
+_pw130=_HW2.write
+class _Cap130:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _link130(out,slug,en,ar,is_ar):
+    if slug+"/" in out:
+        return out
+    if is_ar:
+        _p=out.rfind("صفحات ذات صلة")
+    else:
+        _p=out.rfind("Related:")
+    if _p>0:
+        _i=out.find("</p>",_p)
+        if _i>0:
+            _x=(' · <a href="/ar/%s/">%s</a>'%(slug,ar)) if is_ar else (' · <a href="/%s/">%s</a>'%(slug,en))
+            return out[:_i]+_x+out[_i:]
+    _h=out.find("اقرأ أيضاً") if is_ar else out.find("Related guides")
+    if _h<0: _h=out.find("Related guides")
+    if _h<0: _h=out.find("اقرأ أيضاً")
+    if _h>0:
+        _u=out.find("</ul>",_h)
+        if _u>0:
+            _li=('<li><a href="https://mohavocalcoach.github.io/ar/%s/">%s</a></li>'%(slug,ar)) if is_ar else ('<li><a href="https://mohavocalcoach.github.io/%s/">%s</a></li>'%(slug,en))
+            return out[:_u]+_li+out[_u:]
+    return out
+def _write130(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw130(s,t)
+    cap=_Cap130(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw130(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    _has=("Related:" in out) or ("صفحات ذات صلة" in out)
+    if _s in _REL130 and not _has:
+        _en,_ar=_REL130[_s]
+        out=out.replace("</main>",(_ar if _a else _en)+"</main>",1)
+    elif _s in _XL130:
+        _slug,_en,_ar=_XL130[_s]
+        out=_link130(out,_slug,_en,_ar,_a)
+    elif _s in _XL130B:
+        _slug,_en,_ar=_XL130B[_s]
+        out=_link130(out,_slug,_en,_ar,_a)
+    return s.f.write(out)
+_HW2.write=_write130
