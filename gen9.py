@@ -1185,3 +1185,71 @@ def _write127(s,t):
             out=out[:_i]+_parts+out[_i:]
     return s.f.write(out)
 _HW2.write=_write127
+
+# --- Batch 128 (2026-12-07): depth edit on right key, singing-teacher-cairo, guitar for kids ---
+_DEEP128={
+"how-to-find-the-right-key-for-a-song":{"en":[
+["Transposing by interval, without an app","To move a song, move every chord the same distance and keep the relationships between them. Counting in semitones is the reliable way: a tone down is two semitones, and every chord in the song moves down by two. Then sing the highest phrase again, because the melody has moved with the chords and the top note is the one that decides whether the new key works."],
+["Guitar: capo and shapes","On guitar, a capo raises the key without changing the shapes you already know. Put the capo on the second fret and the song is a tone higher; on the third and it is a minor third higher. That means one set of chord shapes can serve several keys, which is why singers who play guitar often find their key with a capo rather than with theory."],
+["Telling a band or an accompanist the key","Say the key, not the feeling. A pianist or a band needs the letter and whether it is major or minor, and a guitarist needs to know if they should capo or change shapes. If you only know that the original is too high, ask for it a tone lower and check the number of semitones rather than describing it as a little lower."],
+["When the right key does not exist","Some songs have a range wider than a comfortable singing range. In that case there is no key that makes both ends easy, and the answer is either a different song or an honest adaptation: take one phrase down an octave, or drop the last chorus, rather than pushing the top note every time. A song that has to be shouted is in the wrong key for you."],
+["Keeping a key log","Write the key beside every song you perform, and note the ones you had to move. Voices change with the season, with a cold, with tiredness and with training, so a key that was comfortable in summer may need a semitone down in winter. The log saves you from rediscovering the same thing on stage."]],
+"ar":[
+["نقل الأغنية بالمسافة بلا تطبيق","لنقل أغنية، انقل كل أكورد المسافة نفسها وحافظ على العلاقات بينها. والعدّ بالنغمات النصفية هو الطريقة الموثوقة: درجة أخفض تعني نصف نغمتين، وكل أكورد في الأغنية ينزل نصف نغمتين. ثم غنِّ أعلى جملة مرة أخرى، لأن اللحن انتقل مع الأكوردات، والنغمة العليا هي التي تحدد هل المقام الجديد يصلح."],
+["الجيتار: الكابو والأشكال","على الجيتار يرفع الكابو المقام دون تغيير الأشكال التي تعرفها. ضع الكابو على العلامة الثانية فترتفع الأغنية درجة، وعلى الثالثة فترتفع ثلاثة أنصاف. أي أن مجموعة أشكال واحدة تخدم مقامات عدة، ولهذا يجد كثير من المغنين الذين يعزفون الجيتار مقامهم بالكابو لا بالنظرية."],
+["إخبار الفرقة أو العازف المصاحب بالمقام","قل المقام لا الإحساس. عازف البيانو أو الفرقة يحتاج الحرف وهل هو كبير أم صغير، وعازف الجيتار يحتاج أن يعرف هل يضع كابو أم يغيّر الأشكال. وإن كنت تعرف فقط أن الأصل عالٍ، اطلب درجة أخفض وتحقق من عدد الأنصاف بدل أن تصفه بأنه «أخفض قليلاً»."],
+["حين لا يوجد المقام المناسب","بعض الأغاني مساحتها أوسع من مساحة غناء مريحة. عندها لا يوجد مقام يجعل الطرفين سهلين، والحل إما أغنية أخرى أو تكييف صادق: أنزل جملة واحدة أوكتافاً، أو احذف الكورس الأخير، بدل أن تدفع النغمة العليا في كل مرة. والأغنية التي يجب أن تُصرخ هي أغنية بمقام خاطئ لك."],
+["سجل المقامات","اكتب المقام بجانب كل أغنية تؤديها، ودوّن التي اضطررت إلى نقلها. فالصوت يتغير مع الفصل ومع البرد ومع الإجهاد ومع التدريب، ومقام كان مريحاً في الصيف قد يحتاج نصف نغمة أخفض في الشتاء. والسجل يوفّر عليك اكتشاف الشيء نفسه على المسرح."]]},
+"singing-teacher-cairo":{"en":[
+["Where lessons in Cairo happen","In-person lessons are arranged with each student directly: the place and the time are agreed together, and there is no public studio to visit. Some students take lessons at home, some arrange a room, and the rest work online, which needs only a phone or laptop with a camera and a quiet space."],
+["Choosing a time that survives the traffic","A lesson across Cairo at six in the evening costs more time than the lesson itself. Morning slots and weekend slots are usually easier to reach, and a lesson booked at the same time each week stops competing with everything else in the calendar. If a week is too tight to travel, take that lesson online rather than skipping it."],
+["What a first lesson covers","The first lesson is mostly listening: a few phrases sung, a song the student already knows, and a check on breathing, pitch and where tension appears. From there one goal is chosen for the next few weeks, and the student leaves knowing exactly what to practise. Nothing is added until that first thing holds."],
+["Preparing for the first lesson","Bring a song you can sing from memory, even roughly, and a second one you would like to be able to sing. Have water nearby, a quiet room, and a way to play a backing track if you use one. If you are not sure what your level is, say so; the first lesson is where that gets answered rather than something you need to know in advance."],
+["Working in Arabic and English","Lessons run in Arabic or English, whichever the student prefers, and the choice can change later. Singers working on Arabic repertoire often want the lesson in Arabic for diction and maqam, and singers working on English-language material sometimes switch to English for the same reason. The language follows the song."]],
+"ar":[
+["أين تحدث الدروس في القاهرة","الدروس الحضورية تُرتَّب مع كل طالب مباشرة: يُتفق على المكان والوقت معاً، ولا يوجد استوديو عام تزوره. بعض الطلاب يأخذون الدروس في البيت، وبعضهم يرتّب غرفة، والباقي يعمل أونلاين، وهذا يحتاج فقط هاتفاً أو حاسوباً بكاميرا ومكاناً هادئاً."],
+["اختيار موعد يصمد أمام الزحام","درس في الطرف الآخر من القاهرة في السادسة مساءً يكلّف وقتاً أكثر من الدرس نفسه. والمواعيد الصباحية ومواعيد نهاية الأسبوع أسهل وصولاً عادة، والدرس المحجوز في الوقت نفسه كل أسبوع يتوقف عن التنافس مع بقية التقويم. وإن كان الأسبوع أضيق من أن تنتقل فيه، خذ الدرس أونلاين بدل أن تتخطاه."],
+["ما يغطيه الدرس الأول","الدرس الأول أغلبه إنصات: بضع جمل يغنيها الطالب، وأغنية يعرفها، وفحص للتنفس والنغمة وأين يظهر الشد. من هناك يُختار هدف واحد للأسابيع القليلة القادمة، ويخرج الطالب عارفاً بالضبط ما يتدرب عليه. ولا يُضاف شيء قبل أن يثبت ذلك الأول."],
+["الاستعداد للدرس الأول","أحضر أغنية تستطيع غناءها من الذاكرة ولو بشكل تقريبي، وأخرى تتمنى أن تستطيع غناءها. وضع ماءً قريباً، وغرفة هادئة، وطريقة لتشغيل موسيقى مرافقة إن كنت تستخدمها. وإن لم تكن متأكداً من مستواك فقل ذلك؛ الدرس الأول هو موضع الإجابة عن هذا، لا شيء يجب أن تعرفه مسبقاً."],
+["العمل بالعربية والإنجليزية","الدروس بالعربية أو الإنجليزية كما يفضّل الطالب، والاختيار يمكن أن يتغير لاحقاً. فمن يعملون على الريبرتوار العربي يريدون الدرس بالعربية غالباً للنطق والمقام، ومن يعملون على مادة إنجليزية ينتقلون أحياناً إلى الإنجليزية للسبب نفسه. اللغة تتبع الأغنية."]]},
+"guitar-lessons-for-kids":{"en":[
+["What size guitar a child needs","A full-size guitar is too big for most children under ten, and a guitar that is too big teaches the wrong posture. A half-size or three-quarter guitar that the child can hold with the body resting on the leg and the neck within reach is the right starting point. Nylon strings are easier on small fingers than steel, and a low action matters more than the brand."],
+["The first month for a child","The first month is one string at a time: plucking open strings evenly, then one chord, then a tune made of that chord and one more. Five to ten minutes a day is the right length at this age. A child who plays a recognisable tune in the first month stays with it; a child who spends the first month on exercises alone usually does not."],
+["Practice a child will actually do","Pick the same time every day and keep it short. A parent nearby helps with the setup and the timer, but correcting every mistake during practice turns it into a second lesson and children stop volunteering. Let the lesson be where things are fixed, and let practice at home be where the child plays."],
+["When to add chords and songs","Add a new chord when the previous one rings cleanly without looking, and add a new song when the current one can be played start to finish. Barre chords and fast changes can wait until the child's hands are bigger; there is no prize for reaching them early, and a child who is pushed into them often stops playing altogether."],
+["Online lessons for children: what the parent does","Set the camera so the teacher can see both hands and the fretboard, keep the room quiet, and sit nearby without answering for the child. At the end of the lesson ask the teacher what to practise and write it down. A short recap from the parent before practice is what keeps the week on track."]],
+"ar":[
+["ما حجم الجيتار الذي يحتاجه الطفل","الجيتار بحجم كامل كبير على معظم الأطفال تحت العاشرة، والجيتار الأكبر من اللازم يعلّم وضعية خاطئة. الجيتار بنصف الحجم أو ثلاثة أرباع، الذي يستطيع الطفل حمله والجسم مستقر على الساق والعنق في متناوله، هو نقطة البداية الصحيحة. والأوتار النايلون أسهل على الأصابع الصغيرة من الفولاذ، وانخفاض الأوتار عن لوحة الأصابع أهم من الماركة."],
+["الشهر الأول للطفل","الشهر الأول وتر واحد في كل مرة: نقر الأوتار المفتوحة بالتساوي، ثم أكورد واحد، ثم لحن مكوّن من ذلك الأكورد وآخر. خمس إلى عشر دقائق يومياً هي المدة الصحيحة في هذا العمر. والطفل الذي يعزف لحناً يعرفه في الشهر الأول يستمر؛ أما الذي يقضي الشهر الأول في تمارين فقط فلا يستمر عادة."],
+["تدريب يفعله الطفل فعلاً","اختر الوقت نفسه كل يوم وأبقه قصيراً. ووجود ولي الأمر قريباً يساعد في التجهيز والمؤقت، لكن تصحيح كل خطأ أثناء التدريب يحوّله إلى درس ثانٍ فيتوقف الأطفال عن المبادرة. دع الدرس مكان التصحيح، ودع التدريب في البيت مكان اللعب."],
+["متى تضيف أكوردات وأغاني","أضف أكورداً جديداً حين يرنّ السابق نقياً بلا نظر، وأضف أغنية جديدة حين تصبح الحالية قابلة للعزف من أولها إلى آخرها. أما أكوردات الباريه والتبديلات السريعة فتصبر حتى تكبر يدا الطفل؛ ولا جائزة في الوصول إليها مبكراً، والطفل الذي يُدفع إليها يتوقف عن العزف أحياناً بالكلية."],
+["الدروس أونلاين للأطفال: ما يفعله ولي الأمر","اضبط الكاميرا ليرى المدرّب اليدين ولوحة الأصابع، وأبقِ الغرفة هادئة، واجلس قريباً دون أن تجيب بدل الطفل. وفي نهاية الدرس اسأل المدرّب عمّا يجب التدرب عليه واكتبه. والمراجعة القصيرة من ولي الأمر قبل التدريب هي ما يبقي الأسبوع على المسار."]]}}
+_pw128=_HW2.write
+class _Cap128:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write128(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw128(s,t)
+    cap=_Cap128(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw128(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s in _DEEP128:
+        _secs=_DEEP128[_s]["ar" if _a else "en"]
+        if _secs and _secs[0][0] not in out:
+            _parts="".join("<h2>%s</h2><p>%s</p>"%(_h,_p) for _h,_p in _secs)
+            _i=out.find('<p class="cta"')
+            if _i<0: _i=out.find("</main>")
+            out=out[:_i]+_parts+out[_i:]
+    return s.f.write(out)
+_HW2.write=_write128
