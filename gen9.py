@@ -981,3 +981,71 @@ def _write124(s,t):
             out=out[:_i]+_parts+out[_i:]
     return s.f.write(out)
 _HW2.write=_write124
+
+# --- Batch 125 (2026-12-07): depth edit on three thin guides ---
+_DEEP125={
+"how-to-find-your-singing-style":{"en":[
+["Start from what your speaking voice already does","Listen to yourself talking for a minute before you sing. The pitch you settle on, how much air comes with the words and where the sound sits when you are not trying are the raw material of a style. Singers who build on those habits sound like themselves within a few months; singers who fight them spend years sounding like a copy of someone else."],
+["A style is a set of decisions, not a genre","Two singers in the same genre sound different because of decisions: how much breath goes into a phrase, whether the sound sits forward or back, how words are shaped, where grit appears and where the tone stays clean, and how much space is left between phrases. Write down three decisions you already make without thinking, and you have the beginning of a description of your voice."],
+["The imitation phase, and how to leave it","Copying is a stage, not a destination. Learn one phrase exactly as the recording does it, including the breath and the ending, then change one thing: the vowel, the timing, or the volume. Do that with three singers and the changes start to add up to a way of singing that is yours rather than theirs."],
+["Finding style in Arabic and English at once","Arabic singing leans on maqam inflection, repetition that builds tarab, and careful diction; English leans on consonants, phrasing and the shape of the vowel in the mouth. Singers who work in both often find that their voice sounds like two different instruments, and the useful question is which one they want to lead with in a given song."],
+["A four-week experiment","Week one: write the ten songs you could listen to on repeat and note what they share. Week two: sing one phrase from three of them in your own way, without the recording. Week three: record all three and listen once, cold. Week four: take the one that sounded honest rather than impressive and learn it completely. The song you finish teaches you more than the ten you only admire."]],
+"ar":[
+["ابدأ مما يفعله صوت كلامك أصلاً","استمع إلى نفسك وأنت تتحدث دقيقة قبل أن تغني. الدرجة التي تستقر عليها، ومقدار الهواء الذي يصاحب الكلمات، وموضع الصوت وأنت غير متكلف، هي المادة الخام للأسلوب. من يبني على هذه العادات يبدو نفسه خلال أشهر، ومن يصارعها يقضي سنوات يبدو نسخة من غيره."],
+["الأسلوب مجموعة قرارات لا نوع موسيقي","مغنيان في النوع نفسه يبدوان مختلفين بسبب القرارات: كم هواءً يدخل في الجملة، وهل يجلس الصوت أماماً أم خلفاً، وكيف تُشكَّل الكلمات، وأين تظهر البحة وأين يبقى الصوت نقياً، وكم مساحة تُترك بين الجمل. اكتب ثلاثة قرارات تتخذها بلا تفكير، وقد بدأت وصف صوتك."],
+["مرحلة التقليد وكيف تخرج منها","التقليد مرحلة لا غاية. تعلّم جملة واحدة كما في التسجيل بالضبط، مع النفَس والنهاية، ثم غيّر شيئاً واحداً: الحركة أو التوقيت أو علو الصوت. افعلها مع ثلاثة مغنين، فتبدأ التغييرات في التراكم حتى تصير طريقة غناء لك لا لهم."],
+["الأسلوب بالعربية والإنجليزية في وقت واحد","الغناء العربي يعتمد على انحناءات المقام، والتكرار الذي يبني الطرب، ونطق واضح للكلمات؛ والإنجليزية تعتمد على الحروف الساكنة وصياغة الجمل وشكل الحركة في الفم. ومن يعمل بالاثنين يجد غالباً أن صوته يشبه آلتين مختلفتين، والسؤال المفيد هو أيّهما يريد أن يقود في أغنية معينة."],
+["تجربة أربعة أسابيع","الأسبوع الأول: اكتب عشر أغنيات تستطيع سماعها على التكرار ودوّن ما تشترك فيه. الأسبوع الثاني: غنِّ جملة واحدة من ثلاث منها بطريقتك، بلا التسجيل. الأسبوع الثالث: سجّل الثلاث واسمعها مرة واحدة بلا مجاملة. الأسبوع الرابع: خذ التي بدت صادقة لا مبهرة وتعلّمها كاملة. الأغنية التي تُكملها تعلّمك أكثر من عشر تُعجب بها."]]},
+"how-to-practice-guitar-for-beginners":{"en":[
+["Set the guitar up before you blame your hands","A beginner guitar that is hard to press is usually badly set up, not badly made. Strings sitting too high above the fretboard, an out-of-tune instrument and very heavy strings all make the first month harder than it needs to be. Have the guitar checked and adjusted once at the start; it costs less than a few lessons and it is the difference between practising and giving up."],
+["The first four weeks, in order","Week one: two chords and nothing else, switching slowly. Week two: add a third chord and a single strum pattern of down strokes. Week three: play a song that uses those three chords, slowly, even if it sounds rough. Week four: add one up stroke to the pattern and repeat the same song. Four weeks of that is a better foundation than a year of jumping between tutorials."],
+["Counting clean changes","The most useful measurement a beginner has is how many clean chord changes you can make in one minute. Count only the ones where every string rings and the fingers land together. Write the number down each week. When it stops rising, the practice has become too easy or too fast, and the number tells you before your ears do."],
+["Strumming: keep the hand moving","The right hand should keep a steady down-and-up motion even when the left hand is late or a chord is missed. Stopping the strum to fix a finger is what makes a song sound broken; a missing note inside a steady rhythm is barely noticed. Practise the motion on muted strings first, then add the chords to the motion rather than the other way round."],
+["When to add songs, and which ones","Add a new song when the current one can be played start to finish at a slow tempo, mistakes and all. Choose songs with three or four open chords, a slow or medium tempo, and a melody you already know by heart. Barre chords and fast changes can wait a few months; they are much easier once the first four weeks have done their work."]],
+"ar":[
+["اضبط الجيتار قبل أن تلوم يديك","الجيتار المبتدئ الصعب في الضغط غالباً غير مضبوط لا سيئ الصنع. والأوتار المرتفعة عن لوحة الأصابع، والآلة غير المضبوطة النغمة، والأوتار الثقيلة جداً، كلها تجعل الشهر الأول أصعب مما يجب. اضبط الجيتار مرة عند البداية؛ فتكلفة ذلك أقل من بضعة دروس، وهي الفرق بين التدريب والاستسلام."],
+["الأسابيع الأربعة الأولى بالترتيب","الأسبوع الأول: أكوردان ولا شيء غيرهما، بالتبديل البطيء. الأسبوع الثاني: أضف أكورداً ثالثاً ونمطاً واحداً من الضربات النازلة. الأسبوع الثالث: اعزف أغنية تستخدم هذه الأكوردات الثلاثة، ببطء، ولو بدت خشنة. الأسبوع الرابع: أضف ضربة صاعدة واحدة إلى النمط وأعد الأغنية نفسها. أربعة أسابيع بهذا أفضل أساساً من سنة من التنقل بين الشروحات."],
+["عدّ التبديلات النظيفة","أنفع مقياس يملكه المبتدئ هو كم تبديلاً نظيفاً يستطيع أن يصنع في دقيقة. عُدّ فقط ما يرنّ فيه كل وتر وتصل الأصابع معاً. اكتب الرقم كل أسبوع. وحين يتوقف عن الارتفاع يكون التدريب قد صار سهلاً أو سريعاً أكثر من اللازم، والرقم يخبرك قبل أذنك."],
+["الضرب: أبقِ اليد تتحرك","اليد اليمنى يجب أن تحافظ على حركة نازلة وصاعدة ثابتة حتى لو تأخرت اليسرى أو فات أكورد. والتوقف لتصحيح إصبع هو ما يجعل الأغنية تبدو مكسورة؛ أما نغمة ناقصة داخل إيقاع ثابت فلا يكاد يُلاحظ. تدرّب على الحركة على أوتار مكتومة أولاً، ثم أضف الأكوردات إلى الحركة لا العكس."],
+["متى تضيف أغنية، وأي أغنية","أضف أغنية جديدة حين تصبح الحالية قابلة للعزف من أولها إلى آخرها بإيقاع بطيء، بأخطائها. اختر أغاني بثلاثة أو أربعة أكوردات مفتوحة، وبإيقاع بطيء أو متوسط، ولحن تعرفه من الذاكرة. أما أكوردات الباريه والتبديلات السريعة فتستطيع أن تنتظر أشهراً؛ فهي أسهل بكثير بعد أن تكون الأسابيع الأربعة الأولى قد أدّت عملها."]]},
+"music-theory-for-busy-adults":{"en":[
+["What to learn first, in order","Start with note names and intervals, then scales, then chords built from those scales, then rhythm counting, then reading. Each step uses the one before it, and none of them needs a long session. Adults who begin with four-part harmony or counterpoint usually stop, not because the subject is hard but because the order was wrong."],
+["Ten minutes, three times a week","Spaced practice beats one long session because memory keeps what it meets repeatedly. Ten minutes with one idea, three times a week, will still be there in a month; a two-hour session on Sunday is mostly gone by Wednesday. End every session by playing or singing the idea once, so the ear stores it as well as the notes."],
+["Theory you can hear first","Sing the interval before you name it, and name the chord after you have heard it move. For Arabic music, take the idea into a maqam you already play or sing; for Western theory, take it into a song you know by heart. A concept that has a sound attached is remembered; one that only has a definition is not."],
+["What you can skip for now","You do not need four-part writing, species counterpoint, or every key signature in the circle before you can use theory. Skip them, and come back when a piece of music makes you curious about them. The parts of theory that change how you play are intervals, chord function, rhythm and the relationship between a scale and the chords built on it."],
+["How to know it is working","Three signs: you can find the chords of a simple song by ear, you can count a rhythm out loud without losing the pulse, and you can say what changed when a chord moved from one function to another. Test yourself once a month on a song you have not worked on. If all three hold, the theory is doing its job."]],
+"ar":[
+["ما تتعلمه أولاً بالترتيب","ابدأ بأسماء النغمات والمسافات، ثم السلالم، ثم الأكوردات المبنية على تلك السلالم، ثم عدّ الإيقاع، ثم القراءة من النوتة. كل خطوة تستخدم ما قبلها، ولا واحدة منها تحتاج جلسة طويلة. والكبار الذين يبدأون بالهارموني الرباعي أو الكنترابنط يتوقفون عادة، لا لأن المادة صعبة بل لأن الترتيب كان خاطئاً."],
+["عشر دقائق ثلاث مرات في الأسبوع","التدريب المتباعد أفضل من جلسة واحدة طويلة، لأن الذاكرة تحتفظ بما تلقاه مراراً. عشر دقائق بفكرة واحدة، ثلاث مرات أسبوعياً، تبقى بعد شهر؛ أما جلسة ساعتين يوم الأحد فتكون قد ذهبت معظمها بحلول الأربعاء. وأنهِ كل جلسة بعزف الفكرة أو غنائها مرة، حتى تحفظها الأذن مع النغمات."],
+["النظرية التي تُسمع أولاً","غنِّ المسافة قبل أن تسميها، وسمِّ الأكورد بعد أن تسمعه ينتقل. وفي الموسيقى العربية خذ الفكرة إلى مقام تعزفه أو تغنيه أصلاً؛ وفي النظرية الغربية خذها إلى أغنية تعرفها من الذاكرة. المفهوم الذي له صوت مرتبط به يُحفظ، والذي له تعريف فقط لا يُحفظ."],
+["ما تستطيع تأجيله الآن","لا تحتاج الكتابة الرباعية ولا الكنترابنط ولا كل المقامات في الدائرة قبل أن تستفيد من النظرية. أجّلها، وعُد إليها حين تثير قطعة موسيقية فضولك نحوها. أما أجزاء النظرية التي تغيّر طريقة عزفك فهي المسافات، ووظيفة الأكورد، والإيقاع، والعلاقة بين السلم والأكوردات المبنية عليه."],
+["كيف تعرف أنها تعمل","ثلاث علامات: أن تجد أكوردات أغنية بسيطة بالأذن، وأن تعدّ إيقاعاً بصوت مسموع بلا أن تفقد النبض، وأن تقول ما تغيّر حين انتقل أكورد من وظيفة إلى أخرى. اختبر نفسك مرة في الشهر على أغنية لم تعمل عليها. فإن صحّت الثلاثة فالنظرية تؤدي عملها."]]}}
+_pw125=_HW2.write
+class _Cap125:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write125(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw125(s,t)
+    cap=_Cap125(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw125(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s in _DEEP125:
+        _secs=_DEEP125[_s]["ar" if _a else "en"]
+        if _secs and _secs[0][0] not in out:
+            _parts="".join("<h2>%s</h2><p>%s</p>"%(_h,_p) for _h,_p in _secs)
+            _i=out.find('<p class="cta"')
+            if _i<0: _i=out.find("</main>")
+            out=out[:_i]+_parts+out[_i:]
+    return s.f.write(out)
+_HW2.write=_write125
