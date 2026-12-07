@@ -853,3 +853,63 @@ def _write122(s,t):
             out=out[:start]+_sm122(_ar)+out[end+5:]
     return s.f.write(out)
 _HW2.write=_write122
+
+# --- Batch 123 (2026-12-07): depth edit on /vocal-coach/ and /vocal-coach-new-cairo/ ---
+_DEEP123={
+"vocal-coach":{"en":[
+["What a lesson with a vocal coach actually contains","A lesson is not a warm-up followed by an hour of singing. It starts with hearing where you are: how you breathe before a phrase, where the sound sits, and what happens when a line goes higher than you expected. From there the teacher picks one thing to fix, shows it, and you repeat it until it holds without thinking. Songs come after that, and they are the test: if the new coordination survives a verse you already know, it is starting to stick."],
+["The three habits most singers arrive with","Most students come with one of three habits. The first is breath that runs out before the phrase does, so the ends of lines go flat and quiet. The second is pitch that drifts upward under pressure, usually because the neck tightens as the note climbs. The third is a sound that is safe but small, held back because the singer is afraid of the note above. Each one has a different fix, and none of them is solved by singing louder."],
+["How to tell whether a vocal coach suits you","Ask three questions before you commit: what will we work on first, how will I know it changed, and what should I practise between lessons. A teacher with a plan answers all three in specifics. Then take one lesson and judge the hour rather than the biography: did you leave with one thing you could hear and repeat, and did you understand why it worked."],
+["What progress looks like, and when","Coordination changes quickly: a student who could not keep a phrase steady often can within a few weeks of short daily practice. Strength and range take longer, usually months, because they depend on muscles and habits that build slowly. What matters is the recording. Record the same exercise on the first day and again after a month, and listen to both. The change is easier to hear than to feel."],
+["Practising without a piano at home","You do not need an instrument to practise singing. A keyboard app or a drone from a phone gives you a reference pitch, a backing track gives you a key to stay in, and a recording on your phone gives you the ear you cannot have while you sing. Twenty minutes with those three things is worth more than an hour of singing along to the radio."],
+["Coaching for singers who already work","Singers who perform regularly use lessons differently: less building, more maintenance. The work becomes protecting the voice across a run of shows, finding a key that survives a long set, and preparing an audition in the weeks before it rather than the night before. That kind of coaching is mostly listening and small adjustments, and it is worth doing before the voice complains rather than after."]],
+"ar":[
+["ما يحتويه درس مع مدرب صوت فعلاً","الدرس ليس تسخيناً يتبعه ساعة غناء. يبدأ بسماع أين أنت: كيف تتنفس قبل الجملة، وأين يجلس الصوت، وما يحدث حين تصعد الجملة أعلى مما توقعت. من هناك يختار المدرب شيئاً واحداً ليصححه، ويوضحه، وتعيده حتى يثبت بلا تفكير. ثم تأتي الأغاني، وهي الاختبار: إن نجا التنسيق الجديد داخل مقطع تعرفه، فقد بدأ يثبت."],
+["العادات الثلاث التي يأتي بها معظم المغنين","معظم الطلاب يأتون بعادة من ثلاث. الأولى نفَس ينتهي قبل نهاية الجملة، فتصبح أطراف السطور خافتة وغير مضبوطة. والثانية نغمة تصعد عن مكانها تحت الضغط، وغالباً لأن الرقبة تشتد كلما ارتفع النغم. والثالثة صوت آمن لكنه صغير، محبوس لأن صاحبه يخاف النغمة التي تليه. ولكل عادة علاج مختلف، ولا واحدة منها تُحل بالغناء أعلى."],
+["كيف تعرف أن مدرب الصوت يناسبك","اسأل ثلاثة أسئلة قبل أن تلتزم: على ماذا سنعمل أولاً؟ وكيف سأعرف أنه تغيّر؟ وماذا أتدرب عليه بين الدروس؟ المدرب الذي لديه خطة يجيب عن الثلاثة بتفصيل. ثم خذ درساً واحداً واحكم على الساعة لا على السيرة: هل خرجت بشيء واحد تسمعه وتستطيع تكراره، وهل فهمت لماذا نجح؟"],
+["كيف يبدو التقدم ومتى","التنسيق يتغير سريعاً: الطالب الذي لم يستطع تثبيت جملة يستطيع غالباً خلال أسابيع قليلة من تدريب يومي قصير. أما القوة والمساحة فتأخذان وقتاً أطول، عادة أشهراً، لأنهما تعتمدان على عضلات وعادات تُبنى ببطء. والأهم هو التسجيل. سجّل التمرين نفسه في اليوم الأول ثم بعد شهر، واسمع الاثنين. التغيّر يُسمع أسهل مما يُحس."],
+["التدريب بلا بيانو في البيت","لا تحتاج آلة لتتدرب على الغناء. تطبيق لوحة مفاتيح أو نغمة مرجعية من الهاتف يعطيك درجة تضبط عليها، والموسيقى المرافقة تعطيك مقاماً تبقى فيه، والتسجيل في هاتفك يعطيك الأذن التي لا تملكها وأنت تغني. عشرون دقيقة بهذه الثلاثة أنفع من ساعة غناء مع المذياع."],
+["التدريب لمن يغنون بالفعل","من يغنون بانتظام يستخدمون الدروس بشكل مختلف: بناء أقل وصيانة أكثر. يصبح العمل هو حماية الصوت خلال سلسلة عروض، واختيار مقام يصمد أمام وصلة طويلة، والتحضير لاختبار قبل أسابيع لا في الليلة السابقة. هذا النوع من التدريب أغلبه إنصات وتعديلات صغيرة، ويستحق أن يحدث قبل أن يشتكي الصوت لا بعدها."]]},
+"vocal-coach-new-cairo":{"en":[
+["How lessons in New Cairo are arranged","Lessons in New Cairo are arranged with each student directly: you agree a time and a place together, and there is no public studio to visit. That is what by arrangement means here. For students who would rather not travel, the same lessons run online, with the same teacher and the same plan."],
+["The commute, and picking a time that survives it","New Cairo is spread out, and the ring road decides how long a lesson takes to reach. Late afternoon and early evening are the hardest hours to cross the city, so a morning or a weekend slot usually costs less time than a weekday one at six. If a lesson would be tight against another commitment, take it online instead of cancelling it."],
+["What students in New Cairo usually come for","Some come to sing for pleasure and want a weekly hour that is theirs. Some are preparing for an audition, a school performance or a competition with a date attached. Some are adults returning to singing after years away and want to know whether the voice still works. Parents bring children who sing at school or at home and want the habit started properly rather than copied from videos."],
+["Preparing a room at home for an online lesson","A quiet room, a door that closes, and a phone or laptop at eye level are enough to start. Wired headphones help you hear your own voice without echo, and a keyboard app on a second screen saves repeating the first note of every exercise. For piano lessons at home, a weighted keyboard is not necessary at the beginning; a simple one is enough for the first months."],
+["Children's lessons, and what a parent should expect","Children learn faster with short, regular practice than with one long session before the lesson. Ten minutes, four times a week, does more than an hour on Thursday night. A parent is welcome to sit in on the first lesson. After that the lesson usually works better with the child alone, because children try things in front of a teacher that they will not try in front of a parent."],
+["Booking a first lesson from New Cairo","Send a message with what you want to work on, whether you want the lesson in Arabic or English, and whether you are asking for yourself or for a child. You will get the current rate and the times available. One lesson is enough to decide whether to continue, and there is no package to buy before you have heard how the teacher works."]],
+"ar":[
+["كيف تُرتَّب الدروس في القاهرة الجديدة","الدروس في القاهرة الجديدة تُرتَّب مع كل طالب مباشرة: تتفقان معاً على الوقت والمكان، ولا يوجد استوديو عام تزوره. وهذا هو معنى «بالاتفاق» هنا. ولمن يفضّل ألا ينتقل من مكانه، تسير الدروس نفسها أونلاين، بالمدرّب نفسه والخطة نفسها."],
+["الطريق، واختيار موعد يصمد أمامه","القاهرة الجديدة ممتدة، والطريق الدائري هو الذي يحدد كم يستغرق الوصول إلى الدرس. الساعات المتأخرة من العصر وأول المساء هي الأصعب في عبور المدينة، لذا يكون موعد صباحي أو في نهاية الأسبوع أقل تكلفة في الوقت من موعد في السادسة مساءً. وإن كان الدرس سيتزاحم مع التزام آخر، خذه أونلاين بدل أن تلغيه."],
+["لماذا يأتي الطلاب في القاهرة الجديدة عادة","بعضهم يأتي ليغني للمتعة ويريد ساعة أسبوعية تخصه. وبعضهم يستعد لاختبار أو حفل مدرسي أو مسابقة لها تاريخ محدد. وبعضهم كبار عادوا إلى الغناء بعد سنوات ويريدون أن يعرفوا هل ما زال الصوت يعمل. ويأتي الآباء بأطفال يغنون في المدرسة أو في البيت، ويريدون أن تبدأ العادة بشكل صحيح لا مقلَّداً من الفيديوهات."],
+["تجهيز غرفة في البيت لدرس أونلاين","غرفة هادئة وباب يُغلق وهاتف أو حاسوب في مستوى العين تكفي للبداية. والسماعات السلكية تساعدك على سماع صوتك بلا صدى، ولوحة مفاتيح على شاشة ثانية توفّر عليك إعادة أول نغمة في كل تمرين. ولدروس البيانو في البيت لا يلزم بيانو بثقل كامل في البداية؛ لوحة مفاتيح بسيطة تكفي الأشهر الأولى."],
+["دروس الأطفال، وما يتوقعه ولي الأمر","الأطفال يتعلمون أسرع بتدريب قصير ومنتظم أكثر من جلسة طويلة قبل الدرس. عشر دقائق أربع مرات في الأسبوع تفعل أكثر من ساعة مساء الخميس. وولي الأمر مرحّب به في الدرس الأول. وبعد ذلك يسير الدرس عادة بشكل أفضل مع الطفل وحده، لأن الأطفال يجرّبون أمام المدرّب ما لا يجرّبونه أمام أحد الوالدين."],
+["حجز الدرس الأول من القاهرة الجديدة","أرسل رسالة تذكر فيها ما تريد العمل عليه، وهل تريد الدرس بالعربية أم بالإنجليزية، وهل تسأل لنفسك أم لطفل. وستصلك الأسعار الحالية والمواعيد المتاحة. درس واحد يكفي لتحكم هل تتابع، ولا توجد باقة تُشترى قبل أن تسمع كيف يعمل المدرّب."]]}}
+_pw123=_HW2.write
+class _Cap123:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write123(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw123(s,t)
+    cap=_Cap123(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw123(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s in _DEEP123:
+        _secs=_DEEP123[_s]["ar" if _a else "en"]
+        if _secs and _secs[0][0] not in out:
+            _parts="".join("<h2>%s</h2><p>%s</p>"%(_h,_p) for _h,_p in _secs)
+            _i=out.find('<p class="cta"')
+            if _i<0: _i=out.find("</main>")
+            out=out[:_i]+_parts+out[_i:]
+    return s.f.write(out)
+_HW2.write=_write123
