@@ -479,3 +479,85 @@ def _write137(s,t):
     out=out.replace("ومعرفة أيها أيها","ومعرفة الفرق")
     return s.f.write(out)
 _HW2.write=_write137
+
+# --- Batch 138 (2026-12-07): head-term work on /ar/vocal-coach/ + one canonical sitemap index in robots.txt ---
+_DEF138="مدرب الصوت هو من يعمل معك على الطريقة التي تستخدم بها صوتك: التنفس، ودقة النغمات، وموضع الصوت، وما يحدث عند الانتقال بين الطبقات، ثم تطبيق ذلك على أغانٍ تغنيها. والفرق بينه وبين درس غناء تقليدي أنه يشرح ما يحدث ولماذا، حتى تستطيع تكراره وحدك بعد الدرس."
+_pw138=_HW2.write
+class _Cap138:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _link138(out,slug,en,ar,is_ar):
+    if slug+"/" in out:
+        return out
+    if is_ar:
+        _p=out.rfind("صفحات ذات صلة")
+    else:
+        _p=out.rfind("Related:")
+    if _p>0:
+        _i=out.find("</p>",_p)
+        if _i>0:
+            _x=(' · <a href="/ar/%s/">%s</a>'%(slug,ar)) if is_ar else (' · <a href="/%s/">%s</a>'%(slug,en))
+            return out[:_i]+_x+out[_i:]
+    _h=out.find("اقرأ أيضاً") if is_ar else out.find("Related guides")
+    if _h<0: _h=out.find("Related guides")
+    if _h<0: _h=out.find("اقرأ أيضاً")
+    if _h>0:
+        _u=out.find("</ul>",_h)
+        if _u>0:
+            _li=('<li><a href="https://mohavocalcoach.github.io/ar/%s/">%s</a></li>'%(slug,ar)) if is_ar else ('<li><a href="https://mohavocalcoach.github.io/%s/">%s</a></li>'%(slug,en))
+            return out[:_u]+_li+out[_u:]
+    _c=out.rfind('<p class="cta"')
+    if _c>0 and is_ar:
+        return out[:_c]+'<p>اقرأ أيضاً: <a href="/ar/vocal-coach/">مدرب صوت</a> في القاهرة وأونلاين، وما يعمل عليه في الدرس.</p>'+out[_c:]
+    return out
+def _write138(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw138(s,t)
+    cap=_Cap138(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw138(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    # 1. plain two-line answer at the top of the Arabic head-term page
+    if _a and _s=="vocal-coach" and "مدرب الصوت هو من يعمل معك" not in out and "</h1>" in out:
+        out=out.replace("</h1>","</h1><p>"+_DEF138+"</p>",1)
+    # 2. every Arabic page links to the head-term page with the phrase as anchor
+    if _a and _s!="vocal-coach" and 'href="/ar/vocal-coach/"' not in out:
+        out=_link138(out,"vocal-coach","Vocal coach","مدرب صوت",True)
+    out=out.replace("ومعرفة أيها أيها","ومعرفة الفرق")
+    return s.f.write(out)
+_HW2.write=_write138
+
+# --- one canonical sitemap index, and nothing else, in robots.txt ---
+# gen6.py registers an atexit handler that rewrites the sitemaps and robots.txt at exit.
+# atexit runs last-in-first-out, so replace that handler instead of writing the file here.
+try:
+    _atexit.unregister(_both)
+    import glob as _g138
+    def _fix138():
+        for _f in _g138.glob("ar/*/index.html"):
+            _h=open(_f,encoding="utf-8").read()
+            if "ar/vocal-coach/" in _h:
+                continue
+            _i=_h.rfind('<p class="cta"')
+            if _i<0:
+                continue
+            _h=_h[:_i]+'<p>اقرأ أيضاً: <a href="/ar/vocal-coach/">مدرب صوت</a> في القاهرة وأونلاين، وما يعمل عليه في الدرس.</p>'+_h[_i:]
+            open(_f,"w",encoding="utf-8").write(_h)
+    def _both138():
+        _fix138()
+        _sm2()
+        _split_sitemaps()
+        open("robots.txt","w",encoding="utf-8").write(
+            "User-agent: *\nAllow: /\n\nSitemap: https://mohavocalcoach.github.io/sitemap-index.xml\n")
+    _atexit.register(_both138)
+except Exception:
+    pass
