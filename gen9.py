@@ -740,3 +740,64 @@ def _write120(s,t):
         out=_link120(out,_slug,_en,_ar,_a)
     return s.f.write(out)
 _HW2.write=_write120
+
+# --- Batch 121 (2026-12-07): depth sections for the Cairo vocal-coach page and the soul vocal coach page ---
+_DEEP121={
+"vocal-coach-cairo":{"en":[
+  ["Where the lessons happen, and what by arrangement means","There is no public studio to visit, so every lesson is arranged directly with the student: the place and the time are agreed together, and in-person lessons happen in Cairo at music academies and specialised venues. A first message is easier to answer when it says which area of Cairo you are in, which days suit you, and what you want to sing."],
+  ["Choosing a slot that survives Cairo traffic","The hardest hours to keep are the ones that look easiest on paper: a six o'clock lesson across the city is a lesson missed in a bad week. Slots that hold are late morning, early afternoon, or a Friday and Saturday morning, and an online lesson is the sensible fallback for the week the ring road is closed."],
+  ["Working with a pianist or a backing track","A pianist can follow a breath and change a key on the spot; a backing track cannot, so the key has to be settled before the lesson. Either way the track or the chart goes to the teacher in advance, and the first rehearsal is spent on the arrangement rather than on the notes."],
+  ["What a Cairo room does to a voice","Small rooms with hard walls and a loud crowd ask for more sound than the voice should give for a whole set. The practical answers are a monitor or a position near one, a key that leaves room at the top, and a set order that puts the demanding songs early rather than at the end of the night."],
+  ["Coaching a song the student only knows by ear","Most students arrive with a song they can sing but cannot write down. The first step is the lyric on paper with the breaths marked, then the key, then the phrase that keeps going wrong. Once the song is on paper it can be practised; until then every run-through is a different version."],
+  ["Online lessons for students who are in Cairo part of the year","Cairo students often spend months abroad for work or study. Keeping the same teacher online means the work does not restart on each return: the same note, the same song, the same correction. The only thing that changes is the hour, and it is worth fixing before the travel."]],
+ "ar":[
+  ["أين تحدث الدروس، وماذا يعني «بالاتفاق»","لا يوجد استوديو عام لزيارته، فكل درس يُرتَّب مباشرةً مع الطالب: المكان والوقت يُتفق عليهما معاً، والدروس الحضورية تحدث في القاهرة في أكاديميات وأماكن موسيقية متخصصة. والرسالة الأولى يسهل الرد عليها حين تذكر المنطقة التي تسكنها في القاهرة، والأيام التي تناسبك، وما تريد أن تغنيه."],
+  ["اختيار موعد يصمد أمام زحام القاهرة","أصعب المواعيد في الحفاظ عليها هي التي تبدو أسهل على الورق: درس السادسة مساءً عبر المدينة هو درس يضيع في أسبوع سيئ. والمواعيد التي تصمد هي آخر الصباح وأول العصر وصباح الجمعة والسبت، والدرس الأونلاين هو البديل المعقول في الأسبوع الذي يُغلق فيه الدائري."],
+  ["العمل مع عازف بيانو أو مع تسجيل مصاحب","عازف البيانو يستطيع متابعة النفس وتغيير المقام في اللحظة؛ والتسجيل المصاحب لا يستطيع، فيجب حسم المقام قبل الدرس. وفي الحالتين يُرسل التسجيل أو الشارت إلى المدرّب مسبقاً، ويُقضى التمرين الأول في التوزيع لا في النغمات."],
+  ["ما تفعله غرفة قاهرية بالصوت","الغرف الصغيرة بجدران صلبة والجمهور الصاخب تطلب صوتاً أعلى مما ينبغي أن يعطيه الصوت في وصلة كاملة. والحلول العملية: مونيتور أو الوقوف قريباً منه، ومقام يترك مساحة في الأعلى، وترتيب وصل يضع الأغاني المتعبة في البداية لا في آخر الليل."],
+  ["تدريب أغنية يعرفها الطالب بالأذن فقط","معظم الطلاب يصلون بأغنية يستطيعون غناءها ولا يستطيعون كتابتها. والخطوة الأولى هي الكلمات على ورق مع تعليم الأنفاس، ثم المقام، ثم العبارة التي تخطئ دائماً. ومتى صارت الأغنية على ورق أمكن التدرب عليها؛ وقبل ذلك كل تجربة نسخة مختلفة."],
+  ["دروس أونلاين لطلاب يقيمون في القاهرة جزءاً من السنة","طلاب القاهرة كثيراً ما يقضون شهوراً في الخارج للعمل أو الدراسة. والاحتفاظ بالمدرّب نفسه أونلاين يعني أن العمل لا يبدأ من جديد في كل عودة: الورقة نفسها، والأغنية نفسها، والتصحيح نفسه. والشيء الوحيد الذي يتغير هو الساعة، ويستحق تثبيتها قبل السفر."]]},
+"soul-vocal-coach":{"en":[
+  ["What soul singing asks for","Soul is a way of delivering a lyric rather than a set of notes: the phrase is stated plainly first, and the ornament arrives at the end of it, not on every line. The voice has to sound like it means the words, the band answers the voice, and the loudest moment is saved for a reason."],
+  ["Rasp and grit without paying for it","A rasp that disappears by the next morning is a colour used for a moment; a rasp that leaves the voice hoarse for two days is damage. Keep it short, place it on a note the voice can already sing comfortably, and never on the highest note of the song. If it hurts while doing it, it is the wrong kind."],
+  ["Call and response with a band or a choir","In soul the voice and the band take turns, and the singer has to leave the gap for the answer. That means finishing a phrase and waiting rather than filling the space, listening for the guitar or organ line, and letting a choir or a second voice carry a whole line while the lead rests."],
+  ["Soul delivery and pop delivery are not the same","Pop delivery is conversational and close to the microphone; soul delivery is declarative and addressed to the back of the room. The difference shows up in where the emotion sits: pop puts it in the consonants and the timing, soul puts it on the long vowel and the repetition of a line the audience already knows."],
+  ["Soul in Arabic and the overlap with tarab","Arabic listeners already have a tradition that rewards the held note, the ornament and the repeated phrase, so a soul approach lands without translation. The risk is the same in both: ornament on every line leaves nothing special, and the listener stops waiting for the moment."],
+  ["Learning from one recording, then leaving it","Copy the phrasing from one recording, not the mix, because the mix is a producer's work and cannot be reproduced live. Learn the arrangement, sing it against the original until the timing matches, then record yourself without it. That recording is where your own version starts."]],
+ "ar":[
+  ["ما يطلبه غناء السول","السول طريقة في أداء الكلمات لا مجموعة نغمات: العبارة تُقال بوضوح أولاً، وتأتي الزخرفة في نهايتها لا في كل سطر. ويجب أن يبدو الصوت كأنه يعني الكلمات، وتجيب الفرقة الصوت، وأعلى لحظة تُدَّخر لسبب."],
+  ["البحة الخشنة بلا فاتورة","البحة التي تختفي في الصباح التالي لون يُستخدم للحظة؛ والبحة التي تترك الصوت أجش يومين ضرر. اجعلها قصيرة، وضعها على نغمة يستطيع الصوت غناءها مرتاحاً، ولا تضعها أبداً على أعلى نغمة في الأغنية. وإن آلمت أثناء الأداء فهي النوع الخطأ."],
+  ["النداء والجواب مع فرقة أو جوقة","في السول يتبادل الصوت والفرقة الأدوار، وعلى المغني أن يترك الفراغ للجواب. أي أن ينتهي من عبارة وينتظر بدل أن يملأ المساحة، ويستمع إلى خط الجيتار أو الأورغ، ويدع الجوقة أو صوتاً ثانياً يحمل سطراً كاملاً بينما يستريح الصوت الأساسي."],
+  ["أداء السول وأداء البوب ليسا الشيء نفسه","أداء البوب حواري وقريب من الميكروفون؛ وأداء السول إعلاني وموجه إلى آخر القاعة. والفرق يظهر في موضع الإحساس: البوب يضعه في الحروف الساكنة والتوقيت، والسول يضعه على المدّ الطويل وعلى تكرار سطر يعرفه الجمهور أصلاً."],
+  ["السول بالعربية وتقاطعه مع الطرب","المستمع العربي لديه أصلاً تقليد يكافئ النغمة الممدودة والزخرفة وتكرار العبارة، فيصل أسلوب السول بلا ترجمة. والخطر نفسه في الاثنين: الزخرفة في كل سطر لا تترك شيئاً مميزاً، ويتوقف المستمع عن انتظار اللحظة."],
+  ["التعلم من تسجيل واحد ثم تركه","خذ الصياغة من تسجيل واحد، لا الميكس، لأن الميكس عمل منتج ولا يمكن تكراره حياً. تعلّم التوزيع، وغنِّ مع الأصل حتى يتطابق التوقيت، ثم سجّل نفسك بدونه. وذلك التسجيل هو حيث تبدأ نسختك."]]},
+}
+_pw121=_HW2.write
+class _Cap121:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write121(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw121(s,t)
+    cap=_Cap121(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw121(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s in _DEEP121:
+        _secs=_DEEP121[_s]["ar" if _a else "en"]
+        if _secs and _secs[0][0] not in out:
+            _parts="".join("<h2>%s</h2><p>%s</p>"%(_h,_p) for _h,_p in _secs)
+            _i=out.find('<p class="cta"')
+            if _i<0: _i=out.find("</main>")
+            out=out[:_i]+_parts+out[_i:]
+    return s.f.write(out)
+_HW2.write=_write121
