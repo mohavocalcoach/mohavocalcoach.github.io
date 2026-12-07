@@ -272,3 +272,72 @@ def _write134(s,t):
             out=out[:_i]+_parts+out[_i:]
     return s.f.write(out)
 _HW2.write=_write134
+
+# --- Batch 135 (2026-12-07): depth edit on /how-to-improve-your-sight-singing/, /how-to-practise-singing-quietly-at-home/, /how-to-learn-a-new-song-quickly/ ---
+_DEEP135={
+"how-to-improve-your-sight-singing":{"en":[
+["Know where 1, 3 and 5 are by ear","Sight singing is mostly recognising scale degrees, not naming notes. Practise finding the first, third and fifth of a key by ear until they are automatic, then the second, fourth, sixth and seventh. A singer who can hear those seven positions can read a melody they have never seen, because every note on the page is one of them."],
+["Look at the whole line before you sing a note","Before the first sound, scan the phrase: the highest note, the lowest note, the shape, where it moves by step and where it jumps, and whether the rhythm changes. Ten seconds of looking saves the phrase. Singers who start reading immediately are the ones who stop in the middle."],
+["Clap the rhythm before you add pitch","Reading fails when rhythm and pitch are both new at once. Clap or tap the phrase first, with the count out loud, until the rhythm needs no attention, then sing it on one note, then add the pitches. Three passes take less time than one confused attempt."],
+["What to do when you lose your place","Do not stop. Find the next downbeat, come back in there, and keep going to the end of the line. Losing the place and recovering in half a bar is the skill that matters in a rehearsal; stopping and starting again is the habit that keeps a reader stuck at the same level for years."],
+["Reading music that is not in a Western key","Arabic and maqam music asks for reading habits a Western method does not build: quarter tones between the notes, a tonic that moves from piece to piece, and ornaments written as small signs rather than notes. Practise by singing a scale you know while watching it written, then a phrase you have heard, so the eye learns what the ear already knows."]],
+"ar":[
+["اعرف أين 1 و3 و5 بالأذن","الغناء من النوتة في معظمه تمييز لدرجات السلّم لا تسمية للنغمات. تدرّب على إيجاد الأول والثالث والخامس في مقام ما بالأذن حتى تصبح تلقائية، ثم الثاني والرابع والسادس والسابع. والمغني الذي يسمع هذه المواضع السبعة يستطيع قراءة لحن لم يره، لأن كل نغمة على الورقة واحدة منها."],
+["انظر إلى السطر كله قبل أن تغني نغمة","قبل أول صوت، امسح العبارة بعينك: أعلى نغمة، وأدنى نغمة، والشكل، وأين تتحرك بالدرجات وأين تقفز، وهل يتغير الإيقاع. وعشر ثوانٍ من النظر توفّر العبارة. ومن يبدأون القراءة فوراً هم من يتوقفون في المنتصف."],
+["صفّق الإيقاع قبل أن تضيف النغمات","القراءة تفشل حين يكون الإيقاع والنغمات جديدين معاً. صفّق العبارة أو اضربها أولاً مع العد بصوت مسموع حتى لا يحتاج الإيقاع إلى انتباه، ثم غنّها على نغمة واحدة، ثم أضف النغمات. وثلاث محاولات تأخذ وقتاً أقل من محاولة واحدة مرتبكة."],
+["ماذا تفعل حين تفقد موضعك","لا تتوقف. ابحث عن الضربة القادمة، وارجع عندها، وأكمل إلى نهاية السطر. وفقدان الموضع والاستدراك في نصف ضربة هي المهارة التي تهم في البروفة؛ والتوقف والبدء من جديد هو العادة التي تُبقي القارئ في المستوى نفسه سنوات."],
+["قراءة موسيقى ليست في مقام غربي","الموسيقى العربية والمقامية تطلب عادات قراءة لا يبنيها منهج غربي: أرباع النغمات بين الدرجات، وقرار ينتقل من قطعة إلى أخرى، وزخارف تُكتب بعلامات صغيرة لا نغمات. تدرّب بغناء سلّم تعرفه وأنت تراه مكتوباً، ثم عبارة سمعتها، حتى يتعلم العين ما تعرفه الأذن."]]},
+"how-to-practise-singing-quietly-at-home":{"en":[
+["What quiet practice can and cannot do","Quiet practice trains the ear, the words, the rhythm and the plan of a song, and it does all four very well. It does not train support, stamina or a reliable top note, because those need real sound. Knowing which is which stops a week of quiet practice from ending in a performance that has no voice in it."],
+["The half-voice that is not a whisper","Sing on a light hum or a soft vowel with the breath still working, not in a whisper. Whispering strains the voice more than singing quietly does, because the vocal folds are held apart and squeezed at the same time. A quiet hum keeps them together and is the safest thing to do in a flat at midnight."],
+["Use a drone or a piano app at low volume","A quiet practice needs a reference pitch, or the ear drifts and the quiet singing trains the wrong notes. Use headphones, or a phone at the lowest volume that you can still hear, and hold one note against it for a few seconds before each phrase. Quiet singing without a reference is guessing quietly."],
+["Build the week around one loud session","Two or three quiet sessions a week plus one session where you can sing at full voice does more than seven quiet ones. Plan the loud session for the day and place you have, and treat it as the one that counts. The quiet days are for learning; the loud day is for finding out what the voice can actually do."],
+["When the neighbours are the real problem","Choose the hour rather than fighting the volume: most complaints come from the same half hour every evening. Sing into a wardrobe of clothes, in a car, in a stairwell, or book one rehearsal room a week. Instruments have practice mutes; voices do not, so the solution for a singer is a time and a place, not a device."]],
+"ar":[
+["ما يستطيعه التدريب الهادئ وما لا يستطيعه","التدريب الهادئ يدرّب الأذن والكلمات والإيقاع وخطة الأغنية، ويؤدي الأربعة جيداً جداً. لكنه لا يدرّب الدعم ولا التحمل ولا النغمة العالية الموثوقة، لأن هذه تحتاج صوتاً حقيقياً. ومعرفة الفرق بينها تمنع أسبوعاً من التدريب الهادئ أن ينتهي بأداء بلا صوت."],
+["نصف الصوت الذي ليس همساً","غنِّ بهمهمة خفيفة أو حرف علة ناعم مع نفس يعمل، لا بهمس. فالهمس يُجهد الصوت أكثر من الغناء الهادئ، لأن الطيات الصوتية تُبعد وتُضغط في الوقت نفسه. والهمهمة الهادئة تُبقيها معاً وهي أأمن شيء في شقة في منتصف الليل."],
+["استخدم نغمة ثابتة أو تطبيق بيانو بصوت منخفض","التدريب الهادئ يحتاج مرجعاً للنغمة، وإلا انحرفت الأذن ودرّب الغناء الهادئ النغمات الخطأ. استخدم سماعات، أو هاتفاً بأدنى صوت ما زلت تسمعه، وامسك نغمة واحدة أمامه ثوانٍ قبل كل عبارة. والغناء الهادئ بلا مرجع تخمين هادئ."],
+["ابنِ الأسبوع حول جلسة عالية واحدة","جلستان أو ثلاث هادئة في الأسبوع مع جلسة واحدة تستطيع فيها الغناء بكامل صوتك تفعل أكثر من سبع هادئة. خطط للجلسة العالية في اليوم والمكان الذي تملكه، واعتبرها الجلسة التي تُحتسب. والأيام الهادئة للتعلّم؛ واليوم العالي لمعرفة ما يستطيعه الصوت فعلاً."],
+["حين يكون الجيران هم المشكلة الحقيقية","اختر الساعة بدل مصارعة مستوى الصوت: معظم الشكاوى تأتي من نصف الساعة نفسه كل مساء. غنِّ في خزانة ملابس، أو في سيارة، أو في بئر سلم، أو احجز غرفة تدريب مرة في الأسبوع. والآلات لها كاتمات تدريب؛ والصوت ليس له، فالحل للمغني وقت ومكان لا جهاز."]]},
+"how-to-learn-a-new-song-quickly":{"en":[
+["Learn the melody without the words first","Hum the tune on one vowel until it is secure, then add the words. Singing text from the first minute splits the attention between the tune and the language, and it is where wrong notes set in permanently. A melody hummed correctly is much easier to fit words to than a melody learned while reading them."],
+["Find the key before you start","The recording's key may not suit your voice, and learning a song in the wrong key teaches you a version you will have to unlearn. Work out where the highest phrase sits, take the song down until that phrase is comfortable, and learn it there. Changing the key later is easy; changing the learned habits is not."],
+["Four bars at a time, then join them","Learn in chunks of four bars, and spend as much time joining the chunks as learning them. Most singers practise the pieces and then discover at the performance that they cannot get from the verse into the chorus. The joins are the part of the song that fails first."],
+["Slower than the record, faster only at the end","Learn the song at about seventy per cent of the record's tempo and stay there until the notes and the words are secure together. Then move up in small steps. Singing a new song at full speed is a test, not practice, and it teaches the mistakes as thoroughly as the notes."],
+["Mark the one place you get wrong, and practise it alone","Nearly every song has one bar that keeps failing. Take that bar out of the song, practise it slowly on its own, then put it back with one bar either side. Singing the whole song again to fix one bar is the slowest way to fix it, and it wears the voice out before the bar is right."]],
+"ar":[
+["تعلّم اللحن بدون الكلمات أولاً","همهم اللحن على حرف علة واحد حتى يثبت، ثم أضف الكلمات. فالغناء بالنص من الدقيقة الأولى يقسم الانتباه بين اللحن واللغة، وهنا تثبت النغمات الخاطئة. واللحن المهمهم بشكل صحيح أسهل في تركيب الكلمات عليه من لحن تعلّمته وأنت تقرأها."],
+["حدد المقام قبل أن تبدأ","مقام التسجيل قد لا يناسب صوتك، وتعلّم أغنية في المقام الخطأ يعلّمك نسخة ستحتاج إلى نسيانها. اكتشف أين تقع أعلى عبارة، وأنزل الأغنية حتى تصبح تلك العبارة مريحة، وتعلّمها هناك. وتغيير المقام لاحقاً سهل؛ وتغيير العادات المتعلَّمة ليس سهلاً."],
+["أربع ضربات في المرة ثم صِلها","تعلّم في مقاطع من أربع ضربات، واقضِ في وصل المقاطع وقتاً بقدر تعلّمها. فمعظم المغنين يتدربون على القطع ثم يكتشفون في الأداء أنهم لا يستطيعون الانتقال من الكوبليه إلى الكورس. والوصلات هي أول ما يفشل في الأغنية."],
+["أبطأ من التسجيل، وأسرع في النهاية فقط","تعلّم الأغنية بسبعين في المئة من سرعة التسجيل تقريباً وابقَ هناك حتى تثبت النغمات والكلمات معاً. ثم اصعد بخطوات صغيرة. وغناء أغنية جديدة بالسرعة الكاملة اختبار لا تدريب، ويعلّمك الأخطاء كما يعلّمك النغمات."],
+["حدد الموضع الواحد الذي تخطئ فيه وتدرّب عليه وحده","في كل أغنية تقريباً ضربة واحدة تفشل. خذ تلك الضربة خارج الأغنية، وتدرّب عليها ببطء وحدها، ثم أعدها مع ضربة قبلها وضربة بعدها. وإعادة غناء الأغنية كلها لإصلاح ضربة واحدة أبطأ طريقة لإصلاحها، وتُتعب الصوت قبل أن تصح الضربة."]]}}
+_pw135=_HW2.write
+class _Cap135:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write135(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw135(s,t)
+    cap=_Cap135(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw135(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s in _DEEP135:
+        _secs=_DEEP135[_s]["ar" if _a else "en"]
+        if _secs and _secs[0][0] not in out:
+            _parts="".join("<h2>%s</h2><p>%s</p>"%(_h,_p) for _h,_p in _secs)
+            _i=out.find('<p class="cta"')
+            if _i<0: _i=out.find("</main>")
+            out=out[:_i]+_parts+out[_i:]
+    out=out.replace("ومعرفة أيها أيها","ومعرفة الفرق")
+    return s.f.write(out)
+_HW2.write=_write135
