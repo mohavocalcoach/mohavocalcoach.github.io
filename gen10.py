@@ -410,3 +410,72 @@ def _write136(s,t):
     out=out.replace("ومعرفة أيها أيها","ومعرفة الفرق")
     return s.f.write(out)
 _HW2.write=_write136
+
+# --- Batch 137 (2026-12-07): depth edit on /how-to-sing-with-a-backing-track/, /how-to-sing-with-a-cold/, /how-to-choose-a-song-for-an-audition/ ---
+_DEEP137={
+"how-to-sing-with-a-backing-track":{"en":[
+["Find the key the track is in before you commit","Most backing tracks sit in the key of the original recording, which may be a tone or two above where your voice is comfortable. Find out what key the track is in, and either transpose it or choose a version in your key. Singing a track in the wrong key is the commonest reason a good singer sounds strained in a performance."],
+["Count in properly instead of guessing","A track starts whether you are ready or not, so use the intro to count and to breathe rather than waiting for the first word. Decide before the song which beat you enter on and count it aloud in rehearsal. Singers who enter by feel with a track are the ones who come in early in front of an audience."],
+["The track will not wait for you, so practise with it from the start","Unaccompanied practice teaches you the song; practice with the track teaches you the performance. Do both, but make sure at least half your practice is with the exact track you will use, at performance tempo, so the tempo is in your body and not in your head."],
+["Decide what to do about backing vocals","A track with backing vocals is easier in rehearsal and harder on stage, because the recorded voices cover your tuning and then compete with you in the room. If you can, use a version without them; if you cannot, learn the song well enough that the recorded voices are decoration rather than support."],
+["Have a plan for the track failing","Files get corrupted, phones die, the venue's system does not have the right cable. Know the first line a cappella and the first verse well enough to start alone if you have to. One line sung without the track while someone fixes the sound is the difference between a professional and a panic."]],
+"ar":[
+["اعرف مقام المسار قبل أن تلتزم","معظم المسارات الجاهزة في مقام التسجيل الأصلي، وقد يكون أعلى من راحة صوتك بنغمة أو نغمتين. اعرف في أي مقام المسار، ثم انقله أو اختر نسخة في مقامك. والغناء على مسار في المقام الخطأ هو أشيع سبب لظهور مغنٍّ جيد متوتر في الأداء."],
+["عُدّ العدّ الصحيح بدل التخمين","المسار يبدأ سواء كنت جاهزاً أم لا، فاستخدم المقدمة للعد والتنفس بدل انتظار أول كلمة. حدد قبل الأغنية على أي ضربة تدخل، وعُدّها بصوت مسموع في التدريب. ومن يدخلون بالإحساس مع المسار هم من يدخلون مبكراً أمام الجمهور."],
+["المسار لن ينتظرك، فتدرّب عليه من البداية","التدريب بدون مسار يعلّمك الأغنية؛ والتدريب مع المسار يعلّمك الأداء. افعل الاثنين، لكن اجعل نصف تدريبك على الأقل مع المسار نفسه الذي ستستخدمه، بسرعة الأداء، حتى تكون السرعة في جسمك لا في رأسك."],
+["قرر ماذا تفعل بشأن الكورس المسجَّل","المسار الذي فيه كورس مسجَّل أسهل في التدريب وأصعب على المسرح، لأن الأصوات المسجلة تغطي ضبطك ثم تنافسك في الغرفة. وإن أمكن استخدم نسخة بدونه؛ وإن لم يمكن فتعلّم الأغنية بما يكفي ليكون الكورس المسجَّل زينة لا سنداً."],
+["جهّز خطة لفشل المسار","الملفات تتلف، والهواتف تموت، ونظام المكان لا يملك الكابل الصحيح. اعرف أول سطر بدون موسيقى وأول مقطع بما يكفي لتبدأ وحدك إن لزم. وسطر واحد يُغنى بلا مسار بينما يُصلح أحدهم الصوت هو الفرق بين محترف وذعر."]]},
+"how-to-sing-with-a-cold":{"en":[
+["What a cold does to a singing voice","A cold leaves the vocal folds swollen, adds mucus, and takes away the fine control you rely on for pitch and for quiet singing. That is why a voice with a cold feels unreliable rather than simply weak. It is a temporary state, not a measure of your voice, and treating it as a test is how singers turn a week into a month."],
+["Water and steam, and the habits to avoid","Drink water through the day rather than a bottle at the last minute, and breathe steam from a bowl or a hot shower if the throat feels dry. Avoid whispering, which strains more than quiet speech, and avoid shouting to be heard. Nothing that numbs the throat helps: it hides the warning instead of removing the problem."],
+["A quiet lesson is not a wasted lesson","With a cold, a lesson can still work on listening, repertoire, breathing, the text of a song and the plan for the next month, without much singing. Say at the start that the voice is down and ask for that kind of lesson. Singing through a cold to prove commitment is the one thing worth cancelling."],
+["Coming back after a week off","Return at about half your usual load for two days: shorter warm-up, lower songs, no high notes at full strength. Most singers lose nothing in a week and then lose a fortnight by going back at full volume on the first day. The voice returns faster when it is walked back in."],
+["When it is not a cold any more","If hoarseness lasts more than two weeks, if it hurts to speak, if the voice disappears, or if you have any difficulty breathing, stop treating it as a cold and see a doctor. The same applies if this happens every few weeks without an illness. A singing teacher can hear that something is wrong but cannot tell you what it is."]],
+"ar":[
+["ما يفعله الزكام بصوت الغناء","الزكام يترك الطيات الصوتية متورمة، ويضيف بلغماً، ويسحب التحكم الدقيق الذي تعتمد عليه في الدرجة وفي الغناء الهادئ. ولهذا يبدو الصوت مع الزكام غير موثوق لا ضعيفاً فقط. وهي حالة مؤقتة لا مقياس لصوتك، والتعامل معها كاختبار هو ما يحوّل أسبوعاً إلى شهر."],
+["الماء والبخار والعادات التي تُجتنب","اشرب الماء على مدار اليوم لا زجاجة في اللحظة الأخيرة، واستنشق البخار من وعاء أو من حمام ساخن إن كان الحلق جافاً. تجنّب الهمس لأنه يُجهد أكثر من الكلام الهادئ، وتجنّب الصراخ لتُسمَع. ولا شيء يُخدّر الحلق يفيد: فهو يخفي التحذير بدل أن يزيل المشكلة."],
+["الدرس الهادئ ليس درساً ضائعاً","مع الزكام يمكن أن يعمل الدرس على الإنصات والريبرتوار والتنفس ونص الأغنية وخطة الشهر القادم دون غناء كثير. قل في البداية إن الصوت منخفض واطلب هذا النوع من الدرس. والغناء خلال الزكام لإثبات الالتزام هو الشيء الوحيد الذي يستحق الإلغاء."],
+["العودة بعد أسبوع راحة","ارجع بنصف حملك المعتاد ليومين: إحماء أقصر، وأغانٍ أخفض، ولا نغمات عالية بكامل القوة. ومعظم المغنين لا يخسرون شيئاً في أسبوع ثم يخسرون أسبوعين بالعودة بكامل الصوت في اليوم الأول. والصوت يعود أسرع حين يُدخل بالتدريج."],
+["حين لا يكون زكاماً بعد الآن","إذا استمر بحة الصوت أكثر من أسبوعين، أو كان الكلام مؤلماً، أو اختفى الصوت، أو واجهت أي صعوبة في التنفس، فتوقف عن التعامل معه كزكام وراجع طبيباً. والأمر نفسه إن تكرر ذلك كل بضعة أسابيع دون مرض. ومدرّب الغناء يسمع أن هناك شيئاً خطأ لكنه لا يستطيع أن يقول لك ما هو."]]},
+"how-to-choose-a-song-for-an-audition":{"en":[
+["Read the brief twice before you choose anything","Length, style, language, whether they want a song or a monologue, whether you need sheet music in a particular key, and whether there is an accompanist. Half the songs chosen badly for auditions were fine songs chosen for the wrong brief. Read it once, choose, then read it again before you commit."],
+["If you are allowed a cut, start where you sound best","A sixteen-bar cut does not have to start at bar one. If the panel allows it, begin at the phrase that shows your voice and your instinct, and make sure the cut still has a beginning and an end. Ask whether a cut is allowed; it is a normal question and the answer is often yes."],
+["Choose a song you can sing on a bad day","An audition is a bad day by definition: a strange room, a cold start, someone waiting. Pick a song that survives a tired voice and a nervous body rather than the one that is impressive when everything is perfect. The panel is judging what you do under pressure, so choose material that does not need perfect conditions."],
+["Learn the accompaniment, not only your line","Knowing what the piano is doing under you means you can follow an accompanist you have never met, come in after a long introduction, and recover if they take a different tempo. Sing along to the backing until you can hum the piano part, then sing the song again. It is the fastest way to sound experienced."],
+["The day before: no new songs and no long rehearsals","The day before an audition is for light work: warm up, sing the two songs once, check the clothes and the route, and stop. Learning a new song the night before, or singing for two hours to feel ready, leaves the voice tired for the only performance that counts. Sleep is part of the preparation."]],
+"ar":[
+["اقرأ المطلوب مرتين قبل أن تختار شيئاً","المدة، والأسلوب، واللغة، وهل يريدون أغنية أم مونولوجاً، وهل تحتاج نوتة في مقام معين، وهل هناك عازف مصاحب. ونصف الأغاني التي تُختار اختياراً سيئاً للاختبارات كانت أغاني جيدة اختيرت لمطلوب خطأ. اقرأ مرة، واختر، ثم اقرأ مرة أخرى قبل أن تلتزم."],
+["إن كان الاقتطاع مسموحاً فابدأ من حيث تبدو أفضل","الاقتطاع من ست عشرة ضربة لا يجب أن يبدأ من الضربة الأولى. وإن سمحت اللجنة فابدأ من العبارة التي تُظهر صوتك وحسّك، وتأكد أن الاقتطاع ما زال له بداية ونهاية. اسأل هل الاقتطاع مسموح؛ فهو سؤال عادي والجواب غالباً نعم."],
+["اختر أغنية تستطيع غناءها في يوم سيئ","الاختبار يوم سيئ بالتعريف: غرفة غريبة، وبداية باردة، وشخص ينتظر. اختر أغنية تصمد مع صوت متعب وجسم متوتر لا الأغنية المبهرة حين يكون كل شيء مثالياً. واللجنة تحكم على ما تفعله تحت الضغط، فاختر مادة لا تحتاج ظروفاً مثالية."],
+["تعلّم المصاحبة لا خطك فقط","معرفة ما يفعله البيانو تحتك تعني أنك تستطيع متابعة عازف لم تقابله، والدخول بعد مقدمة طويلة، والاستدراك إن أخذ سرعة مختلفة. غنِّ على المسار حتى تستطيع همهمة جزء البيانو، ثم غنِّ الأغنية مرة أخرى. وهي أسرع طريقة لتبدو صاحب خبرة."],
+["اليوم السابق: لا أغاني جديدة ولا بروفات طويلة","اليوم السابق للاختبار للعمل الخفيف: إحماء، وغناء الأغنيتين مرة، ومراجعة الملابس والطريق، ثم توقف. وتعلّم أغنية جديدة في الليلة السابقة، أو الغناء ساعتين لتشعر بالجاهزية، يترك الصوت متعباً للأداء الوحيد الذي يُحتسب. والنوم جزء من التحضير."]]}}
+_pw137=_HW2.write
+class _Cap137:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write137(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw137(s,t)
+    cap=_Cap137(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw137(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s in _DEEP137:
+        _secs=_DEEP137[_s]["ar" if _a else "en"]
+        if _secs and _secs[0][0] not in out:
+            _parts="".join("<h2>%s</h2><p>%s</p>"%(_h,_p) for _h,_p in _secs)
+            _i=out.find('<p class="cta"')
+            if _i<0: _i=out.find("</main>")
+            out=out[:_i]+_parts+out[_i:]
+    out=out.replace("ومعرفة أيها أيها","ومعرفة الفرق")
+    return s.f.write(out)
+_HW2.write=_write137
