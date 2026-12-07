@@ -136,3 +136,71 @@ def _write132(s,t):
         out=_link132(out,_slug,_en,_ar,_a)
     return s.f.write(out)
 _HW2.write=_write132
+
+# --- Batch 133 (2026-12-07): depth edit on /how-to-sing-harmony/, /how-to-deal-with-stage-fright/, /how-to-sing-with-more-power-without-straining/ ---
+_DEEP133={
+"how-to-sing-harmony":{"en":[
+["Start below the melody, not above it","Most people find the harmony under the tune easier than the one above it, because the lower line sits closer to the speaking voice. Begin with the third below the melody, then the fifth, and only move above the tune once the lower lines are comfortable. Starting high makes the part sound like a second melody, and that is where harmony singers lose their place."],
+["Pick a song you could sing in your sleep","A harmony line asks you to ignore the tune you can hear, which is impossible while you are still learning the tune itself. Choose a song you know so well that you do not need to think about the melody, then learn the harmony to that. The first working harmony is usually on a song the singer has known since childhood."],
+["When the harmony line seems to vanish on one chord","Some chords do not carry the harmony note you were singing. In those bars you hold the note you have, move by the smallest step to the next one, or drop out for a beat and come back in. Silence for one beat is a harmony choice, and it is better than guessing a note and pulling the whole group off."],
+["Record both parts yourself","Sing the melody, record it, then sing the harmony against the recording and listen back. If the two parts fight, the problem is usually one note rather than the whole line, and the recording shows you which one. Doing this once a week teaches harmony faster than singing along with a track, because a track never waits for you."],
+["Two voices and three are different jobs","With two voices, the third below the melody is the safest and clearest. With three, the middle voice has to listen to both sides at once and keep its own note quieter than it feels it should be. Adding a fourth voice usually means doubling the melody or the bass rather than inventing a new line, and a doubled line that is in tune sounds better than a clever one that is not."]],
+"ar":[
+["ابدأ تحت اللحن لا فوقه","معظم الناس يجدون الهارموني تحت اللحن أسهل من الذي فوقه، لأن الخط الأدنى أقرب إلى صوت الكلام. ابدأ بالثالثة تحت اللحن، ثم الخامسة، ولا تنتقل إلى ما فوق اللحن إلا بعد أن تصبح الخطوط الأدنى مريحة. والبدء عالياً يجعل الخط يبدو لحناً ثانياً، وهنا يفقد من يغني الهارموني موضعه."],
+["اختر أغنية تستطيع غناءها وأنت نائم","خط الهارموني يطلب منك أن تتجاهل اللحن الذي تسمعه، وهذا مستحيل ما دمت تتعلم اللحن نفسه. اختر أغنية تعرفها جيداً لدرجة أنك لا تحتاج التفكير في لحنها، ثم تعلّم الهارموني عليها. وأول هارموني ناجح يكون عادةً على أغنية يعرفها المغني منذ الطفولة."],
+["حين يختفي خط الهارموني على كورد معين","بعض الكوردات لا تحمل النغمة التي كنت تغنيها. في هذه المقاطع امسك النغمة التي معك، أو تحرك بأصغر خطوة إلى التالية، أو اخرج لضربة واحدة ثم عد. والصمت لضربة واحدة خيار هارموني، وهو أفضل من تخمين نغمة تسحب المجموعة كلها خارج الطبقة."],
+["سجّل الصوتين بنفسك","غنِّ اللحن وسجّله، ثم غنِّ الهارموني على التسجيل وأنصت بعدها. وإن تعارض الصوتان فالمشكلة عادةً في نغمة واحدة لا في الخط كله، والتسجيل يريك أيها. وفعل ذلك مرة كل أسبوع يعلّم الهارموني أسرع من الغناء على مسار جاهز، لأن المسار لا ينتظرك أبداً."],
+["صوتان وثلاثة أصوات عملان مختلفان","بصوتين، الثالثة تحت اللحن هي الأكثر أماناً ووضوحاً. وبثلاثة، على الصوت الأوسط أن ينصت إلى الجانبين معاً ويُبقي نغمته أهدأ مما يحسّ أنه يجب. وإضافة صوت رابع تعني عادةً مضاعفة اللحن أو الباس لا اختراع خط جديد، والخط المضاعف المضبوط أفضل سماعاً من خط ذكي غير مضبوط."]]},
+"how-to-deal-with-stage-fright":{"en":[
+["Choose a first song that does not fight the nerves","A nervous body loses fine control first, so the first song in front of people should sit in the middle of your range, start on a comfortable note, and not open with a long held high phrase. Save the showpiece for the third or fourth performance. Singing something you can sing while distracted is worth more than singing something impressive while terrified."],
+["Sing for one person before you sing for a room","Fear shrinks with repetition and grows with imagination. Sing for one friend, then for three, then record yourself on video and watch it, then sing in a small room with people sitting close. Each step is small enough to survive, and by the time you reach a real audience the body has already met the situation several times."],
+["What to say to yourself when the hands shake","Shaking hands, a dry mouth and a fast heartbeat are the body preparing, not the voice failing. Say that plainly to yourself rather than trying to calm down, then slow the first line down on purpose. A slower first line gives the breath somewhere to go and gives you something to do instead of monitoring yourself."],
+["Prepare the first fifteen seconds until they are automatic","Most performances go wrong in the first line, when the mind is still catching up. Decide the entry, the first phrase, where you will look and where you will breathe, and rehearse those fifteen seconds far more than the rest. After the first line the song carries you, and the preparation can stop."],
+["Afterwards, write down what actually happened","Ten minutes after a performance, the memory of the fear is louder than the memory of the singing. Write three lines: what worked, what you would change, and one thing to try next time. That note is the only honest record you will have, and the next performance starts from evidence instead of from dread."]],
+"ar":[
+["اختر أغنية أولى لا تعارك التوتر","الجسم المتوتر يفقد التحكم الدقيق أولاً، لذا يجب أن تكون الأغنية الأولى أمام الناس في وسط مساحتك، وتبدأ على نغمة مريحة، ولا تفتتح بعبارة عالية ممسوكة طويلاً. احفظ أغنية العرض للثالث أو الرابع. وغناء شيء تستطيع غناءه وأنت مشتت أنفع من غناء شيء مبهر وأنت مرتعب."],
+["غنِّ لشخص واحد قبل أن تغني لغرفة","الخوف يتقلص بالتكرار ويكبر بالخيال. غنِّ لصديق واحد، ثم لثلاثة، ثم سجّل نفسك بالفيديو وانظر إليه، ثم غنِّ في غرفة صغيرة والناس قريبون. كل خطوة صغيرة بما يكفي لتنجو منها، وحين تصل إلى جمهور حقيقي يكون الجسم قد قابل الموقف عدة مرات."],
+["ماذا تقول لنفسك حين ترتجف يداك","ارتجاف اليدين وجفاف الفم وسرعة النبض هي الجسم يستعد، لا الصوت يفشل. قل ذلك لنفسك بوضوح بدل أن تحاول الهدوء، ثم أبطئ السطر الأول بقصد. والسطر الأول الأبطأ يعطي النفس مكاناً يذهب إليه ويعطيك شيئاً تفعله بدل مراقبة نفسك."],
+["جهّز أول خمس عشرة ثانية حتى تصبح تلقائية","معظم الأداءات تتعثر في السطر الأول، حين يكون الذهن ما زال يلحق. حدد المدخل، والعبارة الأولى، وأين تنظر، وأين تتنفس، وتدرّب على هذه الخمس عشرة ثانية أكثر بكثير من الباقي. وبعد السطر الأول تحملك الأغنية، ويمكن للتجهيز أن يتوقف."],
+["بعد الأداء، اكتب ما حدث فعلاً","بعد الأداء بعشر دقائق تكون ذكرى الخوف أعلى من ذكرى الغناء. اكتب ثلاثة أسطر: ما نجح، وما كنت ستغيّره، وشيئاً واحداً تجربه في المرة القادمة. وهذه الملاحظة هي السجل الصادق الوحيد الذي سيكون معك، والأداء التالي يبدأ من دليل لا من رهبة."]]},
+"how-to-sing-with-more-power-without-straining":{"en":[
+["Power comes from the breath and the shape, not the throat","A loud note sung from the throat is a squeezed note, and it is the one that hurts afterwards. Power comes from a steady breath, a vowel that is open enough to carry, and a body that is not collapsing as the note starts. If the effort is in the neck, the sound is coming from the wrong place."],
+["Practise one phrase at three volumes","Take a single phrase and sing it quietly, then at a medium level, then strongly, keeping the shape of the vowel and the placement the same at all three. Most singers change everything when they get louder, which is why the loud version feels like a different voice. Three levels on one phrase teaches control that volume alone never does."],
+["The jaw, the tongue and the space behind the note","Tension shows up in a jaw that will not open, a tongue root pulled back, and shoulders that rise on the high note. Check those three before adding volume. A note sung with a released jaw sounds louder at the same level than one sung through a tight one, and it lasts longer in a set."],
+["Build power over weeks, not in one rehearsal","Add a few minutes of the same loud phrase a week rather than pushing for the final volume in one session. The voice adapts to repeated moderate demand and not to a single heroic attempt, and the singers who are still strong after ten years are the ones who never spent a whole evening at their maximum."],
+["The signs that mean stop and see a doctor","Stop and get medical advice if hoarseness lasts more than two weeks, if it hurts to speak, if the voice disappears, or if you have any difficulty breathing. Those are not practice problems and no exercise on this page fixes them. Ordinary tiredness after singing clears with a quiet day; anything that does not clear is a reason to ask a doctor, not to train harder."]],
+"ar":[
+["القوة من النفس وشكل الصوت لا من الحلق","النغمة العالية بصوت مرتفع من الحلق نغمة مضغوطة، وهي التي تؤلم بعدها. والقوة تأتي من نفس ثابت، وحرف صوتي مفتوح بما يكفي ليحمل، وجسم لا ينهار عند بداية النغمة. وإن كان المجهود في الرقبة فالصوت يأتي من المكان الخطأ."],
+["تدرّب على عبارة واحدة بثلاثة مستويات","خذ عبارة واحدة وغنِّها بهدوء، ثم بمستوى متوسط، ثم بقوة، مع الحفاظ على شكل الحرف الصوتي وموضع الصوت في الثلاثة. ومعظم المغنين يغيّرون كل شيء حين يرتفع الصوت، ولهذا يبدو المستوى العالي وكأنه صوت آخر. وثلاثة مستويات على عبارة واحدة تعلّم تحكماً لا يعلّمه مستوى الصوت وحده."],
+["الفك واللسان والمساحة خلف النغمة","التوتر يظهر في فك لا يفتح، وأصل لسان مسحوب للخلف، وكتفين يرتفعان في النغمة العالية. تحقق من هذه الثلاثة قبل أن تضيف صوتاً. والنغمة المغناة بفك مرتخٍ تبدو أعلى في المستوى نفسه من نغمة عبر فك مشدود، وتعيش أطول في الوصلة."],
+["ابنِ القوة على أسابيع لا في بروفة واحدة","أضف دقائق قليلة من العبارة العالية نفسها كل أسبوع بدل دفع الصوت إلى أقصاه في جلسة واحدة. والصوت يتكيف مع الطلب المعتدل المتكرر لا مع محاولة بطولية واحدة، والمغنون الذين يبقون أقوياء بعد عشر سنوات هم الذين لم يقضوا ليلة كاملة على أقصى ما لديهم."],
+["العلامات التي تعني التوقف ورؤية طبيب","توقف واطلب مشورة طبية إذا استمر بحة الصوت أكثر من أسبوعين، أو إذا كان الكلام مؤلماً، أو إذا اختفى الصوت، أو إذا واجهت أي صعوبة في التنفس. هذه ليست مشكلات تدريب ولا يحلها أي تمرين في هذه الصفحة. والتعب العادي بعد الغناء يزول بيوم هادئ؛ وأي شيء لا يزول سبب لسؤال طبيب لا للتدريب أكثر."]]}}
+_pw133=_HW2.write
+class _Cap133:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write133(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw133(s,t)
+    cap=_Cap133(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw133(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s in _DEEP133:
+        _secs=_DEEP133[_s]["ar" if _a else "en"]
+        if _secs and _secs[0][0] not in out:
+            _parts="".join("<h2>%s</h2><p>%s</p>"%(_h,_p) for _h,_p in _secs)
+            _i=out.find('<p class="cta"')
+            if _i<0: _i=out.find("</main>")
+            out=out[:_i]+_parts+out[_i:]
+    return s.f.write(out)
+_HW2.write=_write133
