@@ -120,3 +120,64 @@ def _write110(s,t):
             out=out[:_i]+_parts+out[_i:]
     return s.f.write(out)
 _HW2.write=_write110
+
+# --- Batch 111 (2026-12-07): depth sections for the practise-without-a-teacher guide and the choose-a-teacher guide ---
+_DEEP111={
+"how-to-practise-singing-without-a-teacher":{"en":[
+  ["Write the aim down before you start","A session that begins with no aim becomes forty minutes of singing songs you already sing well. One line on a note, written before you warm up, decides what the session is for: the phrase that runs out of air, the note that goes thin, or the line where the words go."],
+  ["Set a timer and stop before the voice tires","Twenty minutes with a timer, ended while the voice still feels fresh, is worth more than an hour ended in tiredness. The last ten minutes of a long session are usually the ones that teach the throat to squeeze, and the habit stays after the session ends."],
+  ["Listen for one thing per pass","In a recording, listen once only for pitch, once only for breath and once only for the words. Listening for everything at once produces the impression that it was all slightly wrong and no information about which part to fix."],
+  ["Keep a three-line practice log","Date, what you worked on, and one thing that changed. Three lines a week is enough, and after two months the log answers the question a teacher would ask first: what has this singer actually been doing."],
+  ["Sing for someone once a month","Working alone removes the feedback that a listener gives without teaching: where the words stop being clear, which phrase sounds uncertain, when the performance starts. One person, one song, once a month is enough to keep that channel open."],
+  ["When a month passes with no change, change one variable","If the recordings sound the same after four weeks, something in the routine is not working. Change one thing only: the repertoire, the volume, the length of the session, or the material. If the next month is also unchanged, one lesson with a teacher is the cheapest way to find out what the ear cannot hear alone."]],
+ "ar":[
+  ["اكتب الهدف قبل أن تبدأ","الجلسة التي تبدأ بلا هدف تصبح أربعين دقيقة من غناء أغانٍ تجيدها أصلاً. سطر واحد على ورقة، مكتوب قبل التسخين، يحدد لأي شيء الجلسة: العبارة التي ينفد منها النفس، أو النغمة التي ترقّ، أو السطر الذي تضيع فيه الكلمات."],
+  ["اضبط مؤقتاً وتوقف قبل أن يتعب الصوت","عشرون دقيقة بمؤقت، تنتهي والصوت ما زال نديّاً، أفضل من ساعة تنتهي بالتعب. والعشر دقائق الأخيرة من الجلسة الطويلة هي عادةً ما يعلّم الحلق الضغط، والعادة تبقى بعد انتهاء الجلسة."],
+  ["استمع لشيء واحد في كل مرة","في التسجيل، استمع مرة للدرجة فقط، ومرة للنفس فقط، ومرة للكلمات فقط. والاستماع إلى كل شيء معاً يعطي انطباعاً بأن كل شيء خاطئ قليلاً، ولا يعطي معلومة عن أي جزء تصلحه."],
+  ["احتفظ بسجل تدريب من ثلاثة سطور","التاريخ، وما عملت عليه، وشيء واحد تغيّر. ثلاثة سطور في الأسبوع تكفي، وبعد شهرين يجيب السجل عن أول سؤال يسأله مدرّب: ماذا كان هذا المغني يفعله فعلاً."],
+  ["غنِّ لشخص مرة في الشهر","العمل وحدك يزيل التغذية الراجعة التي يمنحها المستمع بلا تعليم: أين تتوقف الكلمات عن الوضوح، وأي عبارة تبدو غير واثقة، ومتى يبدأ الأداء. شخص واحد وأغنية واحدة مرة في الشهر يكفي لإبقاء هذه القناة مفتوحة."],
+  ["إن مضى شهر بلا تغيير فغيّر متغيراً واحداً","إن بدت التسجيلات كما هي بعد أربعة أسابيع، فشيء في الروتين لا يعمل. غيّر شيئاً واحداً فقط: الريبرتوار، أو الشدة، أو طول الجلسة، أو المادة. وإن بقي الشهر التالي بلا تغيير، فدرس واحد مع مدرّب أرخص طريق لمعرفة ما لا تسمعه الأذن وحدها."]]},
+"how-to-choose-a-music-teacher":{"en":[
+  ["Decide what you want from the first three months","Before comparing teachers, write down what you want to be able to do in three months: one song from beginning to end, reading a simple line, singing in tune with a recording, or playing four chords in time. A teacher can only be judged against a target, and the target is yours to set."],
+  ["Ask how they teach, not only what they have played","A performance career says nothing about whether someone can explain a breath or notice why a phrase collapses. Ask what a lesson looks like, what the student does in the first ten minutes, and how they decide what to work on next."],
+  ["Ask what happens when a student does not practise","The answer tells you more than any description of method. A teacher who has a plan for a week with no practice, and who reduces rather than scolds, keeps students long enough for the practice habit to form."],
+  ["Check the practical fit before the musical one","The same time every week, a journey you will actually make, a platform that works in your room, a language you can think in when you are being corrected. Lessons that are musically excellent and practically impossible get cancelled in month two."],
+  ["Ask for one thing to work on before you leave","After the first lesson you should be able to say what you are working on and how you will know it improved. If the answer is vague, the next four lessons probably will be too."],
+  ["Give it four lessons, then decide honestly","One lesson is a first impression and ten is a commitment. Four lessons is long enough to see whether the plan is real and short enough not to waste a term. If it is not working, say so plainly and stop; a teacher would rather hear it than be quietly cancelled."]],
+ "ar":[
+  ["حدد ما تريده من الأشهر الثلاثة الأولى","قبل أن تقارن المدرّبين، اكتب ما تريد أن تكون قادراً عليه بعد ثلاثة أشهر: أغنية كاملة من أولها إلى آخرها، أو قراءة سطر بسيط، أو الغناء مضبوطاً مع تسجيل، أو أربعة كوردات في الوقت. والمدرّب لا يُحكم عليه إلا مقابل هدف، والهدف لك أنت."],
+  ["اسأل كيف يدرّس لا ماذا عزف فقط","المسيرة الفنية لا تقول شيئاً عن قدرة أحدهم على شرح نفس أو ملاحظة سبب انهيار عبارة. اسأل كيف يبدو الدرس، وماذا يفعل الطالب في أول عشر دقائق، وكيف يقرر على ماذا يعمل بعد ذلك."],
+  ["اسأل ماذا يحدث حين لا يتدرب الطالب","الجواب يقول أكثر من أي وصف لطريقة التدريس. والمدرّب الذي لديه خطة لأسبوع بلا تدريب، ويقلل بدل أن يوبّخ، يُبقي الطلاب مدة تكفي لتتشكل عادة التدريب."],
+  ["تحقق من الملاءمة العملية قبل الموسيقية","الوقت نفسه كل أسبوع، وطريق تسلكه فعلاً، ومنصة تعمل في غرفتك، ولغة تستطيع التفكير بها وأنت تُصحَّح. والدروس الممتازة موسيقياً والمستحيلة عملياً تُلغى في الشهر الثاني."],
+  ["اطلب شيئاً واحداً لتعمل عليه قبل أن تخرج","بعد الدرس الأول ينبغي أن تستطيع قول ما تعمل عليه وكيف ستعرف أنه تحسن. فإن كان الجواب غامضاً فالدروس الأربعة التالية غالباً كذلك."],
+  ["امنحه أربعة دروس ثم قرر بصدق","درس واحد انطباع أول وعشرة التزام. أربعة دروس مدة كافية لترى هل الخطة حقيقية، وقصيرة بما يكفي ألا تخسر فصلاً. وإن لم يكن يعمل، قل ذلك بوضوح وتوقف؛ فالمدرّب يفضّل سماعه على أن يُلغى بهدوء."]]},
+}
+_pw111=_HW2.write
+class _Cap111:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write111(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw111(s,t)
+    cap=_Cap111(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw111(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s in _DEEP111:
+        _secs=_DEEP111[_s]["ar" if _a else "en"]
+        if _secs and _secs[0][0] not in out:
+            _parts="".join("<h2>%s</h2><p>%s</p>"%(_h,_p) for _h,_p in _secs)
+            _i=out.find('<p class="cta"')
+            if _i<0: _i=out.find("</main>")
+            out=out[:_i]+_parts+out[_i:]
+    return s.f.write(out)
+_HW2.write=_write111
