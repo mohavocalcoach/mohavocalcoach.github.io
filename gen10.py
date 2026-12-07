@@ -716,3 +716,72 @@ def _write140(s,t):
             out=out[:_i]+_parts+out[_i:]
     return s.f.write(out)
 _HW2.write=_write140
+
+# --- Batch 141 (2026-12-07): depth edits on /how-to-practice-singing-every-day/, /learning-songs-by-ear/, /recording-your-singing-at-home/ ---
+_DEEP141={
+"how-to-practice-singing-every-day":{"en":[
+["Frequency beats duration","A voice learns from repetition, not from effort, which is why fifteen minutes on four days does more than one ninety-minute session at the weekend. The second session of the week is not repeating the first; it is telling the body that yesterday was not an accident. If you miss two days, nothing is lost; if you only ever practise on the day of the lesson, the lesson is being spent on the previous week rather than on the next one."],
+["A ten-minute shape that works","Two minutes of easy warm-up on a hum or a lip trill, four minutes on the one thing you are working on, three minutes on a song, and one quiet minute at the end to finish without pushing. Keep that order every time so it stops being a decision. The song comes last on purpose: it is the reward, and it also shows you whether the work in the middle actually moved into real music."],
+["One goal per session","Decide before you start what this session is for: matching a pitch on purpose, keeping a phrase on one breath, or not pushing on the top note. Singers who work on everything at once hear nothing change and conclude that practice does not work. One goal, ten minutes, then stop while it is still going well, because the last two minutes of a session are the ones your voice remembers tomorrow."],
+["What to do when there is no time or no privacy","Humming in the car, a drone at low volume with the window closed, five minutes on a single phrase in the kitchen, or a quiet session with the back of the throat open rather than loud singing. None of these replace a full session, and all of them keep the habit alive, which is the part that actually determines progress. A week of small sessions beats a week of good intentions."],
+["Track it with recordings, not feelings","Record thirty seconds once a week: the same phrase, in the same room, on the same phone. Listen to this week next to last week rather than next to a singer you admire. Add two lines to a note on your phone: what you worked on and what you noticed. After a month that note is worth more than any practice app, because it is the only record of what your voice actually did."]],
+"ar":[
+["التكرار أهم من المدة","الصوت يتعلم بالتكرار لا بالمجاهدة، ولهذا تفعل خمس عشرة دقيقة في أربعة أيام أكثر من جلسة واحدة من تسعين دقيقة نهاية الأسبوع. والجلسة الثانية في الأسبوع ليست تكراراً للأولى؛ إنها إخبار الجسم أن يوم أمس لم يكن مصادفة. وإن فوّتت يومين فلا شيء يضيع؛ أما إن كنت تتدرب فقط يوم الدرس، فالدرس يُنفق على الأسبوع الماضي لا على القادم."],
+["شكل عشر دقائق يعمل","دقيقتان إحماء سهل بطنين أو بترديد الشفاه، وأربع دقائق على الشيء الواحد الذي تعمل عليه، وثلاث دقائق على أغنية، ودقيقة هادئة في النهاية لتنتهي دون دفع. حافظ على هذا الترتيب كل مرة حتى يتوقف عن كونه قراراً. والأغنية في النهاية بقصد: هي المكافأة، وهي أيضاً ما يُظهر هل انتقل العمل في الوسط إلى موسيقى حقيقية."],
+["هدف واحد في كل جلسة","حدد قبل أن تبدأ ما هذه الجلسة لأجله: مجاراة درجة بقصد، أو الإمساك بجملة بنفس واحد، أو عدم الدفع على النغمة العالية. ومن يعمل على كل شيء في وقت واحد لا يسمع شيئاً يتغير ويستنتج أن التدريب لا ينفع. هدف واحد، عشر دقائق، ثم توقف والعمل في أفضل حالاته، لأن آخر دقيقتين في الجلسة هما ما يتذكره صوتك غداً."],
+["ماذا تفعل حين لا وقت ولا خصوصية","طنين في السيارة، أو نغمة مرجعية بمستوى منخفض والنافذة مغلقة، أو خمس دقائق على جملة واحدة في المطبخ، أو جلسة هادئة بفتح مؤخرة الحلق لا بغناء عالٍ. لا شيء من هذا يغني عن جلسة كاملة، وكلها تُبقي العادة حية، وهي الجزء الذي يحدد التقدم فعلاً. أسبوع من الجلسات الصغيرة أفضل من أسبوع من النوايا الحسنة."],
+["قِس بالتسجيل لا بالإحساس","سجّل ثلاثين ثانية مرة في الأسبوع: العبارة نفسها، في الغرفة نفسها، على الهاتف نفسه. أنصت إلى هذا الأسبوع بجانب الأسبوع الماضي لا بجانب مغنٍّ تحبه. وأضف سطرين في ملاحظة على هاتفك: ما عملت عليه وما لاحظته. وبعد شهر تساوي هذه الملاحظة أكثر من أي تطبيق تدريب، لأنها السجل الوحيد لما فعله صوتك فعلاً."]]},
+"learning-songs-by-ear":{"en":[
+["Melody before words","Learn the tune on a hum or a single vowel before you put any words on it. Words carry speech rhythm, and speech rhythm is what pulls a singer off the melody: the sentence wants to go where the language goes, not where the tune goes. Humming first gives you the shape cleanly, and the words drop onto it afterwards without dragging it around."],
+["Find the key you can sing it in","The key on the recording was chosen for that singer, that day, and that arrangement. Hum the tune and find the note where it sits comfortably in your own voice, then move the whole song by that interval rather than singing some notes down an octave. A drone or a piano note on the new home note is enough to keep you honest while you learn it."],
+["Four bars at a time, then join","Learn four bars, stop, sing them again, then add the next four and join them before moving on. It feels slower than singing the whole song badly, and it is the reason some people can perform a song after a week and others have known it for a year without ever landing it. Slow enough that you never guess is the rule for the first pass."],
+["Use the recording as a map, not as a model","Listen for structure rather than for style: where the verse ends, where the chorus lifts, whether there is a bridge, and which line is repeated. Then mark the one place you keep getting wrong and work only on that. Copying every ornament and breath of the original is a different job from learning the song, and it is usually the reason a cover sounds like an impression."],
+["Test yourself without the track","Sing it alone, with no accompaniment, once you think you know it. The track covers small errors in pitch and timing, and the unaccompanied version is the honest one. If you can sing it alone in the right key and start again from any line someone names, you know the song; if you can only sing it with the recording, you know the recording."]],
+"ar":[
+["اللحن قبل الكلمات","تعلّم اللحن بطنين أو بحرف واحد قبل أن تضع عليه أي كلمات. الكلمات تحمل إيقاع الكلام، وإيقاع الكلام هو ما يخرج المغني عن اللحن: الجملة تريد أن تذهب حيث تذهب اللغة لا حيث يذهب اللحن. والطنين أولاً يعطيك الشكل نظيفاً، ثم تنزل الكلمات عليه بعده دون أن تجرّه."],
+["اعثر على المقام الذي تستطيعه","المقام في التسجيل اختير لذلك المغني، في ذلك اليوم، ولهذا التوزيع. طنّن اللحن واعثر على النغمة التي تستقر مريحة في صوتك، ثم انقل الأغنية كلها بهذه المسافة بدل أن تغني بعض النغمات أوكتافاً أخفض. ونغمة مرجعية أو نغمة بيانو على المقام الجديد تكفي لتبقيك صادقاً أثناء التعلم."],
+["أربع مازورات في المرة ثم اربط","تعلّم أربع مازورات، توقف، غنّها مرة أخرى، ثم أضف الأربع التالية واربطها قبل أن تنتقل. يبدو هذا أبطأ من غناء الأغنية كلها بشكل سيئ، وهو السبب في أن بعض الناس يؤدون أغنية بعد أسبوع وآخرين يعرفونها منذ سنة دون أن يهبطوا بها مرة واحدة. القاعدة في الجولة الأولى: ببطء يكفي ألا تخمّن أبداً."],
+["استخدم التسجيل خريطةً لا نموذجاً","أنصت إلى البنية لا إلى الأسلوب: أين ينتهي الكوبليه، وأين يرتفع الكورس، وهل هناك جسر، وأي سطر يتكرر. ثم علّم الموضع الواحد الذي تخطئ فيه دائماً واعمل عليه وحده. ونسخ كل زخرفة ونَفَس في الأصل عمل آخر غير تعلّم الأغنية، وهو غالباً سبب أن تبدو الكوفر تقليداً."],
+["اختبر نفسك دون التسجيل","غنِّها وحدك بلا مصاحبة حين تظن أنك تعرفها. التسجيل يغطي أخطاء صغيرة في الدرجة والإيقاع، والنسخة بلا مصاحبة هي الصادقة. فإن قدرت على غنائها وحدك في المقام الصحيح والبدء من أي سطر يسميه أحد، فأنت تعرف الأغنية؛ وإن كنت تغنيها مع التسجيل فقط، فأنت تعرف التسجيل."]]},
+"recording-your-singing-at-home":{"en":[
+["The room matters more than the microphone","A phone in a furnished room with curtains, a bed and bookshelves records better than an expensive microphone in a bare kitchen with tiles. Hard surfaces reflect and pile up, which is why so many singers record in a bathroom and then wonder why the voice sounds harsh and thin. Record where soft things outnumber hard ones, and step back from the wall rather than into the corner."],
+["Placement and distance","Hold the phone about a hand-span away and slightly off to one side so the air from your mouth does not hit it directly. Do not record with the phone on a table: the bass travels through the surface and the take sounds boomy. If you use headphones, keep one ear free so you hear yourself through the room rather than only through the recording."],
+["Levels, and why they matter","Leave headroom: the loudest note should not be touching the top of the meter, because a clipped take cannot be repaired afterwards. Record a test of the loudest phrase first and set the level to that, then sing the quiet parts at the same setting. If the app offers a choice, record in a format you can open later without converting, and keep the original files."],
+["What to record, and how often","Thirty seconds of the same phrase once a week, in the same room, plus one full song a month. The short clip is for comparison over time, and the full song is for the things a clip cannot show: stamina, the ending, and whether the last verse still sounds like the first. Keep them in one folder by date so the comparison takes ten seconds."],
+["Listening back without flinching","Almost nobody likes their recorded voice at first, because you hear it from outside your head for the first time. Listen for one thing per pass: pitch first, then timing, then tone. Write down one thing to fix and leave the rest, then take that one thing to the next practice session. Listening to a take five times looking for everything wrong is the fastest way to stop recording at all."]],
+"ar":[
+["الغرفة أهم من الميكروفون","هاتف في غرفة مفروشة فيها ستائر وسرير ورفوف كتب يسجل أفضل من ميكروفون غالٍ في مطبخ خالٍ من البلاط. فالأسطح الصلبة تعكس وتكدّس، ولهذا يسجل كثير من المغنين في الحمام ثم يتساءلون لماذا يبدو الصوت خشنًا ورقيقًا. سجّل حيث تكون الأشياء اللينة أكثر من الصلبة، وابتعد عن الحائط بدل أن تدخل في الزاوية."],
+["الوضع والمسافة","أمسك الهاتف على مسافة شبر تقريباً وبعيداً قليلاً عن محور الفم حتى لا يصطدم به الهواء مباشرة. ولا تسجل والهاتف على طاولة: الجهير ينتقل عبر السطح فيبدو التسجيل مكتظاً. وإن استخدمت سماعات، فأبقِ أذناً واحدة حرة لتسمع نفسك من الغرفة لا من التسجيل فقط."],
+["المستويات ولماذا تهم","اترك مساحة: يجب ألا تلمس أعلى نغمة سقف المؤشر، لأن التسجيل المشبع لا يُصلح بعد ذلك. سجّل تجربة لأعلى عبارة أولاً واضبط المستوى عليها، ثم غنِّ المقاطع الهادئة على المستوى نفسه. وإن أعطاك التطبيق خياراً، فسجّل بصيغة تستطيع فتحها لاحقاً دون تحويل، واحفظ الملفات الأصلية."],
+["ماذا تسجل وكم مرة","ثلاثون ثانية من العبارة نفسها مرة في الأسبوع، في الغرفة نفسها، وأغنية كاملة مرة في الشهر. المقطع القصير للمقارنة عبر الوقت، والأغنية الكاملة لما لا يُظهره المقطع: التحمّل، والنهاية، وهل ما زال الكوبليه الأخير يبدو كالأول. احفظها في مجلد واحد بالتاريخ حتى تستغرق المقارنة عشر ثوانٍ."],
+["الإصغاء دون ارتباك","لا أحد تقريباً يحب صوته المسجل في البداية، لأنك تسمعه من خارج رأسك لأول مرة. أنصت إلى شيء واحد في كل مرة: الدرجة أولاً، ثم الإيقاع، ثم اللون. واكتب شيئاً واحداً لإصلاحه واترك الباقي، ثم خذ هذا الشيء الواحد إلى جلسة التدريب التالية. والاستماع إلى تسجيل خمس مرات بحثاً عن كل ما هو خطأ أسرع طريق للتوقف عن التسجيل كله."]]},
+}
+_pw141=_HW2.write
+class _Cap141:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write141(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw141(s,t)
+    cap=_Cap141(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw141(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s in _DEEP141:
+        _secs=_DEEP141[_s]["ar" if _a else "en"]
+        if _secs and _secs[0][0] not in out:
+            _parts="".join("<h2>%s</h2><p>%s</p>"%(_h,_p) for _h,_p in _secs)
+            _i=out.rfind('<p class="cta"')
+            if _i<0: _i=out.find("</main>")
+            out=out[:_i]+_parts+out[_i:]
+    return s.f.write(out)
+_HW2.write=_write141
