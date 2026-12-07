@@ -308,3 +308,64 @@ def _write113(s,t):
             out=out[:_i]+_parts+out[_i:]
     return s.f.write(out)
 _HW2.write=_write113
+
+# --- Batch 114 (2026-12-07): depth sections for the online singing-lessons page and the Hijaz/Nahawand guide ---
+_DEEP114={
+"online-singing-lessons":{"en":[
+  ["Why the first lesson is mostly listening","The first lesson is spent hearing what the voice does now, not fixing it. You sing a song you already know, then a scale, then a phrase that sits high for you, and the teacher asks what feels difficult rather than what sounds wrong. You leave with one or two things to work on, not a list, because a list is what students abandon in the second week."],
+  ["One goal per lesson, written down","Each lesson works on a single technical goal, and it is written down before the call ends: the phrase, the vowel, the tempo to practise it at, and how many minutes a day. Between lessons that note is the lesson. Students who keep one note per lesson stop wondering whether they are improving, because the answer is on the page."],
+  ["A recording between lessons is worth ten minutes of talking","Send a short recording mid-week, a minute is enough, of the thing you were given. The teacher hears in one pass what would take a quarter of the next lesson to find, and the reply is usually one correction rather than a paragraph. It also shows what a practice week actually sounded like, which no lesson can."],
+  ["Fitting a weekly slot around time zones","Most students keep the same slot every week, chosen for the student's evening rather than the teacher's. Cairo sits close to Gulf and European time and two hours from the UK, so a Gulf or European evening usually works; from the United States the practical answer is an early morning or a weekend slot. Daylight saving changes on different dates in different countries, so the hour is confirmed again in the week it changes."],
+  ["Two short lessons instead of one long one","An adult with a crowded week often does better with two thirty-minute lessons than one hour, because a short lesson is easier to protect and the gap between them is short enough to keep the correction fresh. Children also work better in shorter blocks. The content does not change; only the shape of the week does."],
+  ["What ten lessons actually change","Ten weekly lessons with practice between them usually change three things: the pitch centre settles, the first phrase of a song stops running out of air, and one song becomes performable from beginning to end. Range moves slowly, and a wide vibrato takes longer. Anyone promising a transformed voice in ten lessons is selling the number, not the work."]],
+ "ar":[
+  ["لماذا يكون الدرس الأول استماعاً في أغلبه","الدرس الأول يُقضى في سماع ما يفعله الصوت الآن لا في إصلاحه. تغني أغنية تعرفها، ثم سلماً، ثم عبارة عالية عليك، ويسأل المدرّب عمّا يصعب عليك لا عمّا يبدو خطأ. وتخرج بشيء أو شيئين لتعمل عليهما لا بقائمة، لأن القائمة هي ما يتركه الطالب في الأسبوع الثاني."],
+  ["هدف واحد في الدرس، مكتوب","كل درس يعمل على هدف تقني واحد، ويُكتب قبل انتهاء المكالمة: العبارة، والمدّ، والسرعة التي تتدرب بها، وعدد الدقائق يومياً. وبين الدروس تكون تلك الورقة هي الدرس. والطالب الذي يحتفظ بورقة واحدة لكل درس يتوقف عن السؤال هل أتقدم، لأن الجواب مكتوب فيها."],
+  ["تسجيل بين الدروس أنفع من عشر دقائق كلام","أرسل تسجيلاً قصيراً في منتصف الأسبوع، دقيقة تكفي، للشيء الذي أُعطي لك. يسمع المدرّب في مرة واحدة ما يحتاج ربع الدرس التالي لاكتشافه، والرد عادةً تصحيح واحد لا فقرة كاملة. ويُظهر أيضاً كيف كان أسبوع التدريب فعلاً، وهذا ما لا يُظهره أي درس."],
+  ["تثبيت موعد أسبوعي مع فارق التوقيت","معظم الطلاب يثبتون الموعد نفسه كل أسبوع، ويُختار ليكون مساء الطالب لا مساء المدرّب. والقاهرة قريبة من توقيت الخليج وأوروبا، وفارقها ساعتان عن بريطانيا، فمساء الخليج أو أوروبا يناسب عادةً؛ ومن الولايات المتحدة الحل العملي موعد صباحي مبكر أو نهاية الأسبوع. والتوقيت الصيفي يتغير في تواريخ مختلفة بين الدول، فتُعاد تأكيد الساعة في الأسبوع الذي يتغير فيه."],
+  ["درسان قصيران بدل درس طويل","البالغ المشغول ينجح غالباً أكثر بدرسين من نصف ساعة بدل ساعة واحدة، لأن الدرس القصير أسهل في الحفاظ عليه، والفاصل بينهما قصير بما يُبقي التصحيح طازجاً. والأطفال أيضاً يعملون أفضل في فترات أقصر. والمحتوى لا يتغير؛ الذي يتغير شكل الأسبوع."],
+  ["ما الذي يتغير فعلاً في عشرة دروس","عشرة دروس أسبوعية مع تدريب بينها تغيّر عادةً ثلاثة أشياء: يستقر مركز الدرجة، وتتوقف أول عبارة في الأغنية عن نفاد النفس، وتصبح أغنية واحدة قابلة للأداء من أولها إلى آخرها. والمدى يتحرك ببطء، والفيبراتو العريض يحتاج وقتاً أطول. ومن يعد بصوت متحول في عشرة دروس يبيع الرقم لا العمل."]]},
+"hijaz-and-nahawand-for-singers-and-oud-players":{"en":[
+  ["Hearing the difference in ten seconds","Play or sing the first four notes of each maqam and stop. Hijaz begins with a half step and then a step wider than a whole tone; Nahawand begins with a whole step and a half step, the same shape as the minor scale. That difference in the third note is most of what the ear uses to tell them apart, and a singer who can hear it stops confusing the two inside songs."],
+  ["The wide step in Hijaz that singers stretch","The augmented second between the second and third notes is the sound of Hijaz, and it is the first thing to drift: singers stretch it until the third note sits sharp, or squeeze it until the maqam sounds like a plain minor. Practise it against a drone on the tonic and check the third note against the drone's octave. If the phrase sounds sweeter than it should, the step has gone too wide."],
+  ["Nahawand is not the Western minor scale","The notes are the same as the natural minor, so the difference comes from somewhere else: the way phrases descend, the weight the sixth and seventh degrees carry, and the ornaments that fall on them. A student who plays Nahawand as if it were a minor scale usually sounds correct and lifeless. Sing the descending phrase from the fifth and let the sixth degree be heard on the way down."],
+  ["Songs that move between the two","Many songs sit mostly in one and visit the other: a Nahawand song lifts into Hijaz for a bright section, a Hijaz song settles into Nahawand for a softer one. Listen for the moment the third note changes, because that is where the move happens, and mark it on the lyric sheet. Singers who know where the change is do not slide into it by accident."],
+  ["On the oud the two sit in different places on the neck","The oud has no frets, so the stopping point is set by ear and by the position of the hand, and the same pitch can be reached in more than one place. That helps in Hijaz, where the wide step can be placed exactly, and traps students who learned the shape by eye. Play each maqam on one string first, slowly, with the drone, and only then move across the strings."],
+  ["Which one to learn first, and how long it takes","Hijaz is easier to recognise and easier to hear when it goes wrong, which makes it a good first maqam to practise deliberately. Nahawand is easier to play and harder to make sound Arabic, so it rewards a student who already reads music. Four to six weeks of short daily work on one maqam, with one song in it, is a realistic first pass at either."]],
+ "ar":[
+  ["اسمع الفرق في عشر ثوانٍ","اعزف أو غنِّ أول أربع نغمات من كل مقام ثم توقف. الحجاز يبدأ بنصف درجة ثم بمسافة أوسع من الدرجة الكاملة؛ والنهاوند يبدأ بدرجة كاملة ثم نصف درجة، وهو شكل السلم الصغير. وهذا الفرق في النغمة الثالثة هو معظم ما تستخدمه الأذن للتفريق بينهما، ومن يسمعه لا يخلط بينهما داخل الأغاني بعد ذلك."],
+  ["المسافة الواسعة في الحجاز التي يمدّها المغنون","المسافة الزائدة بين النغمة الثانية والثالثة هي صوت الحجاز، وهي أول ما ينحرف: يمدّها المغنون حتى تصعد الثالثة حادة، أو يضغطونها حتى يصير المقام صغيراً عادياً. تدرّب عليها مع درون على الأصل، وافحص النغمة الثالثة مقابل أوكتاف الدرون. وإن بدت العبارة أحلى من اللازم فالمسافة صارت واسعة أكثر من حقها."],
+  ["النهاوند ليس السلم الصغير الغربي","النغمات هي نفسها نغمات السلم الصغير الطبيعي، فالفرق يأتي من مكان آخر: طريقة نزول العبارات، والثقل الذي تأخذه الدرجتان السادسة والسابعة، والزخارف التي تقع عليهما. والطالب الذي يعزف النهاوند كأنه سلم صغير يبدو صحيحاً وبلا روح. غنِّ العبارة الهابطة من الخامسة ودع السادسة تُسمع في النزول."],
+  ["أغانٍ تنتقل بين الاثنين","كثير من الأغاني تسكن في أحدهما وتزور الآخر: أغنية في النهاوند تصعد إلى الحجاز في مقطع مشرق، وأغنية في الحجاز تستقر في النهاوند في مقطع أهدأ. استمع إلى اللحظة التي تتغير فيها النغمة الثالثة، فهناك يحدث الانتقال، وعلّمها في ورقة الكلمات. والمغنون الذين يعرفون موضع التغيير لا ينزلقون إليه بالخطأ."],
+  ["على العود يجلس الاثنان في موضعين مختلفين من الرقبة","العود بلا دساتير، فموضع الإصبع يُضبط بالأذن وبوضع اليد، والنغمة نفسها تُنال من أكثر من موضع. وهذا يساعد في الحجاز حيث تُضبط المسافة الواسعة بدقة، ويصطاد الطالب الذي تعلّم الشكل بالعين. اعزف كل مقام على وتر واحد أولاً، ببطء، مع الدرون، ثم انتقل بين الأوتار."],
+  ["أيهما تتعلم أولاً، وكم يستغرق","الحجاز أسهل في التمييز وأسهل في سماع الخطأ فيه، فيصلح أن يكون أول مقام تتدرب عليه بقصد. والنهاوند أسهل في العزف وأصعب في أن يبدو عربياً، فيكافئ طالباً يقرأ النوتة أصلاً. وأربعة إلى ستة أسابيع من عمل يومي قصير على مقام واحد، مع أغنية واحدة فيه، أول مرحلة واقعية في أي منهما."]]},
+}
+_pw114=_HW2.write
+class _Cap114:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write114(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw114(s,t)
+    cap=_Cap114(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw114(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s in _DEEP114:
+        _secs=_DEEP114[_s]["ar" if _a else "en"]
+        if _secs and _secs[0][0] not in out:
+            _parts="".join("<h2>%s</h2><p>%s</p>"%(_h,_p) for _h,_p in _secs)
+            _i=out.find('<p class="cta"')
+            if _i<0: _i=out.find("</main>")
+            out=out[:_i]+_parts+out[_i:]
+    return s.f.write(out)
+_HW2.write=_write114
