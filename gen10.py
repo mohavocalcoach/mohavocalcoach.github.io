@@ -785,3 +785,89 @@ def _write141(s,t):
             out=out[:_i]+_parts+out[_i:]
     return s.f.write(out)
 _HW2.write=_write141
+
+# --- Batch 142 (2026-12-08): new guide /how-to-sing-low-notes/ (EN+AR) ---
+ART["how-to-sing-low-notes"]=("How to sing low notes","كيف تغني النغمات المنخفضة؟","How low notes actually work, why pressing down loses them, finding your real bottom note, the yawn-sigh start, the vowels that open the low range, why vocal fry is not a low note, and how much range a coach can honestly add","كيف تعمل النغمات المنخفضة فعلاً، ولماذا الضغط إلى أسفل يفقدها، وكيف تجد أدنى نغمة حقيقية عندك، وبداية التثاؤب والتنفس، والحروف التي تفتح المساحة المنخفضة، ولماذا الفراى ليس نغمة منخفضة، وكم مساحة يستطيع المدرب إضافتها بصدق","Singers spend years chasing high notes and then discover that the low ones are what make them sound like themselves. The low range is not built by force, it is released, and most of the work is undoing the habits that crept in while reaching upward.","يقضي المغنون سنوات في مطاردة النغمات العالية ثم يكتشفون أن المنخفضة هي ما يجعل صوتهم يشبههم. والمساحة المنخفضة لا تُبنى بالقوة بل تُطلق، ومعظم العمل هو التراجع عن عادات تسللت أثناء الوصول إلى الأعلى.",[
+"Low notes are released, not pushed. The instinct on a low note is to press down, drop the chin and add weight, and that closes the space above the vocal folds: the note gets quieter, then rougher, then disappears. A low note needs a relaxed jaw, a throat that stays open and air that keeps moving. The pitch is set by the folds, not by how hard you push them.",
+"Find the note you actually have. Play a descending scale on a piano or against a drone and stop at the last note you can sing at speaking volume with a steady tone. A note you can only reach by growling, or that vanishes when you sing it softly, is not in your range yet. Write the note down and work from it: an honest floor is worth more than a hopeful one.",
+"Start from a yawn, not from the chin. Begin each low exercise with a gentle yawn-sigh and keep the feeling of space at the back of the mouth as the pitch comes down. Dropping the chin towards the chest shortens the tube and muffles the note, so let the jaw drop down and slightly back rather than forward. If you can feel the note sitting in the throat, the space has already gone.",
+"Do not push the larynx down on purpose. Some methods teach lowering the larynx for a darker sound, and deliberately depressing it takes resonance away from the low notes rather than adding it, and tires the voice quickly. Let the larynx settle where it settles when the throat is relaxed and the breath is supported, and the low notes arrive with their own colour.",
+"Volume comes from resonance, not from air. Low notes carry because of the shape of the space, not because of the amount of air pushed through it. Singing them louder is the most common way to lose them, since more pressure pushes the folds apart and the tone spreads. Practise them quietly and let the room do the work: a well-placed low note carries across a room at speaking volume.",
+"Vowels that open the bottom of the voice. An open \"oh\" or \"oo\" gives the low range space, while a wide \"ee\" or a spread \"a\" strangles it. Practise a descending five-note scale on \"oh\", then sing the same phrase in the song with the vowel shaded slightly towards \"oh\" on the lowest notes. That small adjustment is what makes a low line sound easy rather than effortful.",
+"Vocal fry is not a low note. The crackling sound below your range is fry, made by the folds closing loosely, and it cannot be sung on pitch or projected. It is a useful gentle warm-up and it is no evidence of range. If a note can only be produced as fry, it belongs to the fry and not to your voice, and counting it in your range only makes songs harder to choose.",
+"How much range a coach can honestly add. The bottom of the range is limited by the length and mass of the vocal folds, and no exercise changes that. A coach can usually help a singer recover two or three notes that were there and locked behind tension, and can make the notes you already have sound fuller, but nobody adds an octave. If a low note comes with pain, hoarseness lasting more than two weeks, or a voice that dropped suddenly, that is a question for a doctor first."],[
+"النغمات المنخفضة تُطلق لا تُدفع. الحدس عند النغمة المنخفضة هو الضغط إلى أسفل وإنزال الذقن وإضافة ثقل، وهذا يغلق المساحة فوق الأوتار: تصير النغمة أخفض ثم أخشن ثم تختفي. والنغمة المنخفضة تحتاج فكاً مرتخياً وحلقاً يبقى مفتوحاً وهواءً يستمر في الحركة. والدرجة تحددها الأوتار لا قوة دفعك لها.",
+"اعثر على النغمة التي تملكها فعلاً. اعزف سلماً هابطاً على بيانو أو مقابل نغمة مرجعية وتوقف عند آخر نغمة تستطيع غناءها بمستوى صوت الكلام وبدرجة ثابتة. والنغمة التي لا تصلها إلا بالزمجرة أو التي تختفي حين تغنيها بهدوء ليست في مساحتك بعد. اكتب النغمة واعمل منها: أرضية صادقة أنفع من أرضية متفائلة.",
+"ابدأ من تثاؤب لا من الذقن. ابدأ كل تمرين منخفض بتثاؤب وتنفس لطيف واحفظ إحساس المساحة في آخر الفم مع هبوط الدرجة. وإنزال الذقن إلى الصدر يقصّر الأنبوب ويكتم النغمة، فدع الفك ينزل إلى أسفل وإلى الخلف قليلاً لا إلى الأمام. وإن شعرت أن النغمة تستقر في الحلق فقد ذهبت المساحة.",
+"لا تضغط الحنجرة إلى أسفل بقصد. بعض المدارس تعلّم إنزال الحنجرة للحصول على لون أغمق، وإنزالها بقصد يسحب الرنين من النغمات المنخفضة لا يضيفه، ويتعب الصوت سريعاً. دع الحنجرة تستقر حيث تستقر حين يكون الحلق مرتخياً والنفس مدعوماً، فتأتي النغمات المنخفضة بلونها الخاص.",
+"الصوت من الرنين لا من الهواء. النغمات المنخفضة تُسمع بسبب شكل المساحة لا بسبب كمية الهواء المدفوعة. وغناءها أعلى هو أشهر طريقة لفقدانها، لأن الضغط الزائد يفتح الأوتار ويجعل اللون منتشراً. تدرّب عليها بهدوء ودع الغرفة تفعل عملها: النغمة المنخفضة الموضوعة جيداً تُسمع في الغرفة بمستوى صوت الكلام.",
+"حروف تفتح أسفل الصوت. «أوه» المفتوحة أو «أو» تعطي المساحة المنخفضة مساحة، و«إي» الواسعة أو «آ» المفروشة تخنقها. تدرّب على سلم هابط من خمس درجات على «أوه»، ثم غنِّ العبارة نفسها في الأغنية بحرف مائل قليلاً إلى «أوه» على أدنى النغمات. هذا التعديل الصغير هو ما يجعل السطر المنخفض يبدو سهلاً لا مجهداً.",
+"الفراى ليس نغمة منخفضة. الصوت المتشقق تحت مساحتك هو فراى، يحدث بإغلاق الأوتار بخفة، ولا يمكن غناؤه على درجة ولا إسماعه بعيداً. وهو إحماء لطيف مفيد وليس دليلاً على المساحة. وإن كانت النغمة لا تُنتج إلا فراى فهي للفراى لا لصوتك، وحسابها في مساحتك يجعل اختيار الأغاني أصعب فقط.",
+"كم مساحة يستطيع المدرب إضافتها بصدق. أسفل المساحة محدود بطول الأوتار الصوتية وكتلتها، ولا تمرين يغيّر ذلك. والمدرب يستطيع عادة أن يساعد المغني على استعادة نغمتين أو ثلاث كانت موجودة ومحبوسة خلف الشد، وأن يجعل النغمات التي يملكها أكثر امتلاءً، لكن لا أحد يضيف أوكتافاً. وإن جاءت النغمة المنخفضة بألم، أو ببحّة تدوم أكثر من أسبوعين، أو بصوت هبط فجأة، فالسؤال للطبيب أولاً."])
+P["how-to-sing-low-notes"]=ART["how-to-sing-low-notes"]
+_LB_SLUGS|={"how-to-sing-low-notes"}
+_REL142={
+"how-to-sing-low-notes":_rl([("how-to-sing-high-notes","How to sing high notes","كيف تغني النغمات العالية"),("how-to-find-your-vocal-range","How to find your vocal range","كيف تعرف مساحتك الصوتية"),("singing-lessons","Singing lessons","دروس غناء"),("vocal-coach","Vocal coach in Cairo and online","مدرب صوت في القاهرة وأونلاين")]),
+}
+_XL142={
+"how-to-sing-high-notes":('how-to-sing-low-notes','How to sing low notes','كيف تغني النغمات المنخفضة'),
+"how-to-find-your-vocal-range":('how-to-sing-low-notes','How to sing low notes','كيف تغني النغمات المنخفضة'),
+"mixed-voice-and-register-transitions":('how-to-sing-low-notes','How to sing low notes','كيف تغني النغمات المنخفضة'),
+"choosing-songs-that-fit-your-voice":('how-to-sing-low-notes','How to sing low notes','كيف تغني النغمات المنخفضة'),
+"how-to-find-the-right-key-for-a-song":('how-to-sing-low-notes','How to sing low notes','كيف تغني النغمات المنخفضة'),
+"how-to-sing-better":('how-to-sing-low-notes','How to sing low notes','كيف تغني النغمات المنخفضة'),
+"singing-lessons":('how-to-sing-low-notes','How to sing low notes','كيف تغني النغمات المنخفضة'),
+"vocal-coach":('how-to-sing-low-notes','How to sing low notes','كيف تغني النغمات المنخفضة'),
+"voice-training":('how-to-sing-low-notes','How to sing low notes','كيف تغني النغمات المنخفضة'),
+"vocal-coach-for-adults":('how-to-sing-low-notes','How to sing low notes','كيف تغني النغمات المنخفضة'),
+}
+_pw142=_HW2.write
+class _Cap142:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _link142(out,slug,en,ar,is_ar):
+    if slug+"/" in out:
+        return out
+    if is_ar:
+        _p=out.rfind("صفحات ذات صلة")
+    else:
+        _p=out.rfind("Related:")
+    if _p>0:
+        _i=out.find("</p>",_p)
+        if _i>0:
+            _x=(' · <a href="/ar/%s/">%s</a>'%(slug,ar)) if is_ar else (' · <a href="/%s/">%s</a>'%(slug,en))
+            return out[:_i]+_x+out[_i:]
+    _h=out.find("اقرأ أيضاً") if is_ar else out.find("Related guides")
+    if _h<0: _h=out.find("Related guides")
+    if _h<0: _h=out.find("اقرأ أيضاً")
+    if _h>0:
+        _u=out.find("</ul>",_h)
+        if _u>0:
+            _li=('<li><a href="https://mohavocalcoach.github.io/ar/%s/">%s</a></li>'%(slug,ar)) if is_ar else ('<li><a href="https://mohavocalcoach.github.io/%s/">%s</a></li>'%(slug,en))
+            return out[:_u]+_li+out[_u:]
+    return out
+def _write142(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw142(s,t)
+    cap=_Cap142(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw142(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    _has=("Related:" in out) or ("صفحات ذات صلة" in out)
+    if _s in _REL142 and not _has:
+        _en,_ar=_REL142[_s]
+        out=out.replace("</main>",(_ar if _a else _en)+"</main>",1)
+    elif _s in _XL142:
+        _slug,_en,_ar=_XL142[_s]
+        out=_link142(out,_slug,_en,_ar,_a)
+    return s.f.write(out)
+_HW2.write=_write142
