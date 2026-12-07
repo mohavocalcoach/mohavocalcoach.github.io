@@ -247,3 +247,64 @@ def _write112(s,t):
         out=_link112(out,_slug,_en,_ar,_a)
     return s.f.write(out)
 _HW2.write=_write112
+
+# --- Batch 113 (2026-12-07): depth sections for the Cairo singing-lessons page and the throat-singing guide ---
+_DEEP113={
+"singing-lessons-cairo":{"en":[
+  ["What a month of lessons looks like","The first lesson finds out what the voice is doing now. The next two work on one thing at a time, usually breathing or the point where the throat tightens. The fourth puts that work back into a song, so the month ends with something you can hear rather than a list of exercises."],
+  ["How lessons fit around work and study","Weekly lessons at a fixed time work better than occasional long ones, and an evening or early-afternoon slot is usually easier to protect than a weekend. If a week is missed, the practice continues and the next lesson picks up where the last one stopped rather than starting again."],
+  ["In person or online, and mixing the two","In person is more useful for the things a camera cannot show well: posture, where the breath goes, how much the neck is working. Online is easier to keep every week, and the two can be mixed, with the occasional in-person lesson to check what the screen hides."],
+  ["What to bring to an in-person lesson","A song you already sing, water at room temperature, and a phone to record the last five minutes. Comfortable clothes help, because breathing work shows immediately whether a waistband is in the way. Nothing else is needed, and nothing needs to be prepared in advance."],
+  ["Children and adults are taught differently","Children work in shorter blocks, with more songs and more movement, and progress is measured in months. Adults usually want to understand why something works, tolerate more technical detail, and move faster at the start because they can direct their own practice between lessons."],
+  ["How progress is measured","One recording a month of the same phrase, and one specific goal at a time: a song sung in tune from beginning to end, a high note reached without pressing, a set of three songs ready to perform. Vague improvement is hard to hear; a named goal is not."]],
+ "ar":[
+  ["كيف يبدو شهر من الدروس","الدرس الأول يكتشف ما يفعله الصوت الآن. والدرسان التاليان يعملان على شيء واحد في المرة، وهو التنفس أو النقطة التي يشدّ فيها الحلق عادة. والدرس الرابع يعيد ذلك العمل إلى أغنية، فينتهي الشهر بشيء تسمعه لا بقائمة تمارين."],
+  ["كيف تتناسب الدروس مع العمل والدراسة","الدروس الأسبوعية في وقت ثابت أفضل من دروس متباعدة طويلة، والموعد المسائي أو أول العصر أسهل في الحفاظ عليه من نهاية الأسبوع عادة. وإن فات أسبوع، يستمر التدريب ويبدأ الدرس التالي من حيث توقف السابق لا من البداية."],
+  ["حضورياً أم أونلاين، والجمع بينهما","الحضوري أنفع لما لا تُظهره الكاميرا جيداً: الوقفة، وأين يذهب النفس، وكم تعمل الرقبة. والأونلاين أسهل في الحفاظ عليه كل أسبوع، ويمكن الجمع بينهما، بدرس حضوري أحياناً لفحص ما تخفيه الشاشة."],
+  ["ماذا تحضر إلى درس حضوري","أغنية تغنيها أصلاً، وماء بدرجة حرارة الغرفة، وهاتف لتسجيل الدقائق الخمس الأخيرة. والملابس المريحة تساعد، لأن عمل التنفس يُظهر فوراً هل هناك ما يعيق الخصر. ولا شيء آخر مطلوب، ولا شيء يحتاج تحضيراً مسبقاً."],
+  ["الأطفال والبالغون يُدرَّسون بطريقتين مختلفتين","الأطفال يعملون في فترات أقصر، بأغانٍ أكثر وحركة أكثر، ويُقاس تقدمهم بالشهور. والبالغون يريدون عادةً فهم سبب نجاح الشيء، ويتحملون تفاصيل تقنية أكثر، ويتقدمون أسرع في البداية لأنهم يستطيعون توجيه تدريبهم بين الدروس."],
+  ["كيف يُقاس التقدم","تسجيل واحد شهرياً للعبارة نفسها، وهدف محدد واحد في المرة: أغنية مغناة مضبوطة من أولها إلى آخرها، أو نغمة عالية تُنال بلا دفع، أو ثلاث أغانٍ جاهزة للأداء. التحسن الغامض يصعب سماعه؛ والهدف المسمّى لا."]]},
+"how-to-stop-singing-from-the-throat":{"en":[
+  ["Find the note where the squeeze starts","Slide up a scale on one vowel, slowly, and notice the note where the sound stops being free. Most singers have a specific place it begins. Work two or three notes below that point for a few weeks and the boundary moves upward on its own."],
+  ["The tongue is often the cause","A tongue pulled back narrows the space above the larynx and the throat takes the pressure. Sing an ng, feel where the tongue sits, then open to ah without moving it back. Five minutes of that is worth more than an hour of singing louder."],
+  ["Volume is a symptom, not the cause","Singing quietly exposes the squeeze that volume hides. Take a phrase at half volume and listen for the moment the tone goes thin or the neck works; if it is clean quietly, the loud version has somewhere good to come from."],
+  ["Sing the same phrase on three vowels","Take one phrase on oo, then oh, then ah. One of the three will keep the throat open more easily, and that vowel is the one to practise the phrase on for a week before returning to the words."],
+  ["What to do when it closes on stage","If the throat tightens mid-song, do not push through it. Reduce the volume, keep the vowel shape, finish the phrase, and let the next breath reset. Singers who try to force the note back usually lose the rest of the song as well."],
+  ["It takes weeks, and pushing sets it back","Changing where a note is made is a habit change, not a decision, and it takes four to six weeks of short daily work. Singing through the squeeze in the meantime teaches the old habit harder. If it does not shift after a month of careful work, one lesson is the quickest way to find what the recording cannot show."]],
+ "ar":[
+  ["اعرف النغمة التي يبدأ عندها الضغط","اصعد سلماً على مدّ واحد، ببطء، ولاحظ النغمة التي يتوقف عندها الصوت عن أن يكون حراً. ومعظم المغنين لديهم موضع محدد يبدأ عنده. اعمل درجتين أو ثلاثاً تحت ذلك الموضع أسابيع، فتتحرك الحدود لأعلى من نفسها."],
+  ["اللسان هو السبب غالباً","اللسان المسحوب إلى الخلف يضيّق المساحة فوق الحنجرة فيأخذ الحلق الضغط. غنِّ «نغ» ولاحظ أين يجلس اللسان، ثم افتح إلى «آه» دون أن تعيده إلى الخلف. خمس دقائق من ذلك أفضل من ساعة غناء أعلى."],
+  ["الشدة عَرَض لا سبب","الغناء بهدوء يكشف الضغط الذي يخفيه العلو. خذ عبارة بنصف الصوت واستمع إلى اللحظة التي ترقّ فيها النبرة أو تعمل فيها الرقبة؛ فإن كانت نظيفة بهدوء فللنسخة العالية مصدر جيد."],
+  ["غنِّ العبارة نفسها على ثلاثة مدود","خذ عبارة واحدة على «أو» ثم «أوه» ثم «آه». واحد من الثلاثة يُبقي الحلق مفتوحاً بأسهل، وذلك المدّ هو ما تتدرب عليه بالعبارة أسبوعاً قبل العودة إلى الكلمات."],
+  ["ماذا تفعل حين ينغلق على المسرح","إن شدّ الحلق في منتصف الأغنية فلا تدفع من خلاله. اخفض الشدة، وحافظ على شكل المدّ، وأكمل العبارة، ودع النفس التالي يعيد الضبط. والمغنون الذين يحاولون إجبار النغمة على العودة يفقدون بقية الأغنية أيضاً."],
+  ["يستغرق أسابيع، والدفع يعيده للخلف","تغيير موضع صناعة النغمة تغيير عادة لا قرار، ويحتاج أربعة إلى ستة أسابيع من عمل يومي قصير. والغناء عبر الضغط في هذه الأثناء يعلّم العادة القديمة أقوى. وإن لم يتغير بعد شهر من العمل الحذر، فدرس واحد أسرع طريق لمعرفة ما لا يُظهره التسجيل."]]},
+}
+_pw113=_HW2.write
+class _Cap113:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write113(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw113(s,t)
+    cap=_Cap113(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw113(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s in _DEEP113:
+        _secs=_DEEP113[_s]["ar" if _a else "en"]
+        if _secs and _secs[0][0] not in out:
+            _parts="".join("<h2>%s</h2><p>%s</p>"%(_h,_p) for _h,_p in _secs)
+            _i=out.find('<p class="cta"')
+            if _i<0: _i=out.find("</main>")
+            out=out[:_i]+_parts+out[_i:]
+    return s.f.write(out)
+_HW2.write=_write113
