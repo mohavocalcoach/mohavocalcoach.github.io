@@ -1049,3 +1049,71 @@ def _write125(s,t):
             out=out[:_i]+_parts+out[_i:]
     return s.f.write(out)
 _HW2.write=_write125
+
+# --- Batch 126 (2026-12-07): depth edit on two drum pages and piano for beginners ---
+_DEEP126={
+"how-to-practice-drums-at-home":{"en":[
+["What a pad can teach, and what it cannot","A practice pad trains grip, stroke control, evenness and timing, and those are the skills that decide how everything else sounds. It cannot teach foot independence, moving between drums, or the way a cymbal responds to a lighter stroke. Plan the week so the pad carries the technique and one session on a real or electronic kit carries the rest."],
+["A corner that will not annoy anyone","A pad on a mouse mat or a folded towel is quiet enough for an apartment at most hours. Thin sticks and a rubber pad are louder than thick sticks on a soft pad, so try both before deciding the neighbours will object. If a kit is impossible, a mesh-head pad set gives you zones to move between with very little noise."],
+["A weekly plan instead of a daily mood","Give each short session one job: a rudiment day, a groove day, a reading day, and a day for playing along to a song. Ten to fifteen minutes is enough for each, and the rotation means nothing gets skipped for a month because it was the least enjoyable. Write the week down and tick it off."],
+["Staying honest without a teacher in the room","Record thirty seconds on your phone at the start and end of the week and listen once. Check three things: whether the strokes are the same volume, whether the spacing is even, and whether the tempo drifted when the pattern got harder. A metronome log with the tempo you reached is a better record of progress than a feeling."],
+["When to move from the pad to a kit","Move when single strokes are even at a tempo you can hold for a minute, and when you can keep a basic groove going for two minutes while counting out loud. At that point a weekly session on a kit, a friend's set or a rehearsal room is worth more than more pad time, because the kit asks questions the pad never does."]],
+"ar":[
+["ما تعلّمه الوسادة وما لا تعلّمه","وسادة التدريب تعلّم القبضة والتحكم في الضربة والتساوي والتوقيت، وهذه هي المهارات التي تحدد كيف يبدو كل شيء آخر. لكنها لا تعلّم استقلال القدم، ولا الانتقال بين الطبول، ولا كيف تستجيب الصنجة لضربة أخف. رتّب أسبوعك بحيث تحمل الوسادة التقنية وتحمل جلسة واحدة على طقم حقيقي أو إلكتروني الباقي."],
+["زاوية لا تزعج أحداً","وسادة على بساط ماوس أو منشفة مطوية تكون هادئة بما يكفي في شقة في معظم الساعات. والعصي الرقيقة على وسادة مطاطية أعلى صوتاً من العصي السميكة على وسادة طرية، فجرّب الاثنين قبل أن تقرر أن الجيران سيعترضون. وإن تعذّر الطقم، فطقم وسائد بشبك يعطيك مناطق تنتقل بينها بضجيج قليل جداً."],
+["خطة أسبوعية لا مزاج يومي","أعطِ كل جلسة قصيرة مهمة واحدة: يوم للرودمنت، ويوم للجروف، ويوم للقراءة، ويوم للعزف مع أغنية. عشر إلى خمس عشرة دقيقة تكفي لكل منها، والتناوب يعني ألا يُهمل شيء شهراً لأنه كان الأقل متعة. اكتب الأسبوع وأشّر عليه."],
+["أن تبقى صادقاً بلا مدرّب في الغرفة","سجّل ثلاثين ثانية في هاتفك في أول الأسبوع وآخره واسمعها مرة. تحقق من ثلاثة أشياء: هل الضربات بالعلو نفسه، وهل التباعد متساوٍ، وهل انحرف الإيقاع حين صار النمط أصعب. وسجل المترونوم بالسرعة التي وصلت إليها أصدق من الإحساس."],
+["متى تنتقل من الوسادة إلى الطقم","انتقل حين تصبح الضربات المفردة متساوية بسرعة تستطيع الإبقاء عليها دقيقة، وحين تستطيع إبقاء جروف أساسي دقيقتين وأنت تعدّ بصوت مسموع. عندها تكون جلسة أسبوعية على طقم، أو على طقم صديق، أو في غرفة تدريب، أنفع من مزيد من وقت الوسادة، لأن الطقم يسأل أسئلة لا تسألها الوسادة."]]},
+"drum-lessons-for-beginners":{"en":[
+["What the first four lessons usually cover","Lesson one is grip, posture and single strokes in eighth notes with a metronome. Lesson two puts the backbeat on the snare and the pulse on the hi-hat foot. Lesson three is counting out loud through a bar and knowing where beat one is. Lesson four is a slow song with the beat you already have. Nothing is added until the previous step holds."],
+["The foot that keeps the time","The hi-hat foot is what makes a beginner sound steady, and it is the part most students skip. Practise hands and foot separately for a minute each, then together at a tempo where neither rushes. If the foot stops when the hands get busy, the tempo is too fast for now."],
+["Reading and playing by ear from the start","Both are taught together, because they answer different questions. Reading tells you exactly which drum and which beat; the ear tells you whether it sounds like the song. A beginner who reads a simple bar and then plays the same bar with a recording learns faster than one who only does either."],
+["Sticks, pads and what to buy first","A pair of 7A sticks and a practice pad is enough for the first months. Lighter sticks are easier on the wrists for beginners, and a pad is quiet enough to use at home every day. A full kit can wait until the basic beat is steady, and an electronic kit is a reasonable first kit in an apartment."],
+["How fast progress should go","A steady eighth-note beat at a slow tempo with counting usually arrives within a few weeks of short daily practice. Fills and playing along to songs take longer, and independence between hands and feet takes longer again. Progress that is slower than that is normal, and progress that is faster usually means the tempo was too slow to build anything."]],
+"ar":[
+["ما تغطيه الدروس الأربعة الأولى عادة","الدرس الأول: القبضة والجلوس والضربات المفردة بثمن النغمة مع المترونوم. الدرس الثاني: الضربة الخلفية على السنير والنبض على قدم الهاي هات. الدرس الثالث: العدّ بصوت مسموع داخل المازورة ومعرفة أين الضربة الأولى. الدرس الرابع: أغنية بطيئة بالإيقاع الذي تملكه. ولا يُضاف شيء قبل أن يثبت ما قبله."],
+["القدم التي تحفظ الإيقاع","قدم الهاي هات هي ما يجعل صوت المبتدئ ثابتاً، وهي الجزء الذي يتخطاه معظم الطلاب. تدرّب على اليدين والقدم منفصلين دقيقة لكل منهما، ثم معاً بسرعة لا يستعجل فيها أحدهما. وإن توقفت القدم حين تنشغل اليدان فالسرعة أكبر من اللازم الآن."],
+["القراءة والعزف بالأذن من البداية","يُدرَّسان معاً لأنهما يجيبان عن سؤالين مختلفين. القراءة تخبرك أي طبل وأي ضربة بالضبط، والأذن تخبرك هل يبدو مثل الأغنية. والمبتدئ الذي يقرأ مازورة بسيطة ثم يعزف المازورة نفسها مع تسجيل يتعلم أسرع ممن يفعل واحداً فقط."],
+["العصي والوسادة وما تشتريه أولاً","زوج عصي 7A ووسادة تدريب يكفيان الأشهر الأولى. والعصي الأخف أسهل على الرسغين للمبتدئين، والوسادة هادئة بما يكفي للاستخدام اليومي في البيت. أما الطقم الكامل فيمكن أن ينتظر حتى يثبت الإيقاع الأساسي، والطقم الإلكتروني طقم أول معقول في شقة."],
+["ما سرعة التقدم المعقولة","إيقاع ثمني ثابت بسرعة بطيئة مع العدّ يصل عادة خلال أسابيع من تدريب يومي قصير. أما الحشوات والعزف مع الأغاني فتأخذ وقتاً أطول، واستقلال اليدين عن القدمين أطول من ذلك. والتقدم الأبطأ من هذا طبيعي، والأسرع منه يعني عادة أن السرعة كانت أبطأ من أن تبني شيئاً."]]},
+"piano-lessons-for-beginners":{"en":[
+["Sitting position and hands that stay relaxed","Bench height, distance from the keys and the curve of the fingers decide whether a beginner plays without tension. Sit so the forearms are level with the keys, far enough back that the elbows are not pinned, and keep the wrist level rather than dropped. Tension in the first month becomes a habit that takes a year to undo."],
+["The first month: five notes, two hands, one piece","Start with five notes under one hand, played evenly. Add the second hand only when the first is steady, and expect the two hands to feel like different instruments at first. By the end of the month a short piece with both hands, slowly, is a realistic target for most beginners."],
+["Reading music from the first lessons","Reading is added in small amounts from the start rather than saved for later. Begin with landmark notes, then intervals, then letter names, and add one line of the staff a week. A student who reads a little every lesson never has to stop and learn it all at once, which is where most adults give up."],
+["Practising at home on a keyboard","A keyboard with 61 keys is enough for the first year, and weighted keys are not necessary at the beginning. Put the phone or laptop on a stand so the teacher can see both hands and the keys. Fifteen minutes a day, split into five minutes of exercises and ten of the piece, does more than one long session at the weekend."],
+["What three months of lessons looks like","After three months most beginners can play a simple piece with both hands, keep a steady pulse with a metronome, read a few notes in each clef, and play a basic chord pattern. That is enough to play songs they like, and it is the point where practice starts to feel like playing rather than homework."]],
+"ar":[
+["الجلوس ويدان تبقى مسترخية","ارتفاع المقعد والمسافة عن المفاتيح وانحناء الأصابع هي ما يحدد هل يعزف المبتدئ بلا شد. اجلس بحيث تكون الساعدان في مستوى المفاتيح، وعلى مسافة تكفي ألا تنضغط المرافق، وأبقِ الرسغ في مستوى واحد لا منخفضاً. والشد في الشهر الأول يصبح عادة تحتاج سنة لتصحيحها."],
+["الشهر الأول: خمس نغمات ويدان وقطعة واحدة","ابدأ بخمس نغمات تحت يد واحدة، معزوفة بالتساوي. وأضف اليد الثانية فقط حين تثبت الأولى، وتوقع أن تبدو اليدان في البداية كآلتين مختلفتين. وبنهاية الشهر تكون قطعة قصيرة باليدين، ببطء، هدفاً واقعياً لمعظم المبتدئين."],
+["قراءة النوتة من الدروس الأولى","تُضاف القراءة بكميات صغيرة من البداية لا تُؤجَّل. ابدأ بنغمات العلامات الدالة، ثم المسافات، ثم أسماء النغمات، وأضف سطراً واحداً من المدرج كل أسبوع. والطالب الذي يقرأ قليلاً في كل درس لا يضطر إلى التوقف لتعلمها كلها مرة واحدة، وهنا يستسلم معظم الكبار."],
+["التدريب في البيت على لوحة مفاتيح","لوحة مفاتيح بـ61 مفتاحاً تكفي السنة الأولى، ولا يلزم مفاتيح بثقل كامل في البداية. ضع الهاتف أو الحاسوب على حامل حتى يرى المدرّب اليدين والمفاتيح. وخمس عشرة دقيقة يومياً، خمس للتمارين وعشر للقطعة، تفعل أكثر من جلسة طويلة في نهاية الأسبوع."],
+["كيف تبدو ثلاثة أشهر من الدروس","بعد ثلاثة أشهر يستطيع معظم المبتدئين عزف قطعة بسيطة باليدين، والإبقاء على نبض ثابت مع المترونوم، وقراءة نغمات قليلة في كل مفتاح، وعزف نمط أكوردات أساسي. وهذا يكفي لعزف أغانٍ يحبونها، وهو الموضع الذي يبدأ فيه التدريب يبدو كعزف لا كواجب."]]}}
+_pw126=_HW2.write
+class _Cap126:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write126(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw126(s,t)
+    cap=_Cap126(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw126(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s in _DEEP126:
+        _secs=_DEEP126[_s]["ar" if _a else "en"]
+        if _secs and _secs[0][0] not in out:
+            _parts="".join("<h2>%s</h2><p>%s</p>"%(_h,_p) for _h,_p in _secs)
+            _i=out.find('<p class="cta"')
+            if _i<0: _i=out.find("</main>")
+            out=out[:_i]+_parts+out[_i:]
+    return s.f.write(out)
+_HW2.write=_write126
