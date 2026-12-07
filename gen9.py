@@ -430,3 +430,64 @@ def _write115(s,t):
             out=out[:_i]+_parts+out[_i:]
     return s.f.write(out)
 _HW2.write=_write115
+
+# --- Batch 116 (2026-12-07): depth sections for the Cairo guitar-teacher page and the Cairo music-theory-teacher page ---
+_DEEP116={
+"guitar-teacher-cairo":{"en":[
+  ["Choosing a first guitar: nylon, steel or electric","Nylon-string classical guitars are easier on the fingers and the cheapest sensible start; a steel-string acoustic is louder and suits strumming but hurts more in the first weeks; an electric is the easiest to press but needs an amp and a cable to be heard properly. For a child under about ten, a three-quarter size guitar fits the hands better than a full-size one they cannot reach around."],
+  ["Sore fingertips and the first three weeks","Fingertips hurt at the start for everybody, and the answer is short daily playing rather than a long session twice a week: ten minutes a day builds the callus that a single hour does not. Pain that stays after the fingers leave the strings, or a guitar that needs real force to press at the first fret, usually means the action is too high and the instrument needs a setup rather than more practice."],
+  ["Rhythm before speed","A student who can strum four chords in time can play hundreds of songs; a student who can play a fast pattern but drifts cannot play with anyone. Lessons start with the strumming hand on one chord, counting out loud, and only then add chord changes. Speed arrives by itself once the changes are clean and the arm is relaxed."],
+  ["Chord charts and tab, and what each is for","A chord chart gives the harmony and the words, which is what most songs need; tablature gives the exact notes and where the fingers go, which is what a riff or a solo needs. Reading both roughly is more useful than reading one perfectly, and a beginner can learn the two in a few weeks alongside the playing."],
+  ["Playing with other people sooner than you think","Three chords in time is enough to play with a friend, and an hour with someone else teaches more than a week alone: keeping time, listening, and recovering from a mistake without stopping. A capo makes it easy to play the same song in a key that suits a singer, which is the first thing a guitarist is usually asked to do."],
+  ["What three months of guitar lessons usually changes","Three months of weekly lessons and short daily practice usually gets a beginner to clean open chords, a strumming pattern that holds through a whole song, and two or three songs played from beginning to end. Barre chords and fingerstyle take longer, and pushing them early is the most common reason students stop."]],
+ "ar":[
+  ["اختيار أول جيتار: نايلون أم ستيل أم كهربائي","الجيتار الكلاسيكي بأوتار النايلون ألطف على الأصابع وأرخص بداية معقولة؛ والستيل أعلى صوتاً وأنسب للضرب لكنه أكثر إيلاماً في الأسابيع الأولى؛ والكهربائي أسهل في الضغط لكنه يحتاج أمبلاً وكابلاً ليُسمع جيداً. وللطفل تحت العاشرة تقريباً، جيتار بحجم ثلاثة أرباع يناسب يديه أكثر من حجم كامل لا تستطيع الالتفاف حوله."],
+  ["ألم أطراف الأصابع وأول ثلاثة أسابيع","أطراف الأصابع تؤلم في البداية عند الجميع، والحل هو العزف اليومي القصير لا جلسة طويلة مرتين في الأسبوع: عشر دقائق يومياً تبني الجلدة التي لا تبنيها ساعة واحدة. والألم الذي يستمر بعد رفع الأصابع عن الأوتار، أو جيتار يحتاج قوة حقيقية للضغط عند الدستور الأول، يعني عادةً أن المسافة عالية وأن الآلة تحتاج ضبطاً لا مزيداً من التدريب."],
+  ["الإيقاع قبل السرعة","الطالب الذي يضرب أربعة كوردات في الوقت يستطيع عزف مئات الأغاني؛ والطالب الذي يعزف نمطاً سريعاً لكنه يخرج عن الوقت لا يستطيع العزف مع أحد. والدروس تبدأ بيد الضرب على كورد واحد، بالعد بصوت مسموع، ثم تُضاف تغييرات الكوردات. والسرعة تأتي وحدها حين تصير التغييرات نظيفة والذراع مرتاحة."],
+  ["ورقة الكوردات والتاب، ولكل منهما غرضه","ورقة الكوردات تعطيك الهارموني والكلمات، وهذا ما تحتاجه معظم الأغاني؛ والتاب يعطيك النغمات بالضبط وموضع الأصابع، وهذا ما يحتاجه الريف أو الصولو. وقراءة الاثنين بشكل متوسط أنفع من قراءة واحد بإتقان، والمبتدئ يتعلمهما في أسابيع قليلة مع العزف."],
+  ["العزف مع آخرين أبكر مما تظن","ثلاث كوردات في الوقت تكفي للعزف مع صديق، وساعة مع شخص آخر تعلم أكثر من أسبوع وحدك: الحفاظ على الوقت، والاستماع، والتعافي من الخطأ دون توقف. والكابو يجعل عزف الأغنية نفسها في مقام يناسب المغني سهلاً، وهو أول ما يُطلب من عازف الجيتار عادةً."],
+  ["ما الذي يتغير عادةً في ثلاثة أشهر من دروس الجيتار","ثلاثة أشهر من دروس أسبوعية وتدريب يومي قصير تنقل المبتدئ عادةً إلى كوردات مفتوحة نظيفة، ونمط ضرب يصمد في الأغنية كلها، وأغنيتين أو ثلاث تُعزف من أولها إلى آخرها. والكوردات المسدودة والفيجر ستايل تحتاج وقتاً أطول، والتعجيل بهما هو أكثر سبب يتوقف به الطلاب."]]},
+"music-theory-teacher-cairo":{"en":[
+  ["Theory lessons that start from a song you already play","Nothing is taught as an abstract rule. Take the song, find the key, name the chords, work out why the chorus lifts and the verse does not, and the theory arrives as an explanation of something the student already hears. That is also why the homework is a song rather than a page of exercises."],
+  ["How much reading music you actually need","Fluent sight-reading is a professional skill, not an entrance requirement. A student who can name the notes, count the rhythm and find their way around a staff learns songs faster and can teach later; getting there takes months of short work, not years, and it does not have to come before playing."],
+  ["Rhythm and metre are the part students skip","Most theory students can name intervals and still cannot count a bar of mixed rhythm, which is the part that shows up in every rehearsal. Lessons count out loud, clap the rhythm before playing it, and use a metronome as a check rather than a treadmill. A piece that falls apart at bar nine is usually a rhythm problem, not a memory one."],
+  ["Theory for singers who do not play an instrument","A singer can work everything from the voice and a keyboard app: sing the scale, find the notes on the app, see the interval. Letter names and solfège are both used, whichever the student finds faster, and Arabic maqam names sit alongside the Western terms for students working in both."],
+  ["Preparing for a graded theory exam","If there is a graded exam, bring the syllabus and the date to the first lesson. The plan works backwards from the paper: the topics in order of weight, past papers under time, and the ear-training section practised out loud rather than read. An exam is a deadline, and a deadline is the fastest way to make theory stick."],
+  ["How theory changes the way you practise","Knowing the key tells you which notes are home before you play them, which is most of learning a song by ear. Knowing the chords tells you what the bass is doing and where a song can be transposed for a voice. The change is not more knowledge; it is fewer wrong guesses in the first ten minutes of practice."]],
+ "ar":[
+  ["دروس نظرية تبدأ من أغنية تعزفها أصلاً","لا يُدرَّس شيء كقاعدة مجردة. خذ الأغنية، وحدد المقام، وسمِّ الكوردات، واعرف لماذا يرتفع الكورس ولا يرتفع المقطع، فتأتي النظرية تفسيراً لشيء يسمعه الطالب أصلاً. ولهذا يكون الواجب أغنية لا صفحة تمارين."],
+  ["كم قراءة نوتة تحتاجها فعلاً","القراءة من النظرة الأولى مهارة احترافية لا شرط دخول. والطالب الذي يعرف أسماء النغمات ويعدّ الإيقاع ويتحرك على المدرج يتعلم الأغاني أسرع ويستطيع التدريس بعدها؛ والوصول إلى ذلك يحتاج شهوراً من عمل قصير لا سنوات، ولا يلزم أن يسبق العزف."],
+  ["الإيقاع والوزن هما ما يتخطاه الطلاب","معظم طلاب النظرية يسمّون المسافات ولا يستطيعون عدّ تكت واحد بإيقاع مختلط، وهو ما يظهر في كل بروفة. والدروس تعدّ بصوت مسموع، وتصفّق الإيقاع قبل عزفه، وتستخدم المترونوم فحصاً لا سيراً على مسطرة. والقطعة التي تنهار عند التكت التاسع مشكلتها إيقاع عادةً لا حفظ."],
+  ["النظرية لمغنٍّ لا يعزف آلة","المغني يستطيع أن يعمل كل شيء من صوته وتطبيق كيبورد: يغني السلم، ويجد النغمات على التطبيق، ويرى المسافة. وتُستخدم أسماء النغمات والسولفيج معاً، أيهما أسرع للطالب، وأسماء المقامات العربية تجلس إلى جانب المصطلح الغربي لمن يعمل في الاثنين."],
+  ["الاستعداد لامتحان نظرية معتمد","إن كان هناك امتحان معتمد، فأحضر المنهج والتاريخ إلى الدرس الأول. والخطة تُبنى من الورقة إلى الخلف: الموضوعات بحسب وزنها، والأوراق السابقة في وقت محدد، وقسم تدريب الأذن يُتدرَّب عليه بصوت مسموع لا بالقراءة. والامتحان موعد نهائي، والموعد النهائي أسرع طريق لتثبيت النظرية."],
+  ["كيف تغيّر النظرية طريقة تدريبك","معرفة المقام تخبرك أي النغمات هي البيت قبل أن تعزفها، وهذا معظم تعلّم أغنية بالأذن. ومعرفة الكوردات تخبرك ما يفعله الباس وأين يمكن نقل الأغنية لصوت معين. والتغيير ليس معرفة أكثر؛ بل تخمينات خاطئة أقل في أول عشر دقائق من التدريب."]]},
+}
+_pw116=_HW2.write
+class _Cap116:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write116(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw116(s,t)
+    cap=_Cap116(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw116(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s in _DEEP116:
+        _secs=_DEEP116[_s]["ar" if _a else "en"]
+        if _secs and _secs[0][0] not in out:
+            _parts="".join("<h2>%s</h2><p>%s</p>"%(_h,_p) for _h,_p in _secs)
+            _i=out.find('<p class="cta"')
+            if _i<0: _i=out.find("</main>")
+            out=out[:_i]+_parts+out[_i:]
+    return s.f.write(out)
+_HW2.write=_write116
