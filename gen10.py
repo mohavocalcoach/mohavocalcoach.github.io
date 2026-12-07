@@ -561,3 +561,89 @@ try:
     _atexit.register(_both138)
 except Exception:
     pass
+
+# --- Batch 139 (2026-12-07): new guide /why-does-my-voice-sound-nasal-when-i-sing/ (EN+AR) ---
+ART["why-does-my-voice-sound-nasal-when-i-sing"]=("Why does my voice sound nasal when I sing?","لماذا يبدو صوتي أنفياً عند الغناء؟","Why a singing voice sounds nasal, the pinch test that shows whether the sound is going through the nose, what the soft palate and the jaw and the tongue have to do with it, and when a nasal tone is a style rather than a fault","لماذا يبدو صوت الغناء أنفياً، واختبار الضغط على الأنف الذي يكشف هل الصوت يمر من الأنف، وما علاقة الحنك الرخو والفك واللسان بذلك، ومتى يكون الصوت الأنفي لوناً مقصوداً لا عيباً","Almost everyone who dislikes their own recording says the same thing: it sounds nasal. Sometimes it is, sometimes the phone recording is what makes it sound that way, and the difference matters because the fix is different in each case.","معظم من لا يحب تسجيله يقول الجملة نفسها: صوتي يبدو أنفياً. وأحياناً يكون كذلك فعلاً، وأحياناً يكون تسجيل الهاتف هو ما يجعله يبدو كذلك، والفرق مهم لأن الحل يختلف في كل حالة.",[
+"Nasal is a balance, not a weakness. Sound leaves the body through the mouth and the nose at the same time. A nasal voice is one where too much of it goes up into the nose and too little comes out through the mouth. The muscles that set that balance are the soft palate at the back of the roof of the mouth and the opening of the jaw, not the vocal cords. That is why a nasal tone usually improves in weeks rather than years: you are learning where to send the sound, not rebuilding the voice.",
+"The pinch test. Pinch your nose gently and sing one short phrase you know well. If almost nothing changes, most of the sound is going through the nose. If the sound stops, or turns suddenly thin and small, the balance was already fine and the recording was what bothered you. Keep it to one phrase and stop if you feel pressure in your ears. A phone held at arm's length also thins the low end and exaggerates the nose, which is why so many singers diagnose themselves wrongly from a phone recording.",
+"Why it happens on the high notes and not when you talk. Speech sits low, the jaw is relaxed and the palate rests down, and that position sounds natural in speech. Singing goes higher, and higher notes pull the larynx up and the mouth towards closing, so the palate comes down with it. Most people who call their singing voice nasal are not nasal at all when they talk, and that is a good sign: the habit is in the singing, not in the instrument.",
+"The soft palate is the muscle you are learning. Yawn gently and feel the back of the roof of the mouth lift. That lift is the target. Practise it by singing the sound at the end of \"sing\" and sliding to \"ah\" while keeping the lift, ten times, then the same slide on five descending notes. The sound should change from a buzz to an open vowel without the jaw dropping wide. Two minutes a day is enough; this is a small muscle and it tires quickly."
+"Jaw, lips and the space you make. A clenched jaw or a jaw pushed forward narrows the space the sound needs, and a wide smile on a high note narrows it further by spreading the lips thin. The shape that works is a relaxed dropped jaw, lips neutral rather than spread, and the back of the mouth open as if you were starting a yawn. It looks less dramatic on camera and sounds better, which is a trade most singers have to make once before they believe it.",
+"The tongue that sends the sound up the nose. A tongue pulled back and sitting low in the throat pushes the sound up into the nose and muffles it at the same time. Keep the tip behind the lower teeth and the body of the tongue forward. If you cannot feel the difference, sing \"ee\" and hold that tongue position, then open to \"ah\" without letting the tongue slide backwards. Singers who cannot hear the change yet can usually feel it in the mirror with the mouth open."
+"When nasal is the style, not the fault. Some styles want the colour. Country singing uses it, musical theatre uses it for character voices, and a good part of Arabic pop uses it on purpose, and a voice with no nasal resonance at all can sound dull and hollow. The problem is never having the colour; it is having only that colour. If you can open the sound and close it deliberately, it becomes a choice you make per song rather than a habit that makes every song sound the same.",
+"When it is not a singing question. If the nasal tone is there when you talk as well, if one side of the nose is always blocked, if you breathe through your mouth at night, or if the voice changed at some point and stayed changed, the cause may be structural. That belongs to a doctor, not to a lesson, and no exercise replaces that appointment. Bring a recording of your speaking voice and your singing voice to it, because the difference between the two is the part a doctor cannot hear in the room."], [
+"الأنفية توازن لا ضعف. الصوت يخرج من الجسم عبر الفم والأنف في الوقت نفسه. والصوت الأنفي هو الذي يمر أكثره من الأنف وأقله من الفم. والعضلات التي تحدد هذا التوازن هي الحنك الرخو في آخر سقف الحلق وفتحة الفك، لا الأوتار الصوتية. ولهذا يتحسن الصوت الأنفي عادة في أسابيع لا في سنوات: أنت تتعلم أين توجّه الصوت، لا أن تعيد بناء صوتك.",
+"اختبار الضغط على الأنف. اضغط أنفك برفق وغنِّ عبارة قصيرة تعرفها جيداً. إن لم يتغير شيء تقريباً، فمعظم الصوت يمر من الأنف. وإن توقف الصوت أو صار رقيقاً فجأة، فالتوازن كان سليماً والتسجيل هو ما أزعجك. اقتصر على عبارة واحدة وتوقف إن شعرت بضغط في الأذنين. والهاتف الممسوك على بعد ذراع يضعف أيضاً الطبقات المنخفضة ويضخم الأنف، ولهذا يخطئ كثير من المغنين في تشخيص أنفسهم من تسجيل هاتف.",
+"لماذا يحدث في الطبقات العالية لا في الكلام. الكلام منخفض، والفك مرتخٍ والحنك مستقر إلى الأسفل، وهذا الوضع يبدو طبيعياً في الكلام. والغناء يذهب إلى أعلى، والطبقات العالية تسحب الحنجرة إلى أعلى وتدفع الفم إلى الإغلاق، فينزل الحنك معها. ومعظم من يقول إن صوته الغنائي أنفي ليس أنفياً أبداً في كلامه، وهذه علامة جيدة: العادة في الغناء لا في الآلة.",
+"الحنك الرخو هو العضلة التي تتعلمها. تثاءب بلطف واشعر بآخر سقف الحلق يرتفع. هذا الارتفاع هو الهدف. تدرّب عليه بغناء الصوت الذي في آخر كلمة «سينغ» ثم الانزلاق إلى «آه» مع الحفاظ على الارتفاع، عشر مرات، ثم الانزلاق نفسه على خمس درجات هابطة. ويجب أن يتحول الصوت من طنين إلى حرف مفتوح دون أن ينزل الفك واسعاً. دقيقتان يومياً تكفيان؛ فهذه عضلة صغيرة وتتعب سريعاً.",
+"الفك والشفتان والمساحة التي تصنعها. الفك المشدود أو المدفوع إلى الأمام يضيّق المساحة التي يحتاجها الصوت، والابتسامة الواسعة على درجة عالية تضيّقها أكثر بفرد الشفتين. والشكل الذي يعمل هو فك مرتخٍ منزل، وشفتان محايدتان لا مفروشتان، وفتح في آخر الفم كما لو كنت تبدأ تثاؤباً. هذا يبدو أقل تعبيراً أمام الكاميرا ويُسمع أفضل، وهي مقايضة يجرّبها معظم المغنين مرة قبل أن يقتنعوا بها.",
+"اللسان الذي يرسل الصوت إلى الأنف. اللسان المسحوب إلى الخلف والواقع في أسفل الحلق يدفع الصوت إلى الأنف ويجعله مكتوماً في الوقت نفسه. أبقِ الطرف خلف الأسنان السفلية وجسم اللسان إلى الأمام. وإن لم تشعر بالفرق، غنِّ «إي» واحفظ وضع اللسان، ثم افتح إلى «آه» دون أن ينزلق اللسان إلى الخلف. ومن لا يسمع الفرق بعد يستطيع عادة أن يراه في المرآة والفم مفتوح.",
+"حين تكون الأنفية لوناً لا عيباً. بعض الأساليب تريد هذا اللون. الغناء الريفي (كانتري) يستخدمه، والمسرح الغنائي يستخدمه لأصوات الشخصيات، وجزء كبير من البوب العربي يستخدمه بقصد، والصوت الخالي تماماً من الرنين الأنفي قد يبدو باهتاً ومجوفاً. والمشكلة ليست في امتلاك اللون، بل في أن يكون اللون الوحيد عندك. فإن قدرت على فتح الصوت وإغلاقه بقصد، صار اختياراً تجريه في كل أغنية لا عادة تجعل كل أغنية تبدو واحدة.",
+"حين لا يكون السؤال سؤال غناء. إن كانت الأنفية موجودة في كلامك أيضاً، أو كان أحد جانبي الأنف مسدوداً دائماً، أو كنت تتنفس من فمك ليلاً، أو تغيّر الصوت في مرحلة ما وبقي متغيراً، فقد يكون السبب بنيوياً. وهذا أمر يخص الطبيب لا الدرس، ولا تمرين يغني عن تلك الزيارة. خذ معك تسجيلاً لصوت كلامك ولصوت غنائك، لأن الفرق بين الاثنين هو ما لا يستطيع الطبيب سماعه في العيادة."])
+P["why-does-my-voice-sound-nasal-when-i-sing"]=ART["why-does-my-voice-sound-nasal-when-i-sing"]
+_LB_SLUGS|={"why-does-my-voice-sound-nasal-when-i-sing"}
+_REL139={
+"why-does-my-voice-sound-nasal-when-i-sing":_rl([("singing-lessons","Singing lessons","دروس غناء"),("vocal-coach","Vocal coach in Cairo and online","مدرب صوت في القاهرة وأونلاين"),("how-to-stop-singing-from-the-throat","How to stop singing from the throat","كيف تتوقف عن الغناء من الحلق"),("how-to-sing-better","How to sing better","كيف تغني أفضل")]),
+}
+_XL139={
+"how-to-sing-better":('why-does-my-voice-sound-nasal-when-i-sing','Why does my voice sound nasal when I sing','لماذا يبدو صوتي أنفياً عند الغناء'),
+"how-to-stop-singing-from-the-throat":('why-does-my-voice-sound-nasal-when-i-sing','Why does my voice sound nasal when I sing','لماذا يبدو صوتي أنفياً عند الغناء'),
+"how-to-sing-high-notes":('why-does-my-voice-sound-nasal-when-i-sing','Why does my voice sound nasal when I sing','لماذا يبدو صوتي أنفياً عند الغناء'),
+"mixed-voice-and-register-transitions":('why-does-my-voice-sound-nasal-when-i-sing','Why does my voice sound nasal when I sing','لماذا يبدو صوتي أنفياً عند الغناء'),
+"how-to-sing-with-expression":('why-does-my-voice-sound-nasal-when-i-sing','Why does my voice sound nasal when I sing','لماذا يبدو صوتي أنفياً عند الغناء'),
+"singing-lessons":('why-does-my-voice-sound-nasal-when-i-sing','Why does my voice sound nasal when I sing','لماذا يبدو صوتي أنفياً عند الغناء'),
+"vocal-coach":('why-does-my-voice-sound-nasal-when-i-sing','Why does my voice sound nasal when I sing','لماذا يبدو صوتي أنفياً عند الغناء'),
+"vocal-coach-cairo":('why-does-my-voice-sound-nasal-when-i-sing','Why does my voice sound nasal when I sing','لماذا يبدو صوتي أنفياً عند الغناء'),
+"how-to-sing-in-tune":('why-does-my-voice-sound-nasal-when-i-sing','Why does my voice sound nasal when I sing','لماذا يبدو صوتي أنفياً عند الغناء'),
+"voice-training":('why-does-my-voice-sound-nasal-when-i-sing','Why does my voice sound nasal when I sing','لماذا يبدو صوتي أنفياً عند الغناء'),
+}
+_pw139=_HW2.write
+class _Cap139:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _link139(out,slug,en,ar,is_ar):
+    if slug+"/" in out:
+        return out
+    if is_ar:
+        _p=out.rfind("صفحات ذات صلة")
+    else:
+        _p=out.rfind("Related:")
+    if _p>0:
+        _i=out.find("</p>",_p)
+        if _i>0:
+            _x=(' · <a href="/ar/%s/">%s</a>'%(slug,ar)) if is_ar else (' · <a href="/%s/">%s</a>'%(slug,en))
+            return out[:_i]+_x+out[_i:]
+    _h=out.find("اقرأ أيضاً") if is_ar else out.find("Related guides")
+    if _h<0: _h=out.find("Related guides")
+    if _h<0: _h=out.find("اقرأ أيضاً")
+    if _h>0:
+        _u=out.find("</ul>",_h)
+        if _u>0:
+            _li=('<li><a href="https://mohavocalcoach.github.io/ar/%s/">%s</a></li>'%(slug,ar)) if is_ar else ('<li><a href="https://mohavocalcoach.github.io/%s/">%s</a></li>'%(slug,en))
+            return out[:_u]+_li+out[_u:]
+    return out
+def _write139(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw139(s,t)
+    cap=_Cap139(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw139(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    _has=("Related:" in out) or ("صفحات ذات صلة" in out)
+    if _s in _REL139 and not _has:
+        _en,_ar=_REL139[_s]
+        out=out.replace("</main>",(_ar if _a else _en)+"</main>",1)
+    elif _s in _XL139:
+        _slug,_en,_ar=_XL139[_s]
+        out=_link139(out,_slug,_en,_ar,_a)
+    return s.f.write(out)
+_HW2.write=_write139
