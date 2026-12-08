@@ -1180,3 +1180,72 @@ def _write147(s,t):
             out=out[:_i]+_parts+out[_i:]
     return s.f.write(out)
 _HW2.write=_write147
+
+# --- Batch 148 (2026-12-08): depth on the three thinnest Gulf country pages (EN+AR) ---
+_DEEP148={
+"online-music-lessons-saudi-arabia":{
+ "en":[
+  ("Arabic singing is usually the reason","Most students who come from Saudi Arabia are not looking for Western pop technique first. They want to sing Arabic songs properly: the maqam the song is built on, where the melody is allowed to ornament, and diction that sounds like the language rather than like a translation of it. Lessons start there and use the technique as support. A student who can hold a maqam phrase in tune has already learned most of what a Western exercise would teach, and has a song to show for it."),
+  ("Planning the slot around school and prayer times","Lessons run every day, and the slot is chosen around the student's day rather than the other way round. Many families plan the week around school hours and prayer times, so the lesson moves to the evening or the weekend and stays there. When the day changes - a school term, a travel week - say so and the slot moves with it. The one rule worth keeping is the same hour each week, because the practice in between takes its shape from it."),
+  ("What the first month actually fixes","Three things, in this order: breath that lasts the phrase, a pitch the student can hear themselves missing, and a sound that does not tighten as the melody climbs. None of them needs an instrument, a stage or an audience. A student who practises ten minutes a day for a month will hear all three change in a recording, and the recording is the honest judge, not the feeling during the lesson."),
+ ],
+ "ar":[
+  ("الغناء العربي هو السبب عادة","معظم الطلاب القادمين من السعودية لا يبحثون أولاً عن تقنية البوب الغربية. يريدون غناء الأغنية العربية كما تُغنى: المقام الذي بُنيت عليه، وموضع الزخرفة في اللحن، ونطق يبدو لغةً لا ترجمة. تبدأ الدروس من هناك وتأتي التقنية مساندةً. ومن يثبّت جملة مقامية في الدرجة يكون قد تعلم معظم ما يعلّمه تمرين غربي، ومعه أغنية يسمعها."),
+  ("ترتيب الموعد حول المدرسة وأوقات الصلاة","الدروس متاحة كل يوم، ويُختار الموعد حول يوم الطالب لا العكس. وكثير من العائلات ترتّب أسبوعها حول ساعات المدرسة وأوقات الصلاة، فينتقل الدرس إلى المساء أو نهاية الأسبوع ويثبت هناك. وحين يتغير اليوم - فصل دراسي جديد أو أسبوع سفر - أخبرنا وينتقل الموعد معه. والقاعدة الوحيدة التي تستحق البقاء هي الساعة نفسها كل أسبوع، لأن التمرين بينهما يأخذ شكله منها."),
+  ("ما يثبته الشهر الأول فعلاً","ثلاثة أشياء بهذا الترتيب: نفس يكفي الجملة، ودرجة يسمع الطالب نفسه يخطئها، وصوت لا يتوتر كلما ارتفع اللحن. ولا يحتاج أي منها آلة ولا مسرحاً ولا جمهوراً. ومن يتدرب عشر دقائق يومياً شهراً سيسمع الثلاثة تتغير في تسجيل، والتسجيل هو الحكم الصادق لا الشعور داخل الدرس."),
+ ],
+},
+"online-music-lessons-uae":{
+ "en":[
+  ("Children in international schools","A child in an international school usually has a music class with its own expectations: a recorder or keyboard unit, a choir, a performance at the end of term. Lessons can follow that syllabus rather than run beside it. Send the sheet the school gave, and the lesson works on the same pieces at the same pace, so the child arrives at the class already knowing what will be asked. That is often the difference between a child who enjoys the class and one who avoids it."),
+  ("Two languages in one lesson","Many families in the UAE switch between Arabic and English inside a single conversation, and lessons work the same way. An explanation can start in English and finish in Arabic, or the other way round, without losing the thread. For a child, this matters more than it sounds: the language the correction arrives in is often the difference between understanding it and nodding politely. Singing in Arabic is taught in Arabic; the theory can go either way."),
+  ("Practising in an apartment","An apartment does not have to mean no practice. Singing at speaking volume for ten minutes is quieter than a phone call, and a digital piano with headphones solves the piano problem entirely. Drums are the exception, and a practice pad covers grip, strokes and timing without a kit. Choose the time of day as carefully as the exercise: the same ten minutes at a reasonable hour every day is worth more than an hour on a Saturday afternoon."),
+ ],
+ "ar":[
+  ("الأطفال في المدارس الدولية","الطفل في مدرسة دولية لديه عادة حصة موسيقى لها توقعاتها: وحدة ريكوردر أو كيبورد، وكورس، وعرض في نهاية الفصل. ويمكن أن تتبع الدروس ذلك المنهج لا أن تسير بجانبه. أرسل الورقة التي أعطتها المدرسة، ويعمل الدرس على المقطوعات نفسها وبالوتيرة نفسها، فيصل الطفل إلى الحصة وهو يعرف ما سيُطلب منه. وهذا غالباً الفرق بين طفل يستمتع بالحصة وطفل يتجنبها."),
+  ("لغتان في الدرس الواحد","كثير من العائلات في الإمارات تنتقل بين العربية والإنجليزية داخل المحادثة نفسها، والدروس تعمل بالطريقة نفسها. يبدأ الشرح بالإنجليزية وينتهي بالعربية، أو العكس، دون أن يضيع الخيط. وبالنسبة لطفل، هذا أهم مما يبدو: اللغة التي تصل بها التصحيحة هي غالباً الفرق بين أن يفهم وأن يومئ بأدب. والغناء بالعربية يُدرَّس بالعربية، والنظرية تمشي بالاتجاهين."),
+  ("التدرب في شقة","الشقة لا تعني بالضرورة لا تدريب. الغناء بمستوى صوت الكلام عشر دقائق أهدأ من مكالمة هاتفية، والبيانو الرقمي بسماعات يحل مشكلة البيانو تماماً. والدرامز هو الاستثناء، وبادة التدريب تغطي الإمساك والضربات والوقت بلا طقم. اختر وقت اليوم بعناية كالتمرين: عشر دقائق في ساعة معقولة كل يوم أفضل من ساعة عصر السبت."),
+ ],
+},
+"online-music-lessons-qatar":{
+ "en":[
+  ("Adults who stopped and want to start again","Many students in Qatar are adults who played or sang years ago, before work and moving took the time away. What comes back first is the ear; what takes longer is the stamina and the small control that makes a phrase even. Lessons are built for that: short daily practice rather than weekend marathons, a song the student actually wants to sing, and a recording from the first week to compare against a month later. Nothing about starting again requires starting from zero."),
+  ("Preparing for a school music assessment","When a child has a school assessment coming, the lesson plan changes for a few weeks. Send the requirements and the piece the school set, and the work goes to what is actually marked: the notes learned accurately, the tempo held, the ending finished rather than rushed. Practice moves from playing the piece through to performing it once, in front of someone, without stopping for mistakes. That single change does more for a school assessment than another month of practice."),
+  ("What to sort out before the first lesson","Four things, and none of them takes long. A phone or laptop on something stable, at about eye level. Wired headphones if you have them, because they stop the sound feeding back. A quiet room, which usually means a door that closes rather than a bigger space. And whatever instrument the student is learning, or a keyboard app for the first weeks if the instrument has not arrived yet. Everything else can be decided in the first lesson."),
+ ],
+ "ar":[
+  ("بالغون توقفوا ويريدون البدء من جديد","كثير من الطلاب في قطر بالغون عزفوا أو غنّوا قبل سنوات، قبل أن يأخذ العمل والتنقل الوقت. أول ما يعود هو الأذن، وما يأخذ وقتاً أطول هو التحمل والتحكم الدقيق الذي يجعل الجملة متساوية. والدروس مبنية على ذلك: تمرين قصير يومي لا ماراثون نهاية الأسبوع، وأغنية يريد الطالب غناءها فعلاً، وتسجيل من الأسبوع الأول يُقارن به بعد شهر. ولا شيء في البدء من جديد يقتضي البدء من الصفر."),
+  ("الاستعداد لتقييم موسيقى مدرسي","حين يكون لدى الطفل تقييم مدرسي قادم تتغير خطة الدرس أسابيع قليلة. أرسل المتطلبات والمقطوعة التي حددتها المدرسة، ويتجه العمل إلى ما يُقيَّم فعلاً: نغمات متعلمة بدقة، وسرعة ثابتة، ونهاية تُنهى لا تُستعجل. وينتقل التدريب من عزف المقطوعة إلى أدائها مرة واحدة أمام أحد دون التوقف عند الخطأ. هذا التغيير وحده يفعل للتقييم المدرسي أكثر من شهر تدريب إضافي."),
+  ("ما يجب ترتيبه قبل الدرس الأول","أربعة أشياء ولا يأخذ أيها وقتاً. هاتف أو حاسوب على سطح ثابت في مستوى العينين. وسماعات سلكية إن وُجدت لأنها تمنع رجوع الصوت. وغرفة هادئة، ويعني ذلك عادة باباً يُغلق لا مساحة أكبر. والآلة التي يتعلمها الطالب، أو تطبيق كيبورد للأسابيع الأولى إن لم تصل الآلة بعد. وما تبقى يُحسم في الدرس الأول."),
+ ],
+},
+}
+_pw148=_HW2.write
+class _Cap148:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write148(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw148(s,t)
+    cap=_Cap148(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw148(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s in _DEEP148:
+        _secs=_DEEP148[_s]["ar" if _a else "en"]
+        if _secs and _secs[0][0] not in out:
+            _parts="".join("<h2>%s</h2><p>%s</p>"%(_h,_p) for _h,_p in _secs)
+            _i=out.rfind('<p class="cta"')
+            if _i<0: _i=out.find("</main>")
+            out=out[:_i]+_parts+out[_i:]
+    return s.f.write(out)
+_HW2.write=_write148
