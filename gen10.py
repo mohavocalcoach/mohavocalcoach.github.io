@@ -1111,3 +1111,72 @@ def _write146(s,t):
             out=out[:_i]+_parts+out[_i:]
     return s.f.write(out)
 _HW2.write=_write146
+
+# --- Batch 147 (2026-12-08): depth on music theory Egypt, kids piano Cairo, online music lessons Egypt (EN+AR) ---
+_DEEP147={
+"music-theory-teacher-egypt":{
+ "en":[
+  ("Hear it first, then name it","Theory sticks when the sound comes before the label. Before a student is told what a perfect fifth is, they sing it, then find it on their instrument, and only then hear the name. The same goes for a cadence: play the two chords, ask which one sounds finished, and the rule about dominant and tonic arrives as something already known. Naming a sound you have heard is quick; hearing a name you memorised takes years."),
+  ("Theory for someone who already plays by ear","Players who work by ear usually know more theory than they think, without the words for it. They hear that a chord wants to move somewhere and do not know it is called a dominant. Lessons start by naming what the student already does, then using the names to find songs faster: numbering the chords of a key, spotting the four-chord loop in a song they like, transposing it without guessing. Theory here is a shortcut, not a replacement for the ear."),
+  ("If you are sitting a graded theory exam","Graded theory papers reward accuracy rather than flair, and most lost marks sit in the same three places: cadences and harmonic analysis, transposition, and the small detail of rests and note grouping. Work backwards from the exam date. Past papers first, so the gaps are known early; then the topics behind each gap; then timed papers in the last month. A student who has done four timed papers walks in calmer than one who has read the book twice."),
+ ],
+ "ar":[
+  ("اسمعها أولاً ثم سمّها","تثبت النظرية حين يأتي الصوت قبل الاسم. قبل أن يُقال للطالب إن هذه خامسة تامة يغنيها، ثم يجدها على آلته، وبعدها يسمع الاسم. وكذلك الكادنس: اعزف الكوردين واسأل أيهما يبدو منتهياً، فتصل قاعدة السائد والقرار كشيء يعرفه أصلاً. تسمية صوت سمعته سريعة، وسماع اسم حفظته يأخذ سنوات."),
+  ("نظرية لمن يعزف بالأذن","من يعملون بالأذن يعرفون من النظرية أكثر مما يظنون، بلا كلمات لها. يسمعون أن كورداً يريد أن ينتقل، ولا يعرفون أن اسمه سائد. تبدأ الدروس بتسمية ما يفعله الطالب أصلاً، ثم استخدام الأسماء لإيجاد الأغاني أسرع: ترقيم كوردات المقام، والتعرف على حلقة الكوردات الأربعة في أغنية يحبها، ونقلها بلا تخمين. النظرية هنا طريق مختصر لا بديل عن الأذن."),
+  ("إذا كنت تتقدم لامتحان نظرية معتمد","أوراق امتحانات النظرية المعتمدة تكافئ الدقة لا البراعة، ومعظم الدرجات المفقودة تقع في ثلاثة مواضع: الكادنسات والتحليل الهارموني، والنقل إلى مقام آخر، وتفصيل السكتات وتجميع النغمات. اعمل بالعكس من تاريخ الامتحان: الأوراق السابقة أولاً لتعرف الفجوات مبكراً، ثم الموضوعات التي خلف كل فجوة، ثم أوراق بتوقيت في الشهر الأخير. من أدى أربع أوراق بتوقيت يدخل أهدأ ممن قرأ الكتاب مرتين."),
+ ],
+},
+"kids-piano-lessons-cairo":{
+ "en":[
+  ("What a first piano lesson with a child looks like","The first lesson is short and mostly about sound rather than notes. The child finds high and low on the keyboard, plays with one finger, copies a two-note pattern back, and learns where middle C sits. With a young beginner nothing is written down in the first lesson; reading comes once the hand knows what it is doing. A parent is welcome to sit in, and just as welcome to wait outside if the child works better without an audience."),
+  ("How long a child can practise, by age","The useful number is minutes, not hours. A five or six year old gets more from ten minutes a day than from thirty on a Friday. At seven to nine, twenty minutes works; from ten upwards, half an hour is realistic, split into two sittings if focus goes. The habit matters more than the length: the same time, in the same place, before the thing the child would rather be doing."),
+  ("The instrument at home","A child needs something that responds like a piano, and a cheap unweighted keyboard does not: the keys are light, the sound does not change with how hard they are pressed, and the hand learns habits that have to be undone later. A keyboard with weighted keys on a stand at the right height is enough for the first years, and an 88-key digital piano is better if the budget allows. What matters at the start is that it is in tune, at the right height, and somewhere the child can reach it without help."),
+ ],
+ "ar":[
+  ("كيف يبدو أول درس بيانو لطفل","الدرس الأول قصير ويدور حول الصوت أكثر من النغمات. يجد الطفل العالي والمنخفض على لوحة المفاتيح، ويعزف بإصبع واحد، ويعيد نمطاً من نغمتين، ويعرف موضع دو الوسطى. ولا شيء يُكتب في الدرس الأول مع مبتدئ صغير؛ القراءة تأتي بعد أن تعرف اليد ما تفعله. وولي الأمر مرحّب به في الجلسة، ومرحب به أن ينتظر خارجاً إن كان الطفل يعمل أفضل بلا جمهور."),
+  ("كم يستطيع الطفل أن يتدرب، حسب العمر","الرقم المفيد هو الدقائق لا الساعات. طفل في الخامسة أو السادسة يستفيد من عشر دقائق يومياً أكثر من ثلاثين دقيقة يوم الجمعة. وفي السابعة إلى التاسعة عشرون دقيقة مناسبة، ومن العاشرة نصف ساعة واقعية، مقسمة إلى جلستين إن فقد التركيز. والعادة أهم من المدة: الوقت نفسه، والمكان نفسه، قبل الشيء الذي يفضله الطفل."),
+  ("الآلة في البيت","يحتاج الطفل شيئاً يستجيب كالبيانو، والكيبورد الرخيص الخفيف لا يفعل: مفاتيحه سهلة، وصوته لا يتغير بقوة الضغط، واليد تتعلم عادات يجب تصحيحها لاحقاً. كيبورد بمفاتيح موزونة على حامل بالارتفاع الصحيح يكفي للسنوات الأولى، والبيانو الرقمي بثمانية وثمانين مفتاحاً أفضل إن سمح الميزانية. والمهم في البداية أن يكون مضبوطاً، وبالارتفاع الصحيح، وفي مكان يصل إليه الطفل دون مساعدة."),
+ ],
+},
+"online-music-lessons-egypt":{
+ "en":[
+  ("Choosing which instrument to start with","The instrument that gets practised is the one that wins, so the choice is less about prestige than about what the student will actually touch every day. Voice needs nothing to buy and can start tonight. Piano teaches the layout of music faster than anything else, which is why it is the usual first instrument for children. Oud suits anyone who wants Arabic music from the first week, though it asks more of the ear because it has no frets. A student who cannot decide can take one lesson on each before choosing."),
+  ("What the connection needs to survive a lesson","An online lesson lives or dies on the connection. Wired headphones help, because they stop the speaker feeding the voice or the instrument back into the microphone. Sitting near the router beats sitting in the best-lit room. If the call drops the lesson does not: the teacher keeps going by voice or phone and the lost minutes are made up. A one-hour video lesson uses a modest amount of data, and it can run on audio only if the connection is thin."),
+  ("Preparing for a school music exam or a university audition","Students often arrive a few weeks before a school assessment or a university audition with the piece half learned. Work backwards instead: choose the piece six weeks out, learn the notes slowly for two, build the tempo in the third and fourth, and spend the last week performing it in front of someone rather than practising it alone. The parts that fall apart under pressure are almost always the entrance and the ending, so those get rehearsed most."),
+ ],
+ "ar":[
+  ("اختيار الآلة التي تبدأ بها","الآلة التي تُتدرَّب هي التي تفوز، فالاختيار أقل ارتباطاً بالمكانة وأكثر بما سيلمسه الطالب كل يوم. الصوت لا يحتاج شراء ويمكن البدء به الليلة. والبيانو يعلّم خريطة الموسيقى أسرع من غيره، ولهذا هو الآلة الأولى المعتادة للأطفال. والعود يناسب من يريد الموسيقى العربية من الأسبوع الأول، لكنه يطلب من الأذن أكثر لأنه بلا دساتين. ومن لا يستطيع الاختيار يمكنه أخذ درس على كل آلة قبل أن يقرر."),
+  ("ما يحتاجه الاتصال ليكمل الدرس","الدرس الأونلاين يقف أو يمشي على الاتصال. السماعات السلكية تساعد لأنها تمنع رجوع الصوت أو الآلة من السماعة إلى الميكروفون. والجلوس قرب الراوتر أفضل من الجلوس في أفضل غرفة إضاءة. وإذا انقطع الاتصال لا ينقطع الدرس: يكمل المدرّس بالصوت أو بالهاتف وتُعوَّض الدقائق المفقودة. ودرس ساعة بالصورة يستهلك بيانات معتدلة، ويمكن تشغيله بالصوت وحده إن كان الاتصال ضعيفاً."),
+  ("الاستعداد لامتحان موسيقى مدرسي أو اختبار قبول جامعي","كثير من الطلاب يصلون قبل أسابيع من تقييم مدرسي أو اختبار قبول جامعي والمقطوعة نصف متعلمة. والأفضل العمل بالعكس: اختر المقطوعة قبل ستة أسابيع، وتعلم النغمات ببطء أسبوعين، وابنِ السرعة في الأسبوعين التاليين، واقضِ الأسبوع الأخير في أدائها أمام أحد لا في تدريبها وحدك. والمواضع التي تنهار تحت الضغط هي غالباً البداية والنهاية، فتُكرَّر أكثر من غيرها."),
+ ],
+},
+}
+_pw147=_HW2.write
+class _Cap147:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write147(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw147(s,t)
+    cap=_Cap147(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw147(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s in _DEEP147:
+        _secs=_DEEP147[_s]["ar" if _a else "en"]
+        if _secs and _secs[0][0] not in out:
+            _parts="".join("<h2>%s</h2><p>%s</p>"%(_h,_p) for _h,_p in _secs)
+            _i=out.rfind('<p class="cta"')
+            if _i<0: _i=out.find("</main>")
+            out=out[:_i]+_parts+out[_i:]
+    return s.f.write(out)
+_HW2.write=_write147
