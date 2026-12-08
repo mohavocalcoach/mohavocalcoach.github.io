@@ -934,3 +934,42 @@ def _write143(s,t):
             out=out[:_i]+_parts+out[_i:]
     return s.f.write(out)
 _HW2.write=_write143
+
+# --- Batch 144 (2026-12-08): shorter H1 and meta description on the two newest guides (EN+AR) ---
+_SHORT144={
+"why-does-my-voice-sound-nasal-when-i-sing":{
+ "en":("Why does my voice sound nasal when I sing?","Why a singing voice sounds nasal, a pinch test that shows whether the sound is going through the nose, and what the soft palate and tongue can change."),
+ "ar":("لماذا يبدو صوتي أنفياً عند الغناء؟","لماذا يبدو صوت الغناء أنفياً، واختبار يكشف هل يمر الصوت من الأنف، وما يستطيع الحنك واللسان تغييره."),
+},
+"how-to-sing-low-notes":{
+ "en":("How to sing low notes","Why pressing down loses low notes, how to find your real bottom note, the vowels that open the low range, and how much range a coach can add."),
+ "ar":("كيف تغني النغمات المنخفضة","لماذا يفقد الضغط النغمات المنخفضة، وكيف تجد أدنى نغمة حقيقية عندك، والحروف التي تفتح المساحة المنخفضة، وكم مساحة يضيفها المدرب."),
+},
+}
+_pw144=_HW2.write
+class _Cap144:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write144(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw144(s,t)
+    cap=_Cap144(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw144(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s in _SHORT144:
+        _h1,_desc=_SHORT144[_s]["ar" if _a else "en"]
+        import re as _re144
+        out=_re144.sub(r"<h1>.*?</h1>","<h1>"+_h1+"</h1>",out,count=1,flags=_re144.S)
+        out=_re144.sub(r'<meta name="description" content=".*?">','<meta name="description" content="'+_desc+'">',out,count=1,flags=_re144.S)
+    return s.f.write(out)
+_HW2.write=_write144
