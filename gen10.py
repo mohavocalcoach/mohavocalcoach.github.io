@@ -1278,3 +1278,86 @@ def _write149(s,t):
         out=out.replace(_OLD149T,_NEW149T).replace(_OLD149D,_NEW149D)
     return s.f.write(out)
 _HW2.write=_write149
+
+# --- Batch 150 (2026-12-08): depth edit on the three thinnest country pages ---
+# Kuwait, worldwide and expats get three sections each, with different angles so they do not repeat
+# each other: the Kuwaiti week and the clock, the Arabic repertoire when Arabic is a second language,
+# oud and voice together; then daylight saving and the slot, online versus the teacher down the road,
+# learning where there is no music school; then Arabic songs for children abroad, the songs adults grew
+# up hearing, and keeping the plan through a move. No new price strings; old FAQ rates untouched.
+_DEEP150={
+'online-music-lessons-kuwait':{'en':[
+("The Kuwaiti week decides the lesson slot",
+ "School and office weeks run Sunday to Thursday, so the quiet slots are Friday and Saturday morning and the late evening on a weekday. Prayer times move through the year, which makes a fixed hour easier to keep than one built around a break. Lessons are online, so the only thing that has to line up is the clock: Kuwait stays on UTC+3 all year while Cairo changes, so for part of the year a slot sits one hour away from the time it was booked in."),
+("Singing in Arabic when Arabic is not your first language",
+ "Many students in Kuwait speak one language at home and sing in another. A lesson can work with that: the words go on the screen with the vowels marked, the long vowels are held where the melody holds them, and the line is spoken slowly before it is sung. Dialect is not glossed over. A Gulf colloquial song carries pronunciation that a Gulf speaker hears at once, so the honest split is melody, maqam and breath here, and the pronunciation checked with someone who speaks that dialect at home. Classical Arabic songs do not have that problem."),
+("Playing oud and singing at the same time",
+ "Oud students in the Gulf often want to sing as well, and the two skills fight each other at the start: the right hand keeps the rhythm while the voice has to stay free of it. The work goes in order: the maqam and the tuning by ear first, then the song on the oud alone, then singing it while playing only the strong beats, then the whole part. Singers who do not play oud get something from learning a few taqsim phrases, because hearing where the melody is allowed to move is easier with an instrument in your hands."),
+],'ar':[
+("أسبوع الكويت هو الذي يحدد موعد الدرس",
+ "أسبوع الدراسة والعمل من الأحد إلى الخميس، فالمواعيد الهادئة هي صباح الجمعة والسبت والمساء المتأخر في أيام الأسبوع. وأوقات الصلاة تتغير على مدار السنة، وهذا يجعل الساعة الثابتة أسهل في الالتزام من موعد مبني على فترة استراحة. والدروس أونلاين، فالشيء الوحيد الذي يجب أن يتوافق هو الساعة: الكويت على توقيت UTC+3 طوال السنة بينما القاهرة تتغير، لذلك يبعد الموعد بساعة عن الوقت الذي حُجز فيه في جزء من السنة."),
+("الغناء بالعربية حين تكون العربية ليست لغتك الأولى",
+ "كثير من الطلاب في الكويت يتكلمون لغة في البيت ويغنّون بلغة أخرى. والدرس يعمل مع ذلك: تُعرض الكلمات على الشاشة بالشكل، وتُمدّ الحركات الطويلة حيث يمتد اللحن، ويُنطق السطر ببطء قبل أن يُغنّى. واللهجة لا تُتجاوز: الأغنية بالعامية الخليجية فيها نطق يسمعه ابن الخليج فوراً، والتقسيم الأصدق هو اللحن والمقام والنفس هنا، والنطق يُراجع مع من يتحدث تلك اللهجة في بيته. أما الأغاني بالفصحى فليس فيها هذه المشكلة."),
+("العزف على العود والغناء في الوقت نفسه",
+ "كثير من طلاب العود في الخليج يريدون الغناء أيضاً، والمهارتان تتعارضان في البداية: اليد اليمنى تحفظ الإيقاع والصوت يجب أن يبقى حراً منه. والعمل يسير بالترتيب: المقام والضبط بالسمع أولاً، ثم الأغنية على العود وحده، ثم غناؤها مع العزف على الضربات القوية فقط، ثم الجزء الكامل. والمغنون الذين لا يعزفون العود يستفيدون من تعلّم بعض جمل التقاسيم، لأن سماع أين يُسمح للحن أن يتحرك أسهل والآلة في اليد."),
+]},
+'online-music-lessons-worldwide':{'en':[
+("When the clocks change, the slot moves",
+ "Your lesson time is set in your own clock, not his. Europe and North America change twice a year, and so does Egypt, but not on the same dates, so for two or three weeks a year the same slot lands an hour earlier or later for one of you. The time is confirmed again in the week of a change, in the same thread where it was booked. Countries that keep one offset all year, such as the Gulf, never run into this."),
+("Online, or the teacher down the road",
+ "If there is a good teacher in your city, take them: in-person work on posture, breathing and playing with other people is hard to replace, and a room with a piano in it is a real advantage. Online is worth it when what you need is specific, such as a teacher who knows Arabic music, explains in Arabic, sings the repertoire you actually want, or teaches a subject nobody near you covers, like maqam or oud. Some students keep both: a local teacher for weekly piano and a video lesson for the singing."),
+("Learning where there is no music school in town",
+ "The weekly appointment is the whole structure, and it holds when there is nothing else around: no choir, no exam centre, no shop where you can try an instrument. What replaces the missing room is recording, the same short phrase at the start of each month kept in one folder, because a student with no teacher in the room hears their own progress badly. Short, fixed practice slots beat one long session a week, and the lesson can listen to the recording instead of only to what happens live."),
+],'ar':[
+("حين يتغير التوقيت يتحرك الموعد",
+ "موعد درسك مثبّت على ساعتك أنت، لا على ساعته. أوروبا وأمريكا الشمالية تغيّر التوقيت مرتين في السنة، ومصر كذلك، لكن ليس في التواريخ نفسها، فلمدة أسبوعين أو ثلاثة كل سنة يصل الموعد نفسه أبكر أو متأخراً بساعة لأحدكما. ويُعاد تأكيد الموعد في أسبوع التغيير، في المحادثة نفسها التي حُجز فيها. أما البلدان التي تحتفظ بتوقيت واحد طوال السنة، مثل الخليج، فلا تصطدم بهذا."),
+("أونلاين أم المدرّب القريب منك",
+ "إن وُجد مدرّب جيد في مدينتك فخذه: العمل الحضوري على الوقفة والتنفس والعزف مع آخرين يصعب تعويضه، وغرفة فيها بيانو ميزة حقيقية. والأونلاين يستحق حين تكون حاجتك محددة، مثل مدرّب يعرف الموسيقى العربية ويشرح بالعربية ويغنّي الريبرتوار الذي تريده فعلاً، أو يدرّس مادة لا يغطيها أحد قريب منك مثل المقام أو العود. وبعض الطلاب يجمعون الاثنين: مدرّب محلي للبيانو أسبوعياً ودرس بالفيديو للغناء."),
+("التعلم حيث لا توجد مدرسة موسيقى في المدينة",
+ "الموعد الأسبوعي هو كل البنية، ويصمد حين لا يوجد شيء آخر حولك: لا كورال، ولا مركز امتحانات، ولا متجر تجرب فيه آلة. والذي يعوّض الغرفة الغائبة هو التسجيل، العبارة القصيرة نفسها في أول كل شهر محفوظة في مجلد واحد، لأن الطالب الذي لا مدرّب في غرفته يسمع تقدمه بشكل خاطئ. وفترات التمرين القصيرة الثابتة أفضل من جلسة طويلة في الأسبوع، ويمكن أن يستمع الدرس إلى التسجيل لا إلى اللحظة الحاضرة فقط."),
+]},
+'online-music-lessons-for-expats':{'en':[
+("Arabic songs for children growing up abroad",
+ "A child who speaks Arabic at home but reads it slowly can still learn an Arabic song properly. The words go on the screen with the vowels marked and the meaning underneath, the meaning is said out loud once, and then the line is sung slowly until the reading stops getting in the way of the singing. Parents often ask for this in the first message. It is a different job from an ordinary singing lesson: part language, part ear, and part confidence in a room where the child is the only one who sings in Arabic."),
+("The songs you grew up hearing, sung properly",
+ "Adults who grew up with Arabic songs and now live far from where they learned them often come back to the repertoire and find that the version they sing is a simplified copy. The lesson goes back to the recording: where the singer ornaments, which syllable the ornament lands on, how long the mawwal is held before the beat arrives, and which of those details can be held at your present level and which wait. It is not a history lesson. It is a small number of details, taken one at a time, until a familiar song sounds like the one in your memory."),
+("When the plan moves country with you",
+ "A move is the ordinary case for most students on this page, not the exception. What changes is the clock and the room: the lesson time is set again in the new time zone, the connection is tested in the new flat, and the instrument may need replacing or a month in storage. What does not change is the plan, with the same warm-up, the same two pieces and the notes in the same notebook. That continuity is worth more than a fresh start with a new teacher in a new city, at least until the move settles."),
+],'ar':[
+("أغانٍ عربية لأطفال يكبرون في الخارج",
+ "الطفل الذي يتكلم العربية في البيت ويقرأها ببطء يستطيع مع ذلك أن يتعلم أغنية عربية كما ينبغي. تُعرض الكلمات على الشاشة بالشكل ومعها المعنى تحتها، ويُقال المعنى مرة بصوت مسموع، ثم يُغنّى السطر ببطء حتى تتوقف القراءة عن إعاقة الغناء. والآباء يطلبون هذا كثيراً في أول رسالة. وهو عمل مختلف عن درس غناء عادي: جزء لغة، وجزء أذن، وجزء ثقة في غرفة يكون الطفل فيها الوحيد الذي يغنّي بالعربية."),
+("الأغاني التي كبرت وأنت تسمعها",
+ "الكبار الذين كبروا على أغانٍ عربية ويعيشون الآن بعيداً عن المكان الذي تعلموها فيه يعودون إلى الريبرتوار فيجدون النسخة التي يغنونها نسخة مبسطة. والدرس يعود إلى التسجيل: أين يزيّن المطرب، وعلى أي مقطع تقع الزخرفة، وكم يُمدّ الموال قبل أن يدخل الإيقاع، وأي هذه التفاصيل يمكن الإمساك به في مستواك الحالي وأيها ينتظر. وهو ليس درس تاريخ. بل عدد صغير من التفاصيل، يُؤخذ واحداً واحداً، حتى تصبح الأغنية المألوفة قريبة من التي في ذاكرتك."),
+("حين تنتقل الخطة معك إلى بلد آخر",
+ "الانتقال هو الحال العادي لمعظم طلاب هذه الصفحة، لا الاستثناء. والذي يتغير هو الساعة والغرفة: يُضبط موعد الدرس من جديد على التوقيت الجديد، ويُجرَّب الاتصال في الشقة الجديدة، وقد تحتاج الآلة إلى بديل أو إلى شهر في المخزن. والذي لا يتغير هو الخطة، بالتسخين نفسه والقطعتين نفسهما والملاحظات في الدفتر نفسه. وهذا الاستمرار أنفع من بداية جديدة مع مدرّب جديد في مدينة جديدة، إلى أن يستقر الانتقال."),
+]},
+}
+_pw150=_HW2.write
+class _Cap150:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write150(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw150(s,t)
+    cap=_Cap150(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw150(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s in _DEEP150:
+        _secs=_DEEP150[_s]["ar" if _a else "en"]
+        if _secs and _secs[0][0] not in out:
+            _parts="".join("<h2>%s</h2><p>%s</p>"%(_h,_p) for _h,_p in _secs)
+            _i=out.rfind('<p class="cta"')
+            if _i<0: _i=out.find("</main>")
+            out=out[:_i]+_parts+out[_i:]
+    return s.f.write(out)
+_HW2.write=_write150
