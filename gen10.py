@@ -1361,3 +1361,9 @@ def _write150(s,t):
             out=out[:_i]+_parts+out[_i:]
     return s.f.write(out)
 _HW2.write=_write150
+
+# --- Batch 151: gen10.py has reached the web-editor size limit; later batches go in gen11.py ---
+try:
+    exec(open("gen11.py",encoding="utf-8").read())
+except FileNotFoundError:
+    pass
