@@ -1042,3 +1042,72 @@ def _write145(s,t):
             out=out[:_i]+_parts+out[_i:]
     return s.f.write(out)
 _HW2.write=_write145
+
+# --- Batch 146 (2026-12-08): depth on the three thinnest instrument+Egypt pages (EN+AR) ---
+_DEEP146={
+"oud-teacher-egypt":{
+ "en":[
+  ("Finding the notes with no frets","The oud has no frets, so the left hand cannot count positions the way a guitar hand does. The first weeks are spent on one string at a time: play the open string, sing it, then find the same note an octave up by ear and check it against a drone. Some students put a thin strip of tape on the neck for a month and take it off once the ear takes over. The tape is a temporary aid, not a method; the ear is what has to learn the neck."),
+  ("The risha, and why the picking hand carries the melody","The risha is held between the thumb and the side of the index finger, not pinched at the tip, and the movement comes from the wrist rather than the elbow. Most of the sound is decided there: a soft risha near the bridge is bright and thin, and the same stroke further from the bridge is rounder. Tremolo is built slowly, one string, one note, even strokes, and it only speeds up once the movement stays relaxed. Every melody in the lessons is played with the risha rather than with the fingers alone, because the pick is the voice of the instrument."),
+  ("Tuning, strings and a hot room","The oud is tuned in fourths, and in an Egyptian summer the pegs move: a room that heats up during a lesson pulls the instrument out of tune before the hour ends. Tune at the start of every session against a reference, and check the open strings again halfway through. Strings go dull before they break, and a set that has lost its brightness makes every maqam sound wrong. Keep the oud out of a car in the sun and away from an air-conditioning vent, and change the strings when tuning stops holding for a whole session."),
+ ],
+ "ar":[
+  ("إيجاد النغمات بلا دساتين","العود بلا دساتين، فلا تستطيع اليد اليسرى عدّ المواضع كما تفعل يد عازف الجيتار. تُقضى الأسابيع الأولى على وتر واحد في المرة: اعزف الوتر المفتوح، وغنّه، ثم ابحث بالسمع عن النغمة نفسها أعلى بأوكتاف وقارنها بنغمة مرجعية. بعض الطلاب يضعون شريطاً رفيعاً على الرقبة شهراً ثم يرفعونه حين تلتقط الأذن. الشريط عون مؤقت لا طريقة، والأذن هي التي يجب أن تتعلم الرقبة."),
+  ("الريشة، ولماذا تحمل يد الضرب اللحن","تُمسك الريشة بين الإبهام وجانب السبابة لا بطرفها، والحركة من الرسغ لا من الكوع. ومعظم الصوت يُحدَّد هناك: ريشة خفيفة قرب الفرس حادة ورقيقة، والضربة نفسها أبعد عن الفرس أدفأ وأمتلأ. ويُبنى التريمولو ببطء، وتر واحد ونغمة واحدة وضربات متساوية، ولا تتزيد سرعته إلا حين تبقى الحركة مرتاحة. وكل لحن في الدروس يُعزف بالريشة لا بالأصابع وحدها، لأن الريشة صوت الآلة."),
+  ("الضبط والأوتار والغرفة الحارة","يُضبط العود بالأرباع، وفي صيف مصر تتحرك الملاوي: غرفة تسخن خلال الدرس تُخرج الآلة عن الضبط قبل انتهاء الساعة. اضبط في بداية كل جلسة على نغمة مرجعية، وراجع الأوتار المفتوحة في منتصفها. والأوتار تبهت قبل أن تنقطع، وطقم فقد لمعانه يجعل كل مقام يبدو خطأً. أبعد العود عن السيارة في الشمس وعن فتحة التكييف، وغيّر الأوتار حين يتوقف الضبط عن الثبات لجلسة كاملة."),
+ ],
+},
+"drums-teacher-egypt":{
+ "en":[
+  ("Practising without a kit, and without annoying the building","A pad on a table and a pair of sticks cover more of the first year than most students expect: grip, stroke, accents, doubles and timing all happen there. When a kit is not an option, a cushion or a practice pad on the floor gives the foot something to work against, and an electronic kit with headphones lets a student play grooves at eleven at night without a neighbour hearing anything. Choose the hour as deliberately as the instrument; a drummer who practises at the same time every day improves faster than one who waits for an empty house."),
+  ("Slow is the fast way","A groove played at 60 beats per minute for five minutes teaches more than the same groove at 120 for one. Set the metronome, count out loud with it, and do not add a fill until the groove itself is steady enough that the click disappears into it. Record one minute at the slow tempo and listen back: what feels even while playing often is not, and the recording says so immediately."),
+  ("Before the first rehearsal with other people","A drummer joining a band or a singer needs four things ready: a count-in everyone can follow, one groove that holds for a whole song without speeding up, a sense of the form (verse, chorus, back to the verse), and the discipline to leave the fills for the moments that ask for them. Most of the work is listening rather than playing. Practise the song with the recording and no drums in it, so the ear learns where the sections change without a kit to lean on."),
+ ],
+ "ar":[
+  ("التدرب بلا طقم وبلا إزعاج الجيران","باد على طاولة وعصوان يغطيان من السنة الأولى أكثر مما يتوقع معظم الطلاب: الإمساك والضربة والتشديد والضربات المزدوجة والوقت كلها تحدث هناك. وحين لا يكون الطقم متاحاً، وسادة أو بادة على الأرض تعطي القدم ما تعمل عليه، والطقم الإلكتروني بسماعات يتيح عزف الجروف في الحادية عشرة ليلاً دون أن يسمع الجار شيئاً. اختر وقت اليوم بعناية كما تختار الآلة؛ فمن يتدرب في الساعة نفسها كل يوم يتقدم أسرع ممن ينتظر خلو البيت."),
+  ("البطيء هو الطريق السريع","جروف يُعزف على ستين ضربة في الدقيقة خمس دقائق يعلّم أكثر من الجروف نفسه على مئة وعشرين لدقيقة واحدة. اضبط المترونوم واعدد بصوت عالٍ معه، ولا تضف فيلاً قبل أن يستقر الجروف نفسه حتى يختفي النقر داخله. سجّل دقيقة على السرعة البطيئة واستمع بعدها: ما يبدو متساوياً أثناء العزف غالباً ليس كذلك، والتسجيل يقول ذلك فوراً."),
+  ("قبل أول بروفة مع آخرين","عازف الدرامز المنضم إلى فرقة أو إلى مغنٍّ يحتاج أربعة أشياء جاهزة: عدّة بداية يستطيع الجميع متابعتها، وجروف واحد يثبت أغنية كاملة دون تسريع، وإحساساً بشكل الأغنية (كوبليه وكورس وعودة إلى الكوبليه)، وانضباطاً يترك الفيلات للحظات التي تطلبها. ومعظم العمل استماع لا عزف. تدرّب على الأغنية مع التسجيل بلا درامز، لتتعلم الأذن مواضع تغيّر المقاطع دون طقم تستند إليه."),
+ ],
+},
+"guitar-teacher-egypt":{
+ "en":[
+  ("Chords that will not ring: the four usual causes","When a chord sounds dull, it is almost never because the fingers are not pressing hard enough. The usual causes are a finger sitting behind the fret rather than on it, a flat finger muting the string next door, the thumb wrapped so far over the neck that the hand cannot arch, and action so high at the nut that no beginner could press it down. Pressing harder fixes none of these and only tires the hand. Check one string at a time, pluck each note of the chord on its own, and find which one is dead before changing anything."),
+  ("Changing chords without stopping","The strumming hand keeps moving, always, even when the left hand is late; a missed chord in time sounds better than a perfect chord that arrives after the beat. Find the finger two chords share and leave it planted, so the hand travels less. Then practise the change alone with no strumming, ten times, and afterwards with one strum per bar so there is time to think. A minute of changes between two chords every day does more than an hour of playing songs badly."),
+  ("Playing Arabic songs on the guitar","Arabic melodies on a guitar run into one real limit: the instrument has no quarter tones. What works instead is choosing the maqam that fits the frets (Hijaz and Kurd sit well, while Rast and Bayati need notes the guitar does not have), playing the melody with slides and pull-offs to imitate the ornament, and letting the guitar carry the rhythm while a singer or an oud carries the tune. Students who want to accompany Arabic songs learn the chord shapes that match the maqam first, and the ornaments second."),
+ ],
+ "ar":[
+  ("كوردات لا ترن: الأسباب الأربعة المعتادة","حين يبدو الكورد باهتاً، فغالباً ليس السبب أن الأصابع لا تضغط بقوة كافية. الأسباب المعتادة: إصبع يقف خلف الدستان لا عليه، أو إصبع مسطح يكتم الوتر المجاور، أو إبهام يلتف على الرقبة أكثر من اللازم فلا تستطيع اليد التقوس، أو ارتفاع الأوتار عند الفرس العلوي بحيث لا يقدر مبتدئ على ضغطها. والضغط الأقوى لا يصلح أياً منها بل يتعب اليد. افحص وتّراً واحداً في المرة، وانقر كل نغمة من الكورد منفصلة، واعرف أيها ميت قبل أن تغيّر شيئاً."),
+  ("تغيير الكوردات دون توقف","يد الضرب تتحرك دائماً، حتى لو تأخرت اليد اليسرى؛ كورد فائت في وقته أفضل من كورد مثالي يصل بعد النبضة. ابحث عن الإصبع المشترك بين الكوردين واتركه ثابتاً ليتحرك أقل. ثم تدرّب على التغيير وحده بلا ضرب عشر مرات، وبعدها بضربة واحدة في كل مازورة ليكون هناك وقت للتفكير. دقيقة من تغييرات بين كوردين كل يوم تفعل أكثر من ساعة عزف أغانٍ بشكل رديء."),
+  ("عزف الأغاني العربية على الجيتار","تصطدم الألحان العربية على الجيتار بحدّ حقيقي واحد: الآلة بلا أرباع النغمات. وما ينجح بدلاً من ذلك اختيار المقام الذي يناسب الدساتين (حجاز وكرد يجلسان جيداً، وراست وبياتي يحتاجان نغمات لا يملكها الجيتار)، وعزف اللحن بزحلقات وسحبات تحاكي الزخرفة، وترك الجيتار يحمل الإيقاع بينما يحمل المغني أو العود اللحن. ومن يريد مصاحبة الأغاني العربية يتعلم أولاً أشكال الكوردات التي تناسب المقام، ثم الزخارف."),
+ ],
+},
+}
+_pw146=_HW2.write
+class _Cap146:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write146(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw146(s,t)
+    cap=_Cap146(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw146(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s in _DEEP146:
+        _secs=_DEEP146[_s]["ar" if _a else "en"]
+        if _secs and _secs[0][0] not in out:
+            _parts="".join("<h2>%s</h2><p>%s</p>"%(_h,_p) for _h,_p in _secs)
+            _i=out.rfind('<p class="cta"')
+            if _i<0: _i=out.find("</main>")
+            out=out[:_i]+_parts+out[_i:]
+    return s.f.write(out)
+_HW2.write=_write146
