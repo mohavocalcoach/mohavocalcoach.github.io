@@ -1249,3 +1249,32 @@ def _write148(s,t):
             out=out[:_i]+_parts+out[_i:]
     return s.f.write(out)
 _HW2.write=_write148
+
+# --- Batch 149 (2026-12-08): retitle the Arabic homepage so /ar/vocal-coach/ owns "مدرب صوت" ---
+# Main, Dec 8 15:13: the user answered "ظبط الأحسن" to the cannibalisation question, so the retitle is approved.
+# The homepage keeps the brand and the breadth of the offering; the head phrase moves to the inner page.
+_OLD149T="مدرب صوت في القاهرة وأونلاين | محمد ناصر"
+_NEW149T="محمد ناصر: مدرّس موسيقى ومدرب غناء في القاهرة وأونلاين"
+_OLD149D="مدرب صوت ومدرس موسيقى في القاهرة: غناء وبيانو وعود وجيتار ودرامز ونظرية موسيقية، حضوري في القاهرة وأونلاين، بخبرة 10 سنوات."
+_NEW149D="محمد ناصر مدرّس موسيقى ومدرب غناء في القاهرة: غناء وبيانو وعود وجيتار ودرامز ونظرية موسيقية، حضوري في القاهرة وأونلاين، بخبرة 10 سنوات."
+_pw149=_HW2.write
+class _Cap149:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write149(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw149(s,t)
+    cap=_Cap149(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw149(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    if _pth=="ar/index.html":
+        out=out.replace(_OLD149T,_NEW149T).replace(_OLD149D,_NEW149D)
+    return s.f.write(out)
+_HW2.write=_write149
