@@ -973,3 +973,72 @@ def _write144(s,t):
         out=_re144.sub(r'<meta name="description" content=".*?">','<meta name="description" content="'+_desc+'">',out,count=1,flags=_re144.S)
     return s.f.write(out)
 _HW2.write=_write144
+
+# --- Batch 145 (2026-12-08): depth on the three thin online singing pages (EN+AR) ---
+_DEEP145={
+"online-singing-lessons-for-beginners":{
+ "en":[
+  ("What the first four lessons usually cover","Lesson one is mostly listening. Moha asks you to sing something you know, then a scale, and notes where your breath runs out, where the pitch drifts and where the sound tightens. You leave with one habit to watch and one exercise to repeat. Lesson two is single notes: matching a pitch on a vowel, holding it for four counts, then moving it a step up or down. Lesson three puts the first song in your key, chosen so the melody sits where your voice is comfortable today. Lesson four starts with your recording from the week before, because the change is easier to hear than to feel."),
+  ("Practising when you cannot hear yourself","You cannot judge your own voice while you are using it. Record on your phone: thirty seconds of the exercise, then listen back once without singing along. Sing the same exercise against a held reference note so you have something to check against, and keep the session to ten or fifteen minutes rather than an hour. Send the recording to Moha before the next lesson if something feels wrong; it is easier to fix from a recording than from memory."),
+  ("The setup that matters for an online lesson","Wired headphones help more than a microphone, because they stop the speaker feeding your own voice back with a delay. A phone or laptop on a stable surface at about eye level is enough, and a room with soft furnishings is better than a tiled bathroom or a stairwell. Have a backing track ready for the song you are working on, and a glass of water within reach. Nothing else is needed to start."),
+ ],
+ "ar":[
+  ("ماذا تغطيه الدروس الأربعة الأولى عادة","الدرس الأول استماع في الأساس. يطلب محمد أن تغني شيئاً تعرفه ثم سلّماً صوتياً، ويلاحظ أين ينتهي نفسك، وأين تنحرف الدرجة، وأين يتوتر الصوت. تخرج من الدرس بعادة واحدة تراقبها وتمرين واحد تكرره. الدرس الثاني نغمات مفردة: مطابقة درجة على حرف علة، وتثبيتها أربع نبضات، ثم تحريكها درجة لأعلى أو لأسفل. الدرس الثالث يضع أول أغنية بمقام يناسب صوتك، مختارة لتقع الأغنية حيث يكون صوتك مرتاحاً اليوم. الدرس الرابع يبدأ بتسجيلك من الأسبوع الماضي، لأن التغيّر يُسمع أسهل مما يُحس."),
+  ("كيف تتدرب وأنت لا تسمع نفسك","لا تستطيع الحكم على صوتك أثناء استخدامه. سجّل على هاتفك ثلاثين ثانية من التمرين، ثم استمع مرة واحدة دون أن تغني معه. غنِّ التمرين نفسه مع نغمة مرجعية ثابتة ليكون لديك ما تقيس عليه، واجعل الجلسة عشر دقائق أو ربع ساعة لا ساعة. أرسل التسجيل لمحمد قبل الدرس التالي إن شعرت أن شيئاً غير مضبوط؛ التصحيح من تسجيل أسهل من التصحيح من الذاكرة."),
+  ("التجهيز الذي يهم فعلاً في الدرس الأونلاين","السماعات السلكية أنفع من الميكروفون، لأنها تمنع رجوع صوتك من السماعة بتأخير. هاتف أو حاسوب على سطح ثابت في مستوى عينيك يكفي، والغرفة ذات الأثاث القماشي أفضل من الحمام المبلط أو بئر السلم. جهّز موسيقى مصاحبة للأغنية التي تعمل عليها، وكوب ماء في متناول يدك. لا تحتاج غير ذلك لتبدأ."),
+ ],
+},
+"online-singing-lessons-for-adults":{
+ "en":[
+  ("Coming back to singing after years away","What returns first is the ear, not the stamina. Most adults recognise a wrong note within a lesson or two, then find the breath gives out long before the ear does. That gap is normal and it closes with short, regular practice rather than long sessions at the weekend. Do not test your range on the first day; sing where it is easy for two weeks and let the rest come back on its own."),
+  ("Lessons that fit around work","A thirty-minute lesson in the same slot each week works better than an hour whenever there is time, because the practice in between gets a fixed shape. On a busy day, ten minutes is enough: one warm-up, one exercise from the lesson, one verse of the song. What matters is that the voice is used most days, not that any single session is long."),
+  ("Choosing songs that suit an adult voice","Songs are usually recorded in a key that suited the singer on the day, and that key may sit too high for you. Transposing a song down a tone or two changes nothing about how it sounds to a listener and everything about whether the top note is comfortable. Pick a song with a verse that sits near your speaking pitch, then move the key until the chorus is reachable without pushing."),
+ ],
+ "ar":[
+  ("العودة إلى الغناء بعد سنوات","أول ما يعود هو الأذن، لا التحمل. معظم البالغين يميزون النغمة الخاطئة خلال درس أو درسين، ثم يجدون النفس ينتهي قبل أن تنتهي الأذن بكثير. هذه الفجوة طبيعية وتُغلق بتمرين قصير منتظم لا بجلسات طويلة في نهاية الأسبوع. لا تختبر مساحتك الصوتية في اليوم الأول؛ غنِّ حيث يكون الأمر سهلاً أسبوعين ودع الباقي يعود وحده."),
+  ("دروس تناسب مواعيد العمل","درس نصف ساعة في الموعد نفسه كل أسبوع أنفع من ساعة كلما تيسر الوقت، لأن التمرين بينهما يأخذ شكلاً ثابتاً. في يوم مزدحم عشر دقائق تكفي: تسخين واحد، وتمرين من الدرس، وكوبليه من الأغنية. المهم أن يُستخدم الصوت معظم الأيام، لا أن تكون الجلسة الواحدة طويلة."),
+  ("اختيار أغانٍ تناسب صوتاً بالغاً","الأغاني تُسجَّل عادة بمقام يناسب من غناها يوم التسجيل، وقد يكون ذلك المقام عالياً عليك. نقل الأغنية درجة أو درجتين لأسفل لا يغيّر شيئاً في سماعها ولا شيئاً في كون النغمة العالية مريحة. اختر أغنية يكون مطلعها قريباً من درجة كلامك، ثم حرّك المقام حتى يصبح الكورس في متناولك دون دفع."),
+ ],
+},
+"online-singing-lessons-for-teens":{
+ "en":[
+  ("When a teen voice is still changing","A voice in change moves: notes that were easy last month can crack or disappear, and the comfortable range can shift within weeks. Lessons stay gentle through that period, working on breath, pitch matching and songs in a key that fits the voice that week rather than the voice of six months ago. Nothing is gained by pushing for range during a growth spurt. A parent can ask at any point what the plan is and what to practise at home."),
+  ("Songs that teach something","Three kinds of song do the work. One with a short repeated phrase teaches pitch and rhythm quickly. One that sits near the speaking range builds tone without strain. One with a chorus that needs a full breath teaches support, because the phrase will not finish otherwise. Rotate them: a song learned in a week is useful, and a song kept for months becomes a habit of its own mistakes."),
+  ("Preparing for a school performance or an audition","Three weeks out, choose the song and stop changing it. Two weeks out, learn the words well enough to sing them while thinking about breath, and mark on the lyric sheet where each breath goes. One week out, sing it once for someone else, in the room where you will practise, and record it. On the day, warm up for five minutes before you are called, not thirty, and sing the song the way you rehearsed it."),
+ ],
+ "ar":[
+  ("حين يكون صوت المراهق ما زال يتغير","الصوت في مرحلة التغيّر يتحرك: نغمات كانت سهلة الشهر الماضي قد تنكسر أو تختفي، وقد تتغيّر المساحة المريحة خلال أسابيع. تبقى الدروس لطيفة في هذه الفترة، بالعمل على التنفس ومطابقة الدرجة وأغانٍ بمقام يناسب صوت هذا الأسبوع لا صوت ما قبل ستة أشهر. لا يُكسب شيء من الدفع نحو مساحة أوسع في فترة نمو. ويمكن لولي الأمر أن يسأل في أي وقت عن الخطة وما يُتدرّب عليه في البيت."),
+  ("أغانٍ تعلّم شيئاً","ثلاثة أنواع من الأغاني تؤدي العمل. أغنية بجملة قصيرة متكررة تعلّم الدرجة والإيقاع بسرعة. وأغنية قريبة من درجة الكلام تبني النبرة دون إجهاد. وأغنية بكورس يحتاج نفساً كاملاً تعلّم الدعم، لأن الجملة لن تكتمل بغيره. نوّع بينها: أغنية تُتعلَّم في أسبوع مفيدة، وأغنية تبقى شهوراً تصبح عادة من أخطائها."),
+  ("التحضير لحفل مدرسي أو اختبار أداء","قبل ثلاثة أسابيع اختر الأغنية وتوقف عن تغييرها. وقبل أسبوعين احفظ الكلمات حتى تغنيها وأنت تفكر في النفس، وحدد على ورقة الكلمات موضع كل نفس. وقبل أسبوع غنِّها مرة أمام شخص آخر، في الغرفة التي ستتدرب فيها، وسجّلها. وفي اليوم نفسه سخّن خمس دقائق قبل أن يُنادى عليك، لا ثلاثين، وغنِّ الأغنية كما تدرّبت عليها."),
+ ],
+},
+}
+_pw145=_HW2.write
+class _Cap145:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write145(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw145(s,t)
+    cap=_Cap145(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw145(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s in _DEEP145:
+        _secs=_DEEP145[_s]["ar" if _a else "en"]
+        if _secs and _secs[0][0] not in out:
+            _parts="".join("<h2>%s</h2><p>%s</p>"%(_h,_p) for _h,_p in _secs)
+            _i=out.rfind('<p class="cta"')
+            if _i<0: _i=out.find("</main>")
+            out=out[:_i]+_parts+out[_i:]
+    return s.f.write(out)
+_HW2.write=_write145
