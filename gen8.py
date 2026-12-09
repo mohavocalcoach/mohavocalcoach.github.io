@@ -86,7 +86,7 @@ def _write94(s,t):
             out=out[:_i]+_x+out[_i:]
     if _s94 in ("music-exam-preparation","singing-lessons-for-seniors"):
         import re as _re94
-        out=_re94.sub(r"From \$20 per hour internationally[^<]*", "Ask for the current rate when you book.", out)
+        out=_re94.sub(r"From \$20 per hour internationally[^<\x22]*", "Ask for the current rate when you book.", out)
         out=out.replace('من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.', "اسأل عن السعر الحالي عند الحجز.")
     return s.f.write(out)
 _HW2.write=_write94
@@ -191,7 +191,7 @@ def _write96(s,t):
                 out = out[:_k] + _li + out[_k:]
     if _s96 in ("music-theory-for-oud-players","voice-coaching-for-job-interviews"):
         import re as _re96
-        out=_re96.sub(r"From \$20 per hour internationally[^<]*", "Ask for the current rate when you book.", out)
+        out=_re96.sub(r"From \$20 per hour internationally[^<\x22]*", "Ask for the current rate when you book.", out)
         out=out.replace('من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.', "اسأل عن السعر الحالي عند الحجز.")
     return s.f.write(out)
 _HW2.write=_write96
@@ -294,7 +294,7 @@ def _write98(s,t):
                 out = out[:_k] + '<li><a href="' + _pre + 'music-theory-for-guitarists/">' + _lab + '</a></li>' + out[_k:]
     if _s98 in ("music-theory-for-guitarists","voice-coaching-for-wedding-speeches"):
         import re as _re98
-        out=_re98.sub(r"From \$20 per hour internationally[^<]*", "Ask for the current rate when you book.", out)
+        out=_re98.sub(r"From \$20 per hour internationally[^<\x22]*", "Ask for the current rate when you book.", out)
         out=out.replace('من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.', "اسأل عن السعر الحالي عند الحجز.")
     return s.f.write(out)
 _HW2.write=_write98
@@ -388,7 +388,7 @@ def _write100(s,t):
             out=out[:_i]+_x+out[_i:]
     if _s100 in ("music-theory-for-pianists","singing-lessons-for-returning-adults"):
         import re as _re100
-        out=_re100.sub(r"From \$20 per hour internationally[^<]*", "Ask for the current rate when you book.", out)
+        out=_re100.sub(r"From \$20 per hour internationally[^<\x22]*", "Ask for the current rate when you book.", out)
         out=out.replace('من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.', "اسأل عن السعر الحالي عند الحجز.")
     return s.f.write(out)
 _HW2.write=_write100
@@ -482,7 +482,7 @@ def _write102(s,t):
             out=out[:_i]+_x+out[_i:]
     if _s102 in ("music-theory-for-songwriters","singing-lessons-for-shy-singers"):
         import re as _re102
-        out=_re102.sub(r"From \$20 per hour internationally[^<]*", "Ask for the current rate when you book.", out)
+        out=_re102.sub(r"From \$20 per hour internationally[^<\x22]*", "Ask for the current rate when you book.", out)
         out=out.replace('من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.', "اسأل عن السعر الحالي عند الحجز.")
     return s.f.write(out)
 _HW2.write=_write102
@@ -576,7 +576,7 @@ def _write104(s,t):
             out=out[:_i]+_x+out[_i:]
     if _s104 in ("singing-lessons-for-teen-boys-with-changing-voices","piano-lessons-for-returning-adults"):
         import re as _re104
-        out=_re104.sub(r"From \$20 per hour internationally[^<]*", "Ask for the current rate when you book.", out)
+        out=_re104.sub(r"From \$20 per hour internationally[^<\x22]*", "Ask for the current rate when you book.", out)
         out=out.replace('من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.', "اسأل عن السعر الحالي عند الحجز.")
     return s.f.write(out)
 _HW2.write=_write104
@@ -747,7 +747,7 @@ def _write106(s,t):
         out=_link106(out,_slug,_en,_ar,_a)
     if _s in ("guitar-lessons-for-returning-adults","music-lessons-for-homeschooled-children"):
         import re as _re106
-        out=_re106.sub(r"From \$20 per hour internationally[^<]*", "Ask for the current rate when you book.", out)
+        out=_re106.sub(r"From \$20 per hour internationally[^<\x22]*", "Ask for the current rate when you book.", out)
         out=out.replace('من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.', "اسأل عن السعر الحالي عند الحجز.")
     return s.f.write(out)
 _HW2.write=_write106
@@ -889,7 +889,7 @@ def _write108(s,t):
         out=_link108(out,_slug,_en,_ar,_a)
     if _s=="oud-lessons-for-returning-players":
         import re as _re108
-        out=_re108.sub(r"From \$20 per hour internationally[^<]*", "Ask for the current rate when you book.", out)
+        out=_re108.sub(r"From \$20 per hour internationally[^<\x22]*", "Ask for the current rate when you book.", out)
         out=out.replace('من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.', "اسأل عن السعر الحالي عند الحجز.")
     return s.f.write(out)
 _HW2.write=_write108
