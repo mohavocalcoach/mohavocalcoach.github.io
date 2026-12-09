@@ -80,3 +80,8 @@ def _write151(s,t):
             out=out[:_i]+_parts+out[_i:]
     return s.f.write(out)
 _HW2.write=_write151
+# Second sitemap index at an alternate path, for diagnosing Search Console "Couldn't fetch".
+try:
+    open("sitemap_index.xml","w",encoding="utf-8").write(open("sitemap-index.xml",encoding="utf-8").read())
+except Exception:
+    pass
