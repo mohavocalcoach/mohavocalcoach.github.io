@@ -336,3 +336,86 @@ def _write154(s,t):
             out=out[:_i]+_parts+out[_i:]
     return s.f.write(out)
 _HW2.write=_write154
+
+# --- Batch 155 (2026-12-09): depth edit on the thinnest online instrument-by-audience pages ---
+# Three pages, three angles each, none repeated from batches 152 to 154: the adult guitar page covers
+# coming back after years, singing while playing, and chord charts, tab and a capo; the adult oud page
+# covers arriving from the guitar, the risha and the right hand, and keeping the instrument in tune;
+# the teen music page covers choosing an instrument at that age, playing with other teenagers, and
+# what three months actually changes. No new price strings; existing FAQ rates untouched.
+_DEEP155={
+'online-guitar-lessons-for-adults':{'en':[
+("Coming back to the guitar after years away",
+ "The calluses return in two or three weeks and the chord shapes in about the same time, which is faster than the first time round. What does not come back on its own is the right hand's timing, because that was never a matter of memory. Start with the songs that made you want to play, slowed down, rather than the exercises you were given at fifteen. The usual mistake is trying to resume exactly where the guitar was put down; the useful move is to start two levels below that and climb back within a month. Tell the teacher what you played and why you stopped, since the answer shapes the plan."),
+("Singing while you play",
+ "Two skills that are each easy alone and awkward together, because the strumming hand wants to follow the voice and the voice wants to follow the hand. The way through is to make the strumming automatic first: one pattern, one song, played until the hand needs no attention. Then sing only the first line of each verse while the pattern continues, and add lines as they settle. Most adults find that the moment the voice enters, the strumming simplifies by itself, which is fine and temporary. Choosing a song in a comfortable key matters more here than anywhere else, and a capo makes that easy."),
+("Chord charts, tabs and a capo",
+ "A chord chart gives the words with the chord names above them, which is enough to play thousands of songs once the shapes are known. Tab tells you where the fingers go string by string and fret by fret, and it is read left to right like the music it describes. A capo raises the pitch of the open strings, so the same shapes produce a higher key without learning new chords; it is the cheapest way to match a recording or a voice. Adults usually need about ten minutes of reading practice a session, separate from playing, before charts stop feeling like a code."),
+],'ar':[
+("العودة للجيتار بعد سنوات",
+ "الكالوس يرجع في أسبوعين أو ثلاثة، وأشكال الكوردات في المدة نفسها تقريباً، أسرع من المرة الأولى. والذي لا يعود وحده هو توقيت اليد اليمنى، لأنه لم يكن يوماً مسألة ذاكرة. ابدأ بالأغاني التي جعلتك تريد العزف، بسرعة أقل، لا بالتمارين التي أُعطيت لك في الخامسة عشرة. والخطأ المعتاد محاولة الاستئناف من النقطة التي تُرك فيها الجيتار؛ والحركة المفيدة أن تبدأ مستويين تحتها وتصعد في شهر. قل للمدرّب ماذا كنت تعزف ولماذا توقفت، فالجواب يشكّل الخطة."),
+("الغناء أثناء العزف",
+ "مهارتان كل واحدة سهلة وحدها ومرتبكة مع الأخرى، لأن يد الضرب تريد أن تتبع الصوت والصوت يريد أن يتبع اليد. والطريق أن تجعل الضرب آلياً أولاً: نمط واحد وأغنية واحدة، حتى لا تحتاج اليد إلى انتباه. ثم غنِّ أول سطر من كل كوبليه والنمط مستمر، وأضف سطوراً كلما استقرت. ومعظم الكبار يجدون أن الضرب يبسّط نفسه لحظة دخول الصوت، وهذا مقبول ومؤقت. واختيار أغنية في مقام مريح مهم هنا أكثر من أي مكان، والكابو يسهّل ذلك."),
+("جداول الكوردات والتاب والكابو",
+ "جدول الكوردات يعطي الكلمات وأسماء الكوردات فوقها، وهو يكفي لعزف آلاف الأغاني بعد معرفة الأشكال. والتاب يقول أين تذهب الأصابع وتراً وتراً وفريتاً فريتاً، ويُقرأ من اليسار لليمين كالموسيقى التي يصفها. والكابو يرفع طبقة الأوتار المفتوحة، فتعطي الأشكال نفسها مقاماً أعلى دون تعلّم كوردات جديدة؛ وهو أرخص طريقة لمطابقة تسجيل أو صوت. ويحتاج الكبار عادة عشر دقائق قراءة في الجلسة، منفصلة عن العزف، قبل أن تتوقف الجداول عن كونها شيفرة."),
+]},
+'online-oud-lessons-for-adults':{'en':[
+("Coming to the oud from the guitar",
+ "Guitarists arrive with a head start and one habit to unlearn. The left hand already knows how to hold a neck and where intervals sit, and the ear already hears a scale going up. What transfers less well is the right hand, because a risha is not a pick and the wrist does more of the work than the elbow. The other adjustment is fretless intonation: on the guitar the fret decides the note, on the oud the ear does. Adults usually spend the first month relearning how much pressure and how little movement a note needs, and then the guitar starts sounding different too."),
+("The risha and the right hand",
+ "The risha is held between thumb and index finger, resting against the side of the finger rather than pinched at the tip, and it meets the strings at a shallow angle. Tremolo is the first technique most adults want, and it comes from a relaxed wrist and a small movement, not from speed of arm. Practise it on a single string at a slow, even pulse before putting it into a melody, since an uneven tremolo is more noticeable than a slow one. A guitar pick can be used to start, but the sound and the control change once a proper risha is in the hand."),
+("Keeping an oud in tune and in good shape",
+ "An oud moves with the weather: strings stretch in heat and contract in cold, and an instrument that was in tune in the evening can be flat by morning. Tuning at the start of every session is not fussiness, it is how the ear learns what in tune sounds like. Strings are changed one at a time so the tension on the soundboard never drops all at once, and a set that has lost its brightness is usually the reason a familiar oud suddenly sounds dull. Keep it in its case, away from a radiator or a window, and anything involving the bridge belongs with a repairer."),
+],'ar':[
+("الانتقال إلى العود من الجيتار",
+ "عازفو الجيتار يصلون بميزة وعادة واحدة يجب نسيانها. اليد اليسرى تعرف كيف تمسك رقبة وأين تقع المسافات، والأذن تسمع السلم صاعداً. والذي ينتقل أقل هو اليد اليمنى، لأن الريشة ليست البيك والرسغ يعمل أكثر من المرفق. والتعديل الآخر هو الضبط بلا فريتات: على الجيتار الفريت يقرر النوتة، وعلى العود الأذن تقرر. والكبار يقضون الشهر الأول عادة في إعادة تعلّم مقدار الضغط وقلة الحركة التي تحتاجها النوتة، ثم يبدأ الجيتار نفسه يبدو مختلفاً."),
+("الريشة واليد اليمنى",
+ "تُمسك الريشة بين الإبهام والسبابة، مستندة إلى جانب الإصبع لا مقروصة من طرفها، وتلقى الأوتار بزاوية مائلة قليلاً. والتريمولو أول تقنية يريدها معظم الكبار، ويأتي من رسغ مرتخي وحركة صغيرة، لا من سرعة الذراع. تدرّب عليه على وتر واحد بنبض بطيء ومنتظم قبل وضعه في لحن، لأن التريمولو غير المنتظم أظهر من البطيء. ويمكن البدء ببيك جيتار، لكن الصوت والتحكم يتغيران حين تكون الريشة الصحيحة في اليد."),
+("الحفاظ على العود مضبوطاً وسليماً",
+ "العود يتحرك مع الطقس: الأوتار تتمدد في الحرارة وتنكمش في البرد، وآلة كانت مضبوطة مساءً قد تصبح منخفضة صباحاً. والضبط في بداية كل جلسة ليس تدقيقاً زائداً، بل هو كيف تتعلم الأذن شكل الضبط الصحيح. وتُغيَّر الأوتار واحداً واحداً حتى لا يهبط الشد على لوح الصوت دفعة واحدة، والطقم الذي فقد لمعانه هو غالباً سبب أن عوداً مألوفاً صار صوته باهتاً. احفظه في حقيبته بعيداً عن الدفاية أو النافذة، وأي أمر يتعلق بالفرس مكانه عند مصلّح."),
+]},
+'online-music-lessons-for-teens':{'en':[
+("Choosing an instrument at that age",
+ "The honest answer is the one that gets practised. Voice needs nothing to buy and can start today, piano teaches the layout of music faster than anything else, guitar and oud give a teenager something to play for friends, drums reward energy immediately and ask for a room. A teenager who already listens closely to one kind of music usually does best on the instrument that plays it. Trying two instruments for a month each, rather than choosing from a description, settles the question faster than any conversation about aptitude, and nothing is wasted, since the second instrument is easier than the first."),
+("Playing with other teenagers",
+ "School ensembles, a band with friends, a church group: the skills are the same and they are not taught by practising alone. Counting in, keeping time when someone else drops out, listening louder than you play, and knowing where the sections change. A teacher can prepare a teenager for this by playing a duet in the lesson and by asking them to hold a part while the teacher plays something else. The first rehearsal with other people is usually a surprise, because the mistakes that do not matter alone suddenly do, and that is the point of it."),
+("What three months actually changes",
+ "Not as much as a teenager hopes and more than they expect. Three months of weekly lessons and short daily practice usually produces a scale or a set of chords that can be played without looking, two or three pieces that survive being played for someone else, an ear that notices when something is out of tune, and a practice habit that no longer needs a parent. What it does not produce is fluency in a difficult piece or the ability to improvise. Knowing the difference keeps a teenager from quitting in month four, which is when most of them do."),
+],'ar':[
+("اختيار الآلة في هذا السن",
+ "الجواب الصادق هو الآلة التي ستُتدرَّب. الصوت لا يحتاج شراء ويمكن البدء به اليوم، والبيانو يعلّم خريطة الموسيقى أسرع من غيره، والجيتار والعود يعطيان المراهق شيئاً يعزفه لأصدقائه، والدرامز تكافئ الطاقة فوراً وتطلب غرفة. والمراهق الذي يستمع بانتباه لنوع واحد من الموسيقى ينجح عادة على الآلة التي تعزفه. وتجربة آلتين شهراً لكل واحدة، بدل الاختيار من وصف، تحسم السؤال أسرع من أي حديث عن الموهبة، ولا شيء يضيع، لأن الآلة الثانية أسهل من الأولى."),
+("العزف مع مراهقين آخرين",
+ "فرق المدرسة، أو فرقة مع أصدقاء، أو مجموعة الكنيسة: المهارات واحدة ولا يُعلّمها التدريب المنفرد. العد للبداية، وحفظ الوقت حين يتوقف أحدهم، والاستماع أعلى من العزف، ومعرفة أين تتغير الأجزاء. ويستطيع المدرّب تحضير المراهق لذلك بعزف دويتو في الدرس وبأن يطلب منه تثبيت خط بينما يعزف المدرّب شيئاً آخر. وأول بروفة مع آخرين تكون مفاجأة عادة، لأن الأخطاء التي لا تهم وحدك تصبح مهمة فجأة، وهذا هو المقصود منها."),
+("ما الذي يتغير فعلاً في ثلاثة أشهر",
+ "أقل مما يطمح إليه المراهق وأكثر مما يتوقع. ثلاثة أشهر من درس أسبوعي وتدريب يومي قصير تنتج عادة سلماً أو مجموعة كوردات تُعزف دون نظر، وقطعتين أو ثلاثاً تصمد أمام سماع آخرين، وأذناً تلاحظ النشاز، وعادة تدريب لم تعد تحتاج والداً. والذي لا تنتجه هو الطلاقة في قطعة صعبة أو القدرة على الارتجال. ومعرفة الفرق تمنع المراهق من التوقف في الشهر الرابع، وهو الشهر الذي يتوقف فيه معظمهم."),
+]},
+}
+_pw155=_HW2.write
+class _Cap155:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write155(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw155(s,t)
+    cap=_Cap155(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw155(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s in _DEEP155:
+        _secs=_DEEP155[_s]["ar" if _a else "en"]
+        if _secs and _secs[0][0] not in out:
+            _parts="".join("<h2>%s</h2><p>%s</p>"%(_h,_p) for _h,_p in _secs)
+            _i=out.rfind('<p class="cta"')
+            if _i<0: _i=out.find("</main>")
+            out=out[:_i]+_parts+out[_i:]
+    return s.f.write(out)
+_HW2.write=_write155
