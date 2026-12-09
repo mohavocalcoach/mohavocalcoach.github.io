@@ -170,3 +170,86 @@ def _write152(s,t):
             out=out[:_i]+_parts+out[_i:]
     return s.f.write(out)
 _HW2.write=_write152
+
+# --- Batch 153 (2026-12-09): depth edit on the thinnest online instrument-by-audience pages ---
+# Three pages, three different angles each, none repeated from batch 152: the kids drum page covers
+# what to own before the first lesson, how a parent helps between lessons and when to move from a pad
+# to a kit; the teen piano page covers playing the music they listen to, why hands together stalls and
+# leaving the method book; the adult piano page covers starting again, reading as an adult and playing
+# for other people. No new price strings; existing FAQ rates untouched.
+_DEEP153={
+'online-drum-lessons-for-kids':{'en':[
+("What a child needs at home before the first lesson",
+ "A practice pad and one pair of sticks, nothing more, for the first month. A 7A stick suits most children's hands better than a 5A, and a pad on a table or a cushion on the floor is enough to learn grip, bounce and counting. A stool at the right height matters more than the instrument: feet flat, knees just below the hips, pad at waist height. Headphones only come into it if the family has an electronic kit. Waiting to buy a kit until the teacher has seen the child play for a few weeks is not a delay; it is how the first purchase avoids being the wrong one."),
+("How a parent helps between lessons",
+ "Five minutes a day beats a weekend session, and the useful help is small: count out loud together, clap the pattern away from the pad, and let the child play the exercise back while someone keeps the count steady. What does not help is correcting from the next room, or asking for a piece faster than it was learned. Ask the teacher to send a short recording of each exercise, because a child who has forgotten what it sounded like will practise something else for a week. Saying that the week went badly helps too: the teacher can change the plan instead of pushing on."),
+("When to move from a pad to a real kit",
+ "Three signs: steady eighth notes with a metronome, both hands playing different patterns, and a foot keeping the pulse without thinking about it. Before that a kit adds volume and decisions without adding skill. When the move comes, the room decides more than the brand: an acoustic kit in a flat is a conversation with the neighbours that never ends well, while an electronic kit with headphones lets a child practise at nine in the evening. A smaller kit suits a smaller body, and the teacher can say which sizes fit a child's reach before anything is bought."),
+],'ar':[
+("ما يحتاجه الطفل في البيت قبل أول درس",
+ "باد تدريب وزوج واحد من العصي، لا أكثر، في الشهر الأول. عصا 7A تناسب أيدي معظم الأطفال أكثر من 5A، والباد على طاولة أو وسادة على الأرض يكفي لتعلّم المسكة والارتداد والعد. والكرسي بالارتفاع الصحيح أهم من الآلة: القدمان مستويتان على الأرض، والركبتان أسفل الحوض قليلاً، والباد في ارتفاع الخصر. والسماعات لا تدخل إلا إذا كانت الأسرة تملك طقماً كهربائياً. وتأجيل شراء الطقم حتى يرى المدرّب الطفل يعزف أسبوعين ليس تأخيراً، بل هو ما يجعل أول شراء هو الشراء الصحيح."),
+("كيف يساعد أحد الوالدين بين الدروس",
+ "خمس دقائق يومياً أفضل من جلسة في نهاية الأسبوع، والمساعدة المفيدة صغيرة: العد بصوت مسموع معاً، وتصفيق النمط بعيداً عن الباد، وترك الطفل يعيد التمرين بينما يثبت أحدهم العد. وما لا يفيد هو التصحيح من الغرفة المجاورة، أو طلب قطعة أسرع من السرعة التي اتعلمت بها. اطلب من المدرّب تسجيلاً قصيراً لكل تمرين، لأن الطفل الذي نسي شكل التمرين سيتدرب على شيء آخر أسبوعاً كاملاً. والقول إن الأسبوع ضاع يفيد أيضاً: المدرّب يعدّل الخطة بدل أن يمضي فيها."),
+("متى ننتقل من الباد إلى طقم حقيقي",
+ "ثلاث علامات: ثُمنيات ثابتة مع المترونوم، ويدان تعزفان نمطين مختلفين، وقدم تحفظ النبض دون تفكير. قبل ذلك يضيف الطقم صوتاً وقرارات دون أن يضيف مهارة. وحين يأتي الانتقال فالغرفة تحكم أكثر من الماركة: الطقم الصوتي في شقة حوار مع الجيران لا ينتهي بخير، والطقم الكهربائي بالسماعات يتيح التدريب في التاسعة مساءً. والطقم الأصغر يناسب الجسم الأصغر، ويمكن للمدرّب أن يحدد المقاسات المناسبة لمدّ يد الطفل قبل شراء أي شيء."),
+]},
+'online-piano-lessons-for-teens':{'en':[
+("Playing the music they actually listen to",
+ "A teenager learning songs they chose practises without being asked. That usually means chord charts and a lead sheet rather than a page of notation: the melody on the top line, chord symbols above it, and the left hand built from those symbols instead of read note by note. Transposing matters here, because most pop songs sit in a key that suits the recording rather than the singer in the room; moving the chords down two or three steps keeps the song and loses the strain. The method book does not have to go. It just stops being the only thing on the stand."),
+("Why hands together stalls",
+ "It stalls because the hands are being asked to do something they have only done separately, at a speed they have only done fast. The fix is dull and reliable: two bars at a time, hands apart until each is boring, then together at half the tempo, then one notch faster only when those two bars are clean three times running. The left hand usually needs the work, since it carries the pulse and gets less attention. Restarting from the top of the piece after every mistake is what turns ten minutes of practice into ten minutes of the first four bars."),
+("Leaving the method book behind",
+ "There is a point where the book holds a student back rather than teaching them: they read its pages easily and still cannot play anything anyone would ask for. The move is not to abandon reading but to add two things beside it, one piece that is too hard and two that sit comfortably within reach. The hard piece teaches something new each week, the easy ones keep the playing fluent, and reading continues in short bursts rather than as the main event. A student who can play three pieces from memory has something the book cannot give them."),
+],'ar':[
+("عزف الموسيقى التي يسمعونها فعلاً",
+ "المراهق الذي يتعلم أغاني اختارها يتدرب دون أن يُطلب منه. وهذا يعني عادة كوردات وورقة ليد شيت لا صفحة نوتة: اللحن في السطر الأعلى، ورموز الكوردات فوقه، واليد اليسرى تُبنى من هذه الرموز لا تُقرأ نوتة بنوتة. والنقل بين المقامات مهم هنا، لأن معظم أغاني البوب في مقام يناسب التسجيل لا يناسب الصوت في الغرفة؛ وإنزال الكوردات درجتين أو ثلاثاً يحفظ الأغنية ويزيل الإجهاد. ولا يجب أن يختفي كتاب المبتدئين، لكنه يتوقف عن أن يكون الشيء الوحيد على الحامل."),
+("لماذا يتعطل العزف باليدين معاً",
+ "يتعطل لأن اليدين مطالبتان بشيء فعلتاه منفصلتين فقط، وبسرعة فعلتاه سريعاً فقط. والحل ممل ومضمون: مازورتان في كل مرة، وكل يد على حدة حتى تصبح مملة، ثم معاً بنصف السرعة، ثم درجة أسرع فقط حين تصفو المازورتان ثلاث مرات متتالية. واليد اليسرى هي التي تحتاج العمل عادة، لأنها تحمل النبض وتأخذ انتباهاً أقل. والعودة إلى أول القطعة بعد كل خطأ هي ما يحوّل عشر دقائق تدريب إلى عشر دقائق في أول أربع مازورات."),
+("ترك كتاب المبتدئين",
+ "تأتي لحظة يصبح فيها الكتاب ما يعيق الطالب بدل أن يعلّمه: يقرأ صفحاته بسهولة ولا يعزف شيئاً يمكن أن يطلبه أحد. والانتقال ليس ترك القراءة بل إضافة شيئين إليها: قطعة أصعب من مستواه، وقطعتان في متناوله. الصعبة تعلّم شيئاً جديداً كل أسبوع، والسهلتان تحفظان العزف طليقاً، والقراءة تستمر في دفعات قصيرة لا كالشيء الأساسي. والطالب الذي يعزف ثلاث قطع من الذاكرة يملك شيئاً لا يعطيه الكتاب."),
+]},
+'online-piano-lessons-for-adults':{'en':[
+("Starting again after years away",
+ "The reading comes back in weeks; the hands take longer. Adults who played as children usually find they still read a staff and still recognise a chord, and are surprised that the fingers do not follow. That gap is normal, and it closes faster than it did the first time, because the ear and the reading are already there. What helps at the first lesson is a straight account of what was played, how long ago, whether there was an exam, and what the person wants to play now. Those four answers shape the plan more than any assessment of ability."),
+("Reading music when you never learned as a child",
+ "Learning to read as an adult is a different job from learning as a child, and it works better attached to music that is already known. Chord symbols first, since they let an adult play a song inside the first lesson; the staff second, ten minutes a session, naming notes out loud rather than silently. Reading improves on its own schedule and is a separate skill from playing, so it is worth keeping it out of the pieces for a while. An adult who can follow a lead sheet and find the chords is not a beginner in the way a child beginner is."),
+("Playing for other people",
+ "Sooner or later there is a family gathering, a wedding, a church service or a friend who asks. The preparation is not more technique, it is playing a piece through without stopping, mistakes included, because stopping is the habit a room full of people punishes. Choose something that can be played at eight-tenths of the speed it was learned. If the hands shake, they shake; the tempo and the piece carry it. One run-through for a listener before the event, even a patient one, is worth several weeks of practice at home."),
+],'ar':[
+("البداية من جديد بعد سنوات",
+ "القراءة تعود في أسابيع، واليدان تأخذان وقتاً أطول. من عزف في طفولته يجد عادة أنه ما زال يقرأ النوتة ويعرف الكورد، ويُفاجأ بأن الأصابع لا تتبعه. وهذه الفجوة طبيعية وتُغلق أسرع من المرة الأولى، لأن الأذن والقراءة موجودتان. والذي يفيد في أول درس سرد صريح: ماذا عزف، ومنذ كم، وهل كان هناك امتحان، وماذا يريد أن يعزف الآن. هذه الإجابات الأربع تحدد الخطة أكثر من أي تقييم للقدرة."),
+("قراءة النوتة حين لم تتعلمها في الصغر",
+ "تعلّم القراءة في الكبر عمل مختلف عن تعلّمه في الصغر، وينجح أكثر حين يتعلق بموسيقى معروفة بالفعل. رموز الكوردات أولاً، لأنها تتيح للكبير أن يعزف أغنية في الدرس الأول؛ ثم السطور، عشر دقائق في الجلسة، بتسمية النوتات بصوت مسموع لا سراً. والقراءة مهارة منفصلة عن العزف تتحسن بجدولها الخاص، فيستحق فصلها عن القطع فترة. والكبير الذي يتابع ليد شيت ويجد الكوردات ليس مبتدئاً بالمعنى الذي يكون به الطفل مبتدئاً."),
+("العزف أمام الناس",
+ "عاجلاً أو آجلاً توجد مناسبة عائلية أو فرح أو قداس أو صديق يطلب. والتحضير ليس تقنية أكثر، بل عزف القطعة كاملة دون توقف، بالأخطاء نفسها، لأن التوقف هو العادة التي يعاقبها وجود ناس في الغرفة. اختر شيئاً يمكن عزفه بثمانية أعشار السرعة التي اتعلم بها. وإذا ارتجفت اليدان فارتجفتا؛ الإيقاع والقطعة يحملان الأمر. وتجربة أداء واحدة أمام مستمع، ولو كان صبوراً، تساوي أسابيع من التدريب في البيت."),
+]},
+}
+_pw153=_HW2.write
+class _Cap153:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write153(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw153(s,t)
+    cap=_Cap153(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw153(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s in _DEEP153:
+        _secs=_DEEP153[_s]["ar" if _a else "en"]
+        if _secs and _secs[0][0] not in out:
+            _parts="".join("<h2>%s</h2><p>%s</p>"%(_h,_p) for _h,_p in _secs)
+            _i=out.rfind('<p class="cta"')
+            if _i<0: _i=out.find("</main>")
+            out=out[:_i]+_parts+out[_i:]
+    return s.f.write(out)
+_HW2.write=_write153
