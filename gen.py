@@ -288,7 +288,7 @@ def page(slug,l):
             body=HOME_AR
     else:
         e=P[slug]; i=1 if l=="ar" else 0
-        t=e[i]+(" | "+("موها فوكال كوتش" if l=="ar" else BRAND)); h=e[2+i]; d=e[4+i]; body=e[6+i]
+        t=e[i]+(" | "+("موها فوكال كوتش" if l=="ar" else BRAND)); t=e[i] if len(t)>75 else t; h=e[2+i]; d=e[4+i]; body=e[6+i]
     ar=l=="ar"
     nav="".join(f'<a href="{url(s,l)}">{P[s][1 if ar else 0]}</a> ' for s in ["about","online-lessons","contact"])
     svc="".join(f'<li><a href="{url(s,l)}">{P[s][1 if ar else 0]}</a></li>' for s in SERVICES)
