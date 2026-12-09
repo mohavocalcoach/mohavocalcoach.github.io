@@ -253,3 +253,86 @@ def _write153(s,t):
             out=out[:_i]+_parts+out[_i:]
     return s.f.write(out)
 _HW2.write=_write153
+
+# --- Batch 154 (2026-12-09): depth edit on the thinnest online instrument-by-audience pages ---
+# Three pages, three angles each, none repeated from batches 152 and 153: the adult drum page covers
+# the first groove and coordination before speed, practising without a kit, and playing with other
+# people; the teen drum page covers relaxed hands and speed, a week of practice at that age, and
+# learning a song by ear; the teen oud page covers the fretless instrument and the ear, one maqam at
+# a time, and listening as practice. No new price strings; existing FAQ rates untouched.
+_DEEP154={
+'online-drum-lessons-for-adults':{'en':[
+("The first groove, and why coordination comes before speed",
+ "The first groove is usually a backbeat: hi-hat on the eighth notes, snare on two and four, bass drum on one and three. Each limb is learned alone, then two together, and only then all four. The order feels slow for about two weeks and then stops feeling slow, because the limbs have stopped negotiating with each other. Speed is what happens when a pattern is boring at a slow tempo; it is not something practised directly. A drummer who plays a groove at sixty beats per minute without hesitating will reach a hundred sooner than one who starts fast and wobbles. Counting out loud is the cheapest fix for almost every coordination problem."),
+("Practising without a kit",
+ "A kit is not a prerequisite. A practice pad and a pair of sticks cover the hands, and the feet can work on the floor with a cushion standing in for the bass drum pedal. Ten minutes of that a day builds more than an hour on a kit once a week, and it can happen in a flat at eleven at night. The exercises that transfer best are single strokes with a metronome, the backbeat on the pad while a foot taps the pulse, and counting a song's form while the hands keep time. When a kit does arrive, the hands already know what to do with it."),
+("Playing with other people",
+ "Most adults who take up drums want to play with someone: a guitarist friend, a church group, a jam night. What a group needs from a drummer is steadiness, not fills. That means starting a song at a tempo everyone can hold, keeping the count through the whole form, and not speeding up in the chorus. Playing with a metronome at home is the preparation, playing with a recording is the next step, and playing with a person is the third. The first session with others is usually about listening more than playing, and that is the right proportion."),
+],'ar':[
+("أول جروف، ولماذا التنسيق قبل السرعة",
+ "أول جروف يكون عادة بكتب: هاي هات على الثُمنيات، وسنير على الثاني والرابع، وباص على الأول والثالث. كل طرف يُتعلَّم وحده، ثم اثنان معاً، ثم الأربعة. والترتيب يبدو بطيئاً أسبوعين ثم يتوقف عن ذلك، لأن الأطراف توقفت عن التفاوض. والسرعة نتيجة أن يصبح النمط مملاً على سرعة بطيئة، ولا تُتدرَّب مباشرة: من يعزف الجروف على ستين ضربة في الدقيقة دون تردد سيصل إلى المئة أسرع ممن يبدأ سريعاً ويتذبذب. والعد بصوت مسموع أرخص حل لمعظم مشاكل التنسيق."),
+("التدريب من غير طقم",
+ "الطقم ليس شرطاً. باد وعصا يغطيان اليدين، والقدمان تعملان على الأرض ووسادة تقوم مقام دعسة الباص. عشر دقائق يومياً من هذا تبني أكثر من ساعة على طقم مرة في الأسبوع، ويمكن أن تحدث في شقة في الحادية عشرة ليلاً. والتمارين التي تنتقل أفضل: الضربات المفردة مع المترونوم، والكتب على الباد مع قدم تطرق النبض، وعد شكل الأغنية واليدان تحفظان الوقت. وحين يصل الطقم تكون اليدان تعرفان ما تفعلانه."),
+("العزف مع ناس آخرين",
+ "معظم الكبار الذين يبدأون الدرامز يريدون العزف مع أحد: صديق جيتار، أو فرقة كنيسة، أو ليلة جَم. والذي تحتاجه المجموعة من عازف الدرامز هو الثبات لا الفيلز. أي بدء الأغنية بإيقاع يستطيع الجميع حفظه، والعد على مدار الشكل كله، وعدم الإسراع في الكورس. والعزف مع المترونوم في البيت هو التحضير؛ والعزف مع تسجيل هو الخطوة التالية؛ والعزف مع إنسان هو الثالثة. وأول جلسة مع آخرين تكون عن الاستماع أكثر من العزف، وهذه هي النسبة الصحيحة."),
+]},
+'online-drum-lessons-for-teens':{'en':[
+("Speed comes from relaxed hands, not force",
+ "Fast playing is quiet playing. A stick gripped hard stops bouncing, and the wrist ends up doing the work the stick should be doing. The practice that produces speed is a metronome ladder: one bar of single strokes at a tempo that feels too slow, four times cleanly, then four beats per minute faster, stopping at the first tempo where the hands tighten. Ten minutes of that three times a week does more than an hour of playing fast and hoping. Tension in the shoulders and forearms is the limiter, and it usually starts in the grip."),
+("A week of practice at that age",
+ "Twenty to twenty-five minutes, five days, in three parts: five minutes on a rudiment with a metronome, ten on the groove being learned, five to ten on a song. School weeks shrink the middle section rather than the whole session, because the rudiment and the song are what keep the habit alive. What does not work is the two-hour catch-up on Saturday, which mostly rehearses the mistakes faster. A thirty-second phone recording at the end of the week is the honest check on timing, and it is also the fastest way to hear a month of progress."),
+("Learning a song by ear from the recording",
+ "Start with the count: find where the beat sits, then count the song's form out loud, intro, verse, chorus, and the bar where each one changes. Hum the drum part before touching the kit, since the part that can be hummed is the part that is understood. Headphones help, and slowing the recording without changing the pitch makes the fills audible. Learning one song this way teaches more than learning five from a video, because the ear is doing the work rather than the eyes. It is also the skill that lets a teenager join a band later."),
+],'ar':[
+("السرعة من يد مرتخية لا من قوة",
+ "العزف السريع عزف هادئ. العصا الممسوكة بقوة تتوقف عن الارتداد، فيعمل الرسغ ما يجب أن تعمله العصا. والتدريب الذي ينتج سرعة هو سلم مع المترونوم: مازورة ضربات مفردة على سرعة تبدو بطيئة جداً، أربع مرات نظيفة، ثم أربع ضربات في الدقيقة أسرع، والتوقف عند أول سرعة تتشنج فيها اليدان. عشر دقائق من هذا ثلاث مرات أسبوعياً تفعل أكثر من ساعة عزف سريع مع الأمل. والتوتر في الكتفين والساعدين هو الحد، ويبدأ عادة من المسكة."),
+("أسبوع تدريب في هذا السن",
+ "من عشرين إلى خمس وعشرين دقيقة، خمسة أيام، على ثلاثة أجزاء: خمس دقائق على روديمنت مع المترونوم، وعشر على الجروف الذي يتعلمه، وخمس إلى عشر على أغنية. وأسابيع المدرسة تُقلّص الجزء الأوسط لا الجلسة كلها، لأن الروديمنت والأغنية هما ما يحفظ العادة. وما لا ينفع هو تعويض ساعتين يوم السبت، فهو يكرر الأخطاء أسرع. وتسجيل ثلاثين ثانية على الهاتف في نهاية الأسبوع هو الفحص الصادق للتوقيت، وأسرع طريقة لسماع تقدم شهر."),
+("تعلّم أغنية بالأذن من التسجيل",
+ "ابدأ بالعد: اعرف أين يجلس النبض، ثم عد شكل الأغنية بصوت مسموع، مقدمة وكوبليه وكورس، والمازورة التي يتغير فيها كل جزء. دندن جزء الدرامز قبل لمس الطقم، لأن ما يمكن دندنته هو ما فُهم. والسماعات تساعد، وإبطاء التسجيل دون تغيير الطبقة يجعل الفيلز مسموعة. وتعلّم أغنية واحدة بهذه الطريقة يعلّم أكثر من خمس من فيديو، لأن الأذن هي التي تعمل لا العين. وهي أيضاً المهارة التي تتيح للمراهق أن ينضم لفرقة بعد ذلك."),
+]},
+'online-oud-lessons-for-teens':{'en':[
+("A fretless instrument, and what that asks of the ear",
+ "The oud has no frets, so a finger does not land on a marked place; it lands where the note is. That is why the ear develops quickly on this instrument: every note is checked by listening, first against an open string, then against a drone, then against the teacher's note. Small hand shifts matter more than reach, and a note played slightly high or low is heard immediately. Teenagers usually find the first weeks strange and then find fretted instruments strange afterwards, because the ear has taken over the job the frets were doing."),
+("One maqam at a time",
+ "A maqam is learned by ear before it is learned by name: the student sings the scale, then finds it on the instrument, then hears where its intervals differ from the major scale they already know. One maqam at a time is enough for weeks, with a short phrase practised inside it rather than a whole piece. The quarter tone is the part that needs patience, and it is easier to hear against a held drone than in isolation. When a second maqam arrives, the useful question is what changed between the two."),
+("Listening as practice",
+ "Half an hour of listening with attention counts as practice. Pick one oud recording, follow a single line rather than the whole texture, and notice where the player ornaments, which notes are held, and how long a phrase lasts before it breathes. Listening to the same recording three times in a week teaches more than three different recordings once, because the second and third pass hear what the first missed. The next lesson can start from a question about what was heard, and the answer usually becomes the week's exercise."),
+],'ar':[
+("آلة بلا فريتات، وماذا يطلب ذلك من الأذن",
+ "العود بلا فريتات، فالإصبع لا يهبط على مكان محدد بل على موضع النوتة. ولهذا تتطور الأذن سريعاً على هذه الآلة: كل نوتة تُفحص بالسمع، أولاً مقابل وتر مفتوح، ثم مقابل درون، ثم مقابل نوتة المدرّب. والانتقالات الصغيرة لليد أهم من المدى، والنوتة الأعلى أو الأوطأ قليلاً تُسمع فوراً. والمراهقون يجدون الأسابيع الأولى غريبة ثم يجدون الآلات ذات الفريتات غريبة بعدها، لأن الأذن تولّت العمل الذي كانت الفريتات تؤديه."),
+("مقام واحد في المرة",
+ "المقام يُتعلَّم بالأذن قبل أن يُتعلَّم بالاسم: الطالب يغني السلم، ثم يجده على الآلة، ثم يسمع أين تختلف مسافاته عن السلم الكبير الذي يعرفه. ومقام واحد يكفي أسابيع، بعبارة قصيرة تُتدرب داخله لا بقطعة كاملة. والربع تون هو الجزء الذي يحتاج صبراً، وسماعه أسهل مقابل درون ثابت لا منفرداً. وحين يأتي مقام ثانٍ فالسؤال المفيد هو ما الذي تغير بين الاثنين."),
+("الاستماع كتدريب",
+ "نصف ساعة استماع بانتباه تُحسب تدريباً. اختر تسجيل عود واحداً، وتابع خطاً واحداً لا النسيج كله، ولاحظ أين يزيّن العازف، وأي نوتة يمدها، وكم تعيش العبارة قبل أن تتنفس. وسماع التسجيل نفسه ثلاث مرات في الأسبوع يعلّم أكثر من ثلاثة تسجيلات مرة واحدة، لأن المرة الثانية والثالثة تسمعان ما فات الأولى. والدرس التالي يمكن أن يبدأ بسؤال عما سُمع، والجواب يصبح تمرين الأسبوع عادة."),
+]},
+}
+_pw154=_HW2.write
+class _Cap154:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write154(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw154(s,t)
+    cap=_Cap154(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw154(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s in _DEEP154:
+        _secs=_DEEP154[_s]["ar" if _a else "en"]
+        if _secs and _secs[0][0] not in out:
+            _parts="".join("<h2>%s</h2><p>%s</p>"%(_h,_p) for _h,_p in _secs)
+            _i=out.rfind('<p class="cta"')
+            if _i<0: _i=out.find("</main>")
+            out=out[:_i]+_parts+out[_i:]
+    return s.f.write(out)
+_HW2.write=_write154
