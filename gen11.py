@@ -82,6 +82,9 @@ def _write151(s,t):
 _HW2.write=_write151
 # Second sitemap index at an alternate path, for diagnosing Search Console "Couldn't fetch".
 try:
-    open("sitemap_index.xml","w",encoding="utf-8").write(open("sitemap-index.xml",encoding="utf-8").read())
+    _SB="https://mohavocalcoach.github.io"
+    _SX='<?xml version="1.0" encoding="UTF-8"?><sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><sitemap><loc>%s/sitemap-en.xml</loc></sitemap><sitemap><loc>%s/sitemap-ar.xml</loc></sitemap></sitemapindex>'%(_SB,_SB)
+    with open("sitemap_index.xml","w",encoding="utf-8") as _sf:
+        _sf.write(_SX)
 except Exception:
     pass
