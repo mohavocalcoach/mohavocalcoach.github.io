@@ -518,3 +518,24 @@ def _write157(s,t):
             out=out[:_i]+_parts+out[_i:]
     return s.f.write(out)
 _HW2.write=_write157
+
+# --- 2026-12-10: a plain, newline-formatted single sitemap at a new path, for the Search Console test.
+# Every existing sitemap shape (index, per-language urlsets, flat) is reported as "Couldn't fetch" while
+# Google's crawler fetches them fine, so this writes one more shape at a path Google has never seen,
+# with lastmod on every URL. It sits alongside the existing sitemaps; nothing else is changed.
+import atexit as _ae_all, re as _re_all
+def _write_sitemap_all():
+    try:
+        _x=open("sitemap.xml",encoding="utf-8").read()
+        _u=_re_all.findall(r"<loc>([^<]+)</loc>",_x)
+        _o=['<?xml version="1.0" encoding="UTF-8"?>','<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+        for _v in _u:
+            _o.append("  <url>")
+            _o.append("    <loc>%s</loc>"%_v)
+            _o.append("    <lastmod>2026-12-10</lastmod>")
+            _o.append("  </url>")
+        _o.append("</urlset>")
+        open("sitemap-all.xml","w",encoding="utf-8").write("\n".join(_o)+"\n")
+    except Exception:
+        pass
+_ae_all.register(_write_sitemap_all)
