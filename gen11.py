@@ -469,3 +469,52 @@ def _write156(s,t):
         out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
     return s.f.write(out)
 _HW2.write=_write156
+
+# --- Batch 157 (2026-12-10): exam prep depth edit, both languages ---
+# Coverage check flagged exam prep as the thin specialty: one page, 442 words English / 335 Arabic.
+# Three sections added on the two graded syllabuses, choosing the grade, and where marks are lost.
+# No affiliation or examiner claims; board requirements pointed at the current syllabus.
+_DEEP157={
+'music-exam-preparation':{'en':[
+("ABRSM and Trinity: the two graded syllabuses most students bring",
+ "Both are graded practical exams from grade 1 to grade 8, and both ask for pieces, technical work, sight-reading and aural questions in one sitting. The differences matter when choosing: ABRSM sets lists the pieces come from, while Trinity allows a wider choice of own pieces within its lists. Trinity's higher grades include a short discussion with the examiner about the music, which rewards a student who can talk about what they played. ABRSM asks for grade 5 theory before the practical grades 6 to 8; Trinity's practical grades carry no theory requirement of their own. Boards revise their syllabuses, so the current syllabus for the instrument and year is the document that decides, not last year's."),
+("Choosing the grade, and when to sit it",
+ "The right grade is the one a student could already play most of today, slowly. A grade sat two years too early costs a term of nothing but exam pieces; a grade sat too late wastes time the student could spend on harder music. Six to nine months is the usual run from starting the syllabus to sitting the exam for a student who practises regularly, and the decision is best taken after a mock run-through rather than at the start. Adults often want to skip grades, which is reasonable when the reading and aural skills are there, because a skipped grade leaves a real gap in scales and sight-reading that shows up two grades later."),
+("Where the marks are actually lost",
+ "Most marks sit in the pieces, and most of those are lost on three things: stopping, tempo that drifts when a passage gets hard, and ignoring the markings printed in the score. Scales lose marks for unevenness rather than for wrong notes, which is why slow practice with a metronome earns more than fast practice without one. Sight-reading loses marks the moment a student goes back to fix a note, so the habit to build is keeping going and counting through the mistake. Aural questions reward answering quickly and in the shape asked for, a clapped rhythm or a sung phrase, not a long explanation.")],
+'ar':[
+("ABRSM وترينيتي: أكثر منهجين يصل بهما الطلاب",
+ "كلاهما امتحان عملي متدرج من الصف الأول إلى الثامن، وكلاهما يطلب قطعاً وعملاً تقنياً وقراءة من النوتة وأسئلة سمع في جلسة واحدة. والفرق يهم عند الاختيار: ABRSM تحدد قوائم تُختار منها القطع، وترينيتي تتيح اختياراً أوسع من القطع الخاصة داخل قوائمها. وصفوف ترينيتي العليا تتضمن مناقشة قصيرة مع الممتحن حول الموسيقى، وهذا يكافئ طالباً يستطيع الكلام عما عزفه. وتطلب ABRSM نظرية الصف الخامس قبل الصفوف العملية من السادس إلى الثامن، أما صفوف ترينيتي العملية فلا تشترط نظرية خاصة بها. والهيئتان تعدّلان مناهجهما، فالمنهج الحالي للآلة والسنة هو المرجع لا منهج السنة الماضية."),
+("اختيار الصف وموعد التقديم",
+ "الصف المناسب هو الذي يستطيع الطالب أن يعزف معظمه اليوم وببطء. والصف الذي يُقدَّم قبل أوانه بعامين يكلف فصلاً كاملاً لا يُدرس فيه غير قطع الامتحان، والصف المتأخر يضيّع وقتاً كان يمكن إنفاقه على موسيقى أصعب. والمسار المعتاد من بدء المنهج إلى الجلوس للامتحان ستة إلى تسعة أشهر لطالب يتدرب بانتظام، والقرار يُتخذ بعد أداء تجريبي لا في البداية. والكبار يرغبون غالباً في تخطي صفوف، وهذا معقول حين تكون مهارات القراءة والسمع موجودة، لأن الصف المتخطى يترك فراغاً حقيقياً في السلالم والقراءة يظهر بعد صفين."),
+("أين تُفقد الدرجات فعلاً",
+ "معظم الدرجات في القطع، ومعظم ما يُفقد فيها ثلاثة أشياء: التوقف، وسرعة تنزلق حين تصعب الفقرة، وإهمال العلامات المكتوبة في النوتة. والسلالم تُفقد درجاتها لعدم الانتظام لا للنوتات الخاطئة، ولهذا يفيد التدريب البطيء مع المترونوم أكثر من السريع بدونه. والقراءة من النوتة تُفقد درجاتها لحظة عودة الطالب ليصحح نوتة، فالعادة المطلوبة هي الاستمرار والعد عبر الخطأ. وأسئلة السمع تكافئ الإجابة السريعة بالشكل المطلوب، إيقاعاً بالتصفيق أو عبارة بالغناء، لا الشرح الطويل.")]}}
+_pw157=_HW2.write
+class _Cap157:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write157(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw157(s,t)
+    cap=_Cap157(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw157(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s in _DEEP157:
+        _secs=_DEEP157[_s]["ar" if _a else "en"]
+        if _secs and _secs[0][0] not in out:
+            _parts="".join("<h2>%s</h2><p>%s</p>"%(_h,_p) for _h,_p in _secs)
+            _i=out.rfind('<p class="cta"')
+            if _i<0: _i=out.find("</main>")
+            out=out[:_i]+_parts+out[_i:]
+    return s.f.write(out)
+_HW2.write=_write157
