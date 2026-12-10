@@ -617,3 +617,81 @@ def _write158(s,t):
             out=out[:_i]+_parts+out[_i:]
     return s.f.write(out)
 _HW2.write=_write158
+
+# --- Batch 159 (2026-12-10): the next three thin voice pages, English and Arabic ---
+# Sales and phone calls gets the opening seconds, reading a script without sounding read, and what
+# to listen for in your own recording. Choir singers gets audition preparation, why blend is vowels
+# rather than volume, and surviving a long rehearsal. Ear training gets the first month, maqam
+# intervals by ear, and how to tell an ear problem from a technique problem.
+_DEEP159={
+'voice-coaching-for-sales-and-phone-calls':{'en':[
+("The first ten seconds of a call",
+ "The opening decides how the rest is heard. A greeting that starts high and falls away sounds like an apology, and one that starts at the bottom of the voice and stays there sounds flat. The usable shape is a greeting on a comfortable note with the second word slightly higher, then the first sentence finished without a rise. Most people also start too fast because the first sentence is the one they have said a thousand times; slowing only that sentence buys the listener time to settle. On a bad line, the first sentence also tells you how much clarity you need for the rest of the call."),
+("Reading a script without sounding like you are reading it",
+ "A script sounds read when the reader is looking at the words while speaking them. The fix is mechanical: read the sentence silently once, look away, say it from memory badly, then say it again with the paper in view. Mark the script before the call, not during it, with two things only, the word that carries the point and the place to breathe. Then cut it: a spoken sentence loses a third of its written length without losing meaning, and the sentences that survive are the ones the listener can hold."),
+("What to listen for in your own recording",
+ "Record one real call or a two-minute read, and listen for three things only. First, where the voice drops at the end of sentences and whether it drops before the point or after it. Second, how many words run together, which is where clarity is actually lost, not in the consonants people worry about. Third, the breath: whether you can hear the inhale, and whether sentences end because the thought ended or because the air ran out. Listening for more than three things at once is how people give up on recordings.")],
+'ar':[
+("العشر ثوانٍ الأولى من المكالمة",
+ "الافتتاح يحدد كيف يُسمع الباقي. تحية تبدأ عالية ثم تسقط تُسمع كاعتذار، وأخرى تبدأ من أسفل الصوت وتبقى هناك تُسمع مسطحة. والشكل المفيد تحية على نوتة مريحة والكلمة الثانية أعلى قليلاً، ثم إتمام الجملة الأولى بلا صعود. ومعظم الناس يبدأون أسرع مما ينبغي لأن الجملة الأولى هي التي قالوها ألف مرة؛ وإبطاء هذه الجملة وحدها يمنح المستمع وقتاً ليستقر. وعلى خط سيئ، تخبرك الجملة الأولى أيضاً كم من الوضوح تحتاج لبقية المكالمة."),
+("قراءة نص مكتوب بلا أن تبدو قارئاً",
+ "النص يُسمع مقروءاً حين ينظر القارئ إلى الكلمات وهو ينطقها. والحل ميكانيكي: اقرأ الجملة صامتاً مرة، ثم انظر بعيداً وقلها من الذاكرة ولو بأخطاء، ثم قلْها مرة أخرى والورقة أمامك. وعلّم على النص قبل المكالمة لا خلالها، بشيئين فقط: الكلمة التي تحمل الفكرة، وموضع التنفس. ثم اختصر: الجملة المنطوقة تفقد ثلث طولها المكتوب بلا أن تفقد المعنى، والجمل التي تبقى هي التي يستطيع المستمع الإمساك بها."),
+("ما تستمع إليه في تسجيلك",
+ "سجّل مكالمة حقيقية أو دقيقتين من قراءة، واستمع إلى ثلاثة أشياء فقط. أولاً: أين ينخفض الصوت في نهاية الجمل، وهل ينخفض قبل الفكرة أم بعدها. ثانياً: كم كلمة تتداخل، فهناك يُفقد الوضوح فعلاً لا في الحروف التي يقلق منها الناس. ثالثاً: النفس: هل تسمع الشهيق، وهل تنتهي الجمل لأن الفكرة انتهت أم لأن الهواء نفد. والاستماع إلى أكثر من ثلاثة أشياء في وقت واحد هو ما يجعل الناس يتوقفون عن التسجيل.")]},
+'vocal-coach-for-choir-singers':{'en':[
+("Preparing for a choir audition",
+ "Most choir auditions test four things in ten minutes: your range, whether you can hold a note against a changing chord, whether you can read a short line, and how you sound next to one other voice. Prepare in that order. Range is not about the extremes, so practise a comfortable octave and a half rather than the top note you can reach on a good day. For the chord test, sing a held note against a piano playing a moving progression, which is the same skill as holding your part. The reading test is usually easier than feared: slow and correct beats fast and wrong, and stopping to fix a note is what loses the mark."),
+("Blend is vowels, not volume",
+ "A section sounds like one voice when its vowels match, not when its loudest singers get quieter. Two singers on the same note with the same vowel but different brightness will still sound like two people, which is why the work is on the shape of the vowel and where it sits in the mouth. The counter-intuitive part: the singer with the most beautiful individual tone can be the one breaking the blend, and asking them to dull their sound slightly often fixes the section. Consonants are the opposite: they should stay crisp and together, which is a timing job, not a tone job."),
+("Surviving a long rehearsal and singing the concert",
+ "A two-hour rehearsal at full voice uses up the thing the concert needs. The professional habit is to mark in rehearsal: sing the notes, the rhythm and the words at half voice, and save the full sound for the run-through and the concert. Between pieces, stop talking, because talking over an orchestra or a room of people is what leaves the voice tired by the interval. Water before, not during, and something to eat before a long evening; a voice that runs out at the end of a concert is usually a singer who has not eaten since lunch.")],
+'ar':[
+("الاستعداد لاختبار الكورال",
+ "معظم اختبارات الكورال تختبر أربعة أشياء في عشر دقائق: مساحتك الصوتية، وهل تستطيع تثبيت نوتة مقابل كورد متغير، وهل تستطيع قراءة سطر قصير، وكيف تبدو بجانب صوت آخر. استعد بهذا الترتيب. والمساحة ليست الأطراف، فتدرب على أوكتاف ونصف مريح بدل النوتة العالية التي تصلها في يوم جيد. ولاختبار الكورد، غنِّ نوتة ممتدة مقابل بيانو يعزف تتابعاً متحركاً، وهي المهارة نفسها في الثبات على خطك. واختبار القراءة أسهل عادة مما يُتخوَّف: البطيء الصحيح أفضل من السريع الخاطئ، والتوقف لتصحيح نوتة هو ما يُفقد الدرجة."),
+("الاندماج في الحروف المتحركة لا في الصوت العالي",
+ "القسم يبدو صوتاً واحداً حين تتطابق حروف علته، لا حين يخفض أعلى من فيه صوت. مغنيان على النوتة نفسها وبالحركة نفسها لكن بنبرة مختلفة سيبقيان صوتين، ولهذا يكون العمل على شكل الحركة وموضعها في الفم. والمفارغ: صاحب أجمل نبرة فردية قد يكون هو من يكسر الاندماج، وطلب تخفيت صوته قليلاً يصلح القسم غالباً. والحروف الساكنة عكس ذلك: تبقى واضحة ومتزامنة، وهذه مهمة توقيت لا مهمة نبرة."),
+("الصمود في تدريب طويل وغناء الحفل",
+ "تدريب ساعتين بالصوت الكامل يستهلك ما يحتاجه الحفل. والعادة المحترفة هي التخفيت في التدريب: غنِّ النوتات والإيقاع والكلمات بنصف الصوت، واحفظ الصوت الكامل للتجربة الكاملة والحفل. وبين القطع، توقف عن الكلام، لأن الكلام فوق أوركسترا أو غرفة مليئة هو ما يترك الصوت متعباً عند الاستراحة. والماء قبل لا خلال، وشيء يؤكل قبل أمسية طويلة؛ وصوت ينفد في نهاية حفل هو عادةً مغنٍّ لم يأكل منذ الغداء.")]},
+'online-ear-training-lessons':{'en':[
+("The first month of ear training",
+ "Five to ten minutes daily, in a fixed order. Week one, matching: play or sing a note, find it with the voice, and hold it while a second note is played. Week two, intervals: four of them only, each attached to a tune the student already knows, and identified by singing back rather than by naming. Week three, chord quality: major and minor, then the same chord in inversions, which is where most singers discover they were hearing the bass note rather than the chord. Week four, one short progression of three chords, sung back on a single syllable. Nothing is written down in the first month."),
+("Intervals in maqam, and why they are not the western ones",
+ "A maqam is not a western scale with one note bent. The intervals themselves differ: the half-flat sits between two western notes, and the same written interval can be a different size depending on where it falls in the scale. Training the ear for it means working against a drone and learning each maqam's characteristic phrases rather than its notes in isolation, because the phrase is what the ear recognises. Singers who have only trained on western intervals usually hear the quarter tone as out of tune for the first weeks; the ear adjusts, but only through hearing it in context, not through exercises alone."),
+("When the problem is not the ear",
+ "Not everyone who sings out of tune has a bad ear. A singer whose pitch drifts upward through a phrase is usually running out of support, and one who goes flat on the last note of a line is usually letting the breath go early. The test is simple: can the student hear that the note was wrong on the recording? If yes, the ear is working and the fix is technique. If they genuinely cannot hear it, the ear training comes first. Distinguishing the two saves months of the wrong work, which is the most common reason students say ear training did not help them.")],
+'ar':[
+("الشهر الأول من تدريب الأذن",
+ "من خمس إلى عشر دقائق يومياً، بترتيب ثابت. الأسبوع الأول، المطابقة: اعزف أو غنِّ نوتة، وجدها بالصوت، وأمسكها بينما تُعزف نوتة ثانية. الأسبوع الثاني، المسافات: أربع فقط، كل واحدة مرتبطة بلحن يعرفه الطالب، وتُعرَّف بالغناء الراجع لا بالتسمية. الأسبوع الثالث، نوع الكورد: الكبير والصغير، ثم الكورد نفسه في انقلابات، وهنا يكتشف معظم المغنين أنهم كانوا يسمعون نوتة الباس لا الكورد. الأسبوع الرابع، تتابع قصير من ثلاثة كوردات، يُغنى راجعاً على مقطع واحد. ولا شيء يُكتب في الشهر الأول."),
+("المسافات في المقام، ولماذا ليست الغربية",
+ "المقام ليس سلماً غربياً مع نوتة محنية. المسافات نفسها تختلف: نصف التخفيض يقع بين نوتتين غربيتين، والمسافة المكتوبة نفسها قد تكون بحجم مختلف حسب موقعها في السلم. وتدريب الأذن عليه يكون على نغمة مستمرة، وبتعلّم الجمل المميزة لكل مقام لا نوتاته منفردة، لأن الجملة هي ما تعرفه الأذن. ومن تدرّب على المسافات الغربية فقط يسمع ربع الصوت نشازاً في الأسابيع الأولى؛ والأذن تتعدل، لكن بسماعه في السياق لا بالتمارين وحدها."),
+("حين لا تكون المشكلة في الأذن",
+ "ليس كل من يغني نشازاً أذنه سيئة. من تنزلق نغمته صعوداً في الجملة ينفد دعمه عادة، ومن ينخفض صوته في النوتة الأخيرة يترك النفس مبكراً عادة. والاختبار بسيط: هل يسمع الطالب أن النوتة كانت خاطئة في التسجيل؟ إن كان نعم، فالأذن تعمل والعلاج تقني. وإن لم يسمعها فعلاً، فتدريب الأذن يأتي أولاً. والتمييز بين الحالتين يوفر شهوراً من العمل الخاطئ، وهو أكثر سبب يقول فيه الطلاب إن تدريب الأذن لم ينفعهم.")]}}
+_pw159=_HW2.write
+class _Cap159:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write159(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw159(s,t)
+    cap=_Cap159(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw159(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s in _DEEP159:
+        _secs=_DEEP159[_s]["ar" if _a else "en"]
+        if _secs and _secs[0][0] not in out:
+            _parts="".join("<h2>%s</h2><p>%s</p>"%(_h,_p) for _h,_p in _secs)
+            _i=out.rfind('<p class="cta"')
+            if _i<0: _i=out.find("</main>")
+            out=out[:_i]+_parts+out[_i:]
+    return s.f.write(out)
+_HW2.write=_write159
