@@ -769,3 +769,76 @@ def _write160(s,t):
             out=out[:_i]+_parts+out[_i:]
     return s.f.write(out)
 _HW2.write=_write160
+
+_DEEP161={
+'online-music-theory-lessons':{'en':[
+("What a theory lesson over video actually looks like",
+ "A theory lesson is not a lecture at a whiteboard. Most of the hour goes on things you play, sing or clap, and the notation comes after the sound has been found. Over video that works better than people expect: the student shares the exercise on screen, plays a phrase and answers by ear when the teacher plays an interval or a chord, and the camera turns to the hands for a moment when the question is about voicing on a keyboard or a shape on the guitar neck. What does not work well online is writing four-part harmony together in real time, which is slow at the best of times, so that kind of work is set between lessons and marked from a photograph of the page."),
+("Theory for a singer who does not read music",
+ "A singer can study theory for years without reading a note, and is better off starting that way. The useful beginning is scale degrees by sound: hearing that the fourth wants to move, that the seventh pulls home, and that the third is what decides whether a phrase is major or minor. Then come key and transposition, which answer the question singers ask most often, why a song sits too high in its original key, and then the chord change, so the ear knows when the harmony moves under a note being held. Reading notation is added when it earns its place, usually because a choir part or an exam needs it, and it is quicker to learn once the sound is already there."),
+("What theory papers actually test",
+ "Most theory papers ask for a small number of things in a fixed order: intervals and their quality, keys and signatures including the minor forms, cadences, rhythm in simple and compound time, transposition, and the shape of a short melody. The marks are usually lost on detail rather than on understanding - a rhythm written without its beat grouping, a key signature left off the answer line, an interval written in the wrong octave. Working through past papers against a clock and marking them honestly is worth more than reading another chapter, and the same holds for a school or university entrance paper, which usually wants the same skills with less warning about which one.")],
+'ar':[
+("كيف يجري درس النظريات أونلاين فعلاً",
+ "درس النظريات ليس محاضرة على سبورة. معظم الوقت يذهب إلى ما تعزفه أو تغنيه أو تصفقه، والنوتة تأتي بعد أن يُوجد الصوت. وعبر الفيديو ينجح هذا أكثر مما يتوقع الناس: يشارك الطالب التمرين على الشاشة، ويعزف جملة ويجيب بالسمع حين يعزف المدرّب مسافة أو كورداً، وتنتقل الكاميرا إلى اليدين لحظةً حين يكون السؤال عن توزيع الأصوات على الكيبورد أو عن شكل على رقبة الجيتار. وما لا ينجح أونلاين هو كتابة الانسجام الرباعي معاً في الوقت نفسه، وهو بطيء أصلاً، فيُكلَّف هذا النوع بين الدروس ويُصحَّح من صورة للصفحة."),
+("النظريات لمغنٍ لا يقرأ النوتة",
+ "يستطيع المغني أن يدرس النظريات سنوات بلا أن يقرأ نوتة، والأفضل أن يبدأ هكذا. البداية المفيدة هي درجات السلم بالسمع: أن تسمع أن الرابعة تريد أن تتحرك، وأن السابعة تشد إلى القرار، وأن الثالثة هي التي تحدد هل الجملة كبرى أم صغرى. ثم يأتي المقام والنقل، ويجيبان عن السؤال الذي يسأله المغني أكثر من غيره: لماذا الأغنية عالية في مقامها الأصلي. ثم تغيّر الكورد، حتى تعرف الأذن متى يتحرك الانسجام تحت نغمة ممتدة. وتُضاف قراءة النوتة حين تستحق مكانها، غالباً لأن جزء كورال أو امتحاناً يحتاجها، وتكون أسرع تعلماً بعد أن يكون الصوت موجوداً."),
+("ماذا تختبر أوراق النظريات فعلاً",
+ "معظم أوراق النظريات تطلب أشياء قليلة بترتيب ثابت: المسافات ونوعها، والمقامات وعلاماتها بما فيها الصور الصغرى، والكندنسات، والإيقاع في الميزان البسيط والمركب، والنقل، وشكل لحن قصير. والدرجات تُفقد عادةً في التفاصيل لا في الفهم: إيقاع مكتوب بلا تجميع لضرباته، أو علامة مقام منسيّة على سطر الإجابة، أو مسافة مكتوبة في الأوكتاف الخطأ. وحلّ أوراق امتحانات سابقة بوقت وتصحيحها بصراحة أنفع من قراءة فصل آخر، وكذلك الشأن في ورقة قبول مدرسة أو جامعة، تطلب المهارات نفسها غالباً بتحذير أقل عن أيها سيأتي.")]},
+'online-oud-lessons':{'en':[
+("How an oud lesson actually runs over video",
+ "Three things make an online oud lesson work: sound, a reference pitch, and not trying to play at the same time. The microphone sits close to the soundboard, the room has soft furnishings in it rather than tile, and headphones stop the teacher's voice being picked up a second time. Tuning is done to a reference pitch the teacher plays, slowly, on the student's own pegs, because a tuner app hides the skill being trained. Playing together over video is impossible without a delay that ruins the time, so the lesson alternates instead: the teacher plays a phrase, the student answers it, and both stop to listen. Homework comes back as a short recording, which shows more about the risha than a description can."),
+("What gets fixed first in a player who already plays",
+ "Players who arrive with a few years behind them usually have the same three things to fix. The first is the risha: too much of it, gripped too tightly, striking too far from the bridge, which gives a thin and uneven sound however well the notes are chosen. The second is the left hand pressing into the neck of a fretless instrument as if it had frets, which pulls every note sharp and tires the hand inside a phrase. The third is the oud sliding off the leg, which players solve by clamping it with the right forearm and then wonder why the right hand will not relax. All three show up on a camera and are fixed in weeks rather than years once the student can see them."),
+("Working on a taqsim",
+ "A taqsim is not a scale played up and down; it is a short piece with a beginning, a path and a return. The lesson starts with where the phrase settles, the home note of the maqam, and how long to stay near it before moving. Then the sayr, the path through the maqam's notes, which is what separates a player who knows the scale from one who can build a phrase. Then the return: the qafla that tells a listener the taqsim has ended rather than stopped. Modulating to another maqam is the last thing added, because a player who modulates early loses the first maqam before it has been established. Students record the taqsim at the end of the lesson and listen back, and that is where most of the improvement happens.")],
+'ar':[
+("كيف يجري درس العود أونلاين فعلاً",
+ "ثلاثة أشياء تجعل درس العود أونلاين ناجحاً: الصوت، ونغمة مرجعية، وألا تحاول العزف في الوقت نفسه. الميكروفون قريب من صندوق الصوت، والغرفة فيها أثاث طري لا بلاط، والسماعات تمنع التقاط صوت المدرّب مرة ثانية. والضبط يكون على نغمة مرجعية يعزفها المدرّب، ببطء، بمفاتيح الطالب نفسه، لأن تطبيق الضابط يخفي المهارة التي تُدرَّب. والعزف معاً عبر الفيديو مستحيل بسبب تأخير يفسد التوقيت، فيتبادل الدرس الأدوار: يعزف المدرّب جملة، ويجيب الطالب، ويتوقف الاثنان ليسمعا. والواجب يعود تسجيلاً قصيراً، وهو يكشف عن الريشة أكثر مما يصفه الكلام."),
+("ما يُصلَح أولاً عند من يعزف بالفعل",
+ "من يأتون بعد سنوات من العزف لديهم عادةً الأشياء الثلاثة نفسها تحتاج إصلاحاً. الأول الريشة: منها أكثر من اللازم، ومقبوضة بإحكام، وتضرب بعيداً عن الفرس، فيخرج صوت رقيق غير مستقر مهما كانت النغمات مختارة جيداً. والثاني اليد اليسرى التي تكبس في رقبة آلة بلا دساتير كأن بها دساتير، فترفع كل نغمة وتتعب اليد داخل الجملة. والثالث العود المنزلق عن الفخذ، ويحله العازف بتثبيته بساعده اليمنى ثم يتساءل لماذا لا ترتاح يده اليمنى. والثلاثة كلها تظهر على الكاميرا وتُصلَح في أسابيع لا سنوات حين يراها الطالب."),
+("العمل على تقاسيم",
+ "التقسيم ليس سلماً يُعزف صعوداً وهبوطاً؛ هو قطعة قصيرة لها بداية ومسار وعودة. يبدأ الدرس من أين تستقر الجملة، أي قرار المقام، وكم يبقى قريباً منه قبل أن يتحرك. ثم السير، أي المسار في نغمات المقام، وهو ما يفرق بين عازف يعرف السلم وعازف يبني جملة. ثم العودة: القفلة التي تقول للمستمع إن التقسيم انتهى لا أنه توقف. والانتقال إلى مقام آخر هو آخر ما يُضاف، لأن من ينتقل مبكراً يفقد المقام الأول قبل أن يستقر. ويسجل الطلاب التقسيم في نهاية الدرس ويسمعونه، وهنا يحدث معظم التحسن.")]},
+'kids-oud-lessons':{'en':[
+("What age to start, and what a child needs first",
+ "Most children do better starting the oud at seven or eight than earlier, because the instrument asks for a stretch across the neck and a right hand that can hold a plectrum at an angle. A smaller instrument helps: a Turkish oud is shorter and lighter than an Arabic one and suits a child's arm better, and lighter strings make the left hand's job easier. Before seven the work that pays off is not the oud at all but rhythm and singing by ear - clapping a steady pulse, singing back a short phrase, hearing when something changes. A child who reaches the oud with those two habits learns the instrument far faster than one who starts early without them."),
+("Setting up a child's oud lesson at home",
+ "An online oud lesson for a child needs ten minutes of preparation from an adult, and then the adult should leave the room. The camera goes at the child's shoulder, looking down the neck and across to the right hand, on a stand rather than held. The oud is tuned before the lesson begins, because tuning is the one thing a young beginner cannot do alone and it eats lesson time. Practice is five minutes on most days rather than twenty once a week, and it goes better if the child plays the same short thing daily until it is easy instead of a new piece each time. What does not help is an adult correcting between lessons: the child then plays for the correction and stops listening to the sound."),
+("Choosing a first oud for a child",
+ "The instrument matters more for a child than for an adult, because small hands cannot work around an oud that is badly set up. The action, the height of the strings over the fingerboard, should be low enough that a child can press a string without squeezing, and a high action is the most common reason a child stops in the first month. The pegs have to hold: an oud that drops out of tune every ten minutes teaches a child that the instrument is broken. An inexpensive oud is fine if it is set up properly, and a luthier can lower the action and fit lighter strings. A case matters too, since a child's oud usually travels to lessons.")],
+'ar':[
+("أي عمر للبداية، وما يحتاجه الطفل أولاً",
+ "معظم الأطفال يبدأون العود أفضل في السابعة أو الثامنة من قبل ذلك، لأن الآلة تطلب امتداداً على الرقبة ويداً يمنى تحفظ الريشة بزاوية. والآلة الأصغر تساعد: العود التركي أقصر وأخف من العربي ويناسب ذراع الطفل أكثر، والأوتار الأخف تجعل عمل اليد اليسرى أسهل. وقبل السابعة، العمل المفيد ليس العود أصلاً بل الإيقاع والغناء بالسمع: تصفيق على نبض ثابت، وإعادة جملة قصيرة بالسمع، وسماع متى يتغير شيء. والطفل الذي يصل إلى العود بهاتين العادتين يتعلم الآلة أسرع بكثير ممن يبدأ مبكراً بدونهما."),
+("تجهيز درس عود لطفل في البيت",
+ "درس العود أونلاين للطفل يحتاج عشر دقائق تحضير من شخص بالغ، ثم عليه أن يخرج من الغرفة. الكاميرا عند كتف الطفل تنظر إلى الرقبة وإلى اليد اليمنى، على حامل لا محمولة باليد. ويُضبط العود قبل بدء الدرس، لأن الضبط الشيء الوحيد الذي لا يستطيعه مبتدئ صغير وحده ويأكل من وقت الدرس. والتدريب خمس دقائق معظم الأيام لا عشرون مرة في الأسبوع، وينجح أكثر إذا عزف الطفل الشيء القصير نفسه كل يوم حتى يصير سهلاً، بدل مقطوعة جديدة كل مرة. وما لا يفيد هو تصحيح شخص بالغ بين الدروس: يصير الطفل يعزف من أجل التصحيح ويتوقف عن سماع الصوت."),
+("اختيار عود أول لطفل",
+ "الآلة تهم الطفل أكثر من الكبار، لأن الأيدي الصغيرة لا تستطيع التعويض عن عود سيئ الضبط. والمسافة بين الأوتار ولوحة الأصابع يجب أن تكون منخفضة بما يكفي ليكبس الطفل الوتر بلا عصر، والمسافة العالية هي السبب الأكثر شيوعاً لتوقف طفل في الشهر الأول. والمفاتيح يجب أن تثبت: عود يخرج من الضبط كل عشر دقائق يعلّم الطفل أن آلته معطوبة. والعود غير المكلف لا بأس به إذا ضُبط جيداً، ويستطيع صانع عود إنزال المسافة وتركيب أوتار أخف. والجراب مهم أيضاً، لأن عود الطفل ينتقل عادةً إلى الدروس.")]}}
+_pw161=_write160
+class _Cap161:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write161(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw161(s,t)
+    cap=_Cap161(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw161(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s in _DEEP161:
+        _secs=_DEEP161[_s]["ar" if _a else "en"]
+        if _secs and _secs[0][0] not in out:
+            _parts="".join("<h2>%s</h2><p>%s</p>"%(_h,_p) for _h,_p in _secs)
+            _i=out.rfind('<p class="cta"')
+            if _i<0: _i=out.find("</main>")
+            out=out[:_i]+_parts+out[_i:]
+    return s.f.write(out)
+_HW2.write=_write161
