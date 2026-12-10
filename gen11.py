@@ -419,3 +419,53 @@ def _write155(s,t):
             out=out[:_i]+_parts+out[_i:]
     return s.f.write(out)
 _HW2.write=_write155
+
+# --- Batch 156 (2026-12-10): new specialty page, solfege, in both languages ---
+# Coverage gap found on the Dec 10 check: every other specialty has dedicated pages, solfege had none
+# (it was only mentioned inside the sight-singing page). New page, price-free, approved wording, no
+# names, no venue names. Added to SERVICES so it appears in the site's service list and gets the
+# Service schema like the other lesson pages.
+P["solfege"]=(
+ "Solfege Lessons: Reading Music by Do Re Mi",
+ "دروس السولفيج: قراءة النوتة بالدو ري مي",
+ "Solfege lessons: do, re, mi as a working skill",
+ "دروس السولفيج: الدو ري مي كمهارة عملية",
+ "Solfege lessons online and in Cairo by arrangement: movable do, rhythm syllables, sight-singing and aural work, in Arabic or English.",
+ "دروس سولفيج أونلاين وحضورياً في القاهرة بالترتيب: الدو المتحرك، ومقاطع الإيقاع، والغناء من النوتة، وتدريب السمع، بالعربية أو الإنجليزية.",
+ ["Solfege is the do, re, mi system for naming notes, and its purpose is practical: it gives the voice something to hold on to when reading music. Singers who use it can look at a line of notes and sing it, because each note carries a syllable rather than a letter and an interval to calculate.",
+  "There are two systems. Movable do treats the tonic of the key as do, so the same syllable pattern works in every key. Fixed do keeps do on C whatever the key is. Movable do usually suits singers better, because the syllable carries the note's function in the scale; fixed do suits players who read by absolute pitch. The choice matters less than staying with one long enough to become fluent.",
+  "Rhythm comes before pitch. Short lines are clapped with rhythm syllables first, so the counting is not competing with the note names. Once the rhythm is steady, the same line is sung slowly on the syllables, in a comfortable key, without accompaniment where possible.",
+  "Practice is short and daily: five to ten minutes on a new line rather than repeating one line until it is memorised, because the aim is reading rather than remembering. A piano, an oud or a tuning app checks the result afterwards, never before.",
+  "Where it pays off: choir singers who have to learn a part quickly, anyone preparing the aural questions of a graded exam, singers who want to move a song into a key that suits them, and instrumentalists who want to hear a phrase before playing it. It also makes learning by ear faster, because the ear starts naming what it hears.",
+  "Lessons are one-to-one, online, or in person in Cairo by arrangement, in Arabic or English. Bring a piece you are working on, and the reading starts from the music you already have rather than from an exercise book.",
+  "Moha has 10 years of teaching experience. Lessons are in Arabic or English. Ask for availability and the current rate when you book."],
+ ["السولفيج هو نظام الدو ري مي لتسمية النوتات، والغرض منه عملي: أن يجد الصوت ما يتعلق به عند قراءة النوتة. من يستخدمه يستطيع أن ينظر إلى سطر نوتة ويغنيه، لأن لكل نوتة مقطعاً صوتياً بدل حرف ومسافة يحسبها.",
+  "والنظامان معروفان. الدو المتحرك يجعل أساس المقام هو الدو، فيعمل النمط نفسه في كل مقام؛ والدو الثابت يبقي الدو على نوتة دو مهما كان المقام. والدو المتحرك أنسب للمغنين عادة، لأن المقطع يحمل وظيفة النوتة في السلم؛ والدو الثابت يناسب من يقرأ بالطبقة المطلقة. والاختيار أقل أهمية من الثبات على واحد مدة تكفي للطلاقة.",
+  "الإيقاع قبل الطبقة. تُصفَّق السطور القصيرة بمقاطع الإيقاع أولاً، حتى لا ينافس العد أسماء النوتات. وحين يستقر الإيقاع يُغنّى السطر نفسه ببطء على المقاطع، في مقام مريح، ودون مصاحبة إن أمكن.",
+  "والتدريب قصير ويومي: من خمس إلى عشر دقائق على سطر جديد لا تكرار سطر واحد حتى يُحفظ، لأن الهدف القراءة لا التذكر. والبيانو أو العود أو تطبيق ضبط يفحص النتيجة بعد الغناء لا قبله.",
+  "وأين يفيد: مغنو الكورال الذين عليهم تعلّم خط سريعاً، ومن يحضّر أسئلة السمع لامتحان، ومن يريد نقل أغنية إلى مقام يناسب صوته، وعازف يريد سماع العبارة قبل عزفها. وهو أيضاً يسرّع التعلّم بالأذن، لأن الأذن تبدأ بتسمية ما تسمعه.",
+  "الدروس فردية، أونلاين أو حضورياً في القاهرة بالترتيب، بالعربية أو الإنجليزية. أحضر قطعة تعمل عليها، فتبدأ القراءة من الموسيقى التي بين يديك لا من كتاب تمارين.",
+  "لدى محمد ناصر 10 سنوات من خبرة التدريس. الدروس بالعربية أو الإنجليزية. اسأل عن المواعيد المتاحة وعن السعر الحالي عند الحجز."])
+_pw156=_HW2.write
+class _Cap156:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write156(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw156(s,t)
+    cap=_Cap156(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw156(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _p=str(getattr(s,"_p","")).replace("\\","/")
+    _is_sol = _p.endswith("/solfege/index.html") or _p.endswith("solfege/index.html")
+    if _is_sol:
+        out=out.replace("From $20 per hour internationally, 600 EGP per hour in Egypt and 50 AED or SAR per hour in the Gulf.","Ask for the current rate when you book.")
+        out=out.replace("من 20 دولاراً للساعة دولياً، و600 جنيه للساعة في مصر، و50 درهماً أو ريالاً للساعة في الخليج.","اسأل عن السعر الحالي عند الحجز.")
+    return s.f.write(out)
+_HW2.write=_write156
