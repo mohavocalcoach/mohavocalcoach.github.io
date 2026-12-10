@@ -539,3 +539,81 @@ def _write_sitemap_all():
     except Exception:
         pass
 _ae_all.register(_write_sitemap_all)
+
+# --- Batch 158 (2026-12-10): the three thinnest voice pages, English and Arabic ---
+# Each gets what its reader is actually missing: the Arabic page the order of the maqamat and how
+# quarter tones are practised without an instrument, the adults page the first month and the range
+# they have now, the classical page where a beginner starts with repertoire and what the passaggio
+# is. No names, no venue or academy names, opera work still past tense.
+_DEEP158={
+'arabic-vocal-coach':{'en':[
+("Which maqamat to start with, and in what order",
+ "Bayati first, then Rast, then Hijaz, then Nahawand. Bayati sits closest to how most people already sing in Arabic and its second note is the one that teaches the ear to hear a half-flat; Rast is the parent scale and the one that shows whether the quarter tone is landing in tune; Hijaz is the easiest to recognise and the hardest to keep in tune, because its augmented second invites sliding; Nahawand is the nearest thing to a minor scale and the bridge to western repertoire. Two or three weeks per maqam at the start is normal, and a student keeps the old ones running while adding a new one, five minutes each."),
+("How quarter tones are practised at home",
+ "A drone, not a keyboard. Most keyboards cannot produce the half-flats at all, so the student sings against a sustained tonic, from a tanpura-style drone app, an oud, or a piano note held on the tonic while the voice moves above it. The test is not whether the note sounds exotic but whether it sits still: sing the note, hold it, then move to the note above and back, and listen for the moment it stops wobbling. Recording ten seconds and listening back finds inaccuracies the ear forgives in the moment. Quarter tones also need less air than students give them: pushed, they go sharp and the phrase loses its shape."),
+("Choosing repertoire that teaches the maqam",
+ "A song is worth learning when it stays inside one maqam long enough for the ear to settle, and when the melody states the scale rather than hiding it under ornament. Old tarab songs are usually better teachers than modern pop for this reason, because the melodic line carries the maqam openly; modern songs often sit in a mode for a line and then move. Dialect matters as much as the mode: Egyptian, Levantine and Gulf pronunciation change the vowels, and a vowel sung in the wrong dialect pulls the tone with it. Students bring two songs, one they love and one that teaches, and the lesson uses both.")],
+'ar':[
+("بأي مقامات تبدأ، وبأي ترتيب",
+ "البياتي أولاً، ثم الراست، ثم الحجاز، ثم النهاوند. البياتي أقرب إلى ما يغنيه الناس بالعربية أصلاً، ونغمته الثانية هي التي تعلّم الأذن سماع نصف التخفيض؛ والراست هو السلم الأم والذي يُظهر هل تستقر نغمة ربع الصوت في مكانها؛ والحجاز أسهل ما يُعرف وأصعب ما يُضبط، لأن بُعده الزائد يغري بالانزلاق؛ والنهاوند أقرب شيء إلى السلم الصغير وهو الجسر إلى الريبرتوار الغربي. أسبوعان إلى ثلاثة لكل مقام في البداية أمر طبيعي، ويُبقي الطالب القديم يعمل بينما يضيف الجديد، خمس دقائق لكل واحد."),
+("كيف تُتدرّب أرباع الصوت في البيت",
+ "بنغمة مستمرة، لا بلوحة مفاتيح. معظم اللوحات لا تصدر أنصاف التخفيض أصلاً، فيغني الطالب على قرار ممتد، من تطبيق نغمة مستمرة أو عود، أو نوتة بيانو تُمسك على القرار والصوت يتحرك فوقها. والاختبار ليس أن تبدو النغمة غريبة، بل أن تستقر: غنِّ النوتة وأمسكها، ثم انتقل إلى ما فوقها وارجع، واستمع للحظة التي يتوقف فيها الاهتزاز. وتسجيل عشر ثوانٍ والاستماع إليه يكشف ما تسامحه الأذن في اللحظة. وأرباع الصوت تحتاج نفساً أقل مما يعطيها الطلاب: مدفوعة، ترتفع وتفقد الجملة شكلها."),
+("اختيار ريبرتوار يعلّم المقام",
+ "الأغنية تستحق التعلم حين تبقى داخل مقام واحد مدة تكفي ليستقر السمع، وحين تُظهر العبارة اللحنية السلم بدل أن تخفيه تحت الزخرفة. الأغنيات الطربية القديمة عادةً أفضل معلمة من البوب الحديث لهذا السبب، لأن الخط اللحني يحمل المقام ظاهراً؛ أما الحديثة فتقف على مقام سطراً ثم تنتقل. واللهجة لا تقل أهمية عن المقام: النطق المصري والشامي والخليجي تغيّر الحركات، والحركة المغناة بلهجة خاطئة تسحب النبرة معها. يحضر الطالب أغنيتين، واحدة يحبها وواحدة تعلّم، ويُستخدم الاثنتان في الدرس.")]},
+'vocal-coach-for-adults':{'en':[
+("The first month, week by week",
+ "Week one is listening, not fixing: a comfortable note in the middle of the voice, a short scale up and down, and one phrase of a song the student chose, sung slowly enough to hear what the voice does. Week two adds breathing that is used rather than practised, meaning the same phrase sung on two different breath plans so the student feels which one survives. Week three starts the first song properly, one verse, with the hard bar isolated and slowed. Week four puts the verse back together and records it. Nobody is asked to sing high or loud in the first month, and the recording at the end is the first honest measure of progress."),
+("Your range now, not the range you had at twenty",
+ "Adult voices settle and change: the top thins a little after thirty-five for many singers, the speaking voice drops, and the comfortable middle moves. That is normal and it is workable, but it means a song learned at twenty may need transposing now, and a teacher who does not transpose is not helping. The useful test is not the highest note a student can reach once, but the note they can sing quietly, in tune, at the end of an hour. Lessons build around that note rather than around the range the student remembers."),
+("Practising in a full house",
+ "Ten minutes in a car, or in a room with a towel under the door and the window shut, is enough when it is the same ten minutes most days. Singing quietly to practise is fine as long as it is supported: the trap is practising at a whisper that uses no air, which teaches the wrong coordination and tires the throat. A useful compromise is to practise the hard bars at half volume and sing the whole song only once, at the end, at a normal level. Neighbours and family are a real constraint, not an excuse, and the plan should be built around them from the first week.")],
+'ar':[
+("الشهر الأول، أسبوعاً بأسبوع",
+ "الأسبوع الأول استماع لا تصحيح: نوتة مريحة في وسط الصوت، وسلم قصير صعوداً وهبوطاً، وجملة واحدة من أغنية اختارها الطالب، مغناة ببطء يكفي لسماع ما يفعله الصوت. الأسبوع الثاني يضيف تنفساً يُستخدم لا يُتدرّب عليه، أي الجملة نفسها بنفسين مختلفين ليشعر الطالب أيهما يصمد. الأسبوع الثالث يبدأ الأغنية الأولى بجدية، مقطعاً واحداً، مع عزل المازورة الصعبة وإبطائها. الأسبوع الرابع يعيد المقطع كاملاً ويسجله. لا يُطلب من أحد أن يغني عالياً أو بصوت مرتفع في الشهر الأول، والتسجيل في نهايته هو أول قياس صادق للتقدم."),
+("مساحتك الآن، لا المساحة التي كانت لك في العشرين",
+ "أصوات الكبار تستقر وتتغير: العلو يرقّ قليلاً بعد الخامسة والثلاثين لكثير من المغنين، وصوت الكلام ينخفض، والوسط المريح يتحرك. هذا طبيعي وقابل للعمل، لكنه يعني أن أغنية تعلمها الطالب في العشرين قد تحتاج نقلاً الآن، ومدرب لا ينقل المقام لا يساعد. والاختبار المفيد ليس أعلى نوتة يصلها الطالب مرة واحدة، بل النوتة التي يستطيع غناءها بهدوء وبضبط في نهاية ساعة. تُبنى الدروس حول هذه النوتة لا حول المساحة التي يتذكرها الطالب."),
+("التدريب في بيت مليء بالناس",
+ "عشر دقائق في سيارة، أو في غرفة بمنشفة تحت الباب والنافذة مغلقة، تكفي إذا كانت الدقائق نفسها معظم الأيام. والغناء الهادئ للتدريب لا بأس به ما دام مدعوماً: الفخ هو التدريب بصوت أهمس لا يستخدم نفساً، فيعلّم تنسيقاً خاطئاً ويتعب الحلق. والحل المفيد أن تُتدرّب المازات الصعبة بنصف الصوت، وتُغنى الأغنية كاملة مرة واحدة في النهاية بمستوى عادي. الجيران والعائلة قيد حقيقي لا عذر، والخطة تُبنى حولهم من الأسبوع الأول.")]},
+'classical-vocal-coach':{'en':[
+("Where a classical beginner starts with repertoire",
+ "Not with an aria. The first year is short Italian songs and simple English or Latin pieces, chosen because they sit in the middle of the voice and repeat one vowel shape long enough for it to become automatic. Arias come later, and the first one should be chosen for the line rather than for the high note. Repertoire order matters more than it looks: a student who spends a year on songs that sit well builds a technique that will carry an aria, while a student who starts with the aria learns the aria and not much else."),
+("The passaggio, and what working it feels like",
+ "The passaggio is the transition between the registers, roughly where the voice wants to change gear. Working it is not pushing through it: it is singing a slow scale through the transition at a volume low enough that nothing grabs, and adjusting the vowel as the note rises, usually opening it slightly. It feels unimpressive for weeks, which is the point. The signs of forcing are a wobble that appears only on two or three notes, a throat that feels tired after ten minutes, and a tone that gets louder and thinner at the same time."),
+("What classical training is for beyond the concert hall",
+ "Choir entry auditions, musical theatre calls, and teaching work all ask for the same things classical training builds: a supported line, in-tune singing without a piano underneath, clear diction in a language that is not yours, and the ability to sing the same phrase quietly. Singers from pop and Arabic backgrounds often come for exactly this, not to change style but to stop running out of air in the middle of a phrase. A short audition programme is prepared in lessons: one piece that shows the middle of the voice, one that shows diction, and nothing attempted that is not secure.")],
+'ar':[
+("من أين يبدأ المبتدئ الكلاسيكي في الريبرتوار",
+ "ليس من الآرية. السنة الأولى أغنيات إيطالية قصيرة وقطع إنجليزية أو لاتينية بسيطة، تُختار لأنها تستقر في وسط الصوت وتكرر شكلاً واحداً من الحركة مدة تكفي ليصبح تلقائياً. والآريات تأتي لاحقاً، وأولها يُختار من أجل الخط اللحني لا من أجل النوتة العالية. وترتيب الريبرتوار أهم مما يبدو: طالب يمضي سنة في أغنيات تستقر جيداً يبني تقنية تحمل الآرية، وطالب يبدأ بالآرية يتعلم الآرية ولا شيء غيرها."),
+("الممر الصوتي، وكيف يبدو العمل عليه",
+ "الممر الصوتي هو الانتقال بين المنطقتين، حيث يريد الصوت أن يغيّر سرعته تقريباً. والعمل عليه ليس دفعاً للعبور: هو غناء سلم بطيء عبر الانتقال بمستوى صوت منخفض يكفي ألا يتشبث شيء، وتعديل الحركة مع صعود النوتة، بفتحها قليلاً عادة. ويبدو غير مبهر لأسابيع، وهذا هو المقصود. وعلامات الدفع: اهتزاز يظهر على نوتتين أو ثلاث فقط، وحلق يتعب بعد عشر دقائق، ونبرة ترتفع وتزداد رقة في الوقت نفسه."),
+("ما تفعله الكلاسيكية خارج قاعة الحفل",
+ "اختبارات دخول الكورال، واختبارات المسرح الغنائي، وعمل التدريس، كلها تطلب ما تبنيه الكلاسيكية: خطاً مدعوماً، وغناءً مضبوطاً بلا بيانو تحته، ونطقاً واضحاً بلغة ليست لغتك، والقدرة على غناء الجملة نفسها بهدوء. ومغنو البوب والعربي يأتون لهذا بالضبط، لا لتغيير الأسلوب بل ليتوقف نفاد النفس في منتصف الجملة. ويُحضَّر برنامج اختبار قصير في الدروس: قطعة تُظهر وسط الصوت، وقطعة تُظهر النطق، ولا يُجرَّب شيء غير مأمون.")]}}
+_pw158=_HW2.write
+class _Cap158:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write158(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw158(s,t)
+    cap=_Cap158(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw158(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s in _DEEP158:
+        _secs=_DEEP158[_s]["ar" if _a else "en"]
+        if _secs and _secs[0][0] not in out:
+            _parts="".join("<h2>%s</h2><p>%s</p>"%(_h,_p) for _h,_p in _secs)
+            _i=out.rfind('<p class="cta"')
+            if _i<0: _i=out.find("</main>")
+            out=out[:_i]+_parts+out[_i:]
+    return s.f.write(out)
+_HW2.write=_write158
