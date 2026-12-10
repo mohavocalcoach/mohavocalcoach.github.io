@@ -522,7 +522,8 @@ _HW2.write=_write157
 # --- 2026-12-10: a plain, newline-formatted single sitemap at a new path, for the Search Console test.
 # Every existing sitemap shape (index, per-language urlsets, flat) is reported as "Couldn't fetch" while
 # Google's crawler fetches them fine, so this writes one more shape at a path Google has never seen,
-# with lastmod on every URL. It sits alongside the existing sitemaps; nothing else is changed.
+# with no lastmod: the pages are regenerated on every build, so a per-page date would be invented.
+# It sits alongside the existing sitemaps; nothing else is changed.
 import atexit as _ae_all, re as _re_all
 def _write_sitemap_all():
     try:
@@ -532,7 +533,6 @@ def _write_sitemap_all():
         for _v in _u:
             _o.append("  <url>")
             _o.append("    <loc>%s</loc>"%_v)
-            _o.append("    <lastmod>2026-12-10</lastmod>")
             _o.append("  </url>")
         _o.append("</urlset>")
         open("sitemap-all.xml","w",encoding="utf-8").write("\n".join(_o)+"\n")
@@ -695,3 +695,77 @@ def _write159(s,t):
             out=out[:_i]+_parts+out[_i:]
     return s.f.write(out)
 _HW2.write=_write159
+
+# --- Batch 160 (2026-12-10): the three thin online instrument pages, English and Arabic ---
+_DEEP160={
+'online-singing-lessons-for-kids':{'en':[
+("What a child can do at five, eight and eleven",
+ "At five, the work is matching one note and enjoying the sound of their own voice; a five-year-old who sings happily and roughly in tune is doing well, and formal breathing exercises are wasted on them. At eight, pitch matching is usually secure, so songs with a wider range and simple two-part work become possible, and the child can start to hear when they are off. At eleven, the voice is stronger and the ear is much better, which is the age when repertoire can move beyond children's songs into the music the child actually listens to. Pushing any of these stages a year early costs more than waiting."),
+("When the voice starts to change",
+ "Around eleven to fourteen the voice drops, and for a while the singer has two instruments that do not quite agree: a speaking voice that has already moved and a singing voice that has not. The rule during that period is less volume, less range, and no forcing the new low notes. Singing quietly in a comfortable middle range keeps the habit and the ear alive without straining anything, and a boy whose voice is cracking should be singing, not shouting. Hoarseness that lasts more than two weeks, or any pain or difficulty breathing while singing, is a reason to see a doctor rather than to practise more."),
+("Practising at home without turning into a teacher",
+ "Five minutes, most days, at the same time, is the whole routine for a child under ten. It works better if the parent sets it up and then leaves: a child practising for an audience practises for the audience. The useful things a parent can do are practical, keeping the room quiet, keeping water nearby, and not asking for a performance on demand. If a child sings constantly around the house, that is the practice, and the lesson's job is to make sure the constant singing is not doing damage.")],
+'ar':[
+("ما يستطيعه الطفل في الخامسة والثامنة والحادية عشرة",
+ "في الخامسة، العمل هو مطابقة نوتة واحدة والاستمتاع بصوت الطفل نفسه؛ وطفل في الخامسة يغني بسعادة وبقرب من الضبط يفعل جيداً، وتمارين التنفس الرسمية تضيع عليه. وفي الثامنة يكون ضبط النغمة مستقراً عادة، فتصبح الأغنيات بمساحة أوسع والعمل البسيط بصوتين ممكناً، ويبدأ الطفل سماع خروجه عن النغمة. وفي الحادية عشرة يصبح الصوت أقوى والأذن أفضل بكثير، وهو العمر الذي يخرج فيه الريبرتوار من أغاني الأطفال إلى الموسيقى التي يسمعها الطفل فعلاً. وتقديم أي مرحلة سنة أبكر يكلف أكثر من الانتظار."),
+("حين يبدأ الصوت في التغيّر",
+ "بين الحادية عشرة والرابعة عشرة ينخفض الصوت، ولفترة يصبح للمغني آلتان لا تتفقان تماماً: صوت كلام انتقل بالفعل، وصوت غناء لم ينتقل. والقاعدة في تلك الفترة صوت أقل ومساحة أقل، وبلا دفع للنوتات المنخفضة الجديدة. والغناء بهدوء في وسط مريح يُبقي العادة والأذن حية بلا إجهاد، والطفل الذي يتصدع صوته يجب أن يغني لا أن يصيح. وبحة تستمر أكثر من أسبوعين، أو أي ألم أو صعوبة في التنفس أثناء الغناء، سبب لمراجعة طبيب لا لمزيد من التدريب."),
+("التدريب في البيت بلا أن يتحول الوالد إلى مدرس",
+ "خمس دقائق، معظم الأيام، في الوقت نفسه، هي الروتين كله لطفل تحت العاشرة. وتنجح أكثر إذا رتّب الوالد الأمر ثم انصرف: الطفل الذي يتدرب أمام جمهور يتدرب من أجل الجمهور. والأشياء المفيدة التي يفعلها الوالد عملية: غرفة هادئة، وماء قريب، وألا يطلب أداءً عند الطلب. وإذا كان الطفل يغني باستمرار في البيت، فذلك هو التدريب، ومهمة الدرس أن يتأكد أن الغناء المستمر لا يفعل ضرراً.")]},
+'online-drum-lessons':{'en':[
+("Playing in an apartment without a war with the neighbours",
+ "A practice pad and a pair of sticks make almost no sound through a wall and are enough for the first two months of strokes, rudiments and coordination. When the kit arrives, an electronic kit with headphones is the practical answer for an apartment, and it also lets the student play along to music at any hour. Acoustic kits can be tamed with mesh heads and low-volume cymbals, which change the feel slightly but keep the kit. What does not work is playing quietly on an acoustic kit to be polite: a drummer who holds back to keep the volume down builds a cramped technique that has to be undone later."),
+("What three months of drumming actually gives you",
+ "By the end of three months a student who practises fifteen minutes most days can hold a steady backbeat with a metronome, keep time through a whole song without speeding up, play two or three fills that land on the beat rather than over it, and hear when the band is dragging. What they cannot do yet is play fast, and that is not the goal: speed comes from relaxed hands and correct strokes, and hands that are rushed in month three stay rushed in year two. The single most useful habit from the first week is playing everything with a metronome, including the things that already sound fine."),
+("Timing is the instrument",
+ "A drummer's job is time, not noise. That is why the work starts with the metronome, why the click is on the whole lesson rather than a warm-up, and why the test of a groove is whether it still sounds steady when the drummer stops thinking about it. Online this is easier to teach than people expect, because the student can record a clip over a click and the drift is visible as well as audible. Playing with other people is the next step, and it needs one skill that is trained separately: listening to what someone else is doing while you keep your own part steady.")],
+'ar':[
+("العزف في شقة بلا حرب مع الجيران",
+ "وسادة تدريب وعصا تصدران صوتاً لا يكاد يعبر الحائط، وتكفيان للشهرين الأولين من الضربات والرودمنتس والتنسيق. وعندما يصل الطقم، فالطقم الإلكتروني بالسماعات هو الحل العملي في الشقة، ويتيح أيضاً العزف مع الموسيقى في أي ساعة. ويمكن ترويض الطقم الصوتي برؤوس شبكية وصنوج منخفضة الصوت، تغيّر الإحساس قليلاً لكنها تحفظ الطقم. وما لا ينجح هو العزف بهدوء على طقم صوتي مجاملةً للجيران: العازف الذي يكبح لخفض الصوت يبني تقنية مشدودة يجب تصحيحها لاحقاً."),
+("ماذا يعطي ثلاثة أشهر من الدرامز فعلاً",
+ "بنهاية ثلاثة أشهر يستطيع طالب يتدرب خمس عشرة دقيقة معظم الأيام أن يحافظ على البكتبت بثبات مع المترونوم، وأن يبقي التوقيت في أغنية كاملة بلا تسريع، وأن يعزف حشوتين أو ثلاثاً تقع على الضربة لا فوقها، وأن يسمع متى يتأخر الفريق. وما لا يستطيعه بعد هو السرعة، وهي ليست الهدف: السرعة تأتي من يدين مرتاحتين وضربات صحيحة، واليدان المتعجلتان في الشهر الثالث تبقى متعجلة في السنة الثانية. وأفضل عادة من الأسبوع الأول هي العزف مع المترونوم في كل شيء، حتى ما يبدو جيداً بالفعل."),
+("التوقيت هو الآلة",
+ "عمل عازف الدرامز هو التوقيت لا الضجيج. ولهذا يبدأ العمل بالمترونوم، ولهذا يكون النقر على مدار الدرس لا في التسخين، ولهذا يكون اختبار الجروف هو هل يبقى ثابتاً حين يتوقف العازف عن التفكير فيه. وأونلاين هذا أسهل تعليماً مما يتوقع الناس، لأن الطالب يسجل مقطعاً على نقر ويسهل سماع الانحراف ورؤيته. والعزف مع آخرين هو الخطوة التالية، ويحتاج مهارة تُدرَّب منفصلة: سماع ما يفعله غيرك مع الحفاظ على ثبات خطك.")]},
+'online-guitar-lessons':{'en':[
+("Which guitar to start on",
+ "A nylon-string classical guitar is the easiest first instrument for most beginners: the strings are softer, the neck is wider and the fret spacing shorter, and the sound is quiet enough for an apartment. A steel-string acoustic is louder and harder on the fingertips and suits singers who want to accompany themselves. An electric is easier on the fingers than either and can be played quietly through headphones, which is why it is often the right choice for a teenager. What matters more than the type is the setup: action that is too high makes every chord harder than it needs to be, and a beginner cannot tell whether the difficulty is them or the instrument."),
+("Fingertips, and the first three weeks",
+ "Fingertip soreness is not a sign of doing something wrong; it is the cost of the first two or three weeks, and it settles into calluses. The way through it is short sessions twice a day rather than one long one, stopping when the tips burn rather than when they bleed. Numbness or pain in the wrist or thumb is different and is a reason to change how the guitar is held, not to push on. Students who quit in week two almost always quit because they practised forty minutes on day one."),
+("Songs you can actually play in the first month",
+ "A song is playable in month one when it uses four chords or fewer, when the changes are slow enough to land, and when the strumming pattern is one pattern rather than three. Songs that need a barre chord, a capo high up the neck or a fast change are worth leaving for month three. The useful trick is to pick the song first and transpose it, rather than hunting for a song that happens to be in the right key: a capo and a different key make most songs reachable within a month, and singing it in a comfortable key is what makes it sound like music rather than an exercise.")],
+'ar':[
+("أي جيتار تبدأ به",
+ "الجيتار الكلاسيكي بأوتار النايلون أسهل آلة أولى لمعظم المبتدئين: الأوتار أطرى، والرقبة أوسع والمسافات بين الدساتير أقصر، والصوت هادئ بما يكفي للشقة. والجيتار الصوتي بأوتار الصلب أعلى صوتاً وأقسى على أطراف الأصابع، ويناسب من يريد مصاحبة غنائه. والكهربائي أسهل على الأصابع من كليهما ويمكن العزف عليه بهدوء بالسماعات، ولهذا يكون غالباً الاختيار الصحيح لمراهق. والأهم من النوع هو الضبط: المسافة العالية بين الأوتار والدساتير تجعل كل كورد أصعب مما يجب، والمبتدئ لا يستطيع التمييز هل الصعوبة فيه أم في الآلة."),
+("أطراف الأصابع، والأسابيع الثلاثة الأولى",
+ "ألم أطراف الأصابع ليس علامة خطأ؛ هو ثمن الأسبوعين أو الثلاثة الأولى، ثم يستقر إلى جلد أصلب. والطريق عبره جلسات قصيرة مرتين في اليوم لا جلسة طويلة واحدة، والتوقف حين تلتهب الأطراف لا حين تنزف. والتنميل أو الألم في الرسغ أو الإبهام شيء مختلف، وسببه طريقة إمساك الجيتار لا قلة الصبر. ومن يتوقفون في الأسبوع الثاني يتوقفون دائماً تقريباً لأنهم تدربوا أربعين دقيقة في اليوم الأول."),
+("أغنيات تستطيع عزفها فعلاً في الشهر الأول",
+ "الأغنية قابلة للعزف في الشهر الأول حين تستخدم أربعة كوردات أو أقل، وتكون تغييراتها بطيئة تكفي للوصول، ونمط السترَمينج نمطاً واحداً لا ثلاثة. والأغنيات التي تحتاج كورد بار أو كابو عالياً أو تغييراً سريعاً تُترك للشهر الثالث. والحيلة المفيدة أن تختار الأغنية أولاً ثم تنقل مقامها، بدل البحث عن أغنية تصادف أنها في المقام المناسب: الكابو والمقام المختلف يجعلان معظم الأغاني في المتناول خلال شهر، وغناءها في مقام مريح هو ما يجعلها تبدو موسيقى لا تمريناً.")]}}
+_pw160=_HW2.write
+class _Cap160:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write160(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw160(s,t)
+    cap=_Cap160(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw160(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s in _DEEP160:
+        _secs=_DEEP160[_s]["ar" if _a else "en"]
+        if _secs and _secs[0][0] not in out:
+            _parts="".join("<h2>%s</h2><p>%s</p>"%(_h,_p) for _h,_p in _secs)
+            _i=out.rfind('<p class="cta"')
+            if _i<0: _i=out.find("</main>")
+            out=out[:_i]+_parts+out[_i:]
+    return s.f.write(out)
+_HW2.write=_write160
