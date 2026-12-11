@@ -967,3 +967,41 @@ def _write163(s,t):
                            lambda m: m.group(1)+_LINK163_ANCHOR[_s]+m.group(2),out,count=1)
     return s.f.write(out)
 _HW2.write=_write163
+
+# --- Batch 164 (2026-12-11): anchor cleanup, no content change ---
+# 214 Arabic pages carried the identical exact-match anchor "مدرب صوت" pointing at /ar/vocal-coach/,
+# including instrument, theory and site pages where that is plainly not what the page is about.
+# Keep the exact anchor only on pages about the voice or singing; everywhere else the same link keeps
+# its target and gets a neutral, rotating description instead. Links, targets, titles, H1s and prices
+# are untouched.
+_KEEP164=('vocal','sing','voice','choir','breath','ear-training','pitch','vibrato','warm','stage-fright',
+          'performance-preparation','mixed-voice','tarab','mawwal','diction','lyrics','belt','song',
+          'arabic-music-lessons-online')
+_NEU164=('التدريب الصوتي','صفحة التدريب الصوتي','دروس التدريب الصوتي','التدريب الصوتي مع محمد ناصر')
+_pw164=_write163
+class _Cap164:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write164(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw164(s,t)
+    cap=_Cap164(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw164(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _a and _s and 'href="/ar/vocal-coach/"' in out and not any(k in _s for k in _KEEP164):
+        import re as _re164
+        _n=_NEU164[sum(ord(c) for c in _s)%len(_NEU164)]
+        out=_re164.sub(r'(<a href="/ar/vocal-coach/">)[^<]*(</a>)',
+                       lambda m: m.group(1)+_n+m.group(2),out,count=1)
+    return s.f.write(out)
+_HW2.write=_write164
