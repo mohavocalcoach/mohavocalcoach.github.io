@@ -1005,3 +1005,76 @@ def _write164(s,t):
                        lambda m: m.group(1)+_n+m.group(2),out,count=1)
     return s.f.write(out)
 _HW2.write=_write164
+
+_DEEP165={
+'teaching-and-credentials':{'en':[
+("What the first lesson is planned from",
+ "The first lesson is mostly diagnosis, and it decides the plan for the next month. He listens for four things: how the breath behaves at the end of a phrase, whether the pitch drifts up or down when the phrase gets harder, where the sound sits when the volume drops, and what the student already does well enough to leave alone. Then he asks what the student wants to be able to do in three months, because a plan for an audition and a plan for singing at home are different plans. Students leave the first lesson with one thing to practise and a date, not with a list."),
+("What he does not claim",
+ "No teacher can promise a recording contract, a place in a company, or a fixed number of weeks to a fixed range, and any teacher who does is selling something else. What he can do is teach technique that the student can repeat without him, prepare a specific audition or performance, and say honestly when a problem is not a teaching problem - a voice that hurts, a hoarseness that has lasted weeks, or a symptom that needs a doctor rather than an exercise. He also does not name the singers and presenters he works with, so no lesson is sold on somebody else's name."),
+("How to check any teacher's credentials before you book",
+ "A degree, a teaching history and a working method are all checkable, and a prospective student should check them - with him or with anyone else. Ask what the qualification actually was and where, how long the teacher has been teaching and to whom, and what a typical lesson contains. Ask what happens in the first month and how progress is judged. A teacher who answers in specifics is usually a teacher who plans; one who answers in adjectives is not. It is also fair to ask for a single lesson before committing to a block.")],
+'ar':[
+("من أين تُخطَّط الجلسة الأولى",
+ "الجلسة الأولى تشخيص في معظمها، وهي التي تحدد خطة الشهر التالي. يسمع فيها أربعة أشياء: كيف يتصرف النفَس في نهاية الجملة، وهل تنحرف النغمة صعوداً أو هبوطاً حين تصير الجملة أصعب، وأين يجلس الصوت حين ينخفض مستوى الصوت، وما يفعله الطالب جيداً بما يكفي ليُترك كما هو. ثم يسأل عما يريد الطالب أن يستطيعه بعد ثلاثة أشهر، لأن خطة اختبار أداء وخطة الغناء في البيت خطتان مختلفتان. ويخرج الطالب من الجلسة الأولى بشيء واحد يتدرب عليه وموعد، لا بقائمة."),
+("ما لا يدّعيه",
+ "لا يستطيع مدرّب أن يضمن عقد تسجيل، ولا مكاناً في فرقة، ولا عدداً محدداً من الأسابيع للوصول إلى مساحة صوتية محددة، ومن يضمن ذلك يبيع شيئاً آخر. وما يستطيعه أن يعلّم تقنية يستطيع الطالب تكرارها بدونه، وأن يجهّز اختبار أداء أو عرضاً بعينه، وأن يقول بصراحة حين لا تكون المشكلة تعليمية: صوت يؤلم، أو بحة استمرت أسابيع، أو عرض يحتاج طبيباً لا تمريناً. وهو أيضاً لا يذكر أسماء المغنين والمقدمين الذين يعمل معهم، فلا يُباع درس باسم أحد غيره."),
+("كيف تتحقق من مؤهلات أي مدرّب قبل الحجز",
+ "الشهادة وتاريخ التدريس وطريقة العمل كلها قابلة للتحقق، وعلى من يفكر في الحجز أن يتحقق منها، معه أو مع غيره. اسأل ما هي الشهادة بالضبط وأين كانت، وكم سنة يدرّس ولمن، وماذا يحتوي الدرس النموذجي. واسأل ماذا يحدث في الشهر الأول وكيف يُقاس التقدم. والمدرّب الذي يجيب بتفاصيل هو عادةً مدرّب يخطّط، ومن يجيب بصفات ليس كذلك. ومن العدل أيضاً أن تطلب درساً واحداً قبل الالتزام بمجموعة.")]},
+'piano-lessons-for-kids':{'en':[
+("When a child is ready for piano",
+ "Most children are ready somewhere between five and seven, and the signs are practical rather than musical: sitting with one thing for fifteen minutes, following a two-step instruction, knowing left from right, counting to four, and reaching the keys with a hand that is not stretched flat. A child who can do those things can start, whether or not they can sing in tune yet. A keyboard at home is enough for the first year; an acoustic piano can come later, once the habit is there and the child asks for it."),
+("What the first month actually contains",
+ "The first month is small on purpose. Week one is finding the keys by pattern - the groups of two and three black keys - and playing with one finger, one hand, in time with a count out loud. Week two adds the five-finger position and a two-note change. Week three brings the first short piece, played slowly, both hands taking turns rather than together. Week four is the same piece with the count kept steady and one dynamic change. A child who can play that piece through for someone at the end of the month has learned more than a child who has been given five pieces and finished none."),
+("Practising at home without turning the parent into the teacher",
+ "Ten minutes, most days, at the same time, is the whole routine for a child under nine, and it works better if the parent sets it up and then leaves the room. What the parent does is practical: the keyboard in reach, the bench at the right height, no television in the same room, and the same ten minutes each day. What the parent does not do is correct notes - a child who is corrected between lessons starts playing for the correction and stops listening to the sound. If something seems wrong, record thirty seconds on a phone and send it before the next lesson; that is a question for the teacher, not a dispute at the keyboard.")],
+'ar':[
+("متى يكون الطفل مستعداً للبيانو",
+ "معظم الأطفال مستعدون بين الخامسة والسابعة، والعلامات عملية لا موسيقية: أن يجلس مع شيء واحد خمس عشرة دقيقة، وأن ينفذ تعليمتين متتاليتين، وأن يعرف اليمين من اليسار، وأن يعدّ إلى أربعة، وأن يصل إلى المفاتيح بيد غير مفرودة على استقامتها. والطفل الذي يستطيع ذلك يبدأ، سواء كان يغني في النغمة أم لا. وكيبورد في البيت يكفي في السنة الأولى، ويأتي البيانو الأكوستيك لاحقاً حين تصير العادة موجودة والطفل نفسه يطلبه."),
+("ماذا يحتوي الشهر الأول فعلاً",
+ "الشهر الأول صغير بقصد. الأسبوع الأول إيجاد المفاتيح بالنمط، أي مجموعات المفتاحين الأسودين والثلاثة، والعزف بإصبع واحد ويد واحدة مع عدّ بصوت عالٍ. والأسبوع الثاني يضيف وضع الأصابع الخمسة وتغييراً بين نغمتين. والثالث يجلب أول قطعة قصيرة تُعزف ببطء، واليدان تتبادلان لا تعزفان معاً. والرابع هو القطعة نفسها مع عدّ ثابت وتغيير واحد في قوة الصوت. والطفل الذي يعزف تلك القطعة كاملة لأحد في نهاية الشهر تعلّم أكثر من طفل أُعطي خمس قطع ولم يُكمل واحدة."),
+("التدريب في البيت بلا أن يتحول الوالد إلى مدرّب",
+ "عشر دقائق، معظم الأيام، في الوقت نفسه، هي الروتين كله لطفل تحت التاسعة، وتنجح أكثر إذا رتّب الوالد الأمر ثم خرج من الغرفة. وما يفعله الوالد عملي: الكيبورد في المتناول، والمقعد على الارتفاع الصحيح، وبلا تلفزيون في الغرفة نفسها، والعشر دقائق نفسها كل يوم. وما لا يفعله هو تصحيح النغمات، لأن الطفل الذي يُصحَّح بين الدروس يعزف من أجل التصحيح ويتوقف عن سماع الصوت. وإذا بدا شيء خطأً، سجّل ثلاثين ثانية بالهاتف وأرسلها قبل الدرس التالي؛ فهذا سؤال للمدرّب لا خلاف عند الكيبورد.")]},
+'piano-lessons-for-adults':{'en':[
+("What an adult beginner can reach in three months",
+ "Three months of regular practice, at fifteen to twenty minutes most days, usually gets an adult beginner to both hands together on a simple piece, a chord sequence played in time, the first five notes of a few keys read without counting on fingers, and the pedal used without blurring everything. That is a real repertoire of two or three pieces and the ability to sit down and play something when someone asks. What it does not give is speed, a Bach invention, or playing by ear from a recording. Adults who expect the last one in three months usually stop in month two."),
+("Why adult hands and adult ears learn differently",
+ "Adults hear more than children and trust it less. They notice that the fourth finger is weak, that the left hand lags, that a chord sounds uneven, and they hear it as a verdict rather than as information - which is why tension shows up in the shoulders and the wrist before it shows up in the playing. The teaching response is specific: pieces chosen so that something sounds good in week one, one technical aim per lesson rather than five, and a habit of playing through mistakes instead of stopping. Adult ears are also an advantage: they can hear a phrase shape years before a child can, so musical decisions come earlier."),
+("Starting before you own a piano",
+ "An adult can begin lessons before buying an instrument, and probably should. The first month needs keys and not much else: a 61-key keyboard with touch-sensitive keys is enough to learn hand shape, note finding and the first pieces, and it costs far less than a piano that might turn out to be the wrong purchase. Practice without an instrument is still practice - reading the notes away from the keyboard, clapping the rhythm, moving the fingers through the pattern on a table - and it is what pianists do on trains. What cannot be done without keys is hearing the result, so a decision on the real instrument is worth making by month two.")],
+'ar':[
+("إلى أين يصل المبتدئ الكبير في ثلاثة أشهر",
+ "ثلاثة أشهر من التدريب المنتظم، بخمس عشرة إلى عشرين دقيقة معظم الأيام، تصل بالمبتدئ الكبير عادةً إلى اليدين معاً في قطعة بسيطة، وتسلسل كوردات يُعزف في الوقت، وأول خمس نغمات في مقامات قليلة تُقرأ بلا عدّ على الأصابع، واستخدام الدواسة بلا تشويش. وهذه ذخيرة حقيقية من قطعتين أو ثلاث، والقدرة على الجلوس والعزف حين يطلب أحد. وما لا تعطيه هو السرعة، ولا إنفنشن لباخ، ولا العزف بالسمع من تسجيل. ومن يتوقع الأخير في ثلاثة أشهر يتوقف عادةً في الشهر الثاني."),
+("لماذا تتعلم أيدي الكبار وآذانهم بشكل مختلف",
+ "الكبار يسمعون أكثر من الأطفال ويثقون بسمعهم أقل. يلاحظون أن الإصبع الرابع ضعيف، وأن اليد اليسرى متأخرة، وأن الكورد غير متساوٍ، ويسمعون ذلك حكماً لا معلومة، ولهذا يظهر الشد في الكتفين والرسغ قبل أن يظهر في العزف. والرد التعليمي محدد: قطع تُختار ليبدو شيء جيداً في الأسبوع الأول، وهدف تقني واحد في الدرس لا خمسة، وعادة العزف مع الأخطاء بدل التوقف. وأذن الكبير ميزة أيضاً: تسمع شكل الجملة قبل الطفل بسنوات، فتأتي القرارات الموسيقية أبكر."),
+("البداية قبل شراء بيانو",
+ "يستطيع الكبير أن يبدأ الدروس قبل شراء آلة، والأفضل أنه ينبغي ذلك. الشهر الأول يحتاج مفاتيح ولا يحتاج أكثر: كيبورد بستة وستين مفتاحاً بمفاتيح حساسة للمس يكفي لتعلم شكل اليد وإيجاد النغمات وأول القطع، ويكلّف أقل بكثير من بيانو قد يتبين أنه الشراء الخطأ. والتدريب بلا آلة يبقى تدريباً: قراءة النوتة بعيداً عن المفاتيح، وتصفيق الإيقاع، وتحريك الأصابع في النمط على طاولة، وهو ما يفعله عازفو البيانو في القطارات. وما لا يمكن بلا مفاتيح هو سماع النتيجة، فقرار الآلة الحقيقية يستحق أن يُتخذ في الشهر الثاني.")]}}
+_pw165=_write164
+class _Cap165:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write165(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw165(s,t)
+    cap=_Cap165(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw165(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s in _DEEP165:
+        _secs=_DEEP165[_s]["ar" if _a else "en"]
+        if _secs and _secs[0][0] not in out:
+            _parts="".join("<h2>%s</h2><p>%s</p>"%(_h,_p) for _h,_p in _secs)
+            _i=out.rfind('<p class="cta"')
+            if _i<0: _i=out.find("</main>")
+            out=out[:_i]+_parts+out[_i:]
+    return s.f.write(out)
+_HW2.write=_write165
