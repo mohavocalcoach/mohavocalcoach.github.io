@@ -842,3 +842,76 @@ def _write161(s,t):
             out=out[:_i]+_parts+out[_i:]
     return s.f.write(out)
 _HW2.write=_write161
+
+_DEEP162={
+'arabic-music-lessons-online':{'en':[
+("What you actually study, and why it is not western theory with different notes",
+ "Three things separate Arabic music from the western training most people already have. A maqam is a set of notes with a behaviour: it has a home note, notes it leans on, a direction it moves in and ornaments that belong to it, which is why playing the right notes in the wrong order sounds wrong. Iqa', the rhythmic cycles, work the same way: maqsum and baladi are not just patterns but a feel, and a singer who does not know where the heavy beat falls cannot phrase over it. And the words matter, because the vowel a dialect chooses changes how a note is produced. Lessons move between all three, with the instrument or the voice in your hands."),
+("Learning as a family abroad",
+ "A lot of the requests come from Arab families living outside the region, usually for a child who speaks Arabic at home but has never sung the music of it. The lessons are built around songs rather than theory: a song the family already plays at home, learned by ear, phrase by phrase, with the maqam named once the child can already hear it. Where a child's Arabic is weaker than the parents', the words are taught with the melody and explained in English, and simple diction is chosen before clever diction. Parents are asked to play the music at home between lessons, because a child who hears it weekly learns the style faster than one who only meets it in the lesson."),
+("What to listen to between lessons",
+ "Arabic music is learned by hearing the same thing many times, so the homework is often one recording rather than an exercise. A useful way to listen: find the home note first and hum it through the piece, follow the iqa' by tapping the heavy beat, then listen for the ornaments on a single phrase and sing that phrase back. One taqsim heard ten times teaches more than ten taqsims heard once. Recordings of live performances are better for this than studio versions, because the ornaments and the tuning are audible and the player is improvising rather than repeating a fixed line.")],
+'ar':[
+("ماذا تدرس فعلاً، ولماذا ليست نظريات غربية بنغمات مختلفة",
+ "ثلاثة أشياء تفصل الموسيقى العربية عن التدريب الغربي الذي لدى معظم الناس. المقام مجموعة نغمات لها سلوك: لها قرار، ونغمات تتكئ عليها، واتجاه تتحرك فيه، وزخارف تخصها، ولهذا يبدو العزف صحيحاً بالنغمات وخاطئاً بترتيبها. والإيقاع يعمل بالطريقة نفسها: مقسوم وبلدي ليسا نمطين فقط بل إحساساً، ومن لا يعرف أين تقع الضربة الثقيلة لا يستطيع أن يصوغ جملة فوقه. والكلمات مهمة، لأن الحركة التي يختارها اللهجة تغيّر طريقة إخراج النغمة. والدرس يتنقل بين الثلاثة، والآلة أو الصوت في يدك."),
+("التعلم كعائلة في الغربة",
+ "كثير من الطلبات تأتي من عائلات عربية تعيش خارج المنطقة، وغالباً لطفل يتكلم العربية في البيت ولم يغنِّ موسيقاها قط. وتُبنى الدروس على الأغاني لا على النظريات: أغنية تعزفها العائلة في البيت بالفعل، تُتعلَّم بالسمع، جملة جملة، ويُسمّى المقام بعد أن يصير الطفل يسمعه. وحين تكون عربية الطفل أضعف من عربية الوالدين تُعلَّم الكلمات مع اللحن وتُشرح بالإنجليزية، ويُختار النطق البسيط قبل النطق المتقن. ويُطلب من الوالدين تشغيل الموسيقى في البيت بين الدروس، لأن الطفل الذي يسمعها أسبوعياً يتعلم الأسلوب أسرع ممن يلقاها في الدرس وحده."),
+("ماذا تسمع بين الدروس",
+ "الموسيقى العربية تُتعلَّم بسماع الشيء نفسه مرات كثيرة، فالواجب غالباً تسجيل واحد لا تمرين. وطريقة مفيدة للسماع: اعثر على القرار أولاً وهمهمه مع القطعة، وتابع الإيقاع بالطبطبة على الضربة الثقيلة، ثم اسمع الزخارف في جملة واحدة وأعد غناءها. تقسيم واحد يُسمع عشر مرات يعلّم أكثر من عشرة تقاسيم تُسمع مرة. وتسجيلات الحفلات الحية أفضل لهذا من نسخ الاستوديو، لأن الزخارف والضبط مسموعة، والعازف يرتجل لا يكرر سطراً ثابتاً.")]},
+'guitar-lessons-for-busy-adults':{'en':[
+("What fifteen minutes a day actually buys in a month",
+ "Four weeks of short daily practice gets a beginner to four open chords, a change between them they can land without looking, one strumming pattern that keeps time, and one song played from start to finish slowly. That is a real result, and it is enough to play for someone. What it does not buy is barre chords, speed, or fingerstyle, and expecting those in month one is how adults decide they have no talent. The order matters more than the minutes: the change, not the chord, is what a song is made of, so most of the fifteen minutes goes on moving between two chords in time."),
+("The version of practice that survives a bad week",
+ "A week that goes wrong needs a five-minute version, not a skipped week: two chord changes for two minutes, one verse of the song, done. Keeping the guitar out of its case and on a stand in the room where you sit does more for consistency than any schedule, because the instrument you can pick up in three seconds is the one that gets picked up. A week off costs very little. Three weeks off costs the calluses and some of the chord memory, which is why the smallest possible session on the worst day is worth more than a good intention for Sunday."),
+("Playing for other people on fifteen minutes a day",
+ "The realistic goal for most busy adults is not a stage but a room: a family gathering, a friend's birthday, a few songs people can sing along to. That needs three songs you can play all the way through rather than ten you can half play, in keys people can actually sing, which usually means a capo and a transposed shape rather than a harder chord. It also needs practice at playing through mistakes, because stopping to fix a wrong note is the thing that empties a room, and that is trained by playing the song once a day without stopping, whatever happens.")],
+'ar':[
+("ماذا تعطي خمس عشرة دقيقة يومياً في شهر",
+ "أربعة أسابيع من تدريب يومي قصير تصل بالمبتدئ إلى أربعة كوردات مفتوحة، وتغيير بينها يصل إليه بلا نظر، ونمط سترَمينج واحد يحفظ التوقيت، وأغنية واحدة تُعزف من أولها إلى آخرها ببطء. هذه نتيجة حقيقية، وتكفي للعزف أمام أحد. وما لا تعطيه هو كوردات البار والسرعة والعزف بالأصابع، وتوقع ذلك في الشهر الأول هو ما يجعل الكبار يقررون أن لا موهبة لديهم. والترتيب أهم من الدقائق: التغيير لا الكورد هو ما تُبنى منه الأغنية، فمعظم الخمس عشرة دقيقة تذهب إلى الانتقال بين كوردين في الوقت."),
+("نسخة التدريب التي تنجو من أسبوع سيئ",
+ "الأسبوع الذي يفسد يحتاج نسخة من خمس دقائق لا أسبوعاً بلا تدريب: تغييران بين كوردين لدقيقتين، ومقطع واحد من الأغنية، وانتهى. وإبقاء الجيتار خارج جرابه على حامل في الغرفة التي تجلس فيها يفعل للاستمرارية أكثر من أي جدول، لأن الآلة التي تلتقطها في ثلاث ثوانٍ هي التي تُلتقط. وأسبوع توقف يكلّف قليلاً جداً. أما ثلاثة أسابيع فتكلّف الجلد الصلب وبعض ذاكرة الكوردات، ولهذا أصغر جلسة ممكنة في أسوأ يوم أنفع من نية طيبة ليوم الأحد."),
+("العزف للناس على خمس عشرة دقيقة في اليوم",
+ "الهدف الواقعي لمعظم المشغولين ليس مسرحاً بل غرفة: مناسبة عائلية، أو عيد ميلاد صديق، أو أغنيتان يغنيهما الناس معك. وهذا يحتاج ثلاث أغنيات تعزفها كاملة لا عشراً تعزف نصفها، في مقامات يستطيع الناس الغناء فيها فعلاً، وهذا يعني عادةً كابو وشكلاً منقولاً لا كورداً أصعب. ويحتاج أيضاً تدريباً على العزف مع الأخطاء، لأن التوقف لتصحيح نغمة خاطئة هو ما يفرّغ الغرفة، ويتدرب عليه بعزف الأغنية مرة كل يوم بلا توقف، مهما حدث.")]},
+'oud-lessons-for-busy-adults':{'en':[
+("Tuning is part of the fifteen minutes, not a chore before it",
+ "An oud that is slightly out of tune teaches the ear the wrong thing, and a busy adult who skips tuning every session spends months practising against a false reference. Tuning by ear takes a couple of minutes once it is a habit: take the reference from a keyboard, a tuner or the teacher, bring one course to it, then work across the instrument by the intervals between the courses rather than by staring at a needle. Doing it in the same order every time is what makes it quick. In a lesson the student tunes and the teacher listens, because a student who can hear when the instrument is out of tune is already training the ear the maqam work needs."),
+("What three months of short practice gives you",
+ "By the end of three months a student practising fifteen minutes most days can hold the oud comfortably, play clean risha strokes on single strings and across them, tune without help, play short phrases in two or three maqamat with the right home note, and open a taqsim without running out of ideas. What it does not give is speed, long improvisations, or ornaments at tempo. Missing a week changes nothing. Missing a month costs the calluses on the left hand and some of the risha control, which is why a lesson after a long gap works on one phrase rather than new material."),
+("Choosing the first pieces so practice does not feel like homework",
+ "The pieces that keep a busy adult playing are the ones already in their ear: a song from home, a melody they can hum, something a family member plays. A teacher simplifies rather than substitutes - one phrase, one string, no ornaments at first, the home note held long enough to hear it - and the full piece comes back later with the ornaments in place. A piece learned by ear first and read later sticks better than one read from the start, because the ear has something to check the page against. Students are asked to bring the recordings they actually listen to, not the ones that seem respectable.")],
+'ar':[
+("الضبط جزء من الخمس عشرة دقيقة لا عمل قبله",
+ "العود الخارج من الضبط قليلاً يعلّم الأذن الشيء الخطأ، والمشغول الذي يتخطى الضبط كل جلسة يقضي شهوراً يتدرب على مرجع غير صحيح. والضبط بالسمع يأخذ دقيقتين حين يصير عادة: خذ المرجع من كيبورد أو ضابط أو من المدرّب، واضبط وتراً واحداً عليه، ثم انتقل في الآلة بالمسافات بين الأوتار لا بالتحديق في مؤشر. والترتيب نفسه كل مرة هو ما يجعله سريعاً. وفي الدرس يضبط الطالب ويسمع المدرّب، لأن طالباً يسمع متى تخرج الآلة من الضبط يكون قد بدأ تدريب الأذن الذي يحتاجه عمل المقامات."),
+("ماذا يعطي ثلاثة أشهر من التدريب القصير",
+ "بنهاية ثلاثة أشهر يستطيع طالب يتدرب خمس عشرة دقيقة معظم الأيام أن يحمل العود مرتاحاً، ويعزف ضربات ريشة نظيفة على وتر واحد وبين الأوتار، ويضبط بلا مساعدة، ويعزف جملاً قصيرة في مقامين أو ثلاثة بقرارها الصحيح، ويفتح تقسيماً بلا أن تنفد أفكاره. وما لا يعطيه هو السرعة ولا الارتجالات الطويلة ولا الزخارف بالسرعة. وأسبوع انقطاع لا يغيّر شيئاً. أما شهر فيكلّف الجلد الصلب في اليد اليسرى وبعض التحكم في الريشة، ولهذا يعمل الدرس بعد انقطاع طويل على جملة واحدة لا على مادة جديدة."),
+("اختيار أول القطع حتى لا يصير التدريب واجباً",
+ "القطع التي تُبقي المشغول عازفاً هي التي في أذنه بالفعل: أغنية من البيت، أو لحن يهمهمه، أو شيء يعزفه فرد من العائلة. والمدرّب يبسّط ولا يستبدل: جملة واحدة، ووتر واحد، وبلا زخارف في البداية، والقرار يُمدّ طويلاً بما يكفي لسماعه، ثم تعود القطعة كاملة لاحقاً والزخارف في مواضعها. والقطعة المتعلَّمة بالسمع أولاً والمقروءة بعدها تثبت أكثر من التي تُقرأ من البداية، لأن الأذن عندها شيء تتحقق به من الصفحة. ويُطلب من الطلاب إحضار التسجيلات التي يسمعونها فعلاً، لا التي تبدو محترمة.")]}}
+_pw162=_write161
+class _Cap162:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write162(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw162(s,t)
+    cap=_Cap162(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw162(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s in _DEEP162:
+        _secs=_DEEP162[_s]["ar" if _a else "en"]
+        if _secs and _secs[0][0] not in out:
+            _parts="".join("<h2>%s</h2><p>%s</p>"%(_h,_p) for _h,_p in _secs)
+            _i=out.rfind('<p class="cta"')
+            if _i<0: _i=out.find("</main>")
+            out=out[:_i]+_parts+out[_i:]
+    return s.f.write(out)
+_HW2.write=_write162
