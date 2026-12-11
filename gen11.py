@@ -915,3 +915,55 @@ def _write162(s,t):
             out=out[:_i]+_parts+out[_i:]
     return s.f.write(out)
 _HW2.write=_write162
+
+# --- Batch 163 (2026-12-11): internal-link and snippet work for /ar/vocal-coach/ on the head term ---
+# The Arabic site already links to /ar/vocal-coach/ from 233 pages, but every one of those is the
+# same templated "صفحات ذات صلة" strip with the identical anchor, and the Arabic homepage (the page
+# Google currently ranks for the head term) has no prose at all, only link lists. So: a real
+# contextual link from the homepage's new intro, a term-first meta description on the target, and
+# varied descriptive anchors on the five pages where the link is editorially justified.
+_LINK163_ANCHOR={
+ 'vocal-coach-cairo':'مدرب صوت يعمل في القاهرة',
+ 'singing-lessons':'مدرب الصوت للمغنين',
+ 'vocal-coaching':'التدريب الصوتي الفردي مع مدرب صوت',
+ 'online-vocal-coach':'مدرب صوت أونلاين',
+ 'classical-vocal-coach':'مدرب صوت كلاسيكي'}
+_LINK163_HOME=('<p>محمد ناصر مدرّس موسيقى ومدرب صوت في القاهرة وأونلاين. يدرّس الغناء والتدريب الصوتي '
+ 'والعود والبيانو والجيتار والدرامز والنظرية الموسيقية، فردياً بالعربية أو الإنجليزية، حضورياً في '
+ 'القاهرة وأونلاين لكل مكان. وللعمل على الصوت نفسه لا على الأغنية وحدها، توجد صفحة مخصصة: '
+ '<a href="https://mohavocalcoach.github.io/ar/vocal-coach/">مدرب صوت</a>.</p>')
+_LINK163_DESC=('مدرب صوت في القاهرة وأونلاين: محمد ناصر، 10 سنوات في تدريب المغنين والمتحدثين، '
+ 'دروس فردية بالعربية أو الإنجليزية، حضورياً في القاهرة وأونلاين لكل مكان.')
+_pw163=_write162
+class _Cap163:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write163(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw163(s,t)
+    cap=_Cap163(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw163(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _a:
+        import re as _re163
+        if _s in ("index",""):
+            if "صفحة مخصصة" not in out:
+                _i=out.find("<h2>الدروس</h2>")
+                if _i>0: out=out[:_i]+_LINK163_HOME+out[_i:]
+        elif _s=="vocal-coach":
+            out=_re163.sub(r'<meta name="description" content=".*?">','<meta name="description" content="'+_LINK163_DESC+'">',out,count=1,flags=_re163.S)
+        elif _s in _LINK163_ANCHOR:
+            out=_re163.sub(r'(<a href="/ar/vocal-coach/">)[^<]*(</a>)',
+                           lambda m: m.group(1)+_LINK163_ANCHOR[_s]+m.group(2),out,count=1)
+    return s.f.write(out)
+_HW2.write=_write163
