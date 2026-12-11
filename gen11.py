@@ -1151,3 +1151,76 @@ def _write166(s,t):
             out=out[:_i]+_parts+out[_i:]
     return s.f.write(out)
 _HW2.write=_write166
+
+_DEEP167={
+'online-music-lessons-canada':{'en':[
+("What a Canadian schedule actually allows",
+ "The time difference is the practical question, not the teaching. A weekday evening in Toronto is already the middle of the night in Cairo, so the slots that work are weekend mornings in Canada, which are afternoon in Cairo, or early mornings in Canada for adults who are up before work. Families with school-age children usually take a Saturday or Sunday slot, because a lesson after school in Canada would fall at one or two in the morning here. The one thing worth agreeing in writing is which clock the slot follows: the lesson can stay fixed in Cairo time, which drifts by an hour for the student twice a year, or fixed in local time, which drifts here. Canadian provinces and Egypt change their clocks on different dates, so the slot is worth re-checking in March and in late October."),
+("Why study with a teacher in Cairo",
+ "The honest reasons are specific. Arabic music - maqam, Arabic singing, oud, Arabic diction - is taught by ear and inside a tradition, and a teacher who grew up in it hears things a method book cannot describe. For families in Canada with Arabic-speaking children, a lesson in Arabic is often the point. For everyone else the reasons are ordinary: a teacher who has worked with professional voices, a rate that is usually below what a comparable local teacher charges, and evening or weekend availability that fits a working week. The honest limits matter too: no in-person ensemble, no local performance opportunities through the teacher, and no substitute for playing with other people in the same room, which is worth finding separately."),
+("What to have ready, and what happens if the connection drops",
+ "A wired connection beats a faster one that keeps dropping, and headphones stop the room feeding back into the microphone. The camera goes where it can see the hands and the posture - the side of a keyboard, the neck and right hand for guitar or oud, the torso for singing - and the instrument is tuned before the call rather than during it. If the video drops mid-lesson, the fallback is a phone call or a voice message, and the lesson continues by ear; if it drops entirely, the remaining time is added to the next lesson rather than lost. Recording the lesson on the student's side is worth doing, because the instruction that was clear live is often not the one remembered a week later.")],
+'ar':[
+("ماذا يسمح به جدول كندي فعلاً",
+ "فارق التوقيت هو السؤال العملي لا التدريس. مساء يوم عمل في تورونتو هو منتصف الليل في القاهرة، فالمواعيد التي تعمل هي صباح نهاية الأسبوع في كندا، وهو عصر في القاهرة، أو صباح باكر في كندا للكبار المستيقظين قبل العمل. والعائلات التي لديها أطفال في المدرسة تأخذ عادةً موعد السبت أو الأحد، لأن درساً بعد المدرسة في كندا يقع في الواحدة أو الثانية صباحاً هنا. والشيء الوحيد الذي يستحق الاتفاق عليه كتابةً هو أي ساعة يتبعها الموعد: يمكن أن يثبت على توقيت القاهرة، فينزلق ساعة للطالب مرتين في السنة، أو يثبت على التوقيت المحلي فينزلق هنا. والمقاطعات الكندية ومصر تغيّر ساعتها في تواريخ مختلفة، فالموعد يستحق إعادة التحقق في مارس وفي أواخر أكتوبر."),
+("لماذا الدراسة مع مدرّب في القاهرة",
+ "الأسباب الصادقة محددة. الموسيقى العربية، من المقام والغناء العربي والعود والنطق العربي، تُتعلَّم بالسمع وداخل تقليد، والمدرّب الذي نشأ فيه يسمع أشياء لا يصفها كتاب منهج. وللعائلات في كندا التي لديها أطفال يتكلمون العربية، يكون الدرس بالعربية هو الهدف غالباً. ولمن سواهم الأسباب عادية: مدرّب عمل مع أصوات محترفة، وسعر أقل عادةً مما يتقاضاه مدرّب محلي مماثل، وتوفر في المساء أو نهاية الأسبوع يناسب أسبوع عمل. والحدود الصادقة مهمة أيضاً: لا فرقة حضورية، ولا فرص أداء محلية عن طريقه، ولا بديل عن العزف مع آخرين في الغرفة نفسها، وهذا يستحق البحث عنه منفصلاً."),
+("ما يجب تجهيزه، وماذا يحدث إذا انقطع الاتصال",
+ "الاتصال السلكي أفضل من اتصال أسرع ينقطع، والسماعات تمنع الغرفة من العودة إلى الميكروفون. والكاميرا توضع حيث ترى اليدين والوضع: جانب الكيبورد، والرقبة واليد اليمنى للجيتار أو العود، والجذع للغناء، والآلة تُضبط قبل المكالمة لا خلالها. وإذا انقطع الفيديو في منتصف الدرس، فالبديل مكالمة هاتفية أو رسالة صوتية ويستمر الدرس بالسمع، وإن انقطع تماماً يُضاف الوقت المتبقي إلى الدرس التالي لا يُفقد. وتسجيل الدرس من جهة الطالب يستحق أن يُفعل، لأن التعليم الذي كان واضحاً في اللحظة ليس هو الذي يُتذكَّر بعد أسبوع.")]},
+'public-speaking-voice-coach':{'en':[
+("What a speaking-voice session actually works on",
+ "The work is specific and it is physical. Breath is planned per sentence, because most speakers run out of air in the same place in every paragraph and the last four words go quiet. Volume is trained without shouting, which means finding resonance rather than pushing from the throat, so that a large room is filled without a sore throat afterwards. Diction is worked at the speed the person actually talks, not slowly, because consonants that are clear at half speed disappear at full speed. Then pacing and pausing: where a pause earns attention, where a filler word is buying thinking time, and how the first thirty seconds of a talk are said rather than read."),
+("How it differs from singing lessons",
+ "Same instrument, different job. Speaking sits in a narrow pitch range and articulates almost continuously, while singing moves across the range and holds vowels - so the speaking voice tires in a way the singing voice does not, and recovers differently. Speakers rarely warm up, which is why a voice that is fine at ten in the morning is thin by four in the afternoon. What carries over from singing is the useful part: support from the ribs rather than the shoulders, a sound placed forward instead of swallowed, and the habit of stopping before the voice is tired. What does not carry over is range work and anything that treats the voice as a performance rather than a tool for forty minutes of talking."),
+("Preparing one real talk",
+ "The method is the same whether the talk is a lecture, a wedding speech or a pitch. Bring the actual script or the actual slides, read it aloud once and mark where the breath runs out - those are the sentences to shorten. Then read it standing, at the volume of the room it will be given in, and record it. Listen back once, choose the single worst habit in it, and fix only that before the next run. The last rehearsal is done without the script in hand, because reading aloud and speaking from notes are two different skills and the second is the one being asked for on the day.")],
+'ar':[
+("على ماذا يعمل درس صوت الكلام فعلاً",
+ "العمل محدد وجسدي. النفَس يُخطَّط لكل جملة، لأن معظم المتحدثين ينفد نفَسهم في الموضع نفسه من كل فقرة فتخفت الكلمات الأربع الأخيرة. والصوت يُدرَّب على العلو بلا صياح، أي بإيجاد الرنين لا بالدفع من الحلق، حتى تمتلئ قاعة كبيرة بلا ألم في الحلق بعدها. والنطق يُدرَّب بالسرعة التي يتكلم بها الشخص فعلاً لا ببطء، لأن الحروف الواضحة بنصف السرعة تختفي بالسرعة الكاملة. ثم الإيقاع والوقفات: أين تكسب الوقفة انتباهاً، وأين تشتري كلمة حشو وقت تفكير، وكيف تُقال الثلاثون ثانية الأولى من الحديث لا تُقرأ."),
+("كيف يختلف عن دروس الغناء",
+ "الآلة نفسها والوظيفة مختلفة. الكلام يقع في مدى صوتي ضيق وينطق باستمرار تقريباً، والغناء يتحرك في المدى ويمدّ الحركات، فصوت الكلام يتعب بطريقة لا يتعب بها صوت الغناء، ويتعافى بشكل مختلف. والمتحدثون نادراً ما يسخّنون، ولهذا يكون صوتهم جيداً في العاشرة صباحاً ورقيقاً في الرابعة عصراً. وما ينتقل من الغناء هو الجزء المفيد: الدعم من الأضلاع لا الكتفين، وصوت موضوع إلى الأمام لا مبلوع، وعادة التوقف قبل أن يتعب الصوت. وما لا ينتقل هو عمل المدى وكل ما يعامل الصوت كعرض لا كأداة لأربعين دقيقة من الكلام."),
+("التحضير لحديث حقيقي واحد",
+ "الطريقة واحدة سواء كان الحديث محاضرة أو كلمة في عرس أو عرضاً تجارياً. أحضر النص الفعلي أو الشرائح الفعلية، واقرأه بصوت عالٍ مرة وعلّم حيث ينفد النفَس، فتلك هي الجمل التي تُقصَّر. ثم اقرأه واقفاً وبعلو الغرفة التي سيُقال فيها، وسجّله. واسمع التسجيل مرة، واختر أسوأ عادة واحدة فيه، وأصلحها وحدها قبل الجولة التالية. والتمرين الأخير يكون بلا نص في اليد، لأن القراءة بصوت عالٍ والكلام من ملاحظات مهارتان مختلفتان، والثانية هي المطلوبة يوم العرض.")]},
+'piano-lessons-for-busy-adults':{'en':[
+("What fifteen minutes actually buys at the piano",
+ "In the first month, fifteen focused minutes a day gets an adult to a short piece played with both hands, slowly, from start to finish; a chord sequence that stays in time; and a handful of notes read without counting up from the bottom of the staff. In three months it can add a second piece, pedalling that does not blur the harmony, and enough reading to learn a simple piece without help. What it does not buy is scale speed, fluent sight-reading, or a sonata. Adults who expect those in the first months stop in the second; adults who measure themselves against a sixteen-bar piece played evenly keep going and get the rest later."),
+("Keeping the habit through a month that goes wrong",
+ "A bad week needs a five-minute version, not a lost week: two bars of the hard passage, hands separately, once. The keyboard stays out of its case and set up, because an instrument that takes thirty seconds to reach is the one that gets played. The time slot matters more than the length - the same twenty minutes after dinner survives far longer than an ambitious hour on Sunday. And a missed month costs less than people fear: the reading stays, the fingering fades, and the way back is one short piece relearned rather than the whole method restarted."),
+("Choosing pieces that survive a busy life",
+ "The pieces that last are short, familiar and arranged for the level the student actually has. Eight to sixteen bars, a tune that can be hummed, one new technical demand at a time - that is a piece that can be finished in a fortnight of short sessions, which is what keeps an adult at the instrument. Two pieces run in parallel: one that is slightly too hard and teaches something, and one that is already easy and can be played for pleasure on a bad day. What does not survive is a piece chosen because it is impressive: it takes months, it is never finished, and the keyboard quietly stops being touched.")],
+'ar':[
+("ماذا تعطي خمس عشرة دقيقة فعلاً على البيانو",
+ "في الشهر الأول، خمس عشرة دقيقة مركّزة يومياً تصل بالكبير إلى قطعة قصيرة باليدين، ببطء، من أولها إلى آخرها؛ وإلى تسلسل كوردات يبقى في الوقت؛ وإلى نغمات قليلة تُقرأ بلا عدّ من أسفل المدرج. وفي ثلاثة أشهر قد تضيف قطعة ثانية، ودوساً لا يشوّش الانسجام، وقراءة تكفي لتعلّم قطعة بسيطة بلا مساعدة. وما لا تعطيه هو سرعة السلالم، ولا قراءة النوتة بطلاقة، ولا سوناتا. والكبار الذين يتوقعون ذلك في الأشهر الأولى يتوقفون في الثاني، ومن يقيس نفسه بقطعة من ستة عشر مازورة تُعزف بتساوٍ يستمر ويأتي بالباقي لاحقاً."),
+("الحفاظ على العادة في شهر يسوء",
+ "الأسبوع السيئ يحتاج نسخة من خمس دقائق لا أسبوعاً ضائعاً: مازورتان من المقطع الصعب، كل يد على حدة، مرة واحدة. والكيبورد يبقى خارج جرابه ومركّباً، لأن الآلة التي تُبلغ في ثلاثين ثانية هي التي تُعزف. والموعد أهم من المدة: العشرون دقيقة نفسها بعد العشاء تدوم أطول بكثير من ساعة طموحة يوم الأحد. وشهر فائت يكلّف أقل مما يخاف الناس: القراءة تبقى، والأنامل تنسى، والطريق عودة قطعة قصيرة تُعاد لا منهج كامل يُبدأ من جديد."),
+("اختيار قطع تصمد أمام حياة مزدحمة",
+ "القطع التي تبقى قصيرة ومألوفة ومرتّبة للمستوى الذي لدى الطالب فعلاً. من ثماني إلى ست عشرة مازورة، ولحن يمكن همهمته، ومطلب تقني جديد واحد في المرة، تلك قطعة تُنجَز في أسبوعين من جلسات قصيرة، وهذا ما يُبقي الكبير عند الآلة. وتُدار قطعتان بالتوازي: واحدة أصعب قليلاً وتعلّم شيئاً، وواحدة سهلة بالفعل تُعزف للمتعة في يوم سيئ. وما لا يصمد هو قطعة تُختار لأنها مبهرة: تأخذ شهوراً، ولا تُكمل أبداً، ويتوقف الكيبورد عن أن يُلمس بهدوء.")]}}
+_pw167=_write166
+class _Cap167:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write167(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw167(s,t)
+    cap=_Cap167(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw167(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s in _DEEP167:
+        _secs=_DEEP167[_s]["ar" if _a else "en"]
+        if _secs and _secs[0][0] not in out:
+            _parts="".join("<h2>%s</h2><p>%s</p>"%(_h,_p) for _h,_p in _secs)
+            _i=out.rfind('<p class="cta"')
+            if _i<0: _i=out.find("</main>")
+            out=out[:_i]+_parts+out[_i:]
+    return s.f.write(out)
+_HW2.write=_write167
