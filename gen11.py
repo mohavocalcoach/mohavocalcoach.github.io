@@ -1078,3 +1078,76 @@ def _write165(s,t):
             out=out[:_i]+_parts+out[_i:]
     return s.f.write(out)
 _HW2.write=_write165
+
+_DEEP166={
+'online-guitar-lessons-for-kids':{'en':[
+("What size guitar a child actually needs",
+ "A full-size acoustic is built for an adult body, and a child given one spends the first year fighting the instrument instead of learning to play it. The numbers that matter are the scale length and the body depth, not the label on the box: roughly a half-size instrument for a five to seven year old, a three-quarter size for seven to nine, and a full size from about ten or eleven, when the arm can reach the nut without the shoulder lifting. The practical test is to sit the child down with the guitar on the right leg and see whether the headstock comes to about shoulder height and the left hand can reach the first fret with a bent wrist. Nylon strings are easier on small fingertips than steel."),
+("How small hands manage a chord",
+ "A child's hand cannot do what an adult chord shape assumes, so the shapes are changed rather than the child pushed. Three-string versions of the chord come first, then two-finger shapes, then the full shape when the hand has grown into it. A guitar with a narrower nut helps more than any exercise, and a capo moves a song into a key where the chords are simple without changing the song. What is not negotiable is the press: a fingertip behind the fret, not on it, and the thumb behind the neck rather than wrapped over the top, because a habit learned at seven is still there at seventeen."),
+("What the parent sets up for an online lesson",
+ "An online guitar lesson for a child works when an adult does four things before it starts: tune the guitar, put the camera where it can see both hands rather than the face, give the child a chair with the feet flat on the floor and a strap so the guitar does not slide, and then leave the room. A thin pick is easier for a beginner's strumming hand than a heavy one. Practice is ten minutes most days, on the same two things, until they are easy. What tells you it is working is not the number of songs but whether the child picks the guitar up without being asked - that is the sign the first months went right.")],
+'ar':[
+("أي حجم جيتار يحتاجه الطفل فعلاً",
+ "الجيتار الأكوستيك الكامل مبني لجسم شخص بالغ، والطفل الذي يُعطى واحداً يقضي سنته الأولى يصارع الآلة بدل أن يتعلم العزف. والأرقام المهمة هي طول المقياس وعمق الجسم لا الاسم على العلبة: نحو نصف الحجم لطفل بين الخامسة والسابعة، وثلاثة أرباع الحجم بين السابعة والتاسعة، وحجم كامل من نحو العاشرة أو الحادية عشرة حين يصل الذراع إلى الصامولة بلا أن ترتفع الكتف. والاختبار العملي أن يُجلس الطفل والجيتار على الفخذ اليمنى، ويُنظر هل يصل رأس الآلة إلى نحو ارتفاع الكتف وتصل اليد اليسرى إلى الدستور الأول برسغ مثنيّ. وأوتار النايلون أطرى على أطراف الأصابع الصغيرة من الفولاذ."),
+("كيف تتعامل الأصابع الصغيرة مع الكورد",
+ "يد الطفل لا تستطيع ما يفترضه شكل الكورد عند الكبار، فتُغيَّر الأشكال لا يُدفع الطفل. تبدأ نسخ الكورد بثلاثة أوتار، ثم الأشكال بإصبعين، ثم الشكل الكامل حين تكبر اليد عليه. والجيتار برقبة أضيق يساعد أكثر من أي تمرين، والكابو ينقل الأغنية إلى مقام كورداته بسيطة بلا تغيير الأغنية. وما لا يقبل المساومة هو الكبس: طرف الإصبع خلف الدستور لا عليه، والإبهام خلف الرقبة لا ملتفاً فوقها، لأن عادة تُتعلم في السابعة تبقى في السابعة عشرة."),
+("ما يجهزه الوالد لدرس الجيتار أونلاين",
+ "درس الجيتار أونلاين للطفل ينجح حين يفعل شخص بالغ أربعة أشياء قبل أن يبدأ: يضبط الجيتار، ويضع الكاميرا حيث ترى اليدين لا الوجه، ويعطي الطفل مقعداً قدماه على الأرض وحزاماً حتى لا تنزلق الآلة، ثم يخرج من الغرفة. والريشة الرقيقة أسهل على يد الطفل المبتدئ في السترَمينج من الثقيلة. والتدريب عشر دقائق معظم الأيام على الشيئين نفسيهما حتى يصيرا سهلين. وما يقول إن الأمر يعمل ليس عدد الأغاني بل هل يلتقط الطفل الجيتار بلا أن يُطلب منه، وهذه علامة أن الأشهر الأولى سارت صحيحة.")]},
+'online-drum-lessons-for-beginners':{'en':[
+("What the first four lessons contain",
+ "Lesson one is grip, stroke and rebound: how the stick sits in the hand, where it hits the pad, and how to let it come back up instead of pressing it down. Lesson two puts a pulse underneath that - counting out loud with a metronome, first at 60, then at 70 - and adds the first basic rock beat with the right hand on the hi-hat or pad and the left on the snare. Lesson three adds the bass drum foot to the same beat, which is where most beginners discover that the limbs need to be taught separately before they work together. Lesson four brings the first fill and the first whole song played at a slow tempo, with a recording made at the end so the week's practice has a reference."),
+("What you can practise without a kit",
+ "A pad and a metronome will carry the first two months if the practice is specific: single strokes alternating evenly, doubles that use the rebound rather than a second push, accents that are loud because the stick is lifted rather than hit harder, and counting out loud the whole time. Feet can be trained with no pedal at all - the left foot taps the hi-hat count on the floor while the hands keep the beat, which is the coordination the kit will later ask for. What a pad cannot teach is the feel of a real head under the stick, cymbal and hi-hat coordination, and dynamics across the kit, so the move to an actual kit or an electronic one should not wait beyond month three."),
+("How to tell an online drum lesson is working",
+ "Three signs, all audible in a recording. The first is drift: play a two-minute beat against a click, listen back, and see whether the beat and the click stay together at the end or have separated. The second is evenness: single strokes at a steady tempo should sound the same as each other, not louder on the strong hand. The third is the fill landing: a beginner's fill usually starts late or rushes, and a fill that arrives on the beat is the clearest sign that time is being learned rather than speed. Over video, the teacher demonstrates and the student copies rather than both playing at once, because the delay makes playing together useless - which is also why homework comes back as a short clip at a named tempo.")],
+'ar':[
+("ماذا تحتوي الدروس الأربعة الأولى",
+ "الدرس الأول القبضة والضربة والارتداد: كيف تجلس العصا في اليد، وأين تضرب الوسادة، وكيف تدعها تعود إلى أعلى بدل أن تكبسها. والثاني يضع نبضاً تحت ذلك: عدّ بصوت عالٍ مع المترونوم، على 60 ثم 70، ويضيف أول بيت روك أساسي بيد يمنى على الهاي هات أو الوسادة ويسرى على السنير. والثالث يضيف قدم الباص درم إلى البيت نفسه، وهنا يكتشف معظم المبتدئين أن الأطراف تحتاج تعليماً منفصلاً قبل أن تعمل معاً. والرابع يجلب أول حشوة وأول أغنية كاملة بسرعة بطيئة، مع تسجيل في النهاية ليكون لتدريب الأسبوع مرجع."),
+("ما يمكن تدريبه بلا طقم درامز",
+ "وسادة ومترونوم يكفيان للشهرين الأولين إذا كان التدريب محدداً: ضربات مفردة تتناوب بالتساوي، وضربات مزدوجة تستخدم الارتداد لا دفعة ثانية، ونبرات عالية لأن العصا ترتفع لا لأن الضرب أقوى، وعدّ بصوت عالٍ طوال الوقت. والقدمان يمكن تدريبهما بلا دواسة أصلاً: القدم اليسرى تطبطب عدّ الهاي هات على الأرض واليدان تحفظان البيت، وهذا هو التنسيق الذي سيطلبه الطقم لاحقاً. وما لا تعلّمه الوسادة هو إحساس الرأس الحقيقي تحت العصا، وتنسيق الصنوج والهاي هات، والديناميكية على الطقم كله، فالانتقال إلى طقم حقيقي أو إلكتروني لا ينبغي أن يتجاوز الشهر الثالث."),
+("كيف تعرف أن درس الدرامز أونلاين يعمل",
+ "ثلاث علامات كلها مسموعة في تسجيل. الأولى الانحراف: اعزف بيتاً لدقيقتين على نقر، ثم اسمع، وانظر هل بقي البيت والنقر معاً في النهاية أم افترقا. والثانية الاستواء: الضربات المفردة بسرعة ثابتة يجب أن تبدو متشابهة، لا أعلى عند اليد القوية. والثالثة وصول الحشوة: حشوة المبتدئ تبدأ عادةً متأخرة أو تتسرع، والحشوة التي تصل على الضربة أوضح دليل على أن التوقيت يتعلم لا السرعة. وعبر الفيديو يعرض المدرّب ويقلّد الطالب بدل أن يعزف الاثنان معاً، لأن التأخير يجعل العزف المشترك بلا فائدة، ولهذا يعود الواجب مقطعاً قصيراً بسرعة محددة.")]},
+'singing-lessons-for-seniors':{'en':[
+("What changes in the voice after sixty",
+ "The vocal folds lose some of their muscle mass and the tissue around them stiffens, so the sound can become thinner or breathier, the high notes shorten, and the speaking pitch often drifts. Breath capacity drops a little, and hearing changes can make pitch monitoring harder than it used to be. None of that is a reason to stop singing, and it is not something to train against either: the work is coordination rather than force, with a lighter production, a warm-up that starts smaller than it did at forty, and keys chosen for today's voice. Hoarseness that lasts more than two weeks, pain, or difficulty breathing while singing is a reason to see a doctor, not to practise more."),
+("What to expect from range and breath, honestly",
+ "The range you have now is the working range, and lessons are built on it rather than on the one you remember. That usually means transposing songs by a tone or two, which changes nothing about the song and everything about how it feels to sing it. High notes come back through a lighter placement and a mixed voice, not through pushing; low notes often become easier with age rather than harder. Breath work is about using the air you have well - planning the breaths inside a phrase, keeping the shoulders quiet, singing a long line at a comfortable volume - and progress is measured in how the voice feels at the end of a song, not in how many notes were added."),
+("Starting again after decades, or for the first time",
+ "Adults who come back after thirty years usually need three things, in this order: permission to sound like today rather than like the recording, a routine short enough to keep (fifteen minutes, three or four times a week), and songs chosen for pleasure rather than for difficulty. Singing seated is fine and often better for a first month. A dry mouth is common with several common medicines, so water within reach and small sips between songs is part of the setup, not a fuss. A choir or a family gathering is a legitimate goal, and lessons aimed at that are planned differently from lessons aimed at a stage.")],
+'ar':[
+("ما يتغير في الصوت بعد الستين",
+ "تفقد الطيات الصوتية بعض كتلتها العضلية وتتصلب الأنسجة حولها، فقد يصير الصوت أرق أو أكثر نفَساً، وتقصر النغمات العالية، وينحرف غالباً قرار صوت الكلام. وتنخفض سعة النفَس قليلاً، وقد تجعل تغيرات السمع متابعة النغمة أصعب مما كانت. ولا شيء من ذلك سبب للتوقف عن الغناء، ولا هو شيء يُدرَّب ضده: العمل تنسيق لا قوة، بإنتاج أخف، وتسخين يبدأ أصغر مما كان في الأربعين، ومقامات تُختار لصوت اليوم. والبحّة التي تتجاوز أسبوعين، أو الألم، أو صعوبة التنفس أثناء الغناء، سبب لمراجعة طبيب لا لمزيد من التدريب."),
+("ماذا تتوقع من المساحة والنفَس بصراحة",
+ "المساحة التي لديك الآن هي مساحة العمل، وتُبنى الدروس عليها لا على التي تتذكرها. وهذا يعني عادةً نقل الأغاني بدرجة أو درجتين، وهو لا يغيّر في الأغنية شيئاً ويغيّر كل شيء في إحساس غنائها. والنغمات العالية تعود بموضع أخف وصوت ميكس، لا بالدفع، والنغمات المنخفضة تصير أسهل مع العمر لا أصعب. وعمل النفَس هو استخدام ما لديك استخداماً جيداً: تخطيط الأنفاس داخل الجملة، وإبقاء الكتفين هادئين، وغناء سطر طويل بصوت مرتاح، والتقدم يُقاس بإحساس الصوت في نهاية الأغنية لا بعدد النغمات المضافة."),
+("البداية من جديد بعد عقود، أو لأول مرة",
+ "الكبار الذين يعودون بعد ثلاثين سنة يحتاجون ثلاثة أشياء بهذا الترتيب: إذناً بأن يبدو الصوت كاليوم لا كالتسجيل، وروتيناً قصيراً يمكن الالتزام به (خمس عشرة دقيقة، ثلاث أو أربع مرات في الأسبوع)، وأغاني تُختار للمتعة لا للصعوبة. والغناء جالساً لا بأس به، وهو أفضل غالباً في الشهر الأول. وجفاف الفم شائع مع أدوية كثيرة، فوجود الماء في المتناول ورَشفات صغيرة بين الأغاني جزء من التجهيز لا تكلف. والكورال أو مناسبة عائلية هدف مشروع، والدروس الموجّهة إلى ذلك تُخطَّط بشكل مختلف عن دروس موجهة إلى مسرح.")]}}
+_pw166=_write165
+class _Cap166:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write166(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw166(s,t)
+    cap=_Cap166(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw166(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s in _DEEP166:
+        _secs=_DEEP166[_s]["ar" if _a else "en"]
+        if _secs and _secs[0][0] not in out:
+            _parts="".join("<h2>%s</h2><p>%s</p>"%(_h,_p) for _h,_p in _secs)
+            _i=out.rfind('<p class="cta"')
+            if _i<0: _i=out.find("</main>")
+            out=out[:_i]+_parts+out[_i:]
+    return s.f.write(out)
+_HW2.write=_write166
