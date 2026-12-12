@@ -150,3 +150,66 @@ def _write169(s,t):
             out=out[:_i]+_parts+out[_i:]
     return s.f.write(out)
 _HW2.write=_write169
+
+# --- Batch 170 (2026-12-12): stop the 404s Googlebot actually requests, and declare a favicon ---
+# Google's crawl stats show 19% of its requests to this site are 404s, all of them /favicon.ico and
+# /apple-app-site-association probes. There was no favicon at all and no icon link in the head, so the
+# site also had no favicon in search results. This writes a real 16x16 .ico, answers the two Apple
+# association probes with valid empty JSON, and declares the icon on every page.
+def _b170_ico():
+    import struct as _st
+    W=H=16
+    rows=[]
+    for y in range(H):
+        row=[]
+        for x in range(W):
+            bar = (5 <= x <= 10 and 3 <= y <= 11)
+            r,g,b = (238,242,255) if bar else (18,24,43)
+            row.append((b,g,r,255))
+        rows.append(row)
+    xor=b"".join(_st.pack("BBBB",*px) for row in reversed(rows) for px in row)
+    andmask=b"\x00"*(H*W//8)
+    bih=_st.pack("<IiiHHIIiiII",40,W,H*2,1,32,0,len(xor)+len(andmask),0,0,0,0)
+    img=bih+xor+andmask
+    hdr=_st.pack("<HHH",0,1,1)+_st.pack("<BBBBHHII",W,H,0,0,1,32,len(img),22)
+    return hdr+img
+def _b170_files():
+    import atexit as _ae170, os as _os170
+    def _write170():
+        try:
+            open("favicon.ico","wb").write(_b170_ico())
+        except Exception:
+            pass
+        _aasa='{"applinks":{"apps":[],"details":[]}}'
+        for _p in ("apple-app-site-association", _os170.path.join(".well-known","apple-app-site-association")):
+            try:
+                _d=_os170.path.dirname(_p)
+                if _d and not _os170.path.isdir(_d): _os170.makedirs(_d)
+                open(_p,"w",encoding="utf-8").write(_aasa)
+            except Exception:
+                pass
+    _ae170.register(_write170)
+_b170_files()
+_pw170=_write169
+class _Cap170:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write170(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw170(s,t)
+    cap=_Cap170(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw170(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    if '<link rel="icon"' not in out:
+        import re as _re170
+        out=_re170.sub(r'(<meta charset="utf-8">)',
+            r'\1<link rel="icon" href="/favicon.ico" sizes="16x16"><link rel="apple-touch-icon" href="/favicon.ico">',
+            out,count=1)
+    return s.f.write(out)
+_HW2.write=_write170
