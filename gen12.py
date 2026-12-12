@@ -476,3 +476,57 @@ def _write174(s, t):
     return s.f.write(out)
 
 _HW2.write = _write174
+
+# Batch 175 draft: practical exercises for three bilingual core pages.
+from html import escape as _esc175
+_DEEP175 = {
+    'singing-lessons-for-beginners': {
+        'en': ('What to do when you miss the note', "Take two or three seconds of a song you know well. Listen to the first note, stop the recording, and hum it back once at a comfortable volume. Play it again and compare. If you're not sure whether you landed above or below it, try a gentle slide towards the note instead of reaching for it cold. Then sing the same note on the first word. Record one attempt with the hum and one with the word. If the hum is easier to match, practise that change from hum to word before you sing the whole line."),
+        'ar': ('ماذا تفعل إذا لم تصب النغمة؟', 'اختر ثانيتين أو ثلاثاً من أغنية تعرفها جيداً. استمع إلى أول نغمة، ثم أوقف التسجيل وردّد النغمة بهمهمة واحدة وبصوت مريح. شغّلها مرة أخرى وقارن. إذا لم تعرف هل غنيت أعلى منها أم أخفض، جرّب انزلاقاً خفيفاً نحوها بدلاً من القفز إليها مباشرة. ثم غنِّ النغمة نفسها على أول كلمة. سجّل محاولة بالهمهمة وأخرى بالكلمة. إذا كانت النغمة أضبط في الهمهمة، فتدرّب على الانتقال من الهمهمة إلى الكلمة قبل غناء الجملة كاملة.'),
+    },
+    'arabic-singing-lessons': {
+        'en': ('Practise one ornament without losing the words', 'Pick one line with an ornament you like. Speak the line at an easy pace, then sing its main notes with no ornament. Listen to where the decorated vowel begins and where the consonant that closes the word comes back. Add only that ornament, slowly enough that the word stays clear. Record the plain and decorated versions. If the word becomes harder to understand or the phrase no longer lands on the same note, use fewer notes in the ornament and try again.'),
+        'ar': ('تدرّب على زخرفة واحدة من غير أن تضيع الكلمات', 'اختر جملة فيها زخرفة تحبها. قل الجملة على مهل، ثم غنِّ نغماتها الأساسية بلا زخرفة. استمع إلى بداية الحركة التي تقع عليها الزخرفة، وإلى موضع نطق الحرف الذي تنتهي به الكلمة. أضف هذه الزخرفة وحدها ببطء يكفي لبقاء الكلمة واضحة. سجّل الجملة بالزخرفة ومن دونها. إذا صعُب فهم الكلمة أو تغيّرت نغمة نهاية الجملة، فقلّل عدد نغمات الزخرفة وجرّب مرة أخرى.'),
+    },
+    'how-to-sing-high-notes': {
+        'en': ('When the note works on its own but not in the song', "Try the full phrase in a lower key at a comfortable volume. If it feels easier, keep that key for the song rather than treating the original as a test. If the note by itself feels comfortable but the lead-in doesn't, practise the word before it and the high word together, then put the rest of the line back. Stop if singing hurts or the voice starts to feel strained. If hoarseness has not improved after two weeks, contact a doctor. Seek medical advice sooner if it hurts to speak or swallow, or if you lose your voice completely for more than a few days. If you suddenly lose your voice during forceful singing, stop singing and speaking and seek medical care right away. If you have trouble breathing, seek emergency help."),
+        'ar': ('عندما تنجح النغمة وحدها ولا تنجح داخل الأغنية', 'جرّب الجملة كاملة في طبقة أخفض وبصوت مريح. إذا صارت أسهل، فغنِّ الأغنية بهذه الطبقة بدلاً من اعتبار الطبقة الأصلية اختباراً. إذا كانت النغمة وحدها مريحة لكن الوصول إليها من الجملة صعب، فتدرّب على الكلمة التي قبلها والكلمة التي تحمل النغمة العالية معاً، ثم أعد بقية الجملة. توقّف إذا شعرت بألم أو إجهاد أثناء الغناء. إذا لم تتحسّن البُحّة بعد أسبوعين، تواصل مع طبيب. اطلب مشورة طبية في وقت أقرب إذا شعرت بألم عند الكلام أو البلع، أو إذا فقدت صوتك تماماً لأكثر من بضعة أيام. إذا فقدت صوتك فجأة أثناء الغناء بقوة، فتوقّف عن الغناء والكلام واطلب الرعاية الطبية فوراً. إذا واجهت صعوبة في التنفس، فاطلب المساعدة الطارئة.'),
+    },
+}
+_OLD175 = {
+    'en': 'A note that is always flat, always cracks, or always hurts at the same pitch is a coordination problem that needs someone listening, not more repetitions of the same attempt.',
+    'ar': 'النغمة التي تكون منخفضة دائماً أو تنقطع دائماً أو تؤلم دائماً عند الطبقة نفسها مشكلة تنسيق تحتاج من يستمع، لا تكراراً للمحاولة نفسها.',
+}
+_pw175 = _HW2.write
+
+def _write175(s, t):
+    if not isinstance(t, str) or '<main' not in t:
+        return _pw175(s, t)
+    path = _os.path.relpath(str(getattr(s, '_p', ''))).replace('\\', '/')
+    parts = path.split('/')
+    lang = 'ar' if parts[0] == 'ar' else 'en'
+    if lang == 'ar':
+        parts = parts[1:]
+    if len(parts) != 2 or parts[1] != 'index.html' or parts[0] not in _DEEP175:
+        return _pw175(s, t)
+    cap = _Cap173()
+    cap.buf = None
+    original = s.f
+    s.f = cap
+    try:
+        _pw175(s, t)
+    finally:
+        s.f = original
+    out = cap.buf if isinstance(cap.buf, str) else t
+    mark = '<p class="cta"'
+    idx = out.rfind(mark)
+    assert idx != -1, path
+    heading, para = _DEEP175[parts[0]][lang]
+    out = out[:idx] + '<h2>' + _esc175(heading) + '</h2><p>' + _esc175(para) + '</p>' + out[idx:]
+    if parts[0] == 'how-to-sing-high-notes':
+        prior = '<p>' + _OLD175[lang] + '</p>'
+        assert prior in out, path
+        out = out.replace(prior, '', 1)
+    return s.f.write(out)
+
+_HW2.write = _write175
