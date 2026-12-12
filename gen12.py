@@ -76,3 +76,77 @@ def _write168(s,t):
             out=out[:_i]+_parts+out[_i:]
     return s.f.write(out)
 _HW2.write=_write168
+
+# --- Batch 169 (2026-12-12): Australia page, voice care, online piano for kids ---
+_DEEP169={
+'online-music-lessons-australia':{'en':[
+("Why study with a teacher in Cairo from Australia",
+ "The reasons are specific rather than general. Maqam, Arabic singing, oud and Arabic diction are taught by ear inside a tradition, and teachers who do that well are thin on the ground in Australia; for Arabic-speaking families in Sydney or Melbourne that is usually the whole point. For everyone else it is ordinary: a teacher who has worked with professional voices, a rate below what a comparable local teacher charges, and lesson times that land in the Australian evening. The honest limits are worth saying too: no in-person ensemble, no local performance route through the teacher, and no substitute for playing with other people in the same room, which is worth finding separately wherever you live."),
+("What the Australian school year means for scheduling",
+ "Australian terms run from late January to December with breaks in April, July and around Christmas, and the long summer holiday is when families have the time and the daylight to add something new. Two things follow. Lessons started in January survive the year far better than lessons started in a busy term, and a child already doing music at school should keep the outside lesson light during term and heavier in the holidays rather than doing both at full weight in week six. Exam periods are worth planning around in advance: most students drop to a short maintenance session for three or four weeks and come back without losing the habit."),
+("The setup that survives a long-distance connection",
+ "Australia to Cairo is a long path, and the connection behaves accordingly. A wired connection beats a faster one that drops, headphones stop the room feeding back into the microphone, and the camera goes where it can see the hands - the side of a keyboard, the neck and right hand for guitar or oud, the torso for singing. If the video fails mid-lesson the fallback is a phone call or a voice message and the lesson continues by ear; if it fails completely the remaining time moves to the next lesson. Recording the lesson on the student's side is worth the small effort, because the instruction that was clear live is often not the one remembered a week later.")],
+'ar':[
+("لماذا الدراسة مع مدرّب في القاهرة من أستراليا",
+ "الأسباب محددة لا عامة. المقام والغناء العربي والعود والنطق العربي تُتعلَّم بالسمع وداخل تقليد، والمدرّبون الذين يفعلون ذلك جيداً قليلون في أستراليا؛ وللعائلات العربية في سيدني أو ملبورن يكون هذا هو الهدف كله عادةً. ولمن سواهم السبب عادي: مدرّب عمل مع أصوات محترفة، وسعر أقل مما يتقاضاه مدرّب محلي مماثل، ومواعيد تقع في مساء أستراليا. والحدود الصادقة تستحق الذكر أيضاً: لا فرقة حضورية، ولا طريق أداء محلي عن طريقه، ولا بديل عن العزف مع آخرين في الغرفة نفسها، وهذا يستحق البحث عنه منفصلاً أينما كنت."),
+("ماذا تعني السنة الدراسية الأسترالية للجدولة",
+ "الفصول الأسترالية تمتد من أواخر يناير إلى ديسمبر مع إجازات في أبريل ويوليو وحول الكريسماس، والعطلة الصيفية الطويلة هي وقت العائلات لإضافة شيء جديد. وينتج عن ذلك أمران. الدروس التي تبدأ في يناير تصمد خلال السنة أكثر بكثير من دروس تبدأ في فصل مزدحم، والطفل الذي يدرس الموسيقى في المدرسة يجب أن يبقي درسه الخارجي خفيفاً خلال الفصل وأثقل في الإجازات، لا أن يحمل الاثنين بكامل الوزن في الأسبوع السادس. وفترات الامتحانات تستحق التخطيط المسبق: معظم الطلاب ينزلون إلى جلسة قصيرة للصيانة ثلاثة أو أربعة أسابيع ثم يعودون بلا أن تفقد العادة."),
+("التجهيز الذي ينجو من اتصال بعيد المدى",
+ "المسافة من أستراليا إلى القاهرة طويلة، والاتصال يتصرف على هذا الأساس. الاتصال السلكي أفضل من اتصال أسرع ينقطع، والسماعات تمنع الغرفة من العودة إلى الميكروفون، والكاميرا توضع حيث ترى اليدين: جانب الكيبورد، والرقبة واليد اليمنى للجيتار أو العود، والجذع للغناء. وإذا فشل الفيديو في منتصف الدرس فالبديل مكالمة أو رسالة صوتية ويستمر الدرس بالسمع، وإن فشل تماماً ينتقل الوقت المتبقي إلى الدرس التالي. وتسجيل الدرس من جهة الطالب يستحق الجهد القليل، لأن التعليم الواضح في اللحظة ليس هو الذي يُتذكَّر بعد أسبوع.")]},
+'voice-care-for-singers':{'en':[
+("The day of a performance",
+ "The twenty-four hours before a concert are for maintenance, not for improvement. Sing lightly or not at all the day before, sleep as well as the nerves allow, and eat at the normal time rather than leaving it until after the show. On the day, a shorter warm-up than usual - five or six minutes, done in two passes rather than one - keeps the voice responsive without spending it. Between sets, talk as little as possible and drink water at room temperature; a cold drink and a loud green room cost more than they give. After the performance, five minutes of easy humming down through the range is the whole cool-down, and the next day is a lighter day by design."),
+("Telling ordinary tiredness from a problem",
+ "A voice that is tired after a long day is normal and recovers overnight. Three things are not. The first is a voice that is no better the next morning, which means the load was too much rather than the day long. The second is losing the top of the range first and finding it still missing a week later, which is a pattern worth a doctor rather than more practice. The third is pain - a sore throat that is sharp rather than tired, or anything that hurts when singing. Hoarseness that lasts more than two weeks, a lost voice, pain or difficulty breathing while singing all belong to a doctor, not to a teacher and not to a rest week."),
+("Recovering after a demanding week",
+ "After several heavy days the useful response is a reduction, not a stoppage. Sing for ten minutes at a comfortable volume, in the middle of the range, with no high notes and no new material; keep talking easy and avoid noisy rooms; sleep more than usual for two or three nights. Most singers find the voice back within three or four days of that, and it comes back better than after a week of complete silence followed by a sudden return to full load. If the reduction does not work twice in a row, that is the point to stop guessing and get the voice looked at.")],
+'ar':[
+("يوم العرض",
+ "الأربع والعشرون ساعة قبل الحفل للصيانة لا للتحسين. غنِّ بهدوء أو لا تغنِّ في اليوم السابق، ونم بقدر ما تسمح الأعصاب، وكل في وقتك المعتاد لا بعد العرض. وفي اليوم نفسه يكون التسخين أقصر من المعتاد، خمس أو ست دقائق على مرحلتين لا واحدة، فيبقى الصوت مستجيباً بلا أن يُستهلك. وبين الفقرات تكلّم بأقل قدر واشرب ماء بدرجة حرارة الغرفة؛ والمشروب البارد والغرفة الصاخبة يكلّفان أكثر مما يعطيان. وبعد العرض خمس دقائق من الهمهمة الخفيفة نزولاً في المدى هي التبريد كله، واليوم التالي أخف بقصد."),
+("التمييز بين التعب العادي والمشكلة",
+ "صوت متعب بعد يوم طويل أمر طبيعي ويتعافى في الليلة. وثلاثة أشياء ليست كذلك. الأول صوت لا يتحسن في الصباح التالي، وهذا يعني أن الحمل كان أكبر من اللازم لا أن اليوم طويل. والثاني فقدان أعلى المدى أولاً ثم غيابه بعد أسبوع، وهذا نمط يستحق طبيباً لا مزيداً من التدريب. والثالث الألم: حلق يوجع وجعاً حاداً لا تعباً، أو أي شيء يؤلم عند الغناء. والبحّة التي تتجاوز أسبوعين، أو فقدان الصوت، أو الألم، أو صعوبة التنفس أثناء الغناء، كلها للطبيب لا للمدرّب ولا لأسبوع راحة."),
+("التعافي بعد أسبوع مرهق",
+ "بعد أيام ثقيلة يكون الرد المفيد تخفيفاً لا توقفاً. غنِّ عشر دقائق بصوت مرتاح في وسط المدى، بلا نغمات عالية وبلا مادة جديدة؛ وأبقِ الكلام سهلاً وتجنب الغرف الصاخبة؛ ونم أكثر من المعتاد لليلتين أو ثلاث. ومعظم المغنين يجدون الصوت عاد في ثلاثة أو أربعة أيام من ذلك، ويعود أفضل من عودته بعد أسبوع صمت كامل ثم عودة مفاجئة إلى الحمل الكامل. وإذا لم ينجح التخفيف مرتين متتاليتين، فهنا يتوقف التخمين ويُفحص الصوت.")]},
+'online-piano-lessons-for-kids':{'en':[
+("What a child can actually do at five, seven and nine",
+ "At five, the work is one hand, one note at a time, and a tune that fits inside five notes: attention lasts about fifteen minutes and the goal is that the keyboard feels friendly. At seven, reading starts properly, both hands can take turns inside a short piece, and a child can hold a steady count if it is spoken aloud. At nine, the hands can work independently enough for a left-hand pattern under a melody, a page can be read without help, and the first real piece - one that takes a month rather than a week - is possible. Pushing a nine-year-old's material at a five-year-old is the most common way a child decides piano is not for them."),
+("Keeping an online lesson from becoming a screen fight",
+ "A piano lesson over video is not screen time in the sense a parent worries about, because the child is doing rather than watching: the keyboard is the focus and the screen is a window the teacher looks through. Three things keep it that way. The child plays for most of the lesson rather than listening to explanations, the lesson stays at twenty to thirty minutes for a young beginner, and nothing else is open on the device - no tabs, no games, no second screen in the room. Practising during the week happens at the instrument with the device face down, because a keyboard and a tablet competing for the same attention is a fight the piano loses."),
+("When it is time to move from a keyboard to a piano",
+ "A keyboard is the right instrument for the first year and often the second, and the signs that it is time to change are practical. The child is playing pieces that need dynamics, and the keyboard answers every touch with the same volume. The pedal has appeared in the music and there is no pedal to use. The hands have grown and the range of the pieces now runs past sixty-one keys. Or the touch has stopped teaching: a weighted action is what builds finger strength, and a light keyboard stops being enough around the time a child starts playing for other people. None of that needs to happen in a hurry, and a used piano that holds its tuning is a better buy than a new one that does not.")],
+'ar':[
+("ما يستطيعه الطفل فعلاً في الخامسة والسابعة والتاسعة",
+ "في الخامسة العمل بيد واحدة ونغمة واحدة في المرة، ولحن يقع داخل خمس نغمات: الانتباه يدوم نحو خمس عشرة دقيقة والهدف أن يكون الكيبورد مألوفاً. وفي السابعة تبدأ القراءة جدياً، وتتبادل اليدان داخل قطعة قصيرة، ويستطيع الطفل الحفاظ على عدّ ثابت إذا قيل بصوت عالٍ. وفي التاسعة تعمل اليدان باستقلال يكفي لنمط في اليسرى تحت لحن، وتُقرأ صفحة بلا مساعدة، وتصير أول قطعة حقيقية ممكنة، قطعة تأخذ شهراً لا أسبوعاً. ودفع مادة طفل في التاسعة إلى طفل في الخامسة هو أكثر طريق يجعل الطفل يقرر أن البيانو ليس له."),
+("كيف لا يتحول الدرس أونلاين إلى صراع شاشة",
+ "درس البيانو عبر الفيديو ليس وقت شاشة بالمعنى الذي يقلق الوالد، لأن الطفل يفعل لا يشاهد: الكيبورد هو المركز والشاشة نافذة ينظر المدرّب من خلالها. وثلاثة أشياء تحفظ ذلك. يعزف الطفل معظم الدرس بدل أن يسمع شروحاً، ويبقى الدرس بين عشرين وثلاثين دقيقة للمبتدئ الصغير، ولا شيء آخر مفتوح على الجهاز: لا تبويبات ولا ألعاب ولا شاشة ثانية في الغرفة. والتدريب خلال الأسبوع عند الآلة والجهاز مقلوب على وجهه، لأن كيبورداً وتابلت يتنافسان على الانتباه نفسه صراع يخسره البيانو."),
+("متى يحين الانتقال من الكيبورد إلى بيانو",
+ "الكيبورد آلة صحيحة للسنة الأولى وغالباً الثانية، وعلامات أن الوقت حان عملية. الطفل يعزف قطعاً تحتاج ديناميكية، والكيبورد يجيب كل لمسة بالصوت نفسه. والدواسة ظهرت في النوتة ولا دواسة تستخدم. وكبرت اليدان فصارت مساحة القطع تتجاوز الواحد والستين مفتاحاً. أو توقف اللمس عن التعليم: المفاتيح الموزونة هي ما يبني قوة الأصابع، والكيبورد الخفيف يتوقف عن الكفاية حين يبدأ الطفل العزف أمام الناس. ولا شيء من ذلك يستعجل، وبيانو مستعمل يحفظ ضبطه شراء أفضل من جديد لا يحفظه.")]}}
+_pw169=_write168
+class _Cap169:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write169(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw169(s,t)
+    cap=_Cap169(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw169(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s in _DEEP169:
+        _secs=_DEEP169[_s]["ar" if _a else "en"]
+        if _secs and _secs[0][0] not in out:
+            _parts="".join("<h2>%s</h2><p>%s</p>"%(_h,_p) for _h,_p in _secs)
+            _i=out.rfind('<p class="cta"')
+            if _i<0: _i=out.find("</main>")
+            out=out[:_i]+_parts+out[_i:]
+    return s.f.write(out)
+_HW2.write=_write169
