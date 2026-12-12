@@ -213,3 +213,80 @@ def _write170(s,t):
             out,count=1)
     return s.f.write(out)
 _HW2.write=_write170
+
+# --- Batch 171 (2026-12-12): a deliberate core set, so discovery has a path that does not need the sitemap ---
+# Google's crawl stats show ~72 requests in 90 days, all refresh and no discovery. So the pages that earn
+# get a short, prominent, curated path from the homepage and from each other. The long tail stays live and
+# untouched below the existing link grids; nothing is removed and no title, H1 or price changes.
+_CORE171=[
+ ("vocal-coaching","Professional vocal coaching online","تدريب صوتي احترافي أونلاين"),
+ ("singing-lessons","Private singing lessons","دروس غناء خاصة"),
+ ("online-vocal-coach","Online vocal coach","مدرب صوت أونلاين"),
+ ("vocal-coach-cairo","Vocal coach in Cairo","مدرب صوت في القاهرة"),
+ ("singing-lessons-cairo","Singing lessons in Cairo","دروس غناء في القاهرة"),
+ ("vocal-coach-egypt","Vocal coach in Egypt","مدرب صوت وغناء في مصر"),
+ ("oud-lessons","Oud lessons online","دروس عود أونلاين"),
+ ("oud-teacher-cairo","Oud teacher in Cairo","مدرس عود في القاهرة"),
+ ("piano-lessons","Piano lessons online","دروس بيانو أونلاين"),
+ ("piano-teacher-cairo","Piano teacher in Cairo","مدرس بيانو في القاهرة"),
+ ("guitar-lessons","Guitar lessons online","دروس جيتار أونلاين"),
+ ("drums-lessons","Drum lessons online","دروس درامز أونلاين"),
+ ("music-education","Music education","التعليم الموسيقي"),
+ ("music-theory","Music theory lessons","دروس نظرية موسيقية"),
+ ("about","About Moha","عن محمد ناصر"),
+ ("teaching-and-credentials","Teaching and credentials","التدريس والمؤهلات"),
+ ("contact","Contact and booking","التواصل والحجز"),
+ ("music-exam-preparation","Music exam preparation","الاستعداد لامتحانات الموسيقى"),
+ ("singing-lessons-for-beginners","Singing lessons for beginners","دروس غناء للمبتدئين"),
+ ("arabic-singing-lessons","Arabic singing lessons","دروس غناء عربي"),
+ ("breathing-techniques-for-singers","Breathing techniques for singers","تقنيات التنفس للمغنين"),
+ ("how-to-prepare-for-your-first-singing-lesson","How to prepare for your first singing lesson","كيف تستعد لأول درس غناء"),
+ ("maqam-basics-for-beginners","Arabic maqam basics","أساسيات المقامات العربية"),
+ ("how-to-sing-high-notes","How to sing high notes","كيف تغني النغمات العالية"),
+ ("online-lessons","Online music lessons","دروس موسيقى أونلاين"),
+ ("music-lessons-for-adults","Music lessons for adults","دروس موسيقى للكبار")]
+def _b171_links(slugs,ar,prefix):
+    return "".join('<li><a href="%s%s/">%s</a></li>'%(prefix,s,(ar_lab if ar else en_lab)) for s,en_lab,ar_lab in slugs)
+def _b171_pick(slug,ar):
+    n=len(_CORE171)
+    _idx=[x[0] for x in _CORE171]
+    i=_idx.index(slug) if slug in _idx else 0
+    return [_CORE171[(i+k)%n] for k in range(1,6)]
+_pw171=_write170
+class _Cap171:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write171(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw171(s,t)
+    cap=_Cap171(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw171(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    _pre="/ar/" if _a else "/"
+    if _s=="" or _s=="index":
+        _hd="<h2>ابدأ من هنا</h2>" if _a else "<h2>Start here</h2>"
+        _mark="<h2>الدروس</h2>" if _a else "<h2>Lessons</h2>"
+        if "ابدأ من هنا" not in out and "Start here</h2>" not in out:
+            _i=out.find(_mark)
+            if _i>0:
+                out=out[:_i]+_hd+'<ul class="grid">'+_b171_links(_CORE171,_a,_pre)+"</ul>"+out[_i:]
+    elif _s in [x[0] for x in _CORE171]:
+        _hd="<h2>دروس أساسية</h2>" if _a else "<h2>Core lessons</h2>"
+        _mark="<p>صفحات ذات صلة:" if _a else "<p>Related:"
+        if "دروس أساسية" not in out and "Core lessons</h2>" not in out:
+            _i=out.find(_mark)
+            if _i<0: _i=out.find("</main>")
+            if _i>0:
+                out=out[:_i]+_hd+'<ul class="grid">'+_b171_links(_b171_pick(_s,_a),_a,_pre)+"</ul>"+out[_i:]
+    return s.f.write(out)
+_HW2.write=_write171
