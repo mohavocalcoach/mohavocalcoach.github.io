@@ -296,3 +296,77 @@ def _write171(s,t):
                 out=out[:_i]+_hd+'<ul class="grid">'+_b171_links(_b171_pick(_s,_a),_a,_pre)+"</ul>"+out[_i:]
     return s.f.write(out)
 _HW2.write=_write171
+
+# --- Batch 172 (2026-12-12): the three thinnest core instrument pages ---
+_DEEP172={
+'oud-lessons':{'en':[
+("What twenty minutes of oud practice contains",
+ "The oud is quiet, which makes it the easiest instrument in the house to practise without annoying anyone - and also the easiest to practise badly, because nothing forces the sound to be honest. A useful twenty minutes has four parts: tune the open strings to a reference, five minutes of risha strokes on single strings and then across them at one steady speed, five minutes on one phrase in the maqam being studied with the home note held long enough to hear it, and the rest on a section of a piece. Recording two minutes of it and listening back once is what turns the session into feedback."),
+("Choosing the first oud",
+ "Three things decide whether a beginner's oud helps or fights them, and none of them is the price tag. The action - string height over the fingerboard - has to be low enough that the left hand does not have to press hard; a high action on a fretless instrument makes every note a guess. The pegs have to hold, because an oud that drops a quarter tone while you play teaches the ear the wrong thing. The bowl has to be sound: a crack along the join, or a soundboard that has lifted, will only get worse. A modest oud set up properly by a maker beats an expensive one that has never been looked at."),
+("How long things take on the oud",
+ "In the first month most students can hold the instrument comfortably, tune with help, play clean strokes on open strings, and get through a short phrase in one maqam. By three months the tuning is unaided, two or three maqamat are familiar by ear, a simple piece is playable end to end, and a taqsim can be started. A year of steady short practice usually brings a handful of maqamat, a few pieces in different styles, and the beginning of real improvisation. Anyone promising a taqsim in six weeks is selling something other than teaching.")],
+'ar':[
+("ماذا تحتوي عشرون دقيقة من تدريب العود",
+ "العود هادئ، وهو أسهل آلة في البيت للتدريب دون إزعاج أحد، وأسهل آلة أيضاً للتدريب بشكل سيئ، لأن لا شيء يجبر الصوت على الصدق. والعشرون دقيقة المفيدة أربعة أجزاء: ضبط الأوتار المفتوحة على مرجع، وخمس دقائق ضربات ريشة على وتر واحد ثم بين الأوتار بسرعة واحدة ثابتة، وخمس دقائق على جملة واحدة في المقام المدروس مع مدّ القرار بما يكفي لسماعه، والباقي على مقطع من قطعة. وتسجيل دقيقتين والاستماع مرة واحدة هو ما يحوّل الجلسة إلى تغذية راجعة."),
+("اختيار العود الأول",
+ "ثلاثة أشياء تحدد هل يساعد عود المبتدئ أم يعاديه، وليس السعر واحداً منها. المسافة بين الأوتار ولوحة الأصابع يجب أن تكون منخفضة بما يكفي حتى لا تحتاج اليد اليسرى إلى كبس قوي؛ والمسافة العالية في آلة بلا دساتير تجعل كل نغمة تخميناً. والمفاتيح يجب أن تثبت، لأن عوداً يهبط ربع تون أثناء العزف يعلّم الأذن الخطأ. والجسم يجب أن يكون سليماً: شرخ في الوصلة أو لوحة صوت مرتفعة سيزدادان سوءاً. وعود متواضع مضبوط جيداً عند صانع أفضل من غالٍ لم ينظر إليه أحد."),
+("كم يستغرق الأمر على العود",
+ "في الشهر الأول يستطيع معظم الطلاب حمل الآلة بارتياح، والضبط بمساعدة، وعزف ضربات نظيفة على الأوتار المفتوحة، وإتمام جملة قصيرة في مقام واحد. وبعد ثلاثة أشهر يصير الضبط بلا مساعدة، ويتعرفون على مقامين أو ثلاثة بالسمع، وتُعزف قطعة بسيطة كاملة، ويُفتح تقسيم. وسنة من التدريب القصير المنتظم تجلب عادةً عدة مقامات، وقطعاً من أساليب مختلفة، وبداية ارتجال حقيقي. ومن يعد بتقسيم في ستة أسابيع يبيع شيئاً غير التدريس.")]},
+'guitar-lessons':{'en':[
+("What a twenty-minute guitar session looks like",
+ "Five minutes on the change, not the chord: two shapes, moved between, slowly, until the fingers arrive without being watched. Five minutes of strumming on muted strings with a metronome, because rhythm is learned before the left hand can keep up. Ten minutes on one section of one song, slowly enough that it is played right rather than nearly played. The order matters: the hardest thing goes first, while attention is fresh, and the song is the reward rather than the whole session. Anyone who plays only songs in the first months is practising the parts they can already play."),
+("The guitar you already own",
+ "Most beginners do not need a new guitar; they need the one they have looked at. Three checks decide it. Action: if pressing a string at the twelfth fret takes real force, the saddle is too high and a technician can lower it. Strings: old strings go dull and false, and a set costs less than a lesson. Tuning stability: if it will not stay in tune for ten minutes, the nut or the tuners need attention, and no amount of practice will fix it. An electric is easier on the fingers than a steel-string acoustic, which is worth knowing before a beginner concludes they have no aptitude."),
+("Songs that teach and songs that stall",
+ "A song teaches when it uses four chords or fewer, changes slowly enough to land, and repeats its pattern - the same shapes in a new order, which is how the hand learns to move. A song stalls when it needs a barre chord in week two, a fast change, or a capo high up the neck with shapes the student has not met. The useful move is to transpose rather than to hunt: pick the song first, put a capo on it, and find the key where the chords are ones the hand already knows. Singing it in that key is what makes it sound like music instead of an exercise.")],
+'ar':[
+("كيف تبدو جلسة جيتار من عشرين دقيقة",
+ "خمس دقائق على التغيير لا على الكورد: شكلان، والانتقال بينهما ببطء حتى تصل الأصابع بلا نظر. وخمس دقائق سترَمينج على أوتار مكتومة مع المترونوم، لأن الإيقاع يُتعلم قبل أن تلحق به اليد اليسرى. وعشر دقائق على مقطع واحد من أغنية واحدة، ببطء يكفي لعزفه صحيحاً لا قريباً من الصحيح. والترتيب مهم: الأصعب أولاً والانتباه طازج، والأغنية مكافأة لا الجلسة كلها. ومن يعزف الأغاني فقط في الأشهر الأولى يتدرب على ما يستطيعه بالفعل."),
+("الجيتار الذي تملكه بالفعل",
+ "معظم المبتدئين لا يحتاجون جيتاراً جديداً؛ يحتاجون أن ينظروا إلى الذي لديهم. وثلاثة فحوصات تحدد الأمر. المسافة: إذا كان كبس وتر عند الدستور الثاني عشر يحتاج قوة حقيقية، فالعظمة مرتفعة ويمكن لفنيّ إنزالها. الأوتار: الأوتار القديمة تصير باهتة وغير مضبوطة، وطقم أوتار يكلّف أقل من درس. وثبات الضبط: إذا لم يبقَ مضبوطاً عشر دقائق، فالصامولة أو المفاتيح تحتاج نظراً، ولا تدريب يصلح ذلك. والكهربائي أسهل على الأصابع من الأكوستيك بأوتار الصلب، وهذا يستحق المعرفة قبل أن يستنتج المبتدئ أنه بلا موهبة."),
+("أغنيات تعلّم وأغنيات تعطّل",
+ "الأغنية تعلّم حين تستخدم أربعة كوردات أو أقل، وتتغير ببطء يكفي للوصول، وتكرر نمطها، أي الأشكال نفسها بترتيب جديد، وهكذا تتعلم اليد الحركة. والأغنية تعطّل حين تحتاج كورد بار في الأسبوع الثاني، أو تغييراً سريعاً، أو كابو عالياً بأشكال لم يلقها الطالب. والحركة المفيدة هي النقل لا البحث: اختر الأغنية أولاً، وضع الكابو، وجد المقام الذي كورداته مما تعرفه اليد. وغناءها في ذلك المقام هو ما يجعلها موسيقى لا تمريناً.")]},
+'drums-lessons':{'en':[
+("What to have at home",
+ "A practice pad, one pair of sticks and a metronome is the whole list for the first months, and it costs less than a single lesson. Sticks around 5A suit most adults; a lighter 7A is easier for a child's hand. The pad goes on a table at about waist height, or on a snare stand if there is one, and the metronome can be a phone. When a kit arrives, the setup matters more than the price: the throne high enough that the hips are above the knees, the snare between the knees, and the cymbals angled so the stick glances off rather than hitting flat. A badly set-up kit teaches a cramped technique."),
+("Playing with other people for the first time",
+ "Three things change when there is a band in the room. The count-in becomes the drummer's job, so it has to be clear, at the tempo the song will actually be played, and the band has to be able to see it. The bass drum and the bass player have to agree, which is a listening job rather than a playing one. And the drummer becomes the person who keeps the tempo when everyone else speeds up, which means playing slightly quieter and slightly simpler than feels good. Most first band experiences go wrong on tempo, not on fills, so the fills can wait."),
+("Practising versus playing",
+ "Playing a groove from start to finish feels productive and teaches very little once it is already easy. Practising means isolating: one bar, at half speed, with the metronome, until it is right five times in a row, then moving the tempo up by five. The loop has to be short enough to hear the mistake and slow enough to fix it. A useful split for thirty minutes is twenty minutes of that kind of work and ten minutes of playing songs for the pleasure of it - and the ten minutes are earned, not wasted.")],
+'ar':[
+("ما يجب أن يكون في البيت",
+ "وسادة تدريب وزوج عصي ومترونوم هي القائمة كلها في الأشهر الأولى، وتكلّف أقل من درس واحد. والعصي حول 5A تناسب معظم الكبار، و7A الأخف أسهل على يد الطفل. والوسادة توضع على طاولة بارتفاع الخصر تقريباً، أو على حامل سنير إن وُجد، والمترونوم يمكن أن يكون هاتفاً. وعندما يصل الطقم، فالإعداد أهم من السعر: المقعد عالياً بما يجعل الوركين فوق الركبتين، والسنير بين الركبتين، والصنوج بزاوية تجعل العصا تمرّ عليها لا تضربها مسطحة. والطقم السيئ الإعداد يعلّم تقنية مشدودة."),
+("العزف مع آخرين لأول مرة",
+ "ثلاثة أشياء تتغير حين يكون هناك فريق في الغرفة. العدّ يصير مهمة العازف، فيجب أن يكون واضحاً وبالسرعة التي ستُعزف بها الأغنية فعلاً، وأن يراه الفريق. والباص درم وعازف الباص يجب أن يتفقا، وهذه مهمة سماع لا عزف. ويصير العازف من يحفظ التوقيت حين يتسارع الآخرون، وهذا يعني العزف أخفض قليلاً وأبسط قليلاً مما يبدو جيداً. ومعظم التجارب الأولى تفشل في التوقيت لا في الحشوات، فالحشوات تنتظر."),
+("التدريب مقابل العزف",
+ "عزف جروف من أوله إلى آخره يبدو منتجاً ويعلم قليلاً حين يصير سهلاً بالفعل. والتدريب يعني العزل: مازورة واحدة، بنصف السرعة، مع المترونوم، حتى تصح خمس مرات متتالية، ثم رفع السرعة خمساً. والحلقة يجب أن تكون قصيرة بما يكفي لسماع الخطأ وبطيئة بما يكفي لإصلاحه. والتقسيم المفيد لثلاثين دقيقة هو عشرون دقيقة من هذا النوع وعشر دقائق عزف أغانٍ للمتعة، والعشر دقائق مكسوبة لا مهدورة.")]}}
+_pw172=_write171
+class _Cap172:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write172(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw172(s,t)
+    cap=_Cap172(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw172(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s in _DEEP172:
+        _secs=_DEEP172[_s]["ar" if _a else "en"]
+        if _secs and _secs[0][0] not in out:
+            _parts="".join("<h2>%s</h2><p>%s</p>"%(_h,_p) for _h,_p in _secs)
+            _i=out.rfind('<p class="cta"')
+            if _i<0: _i=out.find("</main>")
+            out=out[:_i]+_parts+out[_i:]
+    return s.f.write(out)
+_HW2.write=_write172
