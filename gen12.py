@@ -180,6 +180,12 @@ def _b170_files():
             open("favicon.ico","wb").write(_b170_ico())
         except Exception:
             pass
+        try:
+            _u=["https://mohavocalcoach.github.io/"+x[0]+"/" for x in _CORE171]+["https://mohavocalcoach.github.io/ar/"+x[0]+"/" for x in _CORE171]
+            _x='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+"".join("  <url><loc>%s</loc></url>\n"%u for u in _u)+"</urlset>\n"
+            open("sitemap-core.xml","w",encoding="utf-8").write(_x)
+        except Exception:
+            pass
         _aasa='{"applinks":{"apps":[],"details":[]}}'
         for _p in ("apple-app-site-association", _os170.path.join(".well-known","apple-app-site-association")):
             try:
