@@ -370,3 +370,78 @@ def _write172(s,t):
             out=out[:_i]+_parts+out[_i:]
     return s.f.write(out)
 _HW2.write=_write172
+
+
+# --- Batch 173 (2026-12-12): vocal coaching, music theory and music education core pages ---
+_DEEP173={
+'vocal-coaching':{'en':[
+("What changes first, and in what order",
+ "Coaching moves in an order, and the order is not negotiable. Breath comes first, because everything above it is built on how much air arrives and how steadily. Throat freedom comes next: the neck released, the jaw loose, the tongue out of the way, so the sound is not being squeezed at the source. Registration comes third - where the voice turns over and how smoothly - because range built on a squeezed throat is range that disappears under pressure. Tone and stamina come last, and they arrive almost by themselves once the three below are steady. A student who starts with tone and range usually sounds better in the lesson and worse on stage."),
+("Hearing your own voice honestly",
+ "Nobody hears their own voice the way a room does: the skull carries the low frequencies straight to the ear, so what you hear inside your head is warmer and bigger than what leaves it. That is why recording is not vanity, it is the only way to hear what a listener hears. A phone at arm's length is enough. Record the same short phrase once a month rather than every day, listen at low volume on speakers rather than headphones, and listen for one thing only: is the pitch arriving on the note or sliding up to it, is the throat tightening as the phrase rises, does the last word of each line disappear. Comparing two recordings a month apart tells you more than any single session."),
+("Preparing for an online coaching session",
+ "The setup does more for an online lesson than most students expect. A wired connection and headphones beat a better camera, because a lesson is decided by what the teacher hears. Sing facing a wall rather than a window, and keep the room soft - a bed, a curtain, a wardrobe behind you - so the microphone is not fighting a hard echo. Have water at room temperature within reach, do five minutes of gentle humming before the call so the first ten minutes are not spent finding the voice, and bring one phrase you cannot sing. A phrase that fails is worth more than a song that works.")],
+'ar':[
+("ما يتغير أولاً وبأي ترتيب",
+ "التدريب يسير بترتيب، والترتيب غير قابل للتفاوض. النفس أولاً، لأن كل ما فوقه مبني على كمية الهواء وثباته. ثم تحرير الحلق: الرقبة مرتخية والفك سائب واللسان بعيد عن الطريق، حتى لا يُضغط الصوت من مصدره. ثم التسجيل الصوتي ثالثاً، أي مكان تحوّل الصوت ومدى سلاسة ذلك، لأن مدىً مبنياً على حلق مضغوط هو مدىً يختفي تحت الضغط. والنبرة والتحمّل آخراً، ويأتيان وحدهما تقريباً متى استقرت الثلاثة التي تحتهما. والطالب الذي يبدأ بالنبرة والمدى يبدو عادةً أفضل داخل الدرس وأسوأ على المسرح."),
+("سماع صوتك بصدق",
+ "لا أحد يسمع صوته كما تسمعه الغرفة: الجمجمة تنقل الترددات المنخفضة مباشرة إلى الأذن، فما تسمعه في رأسك أدفأ وأكبر مما يخرج منه. ولهذا التسجيل ليس غروراً، بل الطريقة الوحيدة لسماع ما يسمعه المستمع. وهاتف على طول الذراع يكفي. سجّل الجملة القصيرة نفسها مرة كل شهر لا كل يوم، واستمع بصوت منخفض على سماعات خارجية لا داخل الأذن، واستمع لشيء واحد فقط: هل تصل النغمة على الدرجة أم تنزلق إليها، وهل يضيق الحلق مع صعود الجملة، وهل تختفي آخر كلمة في كل سطر. ومقارنة تسجيلين بفاصل شهر تعطي أكثر من أي جلسة واحدة."),
+("التحضير لجلسة تدريب أونلاين",
+ "الإعداد يفعل للدرس الأونلاين أكثر مما يتوقع معظم الطلاب. اتصال سلكي وسماعة رأس أفضل من كاميرا أفضل، لأن الدرس يُحكم بما يسمعه المدرّب. وغنِّ في اتجاه حائط لا نافذة، واجعل الغرفة لينة - سرير أو ستارة أو خزانة خلفك - حتى لا يصارع الميكروفون صدىً صلباً. واحتفظ بماء بدرجة حرارة الغرفة في متناول يدك، واذهب بخمس دقائق همهمة لطيفة قبل المكالمة حتى لا تُصرف أول عشر دقائق في البحث عن الصوت، وأحضر جملة واحدة لا تستطيع غناءها. والجملة التي تفشل أنفع من أغنية تنجح.")]},
+'music-theory':{'en':[
+("Theory you can practise without an instrument",
+ "Most theory is learned away from the instrument, and that is an advantage rather than a compromise. Intervals can be trained while walking: pick a song you know that opens with the interval and sing it, up a step, down a step. Rhythm can be clapped anywhere, and counting aloud while clapping is the single habit that fixes most timing problems. Written work - spelling a chord, writing a progression in a key, working out why a phrase sounds finished - needs only paper, and it is where the understanding actually settles. Fifteen minutes on paper between lessons is often worth more than the same time at the keyboard, because at the keyboard the hands can hide a gap that paper cannot."),
+("How much theory a working musician needs",
+ "Less than a syllabus suggests and more than a beginner hopes. A gigging player needs intervals, the chords built on each degree of a key, the common progressions, and enough reading to follow a chart - and that covers most work. A school or conservatoire exam wants more: four-part writing, figured bass, set works, and the vocabulary to describe them, which is exam craft as much as music. What almost nobody needs is the part of theory taught as naming for its own sake: modes numbered in order, intervals named in both directions, species counterpoint. Useful tests: does this help me hear, find, remember or explain something? If it only helps you pass, treat it as a separate job."),
+("Where Arabic music asks different questions",
+ "Western theory is built on twelve equal steps and a tonal centre that behaves in fixed ways. Arabic music uses maqamat, and several of them contain intervals that sit between the piano's notes - the neutral third and the neutral seventh - which no amount of Western naming will describe accurately. An oud player or an Arabic singer therefore needs the ajnas: the small building blocks, each with its own character, and how a maqam is made from them and where it rests. That does not replace Western theory, and one does not cancel the other. A singer who reads Arabic repertoire and also sings in a choir needs both, and the fastest route is to learn each one in its own terms and then translate deliberately.")],
+'ar':[
+("نظرية يمكن تدريبها بلا آلة",
+ "معظم النظرية تُتعلم بعيداً عن الآلة، وهذا ميزة لا تنازل. المسافات تُدرَّب وأنت تمشي: اختر أغنية تعرفها تبدأ بتلك المسافة وغنِّها، درجة صعوداً ودرجة هبوطاً. والإيقاع يُصفَّق في أي مكان، والعدّ بصوت مسموع مع التصفيق هو العادة الواحدة التي تصلح معظم مشكلات التوقيت. والعمل الكتابي - كتابة كورد، وكتابة تسلسل في مقام، وفهم لماذا تبدو جملة منتهية - يحتاج ورقاً فقط، وهو المكان الذي يستقر فيه الفهم فعلاً. وخمس عشرة دقيقة على الورق بين الدروس تساوي غالباً مثلها على الآلة، لأن اليدين على الآلة تستطيعان إخفاء فراغ لا يخفيه الورق."),
+("كم نظرية يحتاجها موسيقي يعمل",
+ "أقل مما يوحي به المنهج وأكثر مما يأمله المبتدئ. عازف يعمل يحتاج المسافات، والكوردات المبنية على درجات المقام، والتسلسلات الشائعة، ومن القراءة ما يكفي لمتابعة شيت، وهذا يغطي معظم العمل. وامتحان مدرسي أو كونسرفتوار يطلب أكثر: الكتابة الرباعية، والباص المرقّم، وقطعاً مقررة، ومفردات لوصفها، وهذا حرفة امتحان بقدر ما هو موسيقى. وما لا يحتاجه أحد تقريباً هو الجزء الذي يُدرَّس كتسمية لذاتها: المقامات الغربية مرقّمة بالترتيب، والمسافات مسمّاة في الاتجاهين، والكونتربوينت بأنواعه. والاختبار المفيد: هل يساعدني هذا على السماع أو الإيجاد أو التذكر أو الشرح؟ وإن كان يساعدك على النجاح فقط، فاعتبره مهمة منفصلة."),
+("حيث تسأل الموسيقى العربية أسئلة مختلفة",
+ "النظرية الغربية مبنية على اثنتي عشرة درجة متساوية وعلى مركز نغمي يتصرف بطرق ثابتة. والموسيقى العربية تستخدم المقامات، وفي عدة مقامات منها مسافات تقع بين نغمات البيانو - الثالثة المحايدة والسابعة المحايدة - ولا تصفها أي تسمية غربية بدقة. فعازف العود أو المغني العربي يحتاج الجنس: الوحدات الصغيرة، ولكل منها طابعها، وكيف يُبنى المقام منها وأين يستقر. وهذا لا يستبدل النظرية الغربية، ولا يلغي أحدهما الآخر. والمغني الذي يقرأ الريبيرتوار العربي ويغني في كورال يحتاج الاثنين، وأسرع طريق أن يتعلم كل واحدة بمصطلحاتها ثم يترجم بينهما بقصد.")]},
+'music-education':{'en':[
+("What it gives a child who will not become a musician",
+ "Most children who study music will not work in music, and the case for the lessons does not depend on that. What carries over is concrete: an ear that notices tuning, a sense of pulse that holds when a group speeds up, the habit of practising something difficult until it is not, and the experience of standing in front of people and getting through it. Those are the same skills that make a person useful in a room. What does not carry over is worth saying plainly: the claims that music lessons raise general intelligence have been tested for decades and the effects found are small and short-lived. The honest case is the musical one, and it is strong enough without the extra."),
+("Choosing between a school programme and private lessons",
+ "A school programme gives a child regular contact with music, a group to play in, and a timetable that does not depend on a parent's week - and it usually means a class of twenty and one instrument shared. Private lessons give a single pair of ears, material chosen for that child, and a pace set by them, but they cost more and they need a lift home. The two are not rivals. Where a school programme exists, a short private lesson alongside it is often what turns participation into ability, because the class cannot correct one child's hand position and a private lesson can. Where there is no programme, private lessons are the whole of the child's music education, and the group playing has to be found elsewhere."),
+("What progress looks like, year by year",
+ "Year one is about the instrument becoming familiar: a steady pulse, a few pieces played end to end, reading beginning, and the habit of sitting down to practise without a fight. Year two is where most of the quitting happens, because the easy progress is over and the pieces are now long enough to need real work - the useful move is a change of material, a shorter session, or a performance date close enough to aim at. By year three a child who has stayed usually plays something recognisable, can hold a part with others, and has opinions about what they like. Those three markers matter more than any grade, and a grade taken too early is one of the reliable ways to lose a child at year two.")],
+'ar':[
+("ما تعطيه لطفل لن يصير موسيقياً",
+ "معظم الأطفال الذين يدرسون الموسيقى لن يعملوا فيها، والحجة للدروس لا تعتمد على ذلك. وما ينتقل معهم ملموس: أذن تلاحظ النشاز، وحسّ إيقاع يثبت حين يتسارع الجميع، وعادة تدريب شيء صعب حتى يسهل، وتجربة الوقوف أمام الناس والمرور منها. وهذه نفسها المهارات التي تجعل شخصاً نافعاً في غرفة. وما لا ينتقل يستحق القول صريحاً: الادعاءات بأن دروس الموسيقى ترفع الذكاء العام اختُبرت عقوداً والآثار التي وُجدت صغيرة وقصيرة الأجل. والحجة الصادقة هي الموسيقية، وهي قوية بما يكفي دون إضافة."),
+("الاختيار بين برنامج مدرسي ودروس خاصة",
+ "البرنامج المدرسي يعطي الطفل تواصلاً منتظماً مع الموسيقى، وجماعة يعزف معها، وجدولاً لا يعتمد على أسبوع أحد الوالدين، ويعني عادةً فصلاً من عشرين وآلة مشتركة. والدروس الخاصة تعطي زوج أذن واحداً، ومادة تُختار لذلك الطفل، وسرعة يحددها هو، لكنها تكلّف أكثر وتحتاج توصيلاً إلى البيت. والاثنان ليسا متنافسين. وحيث يوجد برنامج مدرسي، فدرس خاص قصير بجانبه هو غالباً ما يحوّل المشاركة إلى قدرة، لأن الفصل لا يستطيع تصحيح وضع يد طفل واحد والدرس الخاص يستطيع. وحيث لا يوجد برنامج، فالدروس الخاصة هي كل تربية الطفل الموسيقية، والعزف الجماعي يُبحث عنه في مكان آخر."),
+("كيف يبدو التقدم سنة بسنة",
+ "السنة الأولى عن ألفة الآلة: نبض ثابت، وقطع قليلة تُعزف كاملة، وبداية القراءة، وعادة الجلوس للتدريب بلا معركة. والسنة الثانية هي حيث يحدث معظم التوقف، لأن التقدم السهل انتهى والقطع صارت طويلة بما يحتاج عملاً حقيقياً، والحركة المفيدة تغيير المادة أو تقصير الجلسة أو موعد عرض قريب بما يكفي للاستهداف. وبحلول السنة الثالثة، الطفل الذي بقي يعزف عادةً شيئاً يُعرف، ويستطيع حفظ صوت مع آخرين، وله رأي فيما يحب. وهذه العلامات الثلاث أهم من أي درجة، والدرجة المأخوذة مبكراً من الطرق المضمونة لخسارة طفل في السنة الثانية.")]}}
+_pw173=_write172
+class _Cap173:
+    def write(s2,t):
+        s2.buf=t; return len(t) if isinstance(t,str) else 0
+    def __getattr__(s2,n): return lambda *a,**k: None
+def _write173(s,t):
+    if not isinstance(t,str) or "<main" not in t:
+        return _pw173(s,t)
+    cap=_Cap173(); cap.buf=None
+    _origf=s.f
+    s.f=cap
+    try:
+        _pw173(s,t)
+    finally:
+        s.f=_origf
+    out=cap.buf if isinstance(cap.buf,str) else t
+    _pth=_os.path.relpath(str(getattr(s,"_p",""))).replace("\\","/")
+    _a=_pth.startswith("ar/")
+    if _a: _pth=_pth[3:]
+    _s=_pth[:-11] if _pth.endswith("/index.html") else ""
+    if _s in _DEEP173:
+        _secs=_DEEP173[_s]["ar" if _a else "en"]
+        if _secs and _secs[0][0] not in out:
+            _parts="".join("<h2>%s</h2><p>%s</p>"%(_h,_p) for _h,_p in _secs)
+            _i=out.rfind('<p class="cta"')
+            if _i<0: _i=out.find("</main>")
+            out=out[:_i]+_parts+out[_i:]
+    return s.f.write(out)
+_HW2.write=_write173
