@@ -445,3 +445,34 @@ def _write173(s,t):
             out=out[:_i]+_parts+out[_i:]
     return s.f.write(out)
 _HW2.write=_write173
+
+# Contact CTAs should take a visitor to a contact channel, not reload the page.
+_pw174 = _HW2.write
+
+def _write174(s, t):
+    p = _os.path.relpath(str(getattr(s, '_p', ''))).replace('\\', '/')
+    if p not in ('contact/index.html', 'ar/contact/index.html') or not isinstance(t, str) or '<main' not in t:
+        return _pw174(s, t)
+    cap = _Cap173()
+    cap.buf = None
+    original = s.f
+    s.f = cap
+    try:
+        _pw174(s, t)
+    finally:
+        s.f = original
+    out = cap.buf if isinstance(cap.buf, str) else t
+    start = out.find('<p class="cta">')
+    end = out.find('</p>', start)
+    if start != -1 and end != -1:
+        block = out[start:end]
+        ar = p.startswith('ar/')
+        contact = 'https://mohavocalcoach.github.io/' + ('ar/' if ar else '') + 'contact/'
+        loop = '<a class="btn" href="' + contact + '">' + ('احجز درساً' if ar else 'Book a lesson') + '</a>'
+        wa = '<a class="btn alt" href="https://wa.me/201203323162">' + ('واتساب' if ar else 'WhatsApp') + '</a>'
+        if loop in block and wa in block:
+            block = block.replace(wa, '', 1).replace(loop, wa.replace('btn alt', 'btn', 1), 1).rstrip()
+            out = out[:start] + block + out[end:]
+    return s.f.write(out)
+
+_HW2.write = _write174
