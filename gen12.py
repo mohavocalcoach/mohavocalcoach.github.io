@@ -597,3 +597,46 @@ def _write176(s, t):
     return s.f.write(out)
 
 _HW2.write = _write176
+
+# Put overlooked lesson pages one click from their closest subject or market hub.
+_pw180 = _HW2.write
+_LINKS180 = {
+    'online-music-lessons-worldwide': ('online-music-lessons-for-expats', 'Online Music Lessons for Expats', 'دروس موسيقى أونلاين للمقيمين في الخارج', 'Lessons by country (online)', 'دروس حسب البلد (أونلاين)'),
+    'music-theory': ('solfege', 'Solfege Lessons: Reading Music by Do Re Mi', 'دروس السولفيج: قراءة النوتة بالدو ري مي', 'Core lessons', 'دروس أساسية'),
+    'guitar-lessons': ('guitar-lessons-for-kids', 'Guitar Lessons for Kids', 'دروس جيتار للأطفال', 'Core lessons', 'دروس أساسية'),
+}
+
+def _write180(s, t):
+    if not isinstance(t, str) or '<main' not in t:
+        return _pw180(s, t)
+    path = _os.path.relpath(str(getattr(s, '_p', ''))).replace('\\', '/')
+    ar = path.startswith('ar/')
+    slug = (path[3:] if ar else path).split('/')[0]
+    if slug not in _LINKS180 or path != ('ar/' if ar else '') + slug + '/index.html':
+        return _pw180(s, t)
+    cap = _Cap173()
+    cap.buf = None
+    f = s.f
+    s.f = cap
+    try:
+        _pw180(s, t)
+    finally:
+        s.f = f
+    out = cap.buf if isinstance(cap.buf, str) else t
+    dest, en, arabic, en_section, ar_section = _LINKS180[slug]
+    mark = '<h2>' + (ar_section if ar else en_section) + '</h2><ul class="grid">'
+    at = out.find(mark)
+    href = ('/ar/' if ar else '/') + dest + '/'
+    if at >= 0 and ('href="' + href + '"') not in out:
+        ix = at + len(mark)
+        if slug == 'online-music-lessons-worldwide':
+            # The expat page is a lesson option, not a country.
+            mark = '<h2>' + ('الدروس' if ar else 'Lessons') + '</h2><ul class="grid">'
+            at = out.find(mark)
+            if at < 0:
+                return s.f.write(out)
+            ix = at + len(mark)
+        out = out[:ix] + '<li><a href="' + href + '">' + _esc175(arabic if ar else en) + '</a></li>' + out[ix:]
+    return s.f.write(out)
+
+_HW2.write = _write180
