@@ -530,3 +530,61 @@ def _write175(s, t):
     return s.f.write(out)
 
 _HW2.write = _write175
+
+# Use existing country-link labels on the online service pages and worldwide hub.
+import re as _re176
+_pw176 = _HW2.write
+_SERVICES176 = {'online-lessons', 'online-vocal-coach', 'vocal-coaching', 'singing-lessons', 'oud-lessons', 'piano-lessons', 'guitar-lessons', 'drums-lessons', 'online-music-lessons-worldwide'}
+_MORE176 = (
+    ('kuwait', 'Online Music Lessons in Kuwait', 'دروس موسيقى أونلاين في الكويت'),
+    ('qatar', 'Online Music Lessons in Qatar', 'دروس موسيقى أونلاين في قطر'),
+    ('uk', 'Online Music Lessons in the UK', 'دروس موسيقى أونلاين في بريطانيا'),
+    ('usa', 'Online Music Lessons in the USA', 'دروس موسيقى أونلاين في أمريكا'),
+    ('canada', 'Online Music Lessons in Canada', 'دروس موسيقى أونلاين في كندا'),
+    ('australia', 'Online Music Lessons in Australia', 'دروس موسيقى أونلاين في أستراليا'),
+)
+
+def _write176(s, t):
+    if not isinstance(t, str) or '<main' not in t:
+        return _pw176(s, t)
+    p = _os.path.relpath(str(getattr(s, '_p', ''))).replace('\\', '/').split('/')
+    ar = p[0] == 'ar'
+    if ar:
+        p = p[1:]
+    if len(p) != 2 or p[0] not in _SERVICES176 or p[1] != 'index.html':
+        return _pw176(s, t)
+    cap = _Cap173()
+    cap.buf = None
+    f = s.f
+    s.f = cap
+    try:
+        _pw176(s, t)
+    finally:
+        s.f = f
+    out = cap.buf if isinstance(cap.buf, str) else t
+    title = '<h2>' + ('دروس حسب البلد (أونلاين)' if ar else 'Lessons by country (online)') + '</h2>'
+    grid = _re176.escape(title) + r'<ul class="grid">(.*?)</ul>'
+    prefix = 'https://mohavocalcoach.github.io/' + ('ar/' if ar else '') + 'online-music-lessons-'
+    country = lambda rows: ''.join('<li><a href="'+prefix+slug+'/">'+(a if ar else e)+'</a></li>' for slug,e,a in rows)
+    found = list(_re176.finditer(grid, out, _re176.S))
+    if not found and p[0] != "online-music-lessons-worldwide":
+        return s.f.write(out)
+    if p[0] == "online-music-lessons-worldwide" and found:
+        return s.f.write(out)
+    if p[0] == 'online-lessons':
+        if len(found) != 2 or "-australia/" not in found[0][1]:
+            return s.f.write(out)
+        out = out[:found[1].start()] + out[found[1].end():]
+    elif p[0] == 'online-music-lessons-worldwide':
+        assert not found
+        local = (('egypt','Online Music Lessons in Egypt','دروس موسيقى أونلاين في مصر'),('saudi-arabia','Online Music Lessons in Saudi Arabia','دروس موسيقى أونلاين في السعودية'),('uae','Online Music Lessons in the UAE','دروس موسيقى أونلاين في الإمارات'))
+        ix = out.index('<p class="cta"')
+        out = out[:ix] + title + '<ul class="grid">' + country(_MORE176+local) + '</ul>' + out[ix:]
+    else:
+        if len(found) != 1 or "-australia/" in found[0][1]:
+            return s.f.write(out)
+        ix = found[0].end(1)
+        out = out[:ix] + country(_MORE176) + out[ix:]
+    return s.f.write(out)
+
+_HW2.write = _write176
