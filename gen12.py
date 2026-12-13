@@ -257,6 +257,15 @@ def _b171_pick(slug,ar):
     n=len(_CORE171)
     _idx=[x[0] for x in _CORE171]
     i=_idx.index(slug) if slug in _idx else 0
+    # Guide routes tie each exercise back to a relevant lesson and booking.
+    guide_routes = {
+        "breathing-techniques-for-singers": ("how-to-sing-high-notes", "singing-lessons-for-beginners", "vocal-coaching", "how-to-prepare-for-your-first-singing-lesson", "contact"),
+        "how-to-prepare-for-your-first-singing-lesson": ("singing-lessons-for-beginners", "breathing-techniques-for-singers", "singing-lessons", "online-vocal-coach", "contact"),
+        "maqam-basics-for-beginners": ("arabic-singing-lessons", "music-theory", "oud-lessons", "singing-lessons-for-beginners", "contact"),
+        "how-to-sing-high-notes": ("breathing-techniques-for-singers", "singing-lessons-for-beginners", "vocal-coaching", "online-vocal-coach", "contact"),
+    }
+    if slug in guide_routes:
+        return [_CORE171[_idx.index(x)] for x in guide_routes[slug]]
     return [_CORE171[(i+k)%n] for k in range(1,6)]
 _pw171=_write170
 class _Cap171:
