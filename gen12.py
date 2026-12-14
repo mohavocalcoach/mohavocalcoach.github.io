@@ -264,6 +264,16 @@ def _b171_pick(slug,ar):
         "maqam-basics-for-beginners": ("arabic-singing-lessons", "music-theory", "oud-lessons", "singing-lessons-for-beginners", "contact"),
         "how-to-sing-high-notes": ("breathing-techniques-for-singers", "singing-lessons-for-beginners", "vocal-coaching", "online-vocal-coach", "contact"),
     }
+    lesson_routes = {
+        "vocal-coaching": ("singing-lessons", "online-vocal-coach", "breathing-techniques-for-singers", "how-to-sing-high-notes", "contact"),
+        "singing-lessons": ("singing-lessons-for-beginners", "arabic-singing-lessons", "how-to-prepare-for-your-first-singing-lesson", "online-vocal-coach", "contact"),
+        "online-vocal-coach": ("vocal-coaching", "singing-lessons-for-beginners", "how-to-prepare-for-your-first-singing-lesson", "online-lessons", "contact"),
+        "oud-lessons": ("oud-teacher-cairo", "maqam-basics-for-beginners", "music-theory", "online-lessons", "contact"),
+        "piano-lessons": ("piano-teacher-cairo", "music-theory", "music-lessons-for-adults", "online-lessons", "contact"),
+        "guitar-lessons": ("music-theory", "music-lessons-for-adults", "online-lessons", "teaching-and-credentials", "contact"),
+        "drums-lessons": ("music-theory", "music-lessons-for-adults", "online-lessons", "teaching-and-credentials", "contact"),
+    }
+    guide_routes.update(lesson_routes)
     if slug in guide_routes:
         return [_CORE171[_idx.index(x)] for x in guide_routes[slug]]
     return [_CORE171[(i+k)%n] for k in range(1,6)]
