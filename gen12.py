@@ -771,3 +771,23 @@ def _market_publish182():
         path = _Path182(filename); t = path.read_text(encoding='utf-8')
         t = t.replace('</urlset>', ''.join('<url><loc>'+u+'</loc></url>' for u in all_new if '<loc>'+u+'</loc>' not in t)+'</urlset>')
         path.write_text(t,encoding='utf-8')
+
+# Clean dated sitemap for the 510-URL release. Run after existing sitemap writers.
+import xml.etree.ElementTree as _et184
+
+def _write_sitemap184():
+    ns = 'http://www.sitemaps.org/schemas/sitemap/0.9'
+    current = _et184.parse('sitemap.xml').getroot()
+    locs = [n.text for n in current.iter('{'+ns+'}loc')]
+    _et184.register_namespace('', ns)
+    tree = _et184.Element('{'+ns+'}urlset')
+    for address in locs:
+        node = _et184.SubElement(tree, '{'+ns+'}url')
+        _et184.SubElement(node, '{'+ns+'}loc').text = address
+    _et184.indent(tree, space='  ')
+    _et184.ElementTree(tree).write('sitemap-2026-12.xml', encoding='utf-8', xml_declaration=True)
+
+# Register the dated writer before the market writer so it runs after it.
+_ae181.unregister(_market_publish182)
+_ae181.register(_write_sitemap184)
+_ae181.register(_market_publish182)
