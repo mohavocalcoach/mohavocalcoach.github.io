@@ -649,3 +649,115 @@ def _control181():
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url><loc>https://mohavocalcoach.github.io/</loc></url>\n</urlset>\n')
 
 _ae181.register(_control181)
+
+# Reviewed market copy, 14 December 2026.
+_MARKET182 = {'online-music-lessons-germany': {'en': ('Online music lessons in Germany in Arabic or English',
+                                         'Study singing, oud, piano or guitar online with Moha in Arabic or English. Ask about a lesson time that works in Germany and Cairo.',
+                                         'Study singing, oud, piano or guitar online with Moha. Lessons are available in Arabic or English. When you ask about a lesson, tell him your city and local time so you can agree on a slot in both Germany and Cairo. '
+                                         'If you want a weekly lesson, agree on which local time the appointment will follow when the clocks change.',
+                                         'Bring material you want to keep playing',
+                                         'An Arabic-speaking family can bring a song the child already knows at home. An adult returning to an instrument can bring the first few bars of a piece they stopped playing. For oud or singing, a short recording '
+                                         'gives you something to listen to and practise by ear. For piano or guitar, angle the camera so the teacher can see both hands.',
+                                         'Book a lesson'),
+                                  'ar': ('دروس موسيقى أونلاين في ألمانيا بالعربية أو الإنجليزية',
+                                         'تعلّم الغناء أو العود أو البيانو أو الجيتار أونلاين مع محمد ناصر بالعربية أو الإنجليزية. اسأل عن موعد يناسب توقيت ألمانيا والقاهرة.',
+                                         'تعلّم الغناء أو العود أو البيانو أو الجيتار أونلاين مع محمد ناصر. الدروس بالعربية أو الإنجليزية. عند السؤال عن درس، اذكر مدينتك والوقت المناسب لك بالتوقيت المحلي حتى تتفقا على الموعد بتوقيت ألمانيا والقاهرة. وإذا '
+                                         'أردت درساً أسبوعياً، فاتفقا على التوقيت المحلي الذي يبقى عليه الموعد عندما تتغير الساعة.',
+                                         'اختر شيئاً تحب أن تواصل عزفه',
+                                         'يمكن للأسرة الناطقة بالعربية أن تختار أغنية يعرفها الطفل من البيت. وإذا كنت عائداً إلى العزف بعد انقطاع، أحضر أول مازورات من قطعة توقّفت عنها. وفي العود أو الغناء، يساعدك تسجيل قصير على السماع والتدرّب بالأذن. وفي '
+                                         'البيانو أو الجيتار، ضع الكاميرا بحيث تظهر اليدان.',
+                                         'احجز درساً')},
+ 'online-music-lessons-france': {'en': ('Online singing and music lessons for students in France',
+                                        'Study online from France in Arabic or English. Bring a song or a short passage and ask about booking singing, oud, piano or guitar.',
+                                        'Online singing, oud, piano and guitar lessons are taught in Arabic or English. If the music you want to work on is in a different language from the lesson, say so when you book. For an Arabic song, you can bring a '
+                                        'recording and a copy of the words. For an instrumental piece, send the name or bring the passage you want to practise.',
+                                        'Make an online lesson easier to hear',
+                                        'Choose one short passage rather than a whole programme. Put the phone or computer far enough away to capture the sound without overwhelming its microphone. If you and the teacher want to play the same reference track, '
+                                        "take turns playing it; don't try to sing or play together across the call.",
+                                        'Book a lesson'),
+                                 'ar': ('دروس غناء وموسيقى أونلاين للطلاب في فرنسا',
+                                        'تعلّم أونلاين من فرنسا بالعربية أو الإنجليزية. أحضر أغنية أو مقطعاً قصيراً واسأل عن حجز درس غناء أو عود أو بيانو أو جيتار.',
+                                        'دروس الغناء والعود والبيانو والجيتار أونلاين بالعربية أو الإنجليزية. إذا كانت لغة الأغنية مختلفة عن لغة الدرس، اذكر ذلك عند الحجز. وللأغنية العربية، يمكنك إحضار تسجيل ونسخة من الكلمات. وللقطعة الموسيقية، أرسل اسمها أو '
+                                        'أحضر المقطع الذي تريد التدرّب عليه.',
+                                        'رتّب الدرس الأونلاين ليسهل سماعك',
+                                        'اختر مقطعاً قصيراً بدلاً من برنامج كامل. وضع الهاتف أو الكمبيوتر على مسافة تسمح بسماعك من غير أن يصل الصوت عالياً أكثر من اللازم إلى الميكروفون. وإذا أردتما استخدام التسجيل نفسه كمرجع، فتبادلا الأدوار بدلاً من محاولة '
+                                        'الغناء أو العزف في الوقت نفسه عبر المكالمة.',
+                                        'احجز درساً')},
+ 'online-singing-lessons-alexandria': {'en': ('Online singing lessons for students in Alexandria',
+                                              'Learn singing online from Alexandria. Bring a song you know and ask about booking a one-to-one lesson in Arabic or English.',
+                                              'You can take a one-to-one singing lesson from Alexandria without travelling to Cairo. This page is for online lessons. When booking, say whether you are starting from scratch, returning after a break, or working '
+                                              'on a particular song. Choose Arabic or English for the lesson.',
+                                              'Start with a line from a song you already know',
+                                              'Pick a short line you can sing without looking at the words. Try singing it once without the original singer, then with the recording. If you notice a difference, bring that line to the lesson. It gives the '
+                                              'teacher a clear place to start, whether you want to work on timing, pitch or how you pronounce the words.',
+                                              'Book a lesson'),
+                                       'ar': ('دروس غناء أونلاين للطلاب في الإسكندرية',
+                                              'تعلّم الغناء أونلاين من الإسكندرية. أحضر أغنية تعرفها واسأل عن حجز درس فردي بالعربية أو الإنجليزية.',
+                                              'يمكنك أخذ درس غناء فردي من الإسكندرية من غير السفر إلى القاهرة. هذه الصفحة للدروس الأونلاين. عند الحجز، اذكر هل تبدأ من الصفر، أم تعود للغناء بعد انقطاع، أم تعمل على أغنية معيّنة. واختر العربية أو الإنجليزية '
+                                              'للدرس.',
+                                              'ابدأ بجملة من أغنية تعرفها',
+                                              'اختر جملة قصيرة تستطيع غناءها من غير النظر إلى الكلمات. غنِّها مرة من غير صوت المطرب الأصلي، ثم غنِّها مع التسجيل. إذا لاحظت فرقاً، فأحضر هذه الجملة إلى الدرس. فهي تعطي المدرّب نقطة بداية واضحة، سواء كان هدفك '
+                                              'الإيقاع أو ضبط النغمة أو نطق الكلمات.',
+                                              'احجز درساً')}}
+from pathlib import Path as _Path182
+import json as _json182
+_pw182 = _HW2.write
+_MARKET_HUB182 = {'online-music-lessons-worldwide': tuple(_MARKET182)[:2], 'online-music-lessons-egypt': tuple(_MARKET182)[2:]}
+
+def _write182(s, t):
+    if not isinstance(t, str) or '<main' not in t:
+        return _pw182(s, t)
+    path = _os.path.relpath(str(getattr(s, '_p', ''))).replace('\\', '/')
+    ar = path.startswith('ar/')
+    rel = path[3:] if ar else path
+    slug = rel.removesuffix('/index.html')
+    if slug not in _MARKET_HUB182:
+        return _pw182(s, t)
+    cap = _Cap173(); cap.buf = None
+    f = s.f; s.f = cap
+    try:
+        _pw182(s, t)
+    finally:
+        s.f = f
+    out = cap.buf if isinstance(cap.buf, str) else t
+    prefix = '/ar/' if ar else '/'
+    lang = 'ar' if ar else 'en'
+    marker = '<h2>' + (('دروس حسب البلد (أونلاين)' if ar else 'Lessons by country (online)') if slug.endswith('worldwide') else ('الدروس' if ar else 'Lessons')) + '</h2><ul class="grid">'
+    at = out.find(marker)
+    if at != -1:
+        at = out.index('</ul>', at)
+        add = ''.join('<li><a href="'+prefix+x+'/">'+_esc175(_MARKET182[x][lang][0])+'</a></li>' for x in _MARKET_HUB182[slug] if 'href="'+prefix+x+'/"' not in out)
+        out = out[:at] + add + out[at:]
+    return s.f.write(out)
+
+_HW2.write = _write182
+
+@_ae181.register
+def _market_publish182():
+    all_new = []
+    for lang in ('en', 'ar'):
+        pre = 'ar/' if lang == 'ar' else ''
+        t = _Path182(pre+'contact/index.html').read_text(encoding='utf-8')
+        for slug, review in _MARKET182.items():
+            title, desc, intro, sub, body, cta = review[lang]
+            here = BASE+'/'+pre+slug+'/'
+            head, rest = t.split('</head>',1)
+            head = _re176.sub(r'<title>.*?</title>', lambda m: '<title>'+_esc175(title)+'</title>', head, count=1)
+            for property_name, attrs in [('description','name'),('og:description','property'),('twitter:description','name'),('og:title','property'),('twitter:title','name')]:
+                val = desc if property_name.endswith('description') else title
+                pat = r'(<meta '+attrs+'="'+property_name+'" content=")[^"]*(")'
+                head = _re176.sub(pat, lambda m: m[1]+_esc175(val)+m[2], head, count=1)
+            head = head.replace(BASE+'/ar/contact/', BASE+'/ar/'+slug+'/').replace(BASE+'/contact/', BASE+'/'+slug+'/')
+            schema = {'@context':'https://schema.org','@type':'WebPage','@id':here,'url':here,'name':title,'description':desc,'inLanguage':lang}
+            head = _re176.sub(r'<script type="application/ld\+json">.*?</script>', '', head, flags=_re176.S)
+            head += '<script type="application/ld+json">'+_json182.dumps(schema,ensure_ascii=False)+'</script>'
+            rest = _re176.sub(r'href="'+_re176.escape(BASE)+r'/(ar/)?contact/"(?= hreflang=)',lambda m:'href="'+BASE+'/'+(m[1] or '')+slug+'/"',rest)
+            main = '<main id="main" class="w"><h1>'+_esc175(title)+'</h1><p>'+_esc175(intro)+'</p><h2>'+_esc175(sub)+'</h2><p>'+_esc175(body)+'</p><p class=cta><a class="btn" href="'+BASE+'/'+pre+'contact/">'+_esc175(cta)+'</a></p></main>'
+            rest = _re176.sub(r'<main\b.*?</main>',lambda m:main,rest,count=1,flags=_re176.S)
+            target = _Path182(pre+slug+'/index.html'); target.parent.mkdir(parents=True,exist_ok=True)
+            with target.open("wb") as f:
+                f.write((head+"</head>"+rest).encode("utf-8")); all_new.append(here)
+    for filename in ('sitemap.xml', 'sitemap-pages.xml'):
+        path = _Path182(filename); t = path.read_text(encoding='utf-8')
+        t = t.replace('</urlset>', ''.join('<url><loc>'+u+'</loc></url>' for u in all_new if '<loc>'+u+'</loc>' not in t)+'</urlset>')
+        path.write_text(t,encoding='utf-8')
