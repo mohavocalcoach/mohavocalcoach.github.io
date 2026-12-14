@@ -640,3 +640,12 @@ def _write180(s, t):
     return s.f.write(out)
 
 _HW2.write = _write180
+
+# Standalone one-URL control; not linked in robots.txt or other sitemaps.
+import atexit as _ae181
+
+def _control181():
+    with open("sitemap-single-page.xml", "w", encoding="utf-8") as f:
+        f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url><loc>https://mohavocalcoach.github.io/</loc></url>\n</urlset>\n')
+
+_ae181.register(_control181)
