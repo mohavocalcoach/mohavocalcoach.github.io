@@ -440,3 +440,57 @@ try:
     im.save("og-card.png",optimize=True); print("og-card ok")
 except Exception as e: print("og-card skipped",e)
 open("404.html","w",encoding="utf-8").write(f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Page not found | {BRAND}</title><meta name="robots" content="noindex"><style>body{{font-family:system-ui,sans-serif;background:#12182b;color:#f3e6bf;text-align:center;padding:4rem 1rem}}a{{color:#c9a227}}</style></head><body><h1>Page not found / الصفحة غير موجودة</h1><p><a href="{BASE}/">Home</a> | <a href="{BASE}/online-lessons/">Lessons</a> | <a href="{BASE}/blog/">Guides</a> | <a href="{BASE}/ar/">العربية</a></p></body></html>')
+
+# --- 2026-12-15 page copy updates: short answers, FAQ blocks, guide links ---
+def _copy_updates_20261215():
+    import io as _io
+    _en = 'mixed-voice-and-register-transitions/index.html'
+    _ar = 'ar/vocal-coach/index.html'
+    _old_t = 'Smoothing Register Transitions in the Singing Voice | Moha Vocal Coach'
+    _new_t = 'How to Smooth Register Transitions Between Chest and Head Voice'
+    _old_d = 'How intermediate singers can work on the change between chest and head voice: slides, sirens, vowel choice and volume control.'
+    _new_d = 'How to smooth the change between chest and head voice: find where your register change happens, practise slides and sirens, choose the right vowel, then add power.'
+    _ans = '<p>The short answer: slide slowly through the change on a narrow vowel at low volume, find the exact note where the sound shifts, and keep the airflow steady instead of pushing. Do that for a few minutes a day, then add volume in small steps over weeks. The change does not disappear; it becomes something you can control.</p>'
+    _hook = 'This is normal. The goal is a transition that the listener does not notice.</p>'
+    _faq = ('<h2>Frequently asked questions</h2>'
+            '<h3>How do you go about smoothly transitioning between vocal registers?</h3><p>Practise the transition as its own exercise, not inside a song. Slide up and down through the change on a narrow vowel such as &quot;oo&quot;, keep the volume low, and listen for the note where the sound shifts. When the slide is even, repeat it on a wider vowel, then on a phrase from a song. Keep the volume low until the slide is smooth, then add power in small steps.</p>'
+            '<h3>What is a smooth register transition?</h3><p>A transition where the listener cannot hear where one register ends and the next begins: no crack, no sudden jump in volume, no thinning out. It comes from airflow and vowel shape staying steady as the voice changes register, not from pushing harder.</p>'
+            '<h3>How long does it take to smooth a register change?</h3><p>Weeks for the exercise, months for a song. The slide is a controlled exercise where nothing else is happening; a song asks for the same coordination while you think about words, timing and expression.</p>')
+    _gtr = '<li><a href="https://mohavocalcoach.github.io/guitar-for-beginners/">Guitar for Beginners: Your First Weeks</a></li>'
+    _extra = ('<li><a href="https://mohavocalcoach.github.io/how-to-find-your-vocal-range/">How to Find Your Vocal Range</a></li>'
+              '<li><a href="https://mohavocalcoach.github.io/how-to-warm-up-your-voice/">How to Warm Up Your Voice</a></li>')
+    try:
+        t = _io.open(_en, encoding='utf-8').read()
+        if _ans not in t:
+            t = t.replace(_old_t, _new_t).replace(_old_d, _new_d)
+            if t.count(_hook) == 1:
+                t = t.replace(_hook, _hook + _ans)
+            if t.count('<h2>Related guides</h2>') == 1:
+                t = t.replace('<h2>Related guides</h2>', _faq + '<h2>Related guides</h2>')
+            if t.count(_gtr) == 1:
+                t = t.replace(_gtr, _gtr + _extra)
+            _io.open(_en, 'w', encoding='utf-8').write(t)
+            print('copy update en ok')
+    except Exception as e:
+        print('copy update en skipped', e)
+    _ansar = '<p>Ø¨Ø§Ø®ØªØµØ§Ø±: ÙØ¯Ø±Ø¨ Ø§ÙØµÙØª ÙØ¹ÙÙ ÙØ¹Ù Ø¹ÙÙ Ø·Ø±ÙÙØ© Ø§Ø³ØªØ®Ø¯Ø§Ù ØµÙØªÙØ ÙØ§ Ø¹ÙÙ Ø§ÙØ£ØºÙÙØ© ÙÙØ³ÙØ§. ÙØ¨Ø¯Ø£ Ø¨Ø³ÙØ§Ø¹ ØµÙØªÙØ Ø«Ù ÙØ®ØªØ§Ø± ÙØ´ÙÙØ© ÙØ§Ø­Ø¯Ø© ÙØ¹ÙÙ Ø¹ÙÙÙØ§Ø ÙÙØ¹Ø·ÙÙ ØªÙØ±ÙÙØ§Ù ÙØµÙØ±Ø§Ù ØªÙØ±Ø±Ù Ø¨ÙÙ Ø§ÙØ¯Ø±ÙØ³. Ø§ÙØªÙØ³ÙÙ ÙÙØ³ÙØ¹ ÙØ±ÙÙ Ø¹Ø§Ø¯Ø© Ø®ÙØ§Ù Ø£Ø³Ø§Ø¨ÙØ¹Ø Ø£ÙØ§ Ø§ÙÙÙØ© ÙØ§ÙÙØ³Ø§Ø­Ø© ÙØªØ­ØªØ§Ø¬Ø§Ù Ø£Ø´ÙØ±Ø§Ù.</p>'
+    _lastdet = '<details><summary>ÙØ§ Ø®Ø¨Ø±ØªÙØ</summary><p>10 Ø³ÙÙØ§Øª ÙÙ ØªØ¯Ø±ÙØ³ Ø§ÙØºÙØ§Ø¡ ÙØ§ÙØ¢ÙØ§ØªØ ÙØ¹ Ø§ÙØªØ¯Ø±ÙØ³ ÙÙ ÙØ¯Ø§Ø±Ø³ Ø¯ÙÙÙØ© ÙÙØ¯ Ø¹ÙÙ ÙÙØ¯Ø±Ø¨ ØµÙØª Ø£ÙØ¨Ø±Ø§ÙÙ ÙØ¹ ÙØºÙÙÙ ÙÙÙØ§ÙÙÙ ÙÙ ÙØµØ± ÙØ§ÙØ¹Ø§ÙÙ Ø§ÙØ¹Ø±Ø¨Ù.</p></details>'
+    _adddet = ('<details><summary>ÙØ§ Ø§ÙÙØ±Ù Ø¨ÙÙ ÙØ¯Ø±Ø¨ Ø§ÙØµÙØª ÙÙØ¯Ø±ÙØ³ Ø§ÙØºÙØ§Ø¡Ø</summary><p>ÙØ¯Ø±ÙØ³ Ø§ÙØºÙØ§Ø¡ ÙØ¹ÙÙÙÙ Ø£ØºØ§ÙÙØ ÙÙØ¯Ø±Ø¨ Ø§ÙØµÙØª ÙØ¹ÙÙ Ø¹ÙÙ Ø§ÙØ¢ÙÙØ© ÙÙØ³ÙØ§: Ø§ÙØªÙÙØ³Ø ÙØ¯Ø¹Ù Ø§ÙÙÙØ³Ø ÙÙÙØ¶Ø¹ Ø§ÙØµÙØªØ ÙØ§ÙØ§ÙØªÙØ§Ù Ø¨ÙÙ Ø§ÙØ·Ø¨ÙØ§Øª. ÙØ¹Ø¸Ù Ø§ÙÙØ¯Ø±Ø¨ÙÙ Ø§ÙØ¬ÙØ¯ÙÙ ÙØ¬ÙØ¹ÙÙ Ø¨ÙÙ Ø§ÙØ§Ø«ÙÙÙ.</p></details>'
+               '<details><summary>ÙÙÙ Ø£Ø®ØªØ§Ø± ÙØ¯Ø±Ø¨ ØµÙØª Ø£ÙÙÙØ§ÙÙØ</summary><p>Ø§Ø³Ø£Ù Ø¹Ù Ø§ÙØ®Ø·Ø©: Ø¹ÙÙ ÙØ§Ø°Ø§ Ø³ÙØ¹ÙÙ ÙÙ Ø§ÙØ´ÙØ± Ø§ÙØ£ÙÙØ ÙÙÙÙ Ø³Ø£Ø¹Ø±Ù Ø£Ù Ø§ÙØµÙØª ØªØºÙÙØ±Ø ÙÙØ§Ø°Ø§ Ø£ØªØ¯Ø±Ø¨ Ø¹ÙÙÙ Ø¨ÙÙ Ø§ÙØ¯Ø±ÙØ³. Ø®Ø° Ø¯Ø±Ø³Ø§Ù ÙØ§Ø­Ø¯Ø§Ù ÙØ¨Ù Ø£Ù ØªÙØªØ²ÙØ ÙØ§Ø³Ø£Ù Ø¥Ù ÙØ§Ù ÙÙÙÙÙ ØªØ³Ø¬ÙÙ Ø§ÙØ¯Ø±Ø³ ÙØªØ±Ø§Ø¬Ø¹Ù.</p></details>'
+               '<details><summary>ÙÙ Ø£Ø­ØªØ§Ø¬ Ø®Ø¨Ø±Ø© Ø³Ø§Ø¨ÙØ© ÙÙØªØ¯Ø±ÙØ¨ ÙØ¹ ÙØ¯Ø±Ø¨ ØµÙØªØ</summary><p>ÙØ§. ÙØ¹Ø¸Ù Ø§ÙØ·ÙØ§Ø¨ ÙØ¨Ø¯Ø£ÙÙ ÙÙ Ø§ÙØµÙØ± Ø£Ù Ø¨Ø¹Ø¯ Ø³ÙÙØ§Øª ÙÙ Ø§ÙØºÙØ§Ø¡ Ø¨Ø§ÙØ³ÙØ¹ ÙÙØ·. Ø§ÙØ¯Ø±Ø³ Ø§ÙØ£ÙÙ ÙÙÙØ³ Ø£ÙÙ Ø£ÙØªØ ÙÙØ§ ÙÙØªØ±Ø¶ ÙØ³ØªÙÙ ÙØ¹ÙÙØ§Ù.</p></details>')
+    try:
+        a = _io.open(_ar, encoding='utf-8').read()
+        if _ansar not in a:
+            import re as _re
+            m = _re.search(r'(<main[^>]*>.*?</p>)', a, _re.S)
+            if m:
+                a = a[:m.end()] + _ansar + a[m.end():]
+            if a.count(_lastdet) == 1:
+                a = a.replace(_lastdet, _lastdet + _adddet)
+            _io.open(_ar, 'w', encoding='utf-8').write(a)
+            print('copy update ar ok')
+    except Exception as e:
+        print('copy update ar skipped', e)
+
+
+_copy_updates_20261215()
