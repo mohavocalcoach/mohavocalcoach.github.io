@@ -273,6 +273,12 @@ def _b171_pick(slug,ar):
         "guitar-lessons": ("music-theory", "music-lessons-for-adults", "online-lessons", "teaching-and-credentials", "contact"),
         "drums-lessons": ("music-theory", "music-lessons-for-adults", "online-lessons", "teaching-and-credentials", "contact"),
     }
+    lesson_routes.update({
+        "music-exam-preparation": ("music-theory", "music-education", "piano-lessons", "teaching-and-credentials", "contact"),
+        "music-lessons-for-adults": ("singing-lessons-for-beginners", "piano-lessons", "oud-lessons", "online-lessons", "contact"),
+        "singing-lessons-for-beginners": ("how-to-prepare-for-your-first-singing-lesson", "breathing-techniques-for-singers", "singing-lessons", "online-vocal-coach", "contact"),
+        "arabic-singing-lessons": ("maqam-basics-for-beginners", "breathing-techniques-for-singers", "music-theory", "online-vocal-coach", "contact"),
+    })
     guide_routes.update(lesson_routes)
     if slug in guide_routes:
         return [_CORE171[_idx.index(x)] for x in guide_routes[slug]]
