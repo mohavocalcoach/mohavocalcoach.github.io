@@ -55,12 +55,7 @@ def _name_pref(t):
         parts[i]=p
     return "".join(parts)
 def _interlink(t):
-    # Second official site (Moha's Cloudflare Pages site), linked both ways as the same person and brand.
-    if "<html" not in t or "moha-vocal-coach.pages.dev" in t: return t
-    ar='<html lang="ar"' in t
-    t=t.replace('"sameAs": [','"sameAs": ["https://moha-vocal-coach.pages.dev/", ',1)
-    lab="الموقع الرسمي الثاني" if ar else "Second official site"
-    t=t.replace('<p style="font-size:.85em">','<p style="font-size:.85em">'+lab+': <a href="https://moha-vocal-coach.pages.dev/'+("ar" if ar else "")+'" rel="me">moha-vocal-coach.pages.dev</a></p><p style="font-size:.85em">',1)
+    # Removed 2026-12-17: no second-host link, no sameAs to another domain. One site only.
     return t
 _oo=_bi.open
 class _HW:
