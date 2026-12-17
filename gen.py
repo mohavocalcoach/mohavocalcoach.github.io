@@ -1281,3 +1281,78 @@ def _fill_thin_d_20261217():
 
 
 _fill_thin_d_20261217()
+
+
+# --- 2026-12-17 batch five: the remaining thin pages ---
+_DEEP189 = {
+ 'ar/online-singing-lessons-alexandria': ("التسجيل للمراجعة بين الدروس",
+  "أفضل ما يفعله طالب الإسكندرية بين الدروس لا يكلّف شيئاً: يسجّل من هاتفه مقطعاً قصيراً من الأغنية التي يعمل عليها، دقيقة واحدة تكفي، ويستمع إليه مرة واحدة قبل الدرس التالي. والغرض ليس الحكم على الصوت بل ملاحظة شيء واحد: هل النغمة ثبتت، وهل انتهت الجملة بنَفَس كافٍ، وهل الكلمات مسموعة. ويكرّر المقطع نفسه كل أسبوعين، فالتسجيل الجديد يُقارن بالقديم ويُسمع الفرق الذي لا تشعر به الأذن من الداخل. ويُحفظ التسجيل باسم واضح وتاريخه، لأن المقارنة الحقيقية تكون بين مقطعين يفصل بينهما شهر لا بين مقطعين في يوم واحد. وهذا هو القياس الذي يعتمد عليه الدرس، لا الانطباع في نهاية الجلسة."),
+ 'ar/online-music-lessons-france': ("ما يصل عبر الميكروفون وما لا يصل",
+  "الصوت في الدرس الأونلاين يمرّ عبر ميكروفون وسماعة، وبعض ما تسمعه في الغرفة لا يصل. الباص يضيع أولاً، ولهذا يبدو الصوت في المكالمة أنحف من حقيقته. والحل عملي: لا تحكم على صوتك من سماعة الهاتف، استخدم سماعة سلكية أو خارجية، وقرّب الجهاز قليلاً في الغناء وأبعده في العزف حتى لا يعلو على الآلة. وللآلات الوترية يُقرَّب الميكروفون من جسم الآلة لا من اليد، وللبيانو يُوضع على مسافة تسمع النغمة كاملة بلا طرق. وإذا انقطع الصوت في منتصف جملة، لا تُعد الجملة من أولها: أكمل من الكلمة التالية، لأن الانقطاع عيب في الاتصال لا في الأداء، وإعادة الجملة كل مرة تُعلّم الطالب أن يتوقف عند كل خطأ."),
+ 'ar/online-music-lessons-germany': ("خمس عشرة دقيقة بعد الدرس",
+  "أفضل وقت لتثبيت ما في الدرس هو الربع ساعة التي تليه، لا اليوم التالي. في هذه الدقائق يُكرَّر التمرين مرة أو مرتين كما سمعه الطالب الآن، ويُكتب في ورقة ما قيل بالضبط: التمرين، والسرعة، والنقطة التي توقفت عندها. والكتابة أهم مما تبدو، لأن ما يُنسى أولاً هو التفصيل الصغير الذي كان سبب المشكلة. ثم يكفي بعد ذلك عشر دقائق يومياً في وقت ثابت حتى الدرس القادم، واليوم الذي لا يتوفر فيه وقت لا يُعوَّض بمضاعفة الغد، لأن التكرار المنتظم هو ما يبني العضلة والأذن. ومن يسافر كثيراً يحمل تمريناً واحداً لا يحتاج آلة، فيبقى الصوت في عمله."),
+ 'ar/solfege': ("السولفيج بالصوت قبل الكتابة",
+  "السولفيج يُتعلَّم بالصوت أولاً ثم بالكتابة، لا العكس. البداية من فاصلين فقط: الثالثة والخامسة، يُغنَّى كل منهما صعوداً وهبوطاً على حرف واحد حتى يُسمع الفرق بينهما بلا آلة، ثم يُضاف الأوكتاف. وبعد أن تثبت هذه، يُغنّى لحن قصير بالدو ري مي من غير نوتة، ثم يُكتب ما غُنّي، فتصير الكتابة وصفاً لشيء مسموع لا شكلاً يُحفظ. والقراءة تأتي بعد ذلك بخطوة بطيئة: سطر واحد، بالسرعة التي يمكن معها تسمية كل نوتة قبل غنائها، ثم تُسرَّع تدريجياً. والتمرين اليومي القصير أمام الآلة وبعيداً عنها معاً هو ما يفرق بين من يعرف الأسماء ومن يسمع فعلاً."),
+ 'ar/guitar-lessons-for-adults': ("الانتقال بين كوردين بلا توقف",
+  "معظم وقت المبتدئ يضيع في الانتقال بين كوردين لا في عزف الكورد نفسه. والانتقال يُتدرَّب منفصلاً: يعزف الكورد الأول، ثم يرفع الأصابع ويضعها على الثاني ببطء، ثم يعزف الثاني، ثم يعود. تُكرَّر الدورة عشر مرات ببطء، والهدف أن تصل الأصابع معاً لا أن تصل بسرعة. ثم تُضاف الضربة اليمنى بضربة واحدة على كل كورد، وبعدها تُضاف الضربات. ويفيد هنا العدّ بصوت عالٍ مع النقر بالقدم، لأن اليد اليمنى تتبع القدم لا الذاكرة. ومعيار التقدم ليس سرعة الانتقال بل انتظامه: انتقال بطيء منتظم أفضل من سريع يتوقف. والكوردات المفتوحة الشائعة تكفي لأغانٍ كثيرة، فلا داعي للانتقال إلى الباريه قبل أن يستقر هذا."),
+ 'ar/online-oud-lessons-for-teens': ("الريشة: من الإبهام والسبابة إلى النغمة",
+  "الريشة تُمسك بين الإبهام والسبابة بمساحة صغيرة، وتخرج من بينهما بما يسمح للنغمة بالكلام لا بالضرب. وأول ما يُتدرَّب عليه ليس السرعة بل التساوي: نغمة واحدة على وتر واحد، ضربة إلى أسفل ثم إلى أعلى، بنفس القوة ونفس المدة، حتى لا يُسمع فرق بينهما. ثم يُنتقل إلى وترين متجاورين، ثم إلى جملة قصيرة في مقام واحد. والمراهق يميل إلى الضرب القوي لأنه يسمع نفسه أفضل، والنتيجة صوت خشن ويد متعبة. والقاعدة التي تُقال في أول درس: القوة تأتي من الساعد المرتاح لا من الرسغ المشدود، والصوت الجميل في العود يبدأ من ريشة هادئة على وتر نظيف."),
+ 'music-theory-for-oud-players': ("Naming the ajnas in a phrase you already play",
+  "Take a phrase you play well and find the ajnas inside it, because the fastest theory lesson is the one applied to something the fingers already know. Mark where the phrase sits, which three or four notes act as its small block, and which note it treats as home; then play the same block starting a step higher and hear what changes. Most of what players call the character of a maqam is the behaviour of one or two notes inside the block, not the whole scale, and naming them makes the difference audible instead of mysterious. Keep a page for each maqam you play with one phrase you know, the ajnas named, and the note the phrase settles on. When a new piece arrives, look for the same block rather than reading it note by note."),
+ 'oud-lessons-for-returning-players': ("The bar where the piece falls apart",
+  "Every returning player has one bar that collapses, and it is almost never the hardest bar on the page: it is the bar just before or just after it, where the hand has to change position and the ear stops listening. Find it by playing the piece slowly and marking the exact beat where it breaks. Then practise the join on its own, two beats before and two beats after, without playing the rest of the piece, because the rest is what hides the problem. Add the metronome at a tempo where the join survives five times in a row, then raise it by four clicks and repeat. Practise the join at the end of a session as well as the start, since it has to hold when the hand is tired. A piece is ready when the joins survive a run-through without stopping."),
+ 'ar/singing-lessons': ("اختيار الأغنية الأولى",
+  "الأغنية الأولى تُختار بالنغمة لا بالشغف. قبل أن تُحفظ، تُغنّى الجملة الأعلى فيها وحدها: إن كانت تحتاج دفعاً أو صراخاً فهي ليست أغنية أولى، مهما كانت محبوبة. والطريقة العملية أن تُحدَّد أعلى نغمة في الأغنية وأدنى نغمة، ثم تُقارن بمدى الصوت الحالي، فإن كانت أعلى من المدى بنغمة أو نغمتين تُنقل الأغنية إلى مقام أقل، وهذا لا يغيّر الأغنية بل يضعها في مكان يستطيع الصوت أن يعمل فيه. والأغنية الأولى يُفضَّل أن تكون بطيئة نسبياً وبجمَل قصيرة، لأن الجملة القصيرة تُتيح للنَفَس أن يكفي، والسرعة تُخفي الأخطاء في البداية ثم تكشفها في الأداء. والهدف من الأولى ليس إتقانها بل تعلّم كيف يُتدرَّب."),
+ 'ar/voice-over-training': ("تحديد النَفَس على النص قبل التسجيل",
+  "قبل أن يُقرأ النص أمام الميكروفون يُعلَّم عليه بالقلم: تُحدَّد مواضع النَفَس بخط، وتُحدَّد الكلمات التي تُشدَّد، وتُقسَّم الجملة الطويلة إلى جزأين إن كانت لا تكفيها نفس واحدة. ثم يُقرأ النص بصوت عالٍ مرتين بلا تسجيل، مرة للتعرف ومرة للسرعة، ويُقاس الوقت، لأن مدة القراءة هي ما يطلبه العميل عادة، والقراءة التي تُنهى في وقتها أثبت من القراءة الجميلة التي تتجاوز المدة. والوقفة هي الأداة الأقوى في التعليق الصوتي: وقفة قصيرة قبل الكلمة المهمة تجعلها مسموعة، ووقفة طويلة بعد الجملة تعطي المستمع وقتاً للفهم. وما يُكتب على الورق لا يُحفظ في الرأس، لأن الورقة تُبقي الانتباه على الصوت."),
+ 'drum-lessons-for-kids': ("Counting before the kit",
+  "Before a child touches the kit, count out loud with both hands on the knees: one, two, three, four, then the same with the right hand on the right knee and the left on the left. This is the whole first step, because the pattern is learned in the body before it is learned on the instrument, and a child who can count and clap can move to the hi-hat without losing the beat. Then move to one sound at a time: hi-hat alone for a week, then hi-hat and snare, then the kick added last, since the foot is the part that arrives late. Keep the tempo slow enough that the count stays out loud, and let the child set the tempo rather than the adult. Five or ten minutes a day is the right size at this age, and stopping while it is still fun is part of the method."),
+ 'music-theory-for-pianists': ("Chord shapes as hand positions",
+  "A chord is a shape before it is a set of notes, and pianists read faster once they see the shape. Learn the three positions of each common triad: root position, first inversion, second inversion, and the finger pattern under each one. Then play the same chord in all three positions in a row, slowly, watching the hand rather than the page, and name the lowest note aloud each time, because the lowest note is what names the inversion. When a piece arrives, find the chords before practising the melody: mark them in the score, then play the left hand alone as blocked chords rather than as written. Most left-hand patterns are one of a few shapes repeated, and once the shape is recognised the notes stop being read one at a time. Ten minutes a day on shapes saves more than an hour of note-by-note reading."),
+ 'ar/online-music-lessons-uk': ("الفرق بين الدرس والتدريب",
+  "الدرس ليس مكان التدريب، والخلط بينهما هو أكثر ما يُبطئ الطالب. في الدرس يُسمَع الصوت أو العزف، وتُحدَّد نقطة واحدة تُصلَح، ويُشرح كيف تُتدرَّب عليها، ويُقاس ما تحقق منذ الأسبوع الماضي. والتدريب هو التكرار الذي يحدث في البيت، وهو الذي يصنع التغيير فعلاً. ولهذا يُفضَّل أن يكون في الدرس وقت للاستماع أكثر من وقت للشرح: المدرّس يسمع، والطالب يجرّب في اللحظة، والتصحيح يحدث أثناء العزف لا بعده. ومن يأتي إلى الدرس بلا تدريب يشعر أنه تعلّم كثيراً ولا يتغير شيء، ومن يدرّب بلا درس يكرّر خطأه بثقة. والاثنان معاً بموعد أسبوعي ثابت هما ما يعطي تقدماً يُقاس."),
+ 'ar/online-music-lessons-usa': ("أغنية واحدة في الشهر",
+  "أسرع طريقة للتقدم هي أغنية واحدة في الشهر، تُختار في أوله وتُسجَّل في آخره. والاختيار يكون لأغنية يمكن غناؤها كاملة بلا انقطاع، لا لأصعب أغنية يحبها الطالب، لأن الأغنية التي تُنجز تعطي شيئاً لا تعطيه التمارين: خبرة الأداء. وفي الشهر تُقسَّم الأغنية إلى مقاطع، ويُعمل على المقطع الصعب وحده في أول كل جلسة وهو الصوت في أفضل حاله، ثم تُجمع المقاطع في نهاية الجلسة. ويُسجَّل المقطع الصعب مرة كل أسبوع، ويُقارن، لأن المقارنة تكشف ما لا يكشفه الشعور. وفي نهاية الشهر تُسجَّل الأغنية كاملة، ثم تُترك وتُختار التالية، فتصير الحصيلة اثنتي عشرة أغنية في السنة بدل أغنية واحدة تُعاد سنة كاملة."),
+ 'ar/music-theory-for-singers': ("الغناء من النوتة ببطء",
+  "قراءة النوتة بالغناء تُتعلَّم ببطء شديد في البداية، وهذا هو المقصود. يؤخذ سطر واحد بسيط، ويُغنّى بالدو ري مي أولاً بلا كلمات وبسرعة تسمح بتسمية كل نوتة قبل غنائها، ثم يُغنّى على حرف واحد، ثم تُضاف الكلمات. والخطوة التي يتخطاها الناس هي النَفَس: تُعلَّم مواضع النَفَس على السطر قبل الغناء، لأن القراءة البطيئة تستهلك هواءً أكثر من الغناء المعتاد. ويُستخدم المترونوم في هذه المرحلة بسرعة منخفضة، لأنه يمنع العودة إلى الخلف عند كل خطأ. والمعيار أن يُغنّى السطر كاملاً بلا توقف ولو كان بطيئاً؛ ومن يقرأ بسرعة ويخطئ يعيد الخطأ نفسه كل مرة، ومن يقرأ ببطء يبني عادة تُسرَّع بعد ذلك وحدها."),
+ 'online-music-lessons-france': ("One instrument in frame at a time",
+  "The camera is set once and then left alone: instrument and hands in the frame, the player far enough back that the shoulders are visible, and the light in front rather than behind. For a lesson that moves between instruments, change what is in the frame rather than moving the whole setup, since a camera that shifts every few minutes makes the teacher spend the lesson finding the hands. Put the phone or laptop on a stand rather than on a table, at roughly eye level, because looking down at a screen changes the posture and the sound with it. Keep one set of headphones and one cable in the same place, so nothing is searched for during the lesson. And if the connection drops, keep playing to the end of the phrase: the recording on the other side is usually still there."),
+ 'voice-coaching-for-teachers': ("The ten minutes between classes",
+  "The voice is lost between classes more often than during them. In the ten minutes after a lesson, the useful habit is to stop talking rather than to talk more quietly, because whispering strains the voice more than speaking does: it uses the same folds with less support. Drink water through the day rather than a lot at the end of it, since hydration works over hours, and keep the throat clear by humming softly rather than by clearing it hard. When the voice feels tired, drop the pitch slightly and slow the pace rather than pushing to be heard over the room, because volume is what tires the voice and clarity carries further than volume. Two minutes of humming in the corridor resets the voice more than a cup of coffee does, and the habit costs nothing."),
+ 'ar/online-singing-lessons-for-teens': ("التمرين القصير في يوم مدرسي",
+  "في يوم مدرسي طويل لا يبقى وقت لجلسة غناء، والتمرين القصير المنتظم أفضل من جلسة تُلغى. عشر دقائق تكفي: دقيقتان تنفس وإحماء خفيف، ثم تمرين واحد من الدرس، ثم أغنية واحدة على مقطع واحد فقط. والأهم أن يكون الوقت ثابتاً، بعد العودة من المدرسة أو قبل النوم، حتى يصير عادة لا قراراً يُتخذ كل يوم. ويُفضَّل ألا يكون التدريب بعد صراخ أو بعد ساعة من الكلام العالي، لأن الصوت المتعب يتعلم الخطأ. وإذا كان الصوت متغيراً في هذا السن، فالتدريب الخفيف في المدى المتوسط أنفع من محاولة الوصول إلى النغمة العالية، والقاعدة أن أي إحساس بالحرقان أو الخشونة يعني التوقف في تلك الجلسة لا الاستمرار."),
+ 'online-music-lessons-germany': ("What the first lesson is for",
+  "The first lesson is a measurement, not a performance. It answers three questions: where the playing or the voice actually is, what the single most useful thing to fix is, and what the next four weeks look like. So bring something you can already play or sing, even badly, because the teacher learns more from a piece in progress than from a scale. Then expect one correction rather than ten, since ten corrections in an hour are not remembered and one that changes the sound is. At the end, ask for the practice written down: what to do, how slowly, and how many times. A first lesson that ends with a plan and one recording of where you started is worth more than one that ends with a list of everything that is wrong."),
+ 'ar/voice-coaching-for-lecturers': ("الميكروفون في القاعة",
+  "ميكروفون القاعة يغيّر ما يفعله الصوت، وكثير من المحاضرين يتحدثون في ميكروفون كأنهم في غرفة صغيرة. القاعدة الأولى: لا تقترب أكثر من قبضة يد من الميكروفون، فالاقتراب يضخّم الحروف الانفجارية ويُشبع الصوت. والثانية: تحدث عبر الميكروفون لا إليه، أي أن توجّه الصوت إلى الحاضرين ويأتي الميكروفون في الطريق. والثالثة: اختبر الصوت قبل المحاضرة من آخر صف لا من المنصة، لأن ما يسمعه المحاضر من المنصة ليس ما يسمعه الحاضرون، ولأن صدى القاعة يُسمع في الخلف أولاً. وإذا كانت القاعة تعيد الصدى، أبطئ قليلاً وزد الوضوح لا القوة، لأن الصدى يبتلع الكلام السريع أكثر مما يبتلع الكلام الهادئ."),
+}
+
+
+def _fill_thin_e_20261217():
+    import io as _io, atexit as _ae14
+    try:
+        _ae14._run_exitfuncs(); _ae14._clear()
+    except Exception as _e:
+        print('exit funcs skipped', _e)
+    _n = 0
+    for _slug, (_h, _p) in _DEEP189.items():
+        _path = _slug + '/index.html'
+        try:
+            t = _io.open(_path, encoding='utf-8').read()
+        except Exception:
+            print('thin e skipped', _slug)
+            continue
+        if _h in t or '</main>' not in t:
+            continue
+        _is_ar = _slug.startswith('ar/')
+        _fq = '<section><h2>' + ('\u0623\u0633\u0626\u0644\u0629 \u0634\u0627\u0626\u0639\u0629' if _is_ar else 'Frequently asked questions') + '</h2>'
+        _i = t.find(_fq)
+        if _i < 0:
+            _i = t.find('</main>')
+        t = t[:_i] + '<h2>' + _h + '</h2><p>' + _p + '</p>' + t[_i:]
+        _io.open(_path, 'w', encoding='utf-8').write(t)
+        _n += 1
+    print('thin pages filled batch five', _n)
+
+
+_fill_thin_e_20261217()
