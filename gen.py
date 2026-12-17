@@ -824,3 +824,111 @@ def _fill_thin_b_20261217():
 
 
 _fill_thin_b_20261217()
+
+
+# --- 2026-12-17: Person schema on the six market pages, and the natural service link in each guide ---
+_SERVICE_OF = [
+ (('oud', 'risha'), 'oud-lessons'),
+ (('piano',), 'piano-lessons'),
+ (('guitar', 'chord', 'capo'), 'guitar-lessons'),
+ (('drum', 'rudiment'), 'drum-lessons'),
+ (('theory', 'ear-training', 'solfege', 'sight', 'interval', 'read-music', 'count-rhythm', 'rhythm', 'maqam', 'rast', 'hijaz', 'segah', 'nahawand', 'bayati', 'kurd'), 'music-theory'),
+ (('warm-up', 'breathing', 'pitch', 'range', 'vibrato', 'register', 'mixed-voice', 'belt', 'tune', 'intonation', 'throat', 'nasal', 'voice-care', 'vocal-health', 'cold', 'morning-voice', 'shouting', 'power', 'expression', 'stage', 'audition', 'microphone', 'band', 'setlist', 'recording', 'harmony', 'choir', 'duo', 'mawwal', 'song', 'lyrics', 'sing'), 'singing-lessons'),
+]
+
+
+def _person_and_links_20261217():
+    import io as _io, json as _json, re as _re, os as _os, atexit as _ae9
+    try:
+        _ae9._run_exitfuncs(); _ae9._clear()
+    except Exception as _e:
+        print('exit funcs skipped', _e)
+    _B = 'https://mohavocalcoach.github.io'
+    # 1. reuse the exact Person node the other 504 pages already carry
+    _person = None
+    try:
+        _t = _io.open('online-music-lessons-egypt/index.html', encoding='utf-8').read()
+        _d = _json.loads(_re.search(r'<script type="application/ld\+json">(.*?)</script>', _t, _re.S).group(1))
+        for _g in _d.get('@graph', []):
+            if _g.get('@type') == 'Person':
+                _person = _g
+    except Exception as _e:
+        print('person node not found', _e)
+    _fixed = 0
+    if _person:
+        for _slug in ('online-music-lessons-france', 'online-music-lessons-germany', 'online-singing-lessons-alexandria'):
+            for _p in (_slug + '/index.html', 'ar/' + _slug + '/index.html'):
+                try:
+                    t = _io.open(_p, encoding='utf-8').read()
+                except Exception:
+                    continue
+                _m = _re.search(r'(<script type="application/ld\+json">)(.*?)(</script>)', t, _re.S)
+                if not _m:
+                    continue
+                try:
+                    _d = _json.loads(_m.group(2))
+                except Exception:
+                    continue
+                if '@graph' in _d:
+                    continue
+                _d.pop('@context', None)
+                _d['about'] = {'@id': _person['@id']}
+                _new = {'@context': 'https://schema.org', '@graph': [_person, _d]}
+                t = t[:_m.start(2)] + _json.dumps(_new, ensure_ascii=False) + t[_m.end(2):]
+                _io.open(_p, 'w', encoding='utf-8').write(t)
+                _fixed += 1
+    print('person schema added to', _fixed, 'market pages')
+    # 2. every guide gets a link to the service page its topic leads to
+    _n = 0
+    _miss = 0
+    for _root, _dirs, _files in _os.walk('.'):
+        if _root.startswith('./.git') or _root.startswith('./.github') or _root.startswith('./_site'):
+            continue
+        if 'index.html' not in _files:
+            continue
+        _is_ar = (_root == './ar' or _root.startswith('./ar/'))
+        _slug = ((_root[5:] if _is_ar else _root[2:]) or '').split('/')[-1]
+        if not _slug:
+            continue
+        _p = _os.path.join(_root, 'index.html')
+        try:
+            t = _io.open(_p, encoding='utf-8').read()
+        except Exception:
+            continue
+        if '"Article"' not in t:
+            continue
+        _svc = None
+        for _keys, _s in _SERVICE_OF:
+            if any(k in _slug for k in _keys):
+                _svc = _s
+                break
+        if not _svc:
+            continue
+        _url = _B + ('/ar/' if _is_ar else '/') + _svc + '/'
+        if _url in t:
+            continue
+        _miss += 1
+        _label = None
+        try:
+            _tp = _io.open(('ar/' if _is_ar else '') + _svc + '/index.html', encoding='utf-8').read()
+            _h = _re.search(r'<h1[^>]*>(.*?)</h1>', _tp, _re.S)
+            if _h:
+                _label = _re.sub(r'<[^>]+>', '', _h.group(1)).strip()
+        except Exception:
+            pass
+        if not _label:
+            continue
+        _head = '<h2>' + ('\u0627\u0642\u0631\u0623 \u0623\u064a\u0636\u0627\u064b' if _is_ar else 'Related guides') + '</h2>'
+        _i = t.find(_head)
+        if _i < 0:
+            continue
+        _block = ('<p>' + ('\u0644\u0644\u0639\u0645\u0644 \u0639\u0644\u0649 \u0647\u0630\u0627 \u0645\u0639 \u0645\u062f\u0631\u0651\u0633\u060c ' if _is_ar else 'To work on this with a teacher, ')
+                  + '<a href="' + _url + '">' + _label + '</a>'
+                  + (' \u062a\u063a\u0637\u064a \u0647\u0630\u0627 \u0627\u0644\u0623\u0645\u0631 \u0646\u0641\u0633\u0647.' if _is_ar else ' covers exactly this ground.') + '</p>')
+        t = t[:_i] + _block + t[_i:]
+        _io.open(_p, 'w', encoding='utf-8').write(t)
+        _n += 1
+    print('guides given their natural service link:', _n, 'of', _miss, 'that lacked it')
+
+
+_person_and_links_20261217()
