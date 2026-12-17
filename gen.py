@@ -521,3 +521,57 @@ def _ar_fix_20261215():
 
 
 _ar_fix_20261215()
+
+
+# --- 2026-12-17 crawl paths: site map completeness and footer site-map link ---
+def _crawl_paths_20261217():
+    import io as _io, os as _os
+    _pairs_en = [
+        ('<li><a href="/online-music-lessons-egypt/">Online Music Lessons in Egypt</a></li>',
+         '<li><a href="/online-music-lessons-france/">Online singing and music lessons for students in France</a></li>'
+         '<li><a href="/online-music-lessons-germany/">Online music lessons in Germany in Arabic or English</a></li>'),
+        ('<li><a href="/online-singing-lessons-for-teens/">Online Singing Lessons for Teens</a></li>',
+         '<li><a href="/online-singing-lessons-alexandria/">Online singing lessons for students in Alexandria</a></li>'),
+    ]
+    _pairs_ar = [
+        ('<li><a href="/ar/online-music-lessons-egypt/">%s</a></li>' % '\u062f\u0631\u0648\u0633 \u0645\u0648\u0633\u064a\u0642\u0649 \u0623\u0648\u0646\u0644\u0627\u064a\u0646 \u0641\u064a \u0645\u0635\u0631',
+         '<li><a href="/ar/online-music-lessons-france/">%s</a></li><li><a href="/ar/online-music-lessons-germany/">%s</a></li>'
+         % ('\u062f\u0631\u0648\u0633 \u063a\u0646\u0627\u0621 \u0648\u0645\u0648\u0633\u064a\u0642\u0649 \u0623\u0648\u0646\u0644\u0627\u064a\u0646 \u0644\u0644\u0637\u0644\u0627\u0628 \u0641\u064a \u0641\u0631\u0646\u0633\u0627', '\u062f\u0631\u0648\u0633 \u0645\u0648\u0633\u064a\u0642\u0649 \u0623\u0648\u0646\u0644\u0627\u064a\u0646 \u0641\u064a \u0623\u0644\u0645\u0627\u0646\u064a\u0627 \u0628\u0627\u0644\u0639\u0631\u0628\u064a\u0629 \u0623\u0648 \u0627\u0644\u0625\u0646\u062c\u0644\u064a\u0632\u064a\u0629')),
+        ('<li><a href="/ar/online-singing-lessons-for-teens/">%s</a></li>' % '\u062f\u0631\u0648\u0633 \u063a\u0646\u0627\u0621 \u0623\u0648\u0646\u0644\u0627\u064a\u0646 \u0644\u0644\u0645\u0631\u0627\u0647\u0642\u064a\u0646',
+         '<li><a href="/ar/online-singing-lessons-alexandria/">%s</a></li>' % '\u062f\u0631\u0648\u0633 \u063a\u0646\u0627\u0621 \u0623\u0648\u0646\u0644\u0627\u064a\u0646 \u0644\u0644\u0637\u0644\u0627\u0628 \u0641\u064a \u0627\u0644\u0625\u0633\u0643\u0646\u062f\u0631\u064a\u0629'),
+    ]
+    _foot_en_old = '<a href="https://mohavocalcoach.github.io/testimonials/">Student feedback</a></p>'
+    _foot_en_new = '<a href="https://mohavocalcoach.github.io/testimonials/">Student feedback</a> | <a href="https://mohavocalcoach.github.io/site-map/">Site map</a></p>'
+    _foot_ar_old = '<a href="https://mohavocalcoach.github.io/ar/testimonials/">%s</a></p>' % '\u0622\u0631\u0627\u0621 \u0627\u0644\u0637\u0644\u0627\u0628'
+    _foot_ar_new = '<a href="https://mohavocalcoach.github.io/ar/testimonials/">%s</a> | <a href="https://mohavocalcoach.github.io/ar/site-map/">%s</a></p>' % ('\u0622\u0631\u0627\u0621 \u0627\u0644\u0637\u0644\u0627\u0628', '\u062e\u0631\u064a\u0637\u0629 \u0627\u0644\u0645\u0648\u0642\u0639')
+    _maps = [('site-map/index.html', _pairs_en), ('ar/site-map/index.html', _pairs_ar)]
+    for _path, _pairs in _maps:
+        try:
+            t = _io.open(_path, encoding='utf-8').read()
+            for _old, _add in _pairs:
+                if _old in t and _add.split('</li>')[0] not in t:
+                    t = t.replace(_old, _old + _add, 1)
+            _io.open(_path, 'w', encoding='utf-8').write(t)
+            print('site map updated', _path)
+        except Exception as e:
+            print('site map skipped', _path, e)
+    _n = 0
+    for _root, _dirs, _files in _os.walk('.'):
+        if _root.startswith('./.git') or _root.startswith('./.github') or _root.startswith('./_site'):
+            continue
+        if 'index.html' not in _files:
+            continue
+        _p = _os.path.join(_root, 'index.html')
+        _is_ar = (_root == './ar' or _root.startswith('./ar/'))
+        try:
+            t = _io.open(_p, encoding='utf-8').read()
+        except Exception:
+            continue
+        _old, _new = (_foot_ar_old, _foot_ar_new) if _is_ar else (_foot_en_old, _foot_en_new)
+        if _old in t and _new not in t:
+            _io.open(_p, 'w', encoding='utf-8').write(t.replace(_old, _new, 1))
+            _n += 1
+    print('footer site-map link added on', _n, 'pages')
+
+
+_crawl_paths_20261217()
