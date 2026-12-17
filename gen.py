@@ -604,3 +604,72 @@ def _market_related_20261217():
 
 
 _market_related_20261217()
+
+
+# --- 2026-12-17: credentials, booking and rate answers live on the hub pages only ---
+def _faq_trim_20261217():
+    import io as _io, json as _json, re as _re, os as _os, atexit as _ae6
+    try:
+        _ae6._run_exitfuncs(); _ae6._clear()
+    except Exception as _e:
+        print('exit funcs skipped', _e)
+    _B = 'https://mohavocalcoach.github.io'
+    _keep = ('index', 'about', 'contact', 'online-lessons')
+    _q_en = ['How much do lessons cost?', 'How do I book a lesson?', 'What is your experience?']
+    _q_ar = ['\u0643\u0645 \u0633\u0639\u0631 \u0627\u0644\u062f\u0631\u0633\u061f', '\u0643\u064a\u0641 \u0623\u062d\u062c\u0632 \u062f\u0631\u0633\u0627\u064b\u061f', '\u0645\u0627 \u062e\u0628\u0631\u062a\u0643\u061f']
+    _note_en = ('<p>Moha has 10 years of teaching experience; his full background is on the '
+                '<a href="' + _B + '/about/">about page</a>, and booking and rates are on the '
+                '<a href="' + _B + '/contact/">contact page</a>.</p>')
+    _note_ar = ('<p>\u0644\u0645\u062d\u0645\u062f \u0646\u0627\u0635\u0631 10 \u0633\u0646\u0648\u0627\u062a \u0645\u0646 \u0627\u0644\u062e\u0628\u0631\u0629 \u0641\u064a \u0627\u0644\u062a\u062f\u0631\u064a\u0633\u061b \u0648\u0627\u0644\u0633\u064a\u0631\u0629 \u0627\u0644\u0643\u0627\u0645\u0644\u0629 \u0641\u064a '
+                '<a href="' + _B + '/ar/about/">\u0635\u0641\u062d\u0629 \u0639\u0646 \u0645\u062d\u0645\u062f</a>\u060c \u0648\u0627\u0644\u062d\u062c\u0632 \u0648\u0627\u0644\u0633\u0639\u0631 \u0641\u064a '
+                '<a href="' + _B + '/ar/contact/">\u0635\u0641\u062d\u0629 \u0627\u0644\u062a\u0648\u0627\u0635\u0644</a>.</p>')
+    _n = 0
+    _seen = 0
+    for _root, _dirs, _files in _os.walk('.'):
+        if _root.startswith('./.git') or _root.startswith('./.github') or _root.startswith('./_site'):
+            continue
+        if 'index.html' not in _files:
+            continue
+        _is_ar = (_root == './ar' or _root.startswith('./ar/'))
+        _slug = (_root[5:] if _is_ar else _root[2:]) or 'index'
+        _slug = _slug.split('/')[-1]
+        if _slug in _keep:
+            continue
+        _p = _os.path.join(_root, 'index.html')
+        _seen += 1
+        try:
+            t = _io.open(_p, encoding='utf-8').read()
+        except Exception:
+            continue
+        _orig = t
+        for _q in (_q_ar if _is_ar else _q_en):
+            t = _re.sub(r'<details><summary>' + _re.escape(_q) + r'</summary>.*?</details>', '', t, flags=_re.S)
+        _m = _re.search(r'(<script type="application/ld\+json">)(.*?)(</script>)', t, _re.S)
+        if _m:
+            try:
+                _d = _json.loads(_m.group(2))
+                _ch = False
+                for _g in _d.get('@graph', []):
+                    if _g.get('@type') == 'FAQPage':
+                        _b = len(_g['mainEntity'])
+                        _g['mainEntity'] = [x for x in _g['mainEntity'] if x.get('name') not in (_q_ar if _is_ar else _q_en)]
+                        if len(_g['mainEntity']) != _b:
+                            _ch = True
+                if _ch:
+                    t = t[:_m.start(2)] + _json.dumps(_d, ensure_ascii=False) + t[_m.end(2):]
+            except Exception as e:
+                print('faq schema skipped', _p, e)
+        _fq = '<section><h2>' + ('\u0623\u0633\u0626\u0644\u0629 \u0634\u0627\u0626\u0639\u0629' if _is_ar else 'Frequently asked questions') + '</h2>'
+        _i = t.find(_fq)
+        if _i >= 0:
+            _j = t.find('</section>', _i)
+            if _j >= 0 and _note_ar not in t and _note_en not in t:
+                _j += len('</section>')
+                t = t[:_j] + (_note_ar if _is_ar else _note_en) + t[_j:]
+        if t != _orig:
+            _io.open(_p, 'w', encoding='utf-8').write(t)
+            _n += 1
+    print('faq trimmed on', _n, 'of', _seen, 'pages')
+
+
+_faq_trim_20261217()
