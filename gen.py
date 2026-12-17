@@ -575,3 +575,32 @@ def _crawl_paths_20261217():
 
 
 _crawl_paths_20261217()
+
+
+# --- 2026-12-17 in-content related links on the six market pages ---
+def _market_related_20261217():
+    import io as _io
+    import atexit as _ae3
+    try:
+        _ae3._run_exitfuncs()
+        _ae3._clear()
+    except Exception as _e:
+        print('exit funcs skipped', _e)
+    _en = ['online-music-lessons-france/index.html', 'online-music-lessons-germany/index.html', 'online-singing-lessons-alexandria/index.html']
+    _ar = ['ar/online-music-lessons-france/index.html', 'ar/online-music-lessons-germany/index.html', 'ar/online-singing-lessons-alexandria/index.html']
+    _en_line = "<p>Related: <a href=\"https://mohavocalcoach.github.io/online-music-lessons-worldwide/\">Online Music Lessons Worldwide</a> \u00b7 <a href=\"https://mohavocalcoach.github.io/online-music-lessons-egypt/\">Online Music Lessons in Egypt</a> \u00b7 <a href=\"https://mohavocalcoach.github.io/singing-lessons/\">Private Singing Lessons</a></p>"
+    _ar_line = "<p>\u0627\u0642\u0631\u0623 \u0623\u064a\u0636\u0627\u064b: <a href=\"https://mohavocalcoach.github.io/ar/online-music-lessons-worldwide/\">\u062f\u0631\u0648\u0633 \u0645\u0648\u0633\u064a\u0642\u0649 \u0623\u0648\u0646\u0644\u0627\u064a\u0646 \u062d\u0648\u0644 \u0627\u0644\u0639\u0627\u0644\u0645</a> \u00b7 <a href=\"https://mohavocalcoach.github.io/ar/online-music-lessons-egypt/\">\u062f\u0631\u0648\u0633 \u0645\u0648\u0633\u064a\u0642\u0649 \u0623\u0648\u0646\u0644\u0627\u064a\u0646 \u0641\u064a \u0645\u0635\u0631</a> \u00b7 <a href=\"https://mohavocalcoach.github.io/ar/singing-lessons/\">\u062f\u0631\u0648\u0633 \u063a\u0646\u0627\u0621 \u062e\u0627\u0635\u0629</a></p>"
+    for _paths, _line in ((_en, _en_line), (_ar, _ar_line)):
+        for _p in _paths:
+            try:
+                t = _io.open(_p, encoding='utf-8').read()
+                if _line in t or '</main>' not in t:
+                    continue
+                t = t.replace('</main>', _line + '</main>', 1)
+                _io.open(_p, 'w', encoding='utf-8').write(t)
+                print('related links added', _p)
+            except Exception as e:
+                print('related links skipped', _p, e)
+
+
+_market_related_20261217()
