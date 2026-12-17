@@ -932,3 +932,152 @@ def _person_and_links_20261217():
 
 
 _person_and_links_20261217()
+
+
+# --- 2026-12-17: bring the crawled UK and USA pages to the Australia shape, and finish the schema ---
+_H1_FIX = {
+ 'online-music-lessons-uk': ('Online singing and music lessons for students in the UK', 'Online music lessons in the UK, with a teacher in Cairo'),
+ 'online-music-lessons-usa': ('Online singing and music lessons for students in the USA', 'Online music lessons in the USA, with a teacher in Cairo'),
+ 'online-music-lessons-australia': ('Online singing and music lessons for students in Australia', 'Online music lessons in Australia, with a teacher in Cairo'),
+}
+_SECTIONS_UK = [
+ ("Why study with a teacher in Cairo from the UK",
+  "Lessons are one-to-one video calls, in Arabic or English, and the teacher is in Cairo. Nothing in the lesson depends on the student being in the same city: the warm-up, the technical work and the song are the same, and the feedback arrives in the room where you actually practise. For a student in the UK the practical difference is no travel and no studio to book, and a lesson that can happen on a weekday evening without leaving the house. What it asks in return is a quiet room, headphones and a connection good enough for a video call, which most homes already have."),
+ ("The slots that work from the UK",
+  "Cairo is two hours ahead of the UK through the year, because both countries move their clocks in the same direction and by the same hour. That makes the overlap simple: seven in the evening in London is nine in the evening in Cairo, and a Saturday morning in the UK is Saturday afternoon in Cairo. Lessons are available every day, so the slot is chosen once and kept, which matters more than the hour itself. A student with shifts or a heavy term can hold two slots a week and use whichever the week allows."),
+ ("What the UK school year means for scheduling",
+  "Term dates shape when lessons happen more than most people expect. September to July is the busy stretch, half-terms and the long summer are quieter, and exam seasons take the practice time of anyone at school. A student who starts in a quiet week builds the habit before the busy ones arrive, and the plan can aim a piece at finishing before an exam block rather than during it."),
+ ("The setup that survives a long-distance connection",
+  "Wired headphones reduce echo and make the voice easier to hear, and a room with a carpet or curtains is better than a bare one. The camera needs your hands for piano, oud, guitar or drums, and your posture and mouth for singing. Test the call a few minutes early, put the light in front of you rather than behind, and keep water within reach. Delay does not stop a lesson, it slows it, and the fix is that one person speaks at a time."),
+]
+_SECTIONS_US = [
+ ("Why study with a teacher in Cairo from the USA",
+  "Every lesson is a one-to-one video call, in Arabic or English, with a teacher in Cairo. The content does not change with the student's city: warm-up, one technical goal, then a song, with feedback given while you sing rather than after. What changes for a student in the USA is the practical side: no travel, no studio, and a lesson that happens where you practise, which is the room the teacher is correcting anyway. The requirements are a quiet room, headphones and a connection that holds a video call."),
+ ("The slots that work from the USA",
+  "Cairo is seven hours ahead of New York and ten ahead of Los Angeles, and because both countries move their clocks, the gap holds through the year. The overlap falls in two places: an American morning is the Cairo afternoon or evening, and an American evening is the Cairo early morning. In practice most students take a weekend morning at home, which is the afternoon or evening in Cairo, and keep that slot fixed. Lessons run every day, so the choice is a habit rather than a weekly decision."),
+ ("What the American school year means for scheduling",
+  "The American school year runs from late August to June with a long summer in between, and the weeks around Thanksgiving, the winter holidays and spring break are the ones students miss. Starting in June gives a beginner two clear months before the school year returns, and the first piece can be chosen to be finished before the autumn term begins."),
+ ("What to prepare for the first lesson",
+  "Bring one song or one short passage, and be ready to sing or play it once as it is, without preparing it first. The lesson starts with listening, then picks one technical point, then returns to the same passage with that point applied. Keep a notebook open for the last five minutes, because that is the practice plan for the week: one exercise, how often, and what it should feel like when it is right."),
+]
+_COUNTRY = {'online-music-lessons-uk': 'UK', 'online-music-lessons-usa': 'USA', 'online-music-lessons-australia': 'Australia'}
+_ANCHORS = {
+ 'online-music-lessons-uk': ['Online Music Lessons in the UK', 'online music lessons for students in the UK', 'music lessons online from Cairo, for UK students', 'UK lesson times with a Cairo teacher'],
+ 'online-music-lessons-usa': ['Online Music Lessons in the USA', 'online music lessons for students in the USA', 'music lessons online from Cairo, for US students', 'lesson times for the US east and west coasts'],
+ 'online-music-lessons-australia': ['Online Music Lessons in Australia', 'online music lessons for students in Australia', 'music lessons online from Cairo, for Australian students', 'Australian lesson times with a Cairo teacher'],
+}
+
+
+def _country_pages_20261217():
+    import io as _io, json as _json, re as _re, os as _os, atexit as _ae10
+    try:
+        _ae10._run_exitfuncs(); _ae10._clear()
+    except Exception as _e:
+        print('exit funcs skipped', _e)
+    _B = 'https://mohavocalcoach.github.io'
+    _person = None
+    try:
+        _t = _io.open('online-music-lessons-egypt/index.html', encoding='utf-8').read()
+        _d = _json.loads(_re.search(r'<script type="application/ld\+json">(.*?)</script>', _t, _re.S).group(1))
+        for _g in _d.get('@graph', []):
+            if _g.get('@type') == 'Person':
+                _person = _g
+    except Exception as _e:
+        print('person node not found', _e)
+    _report = []
+    # 1. body sections on UK and USA, to the Australia shape
+    for _slug, _secs in (('online-music-lessons-uk', _SECTIONS_UK), ('online-music-lessons-usa', _SECTIONS_US)):
+        _p = _slug + '/index.html'
+        try:
+            t = _io.open(_p, encoding='utf-8').read()
+        except Exception:
+            continue
+        if _secs[0][0] in t:
+            continue
+        _block = ''.join('<h2>' + h + '</h2><p>' + x + '</p>' for h, x in _secs)
+        _i = t.find('<h2>Lessons</h2>')
+        if _i < 0:
+            _i = t.find('</main>')
+        t = t[:_i] + _block + t[_i:]
+        _io.open(_p, 'w', encoding='utf-8').write(t)
+        _report.append('sections:' + _slug)
+    # 2. Service node on the three country pages, 3. WebSite + BreadcrumbList on the six market pages
+    _market = ['online-music-lessons-france', 'online-music-lessons-germany', 'online-singing-lessons-alexandria']
+    for _slug in list(_COUNTRY) + _market:
+        for _p in (_slug + '/index.html', 'ar/' + _slug + '/index.html'):
+            try:
+                t = _io.open(_p, encoding='utf-8').read()
+            except Exception:
+                continue
+            _m = _re.search(r'(<script type="application/ld\+json">)(.*?)(</script>)', t, _re.S)
+            if not _m:
+                continue
+            try:
+                _d = _json.loads(_m.group(2))
+            except Exception:
+                continue
+            _g = _d.get('@graph')
+            if not isinstance(_g, list) or not _person:
+                continue
+            _types = [x.get('@type') for x in _g if isinstance(x, dict)]
+            _is_ar = _p.startswith('ar/')
+            _h1 = _re.search(r'<h1[^>]*>(.*?)</h1>', t, _re.S)
+            _h1 = _re.sub(r'<[^>]+>', '', _h1.group(1)).strip() if _h1 else ''
+            _desc = _re.search(r'<meta name="description" content="([^"]*)"', t)
+            _desc = _desc.group(1) if _desc else ''
+            _url = _B + ('/ar/' if _is_ar else '/') + _slug + '/'
+            _changed = False
+            if _slug in _COUNTRY and 'Service' not in _types:
+                _g.insert(2, {"@type": "Service", "name": _h1, "description": _desc, "provider": {"@id": _person['@id']},
+                              "serviceType": _h1, "areaServed": "Worldwide (online)",
+                              "availableChannel": {"@type": "ServiceChannel", "serviceUrl": _B + ('/ar/contact/' if _is_ar else '/contact/')}})
+                _changed = True
+            if 'WebSite' not in _types:
+                _g.append({"@type": "WebSite", "@id": _B + "/#website", "url": _B + "/", "name": "Moha Vocal Coach",
+                           "inLanguage": ["en", "ar"], "publisher": {"@id": _person['@id']}})
+                _changed = True
+            if 'BreadcrumbList' not in _types:
+                _home = ('\u0627\u0644\u0631\u0626\u064a\u0633\u064a\u0629' if _is_ar else 'Home')
+                _g.append({"@type": "BreadcrumbList", "itemListElement": [
+                    {"@type": "ListItem", "position": 1, "name": _home, "item": _B + ('/ar/' if _is_ar else '/')},
+                    {"@type": "ListItem", "position": 2, "name": _h1, "item": _url}]})
+                _changed = True
+            if _changed:
+                t = t[:_m.start(2)] + _json.dumps(_d, ensure_ascii=False) + t[_m.end(2):]
+                _io.open(_p, 'w', encoding='utf-8').write(t)
+                _report.append('schema:' + _p)
+    # 4. H1 carries the phrase, 5. anchor variety on inbound links
+    _count = {k: 0 for k in _ANCHORS}
+    for _root, _dirs, _files in _os.walk('.'):
+        if _root.startswith('./.git') or _root.startswith('./.github') or _root.startswith('./_site'):
+            continue
+        if 'index.html' not in _files:
+            continue
+        _p = _os.path.join(_root, 'index.html')
+        try:
+            t = _io.open(_p, encoding='utf-8').read()
+        except Exception:
+            continue
+        _orig = t
+        for _slug, (_old, _new) in _H1_FIX.items():
+            if _root.rstrip('/').endswith(_slug) and not _root.startswith('./ar/'):
+                if '<h1>' + _old + '</h1>' in t:
+                    t = t.replace('<h1>' + _old + '</h1>', '<h1>' + _new + '</h1>', 1)
+        if 'site-map' in _root:
+            if t != _orig:
+                _io.open(_p, 'w', encoding='utf-8').write(t)
+            continue
+        for _slug, _vars in _ANCHORS.items():
+            _base = _vars[0]
+            for _href in ('https://mohavocalcoach.github.io/' + _slug + '/', '/' + _slug + '/'):
+                _pat = '<a href="' + _href + '">' + _base + '</a>'
+                while _pat in t:
+                    _new = _vars[_count[_slug] % len(_vars)]
+                    t = t.replace(_pat, '<a href="' + _href + '">' + _new + '</a>', 1)
+                    _count[_slug] += 1
+        if t != _orig:
+            _io.open(_p, 'w', encoding='utf-8').write(t)
+    print('country pages:', len(_report), 'edits | anchors varied:', _count)
+
+
+_country_pages_20261217()
