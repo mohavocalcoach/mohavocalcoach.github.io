@@ -1081,3 +1081,57 @@ def _country_pages_20261217():
 
 
 _country_pages_20261217()
+
+
+# --- 2026-12-17: six approved sections on the maqam, breathing and first-lesson guides ---
+_APPROVED6 = {
+ 'maqam-basics-for-beginners': ("Why a maqam cannot be practised as a scale",
+  "A scale is a set of notes; a maqam is a set of notes plus a way of behaving: which note is home, which note a phrase settles on at the end of a line, which notes are leaned on, and how the melody may move between them. That is why playing a maqam up and down as an exercise sounds like a scale and not like music: the scale is the raw material, the phrases are the maqam.",
+  "What separates one maqam from another is usually one or two intervals rather than the whole set, and the most distinctive are the neutral ones, the seconds and thirds that sit between the small and the large interval of Western music. Because many maqamat use quarter tones, an oud or a voice can reach them and a standard piano cannot play them exactly, which is why they are learned by ear against a drone rather than from a keyboard."),
+ 'ar/maqam-basics-for-beginners': ("لماذا لا يُتدرَّب المقام كسلّم",
+  "السلّم مجموعة نغمات، والمقام مجموعة نغمات مع سلوك: أي نغمة هي البيت، وأي نغمة تستقر عليها الجملة في نهاية السطر، وأي نغمات يُتكأ عليها، وكيف يُسمح للحن أن يتحرك بينها. ولهذا فإن صعود المقام ونزوله كتمرين يُسمع سلّماً لا موسيقى: السلّم مادة خام، والجمل هي المقام.",
+  "وما يفصل مقاماً عن آخر عادةً مسافة أو مسافتان لا مجموعة النغمات كلها، وأكثرها تمييزاً المسافات المحايدة: الثواني والثوالث التي تقع بين الصغيرة والكبيرة في الموسيقى الغربية. ولأن كثيراً من المقامات تستخدم أرباع الصوت، فالعود أو الصوت يستطيع الوصول إليها والبيانو القياسي لا يستطيع أداءها بدقة، ولهذا تُتعلَّم بالسمع مع درون لا من الكيبورد."),
+ 'breathing-techniques-for-singers': ("The candle test, and what support is not",
+  "Support is not pushing. The old instruction to push the belly out teaches the wrong feeling: support is the ribs staying open while the air leaves slowly, and the sensation sits around the sides and the back rather than at the front. A useful test is the candle: imagine a candle in front of you and blow so the flame bends but does not go out, hold that even pressure for eight to ten seconds, then sing a long note on oo with the same steady feeling.",
+  "Under pressure the same three things go wrong: the shoulders lift on every breath, the breath is held before a phrase, and the air is pushed out too fast. Planning the breaths removes most of it. Mark the places where a quiet breath fits, usually at the end of a line or after a comma, and the panic of running out of air stops arriving mid-phrase."),
+ 'ar/breathing-techniques-for-singers': ("اختبار الشمعة، وما ليس دعماً",
+  "الدعم ليس دفعاً. والتعليم القديم القائل بدفع البطن يُعلّم الإحساس الخطأ: الدعم هو بقاء الأضلاع مفتوحة بينما يخرج الهواء ببطء، والإحساس يكون حول الجانبين والظهر لا في المقدمة. واختبار مفيد هو الشمعة: تخيّل شمعة أمامك وانفخ بحيث ينحني اللهب ولا ينطفئ، واحفظ هذا الضغط المتساوي ثماني إلى عشر ثوانٍ، ثم غنِّ نغمة طويلة على وو بالإحساس نفسه.",
+  "وتحت الضغط تخطئ ثلاثة أشياء بالذات: الكتفان يرتفعان مع كل نفس، والنَفَس يُحبس قبل الجملة، والهواء يُدفع أسرع من اللازم. وتخطيط الأنفاس يزيل معظم ذلك: علّم المواضع التي يناسبها نفس هادئ، وعادةً نهاية السطر أو بعد فاصلة، فيتوقف الذعر من نفاد الهواء في منتصف الجملة."),
+ 'how-to-prepare-for-your-first-singing-lesson': ("What actually helps before the first lesson",
+  "A first lesson needs less preparation than people think. Bring a song you already sing, not the hardest one and not one picked to impress, but something you know well enough to sing without reading the words: it gives the teacher a real starting point and shows habits a scale cannot. A second song in a different style, a ballad and an upbeat one, or one in Arabic and one in English, usually makes the first diagnosis faster.",
+  "You do not need to know your vocal range or your voice type; part of the lesson is finding out, and a label guessed in advance gets in the way. What helps is knowing roughly where singing starts to feel tight, and saying what you want in plain words. Expect to sing and to be corrected: the first lesson is some singing, some listening and one or two things to work on, not a performance, and singing badly in it is the reason the lesson exists."),
+ 'ar/how-to-prepare-for-your-first-singing-lesson': ("ما يفيد فعلاً قبل الدرس الأول",
+  "الدرس الأول يحتاج تحضيراً أقل مما يتوقع الناس. أحضر أغنية تغنيها بالفعل، لا أصعب أغنية ولا واحدة اختيرت للإبهار، بل واحدة تعرفها جيداً بما يكفي لتغنيها بلا قراءة الكلمات: تعطي المدرّس نقطة بداية حقيقية وتُظهر عادات لا يُظهرها السلّم. وأغنية ثانية بنمط مختلف، هادئة وسريعة، أو واحدة بالعربية وأخرى بالإنجليزية، تجعل التشخيص الأول أسرع عادةً.",
+  "ولا تحتاج أن تعرف مدى صوتك أو نوعه؛ جزء من الدرس هو اكتشاف ذلك، والتسمية المُخمَّنة مسبقاً تعيق. المفيد أن تعرف تقريباً أين يبدأ الغناء بالضيق، وأن تقول ما تريده بكلمات بسيطة. وتوقّع أن تغني وأن تُصحَّح: الدرس الأول غناء واستماع وشيء أو شيئان للعمل عليهما، لا أداء، والغناء بشكل سيئ فيه هو سبب وجوده."),
+}
+
+
+def _approved6_20261217():
+    import io as _io, atexit as _ae11
+    try:
+        _ae11._run_exitfuncs(); _ae11._clear()
+    except Exception as _e:
+        print('exit funcs skipped', _e)
+    _n = 0
+    for _slug, (_h, _p1, _p2) in _APPROVED6.items():
+        _path = _slug + '/index.html'
+        try:
+            t = _io.open(_path, encoding='utf-8').read()
+        except Exception:
+            print('approved6 skipped', _slug)
+            continue
+        if _h in t:
+            continue
+        _is_ar = _slug.startswith('ar/')
+        _head = '<h2>' + ('\u0627\u0642\u0631\u0623 \u0623\u064a\u0636\u0627\u064b' if _is_ar else 'Related guides') + '</h2>'
+        _i = t.find(_head)
+        if _i < 0:
+            _i = t.find('</main>')
+        _block = '<h2>' + _h + '</h2><p>' + _p1 + '</p><p>' + _p2 + '</p>'
+        t = t[:_i] + _block + t[_i:]
+        _io.open(_path, 'w', encoding='utf-8').write(t)
+        _n += 1
+    print('approved sections published:', _n)
+
+
+_approved6_20261217()
