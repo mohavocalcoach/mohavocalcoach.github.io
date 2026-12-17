@@ -1,3 +1,11 @@
+def _ins_once(out, chunk):
+    """Insert a block once. A page can be written twice in one run (a later pass
+    re-reads the built page and adds to it), so without this guard the same
+    sections get emitted twice on those pages."""
+    if not chunk or chunk in out:
+        return out
+    return out.replace('<p class="cta">', chunk + '<p class="cta">', 1)
+
 
 # --- Batch 70: Arabic music lessons online, online piano lessons for adults, how to choose a first song to learn ---
 P["arabic-music-lessons-online"]=("Arabic Music Lessons Online","دروس موسيقى عربية أونلاين","Arabic music lessons online: maqam, oud and Arabic singing","دروس موسيقى عربية أونلاين: المقام والعود والغناء العربي",
@@ -153,7 +161,7 @@ def _write71(s,t):
         parts=[]
         for tag,txt in _DEEP71[_s71]["ar" if _a else "en"]:
             parts.append("<%s>%s</%s>"%(tag,txt,tag))
-        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+        out=_ins_once(out,"".join(parts))
     return s.f.write(out)
 _HW2.write=_write71
 
@@ -324,7 +332,7 @@ def _write73(s,t):
         parts=[]
         for tag,txt in _DEEP73[_s73]["ar" if _a else "en"]:
             parts.append("<%s>%s</%s>"%(tag,txt,tag))
-        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+        out=_ins_once(out,"".join(parts))
     return s.f.write(out)
 _HW2.write=_write73
 
@@ -487,7 +495,7 @@ def _write75(s,t):
         parts=[]
         for tag,txt in _DEEP75[_s75]["ar" if _a else "en"]:
             parts.append("<%s>%s</%s>"%(tag,txt,tag))
-        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+        out=_ins_once(out,"".join(parts))
     return s.f.write(out)
 _HW2.write=_write75
 
@@ -650,7 +658,7 @@ def _write77(s,t):
         parts=[]
         for tag,txt in _DEEP77[_s77]["ar" if _a else "en"]:
             parts.append("<%s>%s</%s>"%(tag,txt,tag))
-        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+        out=_ins_once(out,"".join(parts))
     return s.f.write(out)
 _HW2.write=_write77
 
@@ -817,7 +825,7 @@ def _write79(s,t):
         parts=[]
         for tag,txt in _DEEP79[_s79]["ar" if _a else "en"]:
             parts.append("<%s>%s</%s>"%(tag,txt,tag))
-        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+        out=_ins_once(out,"".join(parts))
     return s.f.write(out)
 _HW2.write=_write79
 
@@ -984,7 +992,7 @@ def _write81(s,t):
         parts=[]
         for tag,txt in _DEEP81[_s81]["ar" if _a else "en"]:
             parts.append("<%s>%s</%s>"%(tag,txt,tag))
-        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+        out=_ins_once(out,"".join(parts))
     return s.f.write(out)
 _HW2.write=_write81
 
@@ -1026,7 +1034,7 @@ def _write82(s,t):
     if _s82=="site-map" and '<p class="cta">' in out:
         items=_SM82["ar" if _a else "en"]
         lst="<ul>"+"".join('<li><a href="%s">%s</a></li>'%(p2,t2) for p2,t2 in items if "/site-map/" not in p2)+"</ul>"
-        out=out.replace('<p class="cta">',lst+'<p class="cta">',1)
+        out=_ins_once(out,lst)
     elif _s82 in _SMLINK82 and "/site-map/" not in out and "</main>" in out:
         lk=('<p><a href="/ar/site-map/">خريطة الموقع</a></p>' if _a else '<p><a href="/site-map/">Site map</a></p>')
         out=out.replace("</main>",lk+"</main>",1)

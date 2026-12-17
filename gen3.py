@@ -1,3 +1,11 @@
+def _ins_once(out, chunk):
+    """Insert a block once. A page can be written twice in one run (a later pass
+    re-reads the built page and adds to it), so without this guard the same
+    sections get emitted twice on those pages."""
+    if not chunk or chunk in out:
+        return out
+    return out.replace('<p class="cta">', chunk + '<p class="cta">', 1)
+
 # --- Batch 15: online music theory + online kids singing + memorising-lyrics guide (2026-12-03) ---
 P["online-music-theory-lessons"]=("Online Music Theory Lessons: Read, Hear and Understand Music","دروس نظريات موسيقية أونلاين: اقرأ واسمع وافهم الموسيقى","Online music theory lessons","دروس نظريات موسيقية أونلاين",
  "Online music theory lessons with Moha: notes and rhythm, intervals, scales, chords and harmony, and maqam basics, one-to-one over video in Arabic or English.",
@@ -150,7 +158,7 @@ def _write16(s,t):
         parts=[]
         for tag,txt in _DEEP16[_s4]["ar" if _a else "en"]:
             parts.append("<%s>%s</%s>"%(tag,txt,tag))
-        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+        out=_ins_once(out,"".join(parts))
     return s.f.write(out)
 _HW2.write=_write16
 
@@ -306,7 +314,7 @@ def _write18(s,t):
         parts=[]
         for tag,txt in _DEEP18[_s6]["ar" if _a else "en"]:
             parts.append("<%s>%s</%s>"%(tag,txt,tag))
-        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+        out=_ins_once(out,"".join(parts))
     return s.f.write(out)
 _HW2.write=_write18
 
@@ -461,7 +469,7 @@ def _write20(s,t):
         parts=[]
         for tag,txt in _DEEP20[_s8]["ar" if _a else "en"]:
             parts.append("<%s>%s</%s>"%(tag,txt,tag))
-        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+        out=_ins_once(out,"".join(parts))
     return s.f.write(out)
 _HW2.write=_write20
 
@@ -614,7 +622,7 @@ def _write22(s,t):
         parts=[]
         for tag,txt in _DEEP22[_s10]["ar" if _a else "en"]:
             parts.append("<%s>%s</%s>"%(tag,txt,tag))
-        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+        out=_ins_once(out,"".join(parts))
     return s.f.write(out)
 _HW2.write=_write22
 
@@ -785,7 +793,7 @@ def _write24(s,t):
         parts=[]
         for tag,txt in _DEEP24[_s12]["ar" if _a else "en"]:
             parts.append("<%s>%s</%s>"%(tag,txt,tag))
-        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+        out=_ins_once(out,"".join(parts))
     return s.f.write(out)
 _HW2.write=_write24
 
@@ -962,7 +970,7 @@ def _write26(s,t):
         parts=[]
         for tag,txt in _DEEP26[_s14]["ar" if _a else "en"]:
             parts.append("<%s>%s</%s>"%(tag,txt,tag))
-        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+        out=_ins_once(out,"".join(parts))
     return s.f.write(out)
 _HW2.write=_write26
 
@@ -1128,7 +1136,7 @@ def _write28(s,t):
         parts=[]
         for tag,txt in _DEEP28[_s16]["ar" if _a else "en"]:
             parts.append("<%s>%s</%s>"%(tag,txt,tag))
-        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+        out=_ins_once(out,"".join(parts))
     return s.f.write(out)
 _HW2.write=_write28
 
@@ -1303,7 +1311,7 @@ def _write30(s,t):
         parts=[]
         for tag,txt in _DEEP30[_s18]["ar" if _a else "en"]:
             parts.append("<%s>%s</%s>"%(tag,txt,tag))
-        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+        out=_ins_once(out,"".join(parts))
     return s.f.write(out)
 _HW2.write=_write30
 
@@ -1529,7 +1537,7 @@ def _write32(s,t):
         parts=[]
         for tag,txt in _DEEP32[_s20]["ar" if _a else "en"]:
             parts.append("<%s>%s</%s>"%(tag,txt,tag))
-        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+        out=_ins_once(out,"".join(parts))
     return s.f.write(out)
 _HW2.write=_write32
 

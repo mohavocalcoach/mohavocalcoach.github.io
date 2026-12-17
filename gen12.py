@@ -547,6 +547,8 @@ def _write175(s, t):
     idx = out.rfind(mark)
     assert idx != -1, path
     heading, para = _DEEP175[parts[0]][lang]
+    if heading in out:
+        return s.f.write(out)
     out = out[:idx] + '<h2>' + _esc175(heading) + '</h2><p>' + _esc175(para) + '</p>' + out[idx:]
     if parts[0] == 'how-to-sing-high-notes':
         prior = '<p>' + _OLD175[lang] + '</p>'

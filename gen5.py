@@ -1,3 +1,11 @@
+def _ins_once(out, chunk):
+    """Insert a block once. A page can be written twice in one run (a later pass
+    re-reads the built page and adds to it), so without this guard the same
+    sections get emitted twice on those pages."""
+    if not chunk or chunk in out:
+        return out
+    return out.replace('<p class="cta">', chunk + '<p class="cta">', 1)
+
 # --- Batch 39: drum lessons for adults + singing lessons for songwriters + how to sing in a band guide (2026-12-04) ---
 P["drum-lessons-for-adults"]=("Drum Lessons for Adults","دروس الدرامز للكبار","Drum lessons for adults: coordination is learned","دروس الدرامز للكبار: التنسيق يُتعلم",
  "Drum lessons for adults: the first month, why coordination is learned rather than innate, electronic kit or practice pad, and hearing protection.",
@@ -191,7 +199,7 @@ def _write40(s,t):
         parts=[]
         for tag,txt in _DEEP40[_s28]["ar" if _a else "en"]:
             parts.append("<%s>%s</%s>"%(tag,txt,tag))
-        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+        out=_ins_once(out,"".join(parts))
     return s.f.write(out)
 _HW2.write=_write40
 
@@ -396,7 +404,7 @@ def _write42(s,t):
         parts=[]
         for tag,txt in _DEEP42[_s42]["ar" if _a else "en"]:
             parts.append("<%s>%s</%s>"%(tag,txt,tag))
-        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+        out=_ins_once(out,"".join(parts))
     return s.f.write(out)
 _HW2.write=_write42
 
@@ -583,7 +591,7 @@ def _write44(s,t):
         parts=[]
         for tag,txt in _DEEP44[_s44]["ar" if _a else "en"]:
             parts.append("<%s>%s</%s>"%(tag,txt,tag))
-        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+        out=_ins_once(out,"".join(parts))
     return s.f.write(out)
 _HW2.write=_write44
 
@@ -771,7 +779,7 @@ def _write46(s,t):
         parts=[]
         for tag,txt in _DEEP46[_s46]["ar" if _a else "en"]:
             parts.append("<%s>%s</%s>"%(tag,txt,tag))
-        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+        out=_ins_once(out,"".join(parts))
     return s.f.write(out)
 _HW2.write=_write46
 

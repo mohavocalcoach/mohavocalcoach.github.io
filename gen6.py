@@ -1,3 +1,11 @@
+def _ins_once(out, chunk):
+    """Insert a block once. A page can be written twice in one run (a later pass
+    re-reads the built page and adds to it), so without this guard the same
+    sections get emitted twice on those pages."""
+    if not chunk or chunk in out:
+        return out
+    return out.replace('<p class="cta">', chunk + '<p class="cta">', 1)
+
 # gen6: batches and depth edits after gen5 reached ~130 KB (2026-12-04)
 # --- Batch 47: oud lessons for teens + drum lessons for teens + how to practice drums at home guide ---
 P["oud-lessons-for-teens"]=("Oud Lessons for Teens","دروس العود للمراهقين","Oud lessons for teens: a fretless instrument and a good ear","دروس عود للمراهقين: آلة بلا دساتين وأذن جيدة",
@@ -183,7 +191,7 @@ def _write48(s,t):
         parts=[]
         for tag,txt in _DEEP48[_s48]["ar" if _a else "en"]:
             parts.append("<%s>%s</%s>"%(tag,txt,tag))
-        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+        out=_ins_once(out,"".join(parts))
     return s.f.write(out)
 _HW2.write=_write48
 
@@ -374,7 +382,7 @@ def _write50(s,t):
         parts=[]
         for tag,txt in _DEEP50[_s50]["ar" if _a else "en"]:
             parts.append("<%s>%s</%s>"%(tag,txt,tag))
-        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+        out=_ins_once(out,"".join(parts))
     return s.f.write(out)
 _HW2.write=_write50
 
@@ -560,7 +568,7 @@ def _write52(s,t):
         parts=[]
         for tag,txt in _DEEP52[_s52]["ar" if _a else "en"]:
             parts.append("<%s>%s</%s>"%(tag,txt,tag))
-        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+        out=_ins_once(out,"".join(parts))
     return s.f.write(out)
 _HW2.write=_write52
 
@@ -766,7 +774,7 @@ def _write55(s,t):
         parts=[]
         for tag,txt in _DEEP55[_s55]["ar" if _a else "en"]:
             parts.append("<%s>%s</%s>"%(tag,txt,tag))
-        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+        out=_ins_once(out,"".join(parts))
     return s.f.write(out)
 _HW2.write=_write55
 
@@ -948,7 +956,7 @@ def _write57(s,t):
         parts=[]
         for tag,txt in _DEEP57[_s57]["ar" if _a else "en"]:
             parts.append("<%s>%s</%s>"%(tag,txt,tag))
-        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+        out=_ins_once(out,"".join(parts))
     return s.f.write(out)
 _HW2.write=_write57
 
@@ -1114,7 +1122,7 @@ def _write59(s,t):
         parts=[]
         for tag,txt in _DEEP59[_s59]["ar" if _a else "en"]:
             parts.append("<%s>%s</%s>"%(tag,txt,tag))
-        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+        out=_ins_once(out,"".join(parts))
     return s.f.write(out)
 _HW2.write=_write59
 
@@ -1280,7 +1288,7 @@ def _write61(s,t):
         parts=[]
         for tag,txt in _DEEP61[_s61]["ar" if _a else "en"]:
             parts.append("<%s>%s</%s>"%(tag,txt,tag))
-        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+        out=_ins_once(out,"".join(parts))
     return s.f.write(out)
 _HW2.write=_write61
 
@@ -1446,7 +1454,7 @@ def _write63(s,t):
         parts=[]
         for tag,txt in _DEEP63[_s63]["ar" if _a else "en"]:
             parts.append("<%s>%s</%s>"%(tag,txt,tag))
-        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+        out=_ins_once(out,"".join(parts))
     return s.f.write(out)
 _HW2.write=_write63
 
@@ -1610,7 +1618,7 @@ def _write65(s,t):
         parts=[]
         for tag,txt in _DEEP65[_s65]["ar" if _a else "en"]:
             parts.append("<%s>%s</%s>"%(tag,txt,tag))
-        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+        out=_ins_once(out,"".join(parts))
     return s.f.write(out)
 _HW2.write=_write65
 
@@ -1776,7 +1784,7 @@ def _write67(s,t):
         parts=[]
         for tag,txt in _DEEP67[_s67]["ar" if _a else "en"]:
             parts.append("<%s>%s</%s>"%(tag,txt,tag))
-        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+        out=_ins_once(out,"".join(parts))
     return s.f.write(out)
 _HW2.write=_write67
 
@@ -1942,7 +1950,7 @@ def _write69(s,t):
         parts=[]
         for tag,txt in _DEEP69[_s69]["ar" if _a else "en"]:
             parts.append("<%s>%s</%s>"%(tag,txt,tag))
-        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+        out=_ins_once(out,"".join(parts))
     return s.f.write(out)
 _HW2.write=_write69
 

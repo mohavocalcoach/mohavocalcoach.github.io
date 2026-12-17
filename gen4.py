@@ -1,3 +1,11 @@
+def _ins_once(out, chunk):
+    """Insert a block once. A page can be written twice in one run (a later pass
+    re-reads the built page and adds to it), so without this guard the same
+    sections get emitted twice on those pages."""
+    if not chunk or chunk in out:
+        return out
+    return out.replace('<p class="cta">', chunk + '<p class="cta">', 1)
+
 # --- Batch 33: tarab and mawwal singing + music theory for singers + how to sing a mawwal guide (2026-12-03) ---
 P["tarab-and-mawwal-singing"]=("Tarab and Mawwal Singing","الغناء بالطرب والموال","Tarab and mawwal singing: the Arabic vocal tradition","الغناء بالطرب والموال: تقليد الغناء العربي",
  "Tarab and mawwal singing: what tarab asks of a singer, how a mawwal is built from one line, and the ornament that is learned by ear.",
@@ -200,7 +208,7 @@ def _write34(s,t):
         parts=[]
         for tag,txt in _DEEP34[_s22]["ar" if _a else "en"]:
             parts.append("<%s>%s</%s>"%(tag,txt,tag))
-        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+        out=_ins_once(out,"".join(parts))
     return s.f.write(out)
 _HW2.write=_write34
 
@@ -403,7 +411,7 @@ def _write36(s,t):
         parts=[]
         for tag,txt in _DEEP36[_s24]["ar" if _a else "en"]:
             parts.append("<%s>%s</%s>"%(tag,txt,tag))
-        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+        out=_ins_once(out,"".join(parts))
     return s.f.write(out)
 _HW2.write=_write36
 
@@ -599,7 +607,7 @@ def _write38(s,t):
         parts=[]
         for tag,txt in _DEEP38[_s26]["ar" if _a else "en"]:
             parts.append("<%s>%s</%s>"%(tag,txt,tag))
-        out=out.replace('<p class="cta">',"".join(parts)+'<p class="cta">',1)
+        out=_ins_once(out,"".join(parts))
     return s.f.write(out)
 _HW2.write=_write38
 
