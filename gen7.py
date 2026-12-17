@@ -1000,7 +1000,7 @@ _HW2.write=_write81
 import json as _json82
 def _ttl82(slug,en,ar):
     t=list(P[slug]); t[0]=en; t[1]=ar; P[slug]=tuple(t)
-_ttl82("vocal-coach","Vocal Coach for Singers: Technique, Repertoire and Voice Care","مدرب صوت للمغنين: التقنية والريبرتوار والعناية بالصوت")
+_ttl82("vocal-coach","Vocal Coach for Singers: Technique and Repertoire","مدرب صوت للمغنين: التقنية والريبرتوار")
 _ttl82("online-piano-lessons","Online Piano Lessons","دروس بيانو أونلاين للكبار والأطفال")
 _ttl82("online-oud-lessons","Online Oud Lessons","دروس عود أونلاين: المقام والضبط والريشة")
 ART["site-map"]=("Site Map","خريطة الموقع","Site map: every page on one list","خريطة الموقع: كل الصفحات في قائمة واحدة",
