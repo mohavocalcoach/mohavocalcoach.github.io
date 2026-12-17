@@ -1356,3 +1356,52 @@ def _fill_thin_e_20261217():
 
 
 _fill_thin_e_20261217()
+
+
+# --- 2026-12-17: a short top block on each homepage, so the site says where to start ---
+_TOP_HOME = {
+ 'index.html': ('What Moha teaches', [
+   ('/vocal-coach-cairo/', 'Vocal coach in Cairo'),
+   ('/singing-lessons-cairo/', 'Singing lessons in Cairo'),
+   ('/online-singing-lessons/', 'Online singing lessons'),
+   ('/online-singing-lessons-for-adults/', 'Online singing lessons for adults'),
+   ('/online-singing-lessons-for-kids/', 'Online singing lessons for kids'),
+   ('/online-oud-lessons/', 'Oud lessons online'),
+   ('/piano-lessons/', 'Piano lessons online'),
+   ('/music-theory/', 'Music theory lessons'),
+ ]),
+ 'ar/index.html': ('ما يدرّسه محمد', [
+   ('/ar/vocal-coach-cairo/', 'مدرب صوت في القاهرة'),
+   ('/ar/singing-lessons-cairo/', 'دروس غناء في القاهرة'),
+   ('/ar/online-singing-lessons/', 'دروس غناء أونلاين'),
+   ('/ar/online-singing-lessons-for-adults/', 'دروس غناء أونلاين للبالغين'),
+   ('/ar/online-singing-lessons-for-kids/', 'دروس غناء أونلاين للأطفال'),
+   ('/ar/online-oud-lessons/', 'دروس عود أونلاين'),
+   ('/ar/piano-lessons/', 'دروس بيانو أونلاين'),
+   ('/ar/music-theory/', 'دروس نظرية موسيقية'),
+ ]),
+}
+
+def _top_block_home():
+    import io as _io
+    for _f, (_h, _items) in _TOP_HOME.items():
+        try:
+            t = _io.open(_f, encoding='utf-8').read()
+        except Exception as _e:
+            print('top block skipped', _f, _e)
+            continue
+        if _h in t:
+            continue
+        _i = t.find('<main id="main" class="w">')
+        if _i < 0:
+            print('top block no main', _f)
+            continue
+        _i += len('<main id="main" class="w">')
+        _lis = ''.join('<li><a href="%s">%s</a></li>' % (u, lab) for u, lab in _items)
+        _html = '<section class="start"><h2>%s</h2><ul class="grid">%s</ul></section>' % (_h, _lis)
+        t = t[:_i] + _html + t[_i:]
+        _io.open(_f, 'w', encoding='utf-8').write(t)
+        print('top block added', _f)
+
+
+_top_block_home()
