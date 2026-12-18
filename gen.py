@@ -1405,3 +1405,18 @@ def _top_block_home():
 
 
 _top_block_home()
+
+
+# --- 2026-12-18: a sitemap under a new filename, because Google's fetches of the old ones failed ---
+def _sitemap_new_name_20261218():
+    import io as _io
+    try:
+        t = _io.open('sitemap.xml', encoding='utf-8').read()
+    except Exception as _e:
+        print('new sitemap skipped', _e)
+        return
+    _io.open('sitemap-2026-12-18.xml', 'w', encoding='utf-8').write(t)
+    print('new sitemap written, urls:', t.count('<loc>'))
+
+
+_sitemap_new_name_20261218()
