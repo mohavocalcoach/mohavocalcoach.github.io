@@ -15,9 +15,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: pip install pillow && python3 gen.py
+      - run: pip install pillow && python3 build.py
       - run: python3 gen13.py
-      - run: mkdir _site && rsync -a --exclude=.git --exclude=.github --exclude=gen.py --exclude=gen13.py --exclude=_site ./ _site/
+      - run: mkdir _site && rsync -a --exclude=.git --exclude=.github --exclude=gen.py --exclude=gen13.py --exclude=gen14.py --exclude=build.py --exclude=_site ./ _site/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
