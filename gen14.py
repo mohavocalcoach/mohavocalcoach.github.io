@@ -22,10 +22,10 @@ ACADEMY = {
  'academy/course-001': {
   'en': {"title": 'Course 001 · Singing From Zero | Moha Vocal Academy', "h1": 'Course 001 · Singing From Zero', "meta": 'Level 1 of Moha Vocal Academy: 26 beginner singing episodes in 6 modules, filmed in English and Arabic, with a workbook, quizzes and a final assessment.',
          "state": 'Course 001 filmed and finished, not published; Course 002 written and length-checked, not filmed; completion certificate on recorded scores, no external accreditation.',
-         "body": '## What this course is\n\nCourse 001 is the first level of Moha Vocal Academy: 26 episodes across 6 modules, beginner level. The episodes are short, between 2:46 and 5:20 depending on the edition, so a lesson fits into a real day and can be repeated without eating an evening.\n\nThe course follows one line: what singing is, how the voice makes sound, how to stand and breathe, how to find a note and hold it, how to keep time, and then how to put all of it into one song and record it.\n\n## Who it is for\n\n- You have never had a singing lesson and want to start somewhere that makes sense.\n- You sing already, but nobody ever checked the basics with you in order.\n- You want a fixed 15-minute routine instead of a folder of random exercises.\n- You teach beginners and want a reference you can follow.\n\n## What it assumes\n\nNothing. No previous lessons, no ability to read music, no instrument, no theory. The course asks for 15 minutes a day and somewhere you can make noise.\n\n## The six modules\n\n| Module | Episodes | What it covers |\n| --- | --- | --- |\n| 1 · First contact | 1 to 5 | What singing is, how sound is made, the first sounds (hiss, hum, vowel), finding your range, and the myths worth dropping. |\n| 2 · Posture and breath | 6 to 9 | How to stand, how to release the jaw, tongue and neck, the low breath, and singing on a relaxed exhale. |\n| 3 · Pitch and ear | 10 to 13 | Matching a pitch, telling sharp from flat and fixing it, the five-note ladder, and learning a melody by ear in four steps. |\n| 4 · Time | 14 to 17 | Pulse, counting in 4/4 and 3/4, singing with a backing track, and phrasing with planned breaths. |\n| 5 · A song of your own | 18 to 21 | Choosing a song your voice can win, layering it, dynamics and feeling, and recording yourself the way a coach listens. |\n| 6 · The habit | 22 to 26 | The 15-minute daily routine, vocal health, a clinic of beginner mistakes, the final performance task, and where the next level starts. |\n\n## The episodes\n\n| # | Episode | English edition | Arabic edition |\n| --- | --- | --- | --- |\n| 1 | What singing really is | 5:20 | 4:48 |\n| 2 | How the voice makes sound | 4:41 | 4:45 |\n| 3 | Hiss, hum and vowel | 4:18 | 4:31 |\n| 4 | Find your range | 4:51 | 4:14 |\n| 5 | Myths about singing | 4:01 | 3:18 |\n| 6 | Posture | 4:08 | 3:36 |\n| 7 | Release: jaw, tongue, neck | 4:33 | 4:09 |\n| 8 | The low breath | 4:10 | 3:59 |\n| 9 | Singing on a relaxed exhale | 3:51 | 3:36 |\n| 10 | Matching pitch | 3:19 | 3:28 |\n| 11 | Sharp, flat, and how to fix it | 4:00 | 3:47 |\n| 12 | The five-note ladder | 3:36 | 3:20 |\n| 13 | Melody by ear in four steps | 3:30 | 3:14 |\n| 14 | Pulse | 3:37 | 3:12 |\n| 15 | Counting 4/4 and 3/4 | 3:40 | 3:35 |\n| 16 | Singing with a backing track | 3:04 | 2:54 |\n| 17 | Phrasing and where to breathe | 3:18 | 3:16 |\n| 18 | Choose a song your voice can win | 3:17 | 3:13 |\n| 19 | Layer a song | 3:55 | 3:37 |\n| 20 | Dynamics and feeling | 3:01 | 3:04 |\n| 21 | Record yourself like a coach | 2:55 | 2:55 |\n| 22 | The 15-minute daily routine | 2:46 | 2:59 |\n| 23 | Vocal health for beginners | 3:08 | 3:13 |\n| 24 | Beginner mistakes clinic | 2:46 | 2:44 |\n| 25 | Your final performance task | 2:54 | 3:00 |\n| 26 | Recap and your next level | 3:00 | 3:04 |\n\n## What the package contains\n\n- A student workbook with one page per lesson, 26 pages, numbered to the episodes.\n- Six module quizzes.\n- A final assessment with a published rubric, so you know what is being marked before you record anything.\n- A completion certificate, issued by the academy on your recorded scores.\n\n## What you need\n\n- A phone, tablet or laptop that records audio or video. Your own recordings are the main feedback in this course.\n- A backing track for the song work. Any track you can play will do, and the course shows you how to pick one that fits your range.\n- 15 minutes a day.\n- No instrument, no software and no microphone.\n\n## Sample lesson\n\nWatch a lesson before you decide. The same lesson is here in both editions: {{SAMPLE_EN}} and {{SAMPLE_AR}}\n\n## Where it stands\n\nCourse 001 is filmed and finished in both editions. It is not published yet, so there is nothing to buy on this page. When it opens, the early-access list hears first: {{EARLY_ACCESS_FORM}}'},
+         "body": '## What this course is\n\nCourse 001 is the first level of Moha Vocal Academy: 26 episodes across 6 modules, beginner level. The episodes are short, between 2:46 and 5:20 depending on the edition, so a lesson fits into a real day and can be repeated without eating an evening.\n\nThe course follows one line: what singing is, how the voice makes sound, how to stand and breathe, how to find a note and hold it, how to keep time, and then how to put all of it into one song and record it.\n\n## Who it is for\n\n- You have never had a singing lesson and want to start somewhere that makes sense.\n- You sing already, but nobody ever checked the basics with you in order.\n- You want a fixed 15-minute routine instead of a folder of random exercises.\n- You teach beginners and want a reference you can follow.\n\n## What it assumes\n\nNothing. No previous lessons, no ability to read music, no instrument, no theory. The course asks for 15 minutes a day and somewhere you can make noise.\n\n## The six modules\n\n| Module | Episodes | What it covers |\n| --- | --- | --- |\n| 1 · First contact | 1 to 5 | What singing is, how sound is made, the first sounds (hiss, hum, vowel), finding your range, and the myths worth dropping. |\n| 2 · Posture and breath | 6 to 9 | How to stand, how to release the jaw, tongue and neck, the low breath, and singing on a relaxed exhale. |\n| 3 · Pitch and ear | 10 to 13 | Matching a pitch, telling sharp from flat and fixing it, the five-note ladder, and learning a melody by ear in four steps. |\n| 4 · Time | 14 to 17 | Pulse, counting in 4/4 and 3/4, singing with a backing track, and phrasing with planned breaths. |\n| 5 · A song of your own | 18 to 21 | Choosing a song your voice can win, layering it, dynamics and feeling, and recording yourself the way a coach listens. |\n| 6 · The habit | 22 to 26 | The 15-minute daily routine, vocal health, a clinic of beginner mistakes, the final performance task, and where the next level starts. |\n\n## The episodes\n\n| # | Episode | English edition | Arabic edition |\n| --- | --- | --- | --- |\n| 1 | What singing really is | 5:20 | 4:48 |\n| 2 | How the voice makes sound | 4:41 | 4:45 |\n| 3 | Hiss, hum and vowel | 4:18 | 4:31 |\n| 4 | Find your range | 4:51 | 4:14 |\n| 5 | Myths about singing | 4:01 | 3:18 |\n| 6 | Posture | 4:08 | 3:36 |\n| 7 | Release: jaw, tongue, neck | 4:33 | 4:09 |\n| 8 | The low breath | 4:10 | 3:59 |\n| 9 | Singing on a relaxed exhale | 3:51 | 3:36 |\n| 10 | Matching pitch | 3:19 | 3:28 |\n| 11 | Sharp, flat, and how to fix it | 4:00 | 3:47 |\n| 12 | The five-note ladder | 3:36 | 3:20 |\n| 13 | Melody by ear in four steps | 3:30 | 3:14 |\n| 14 | Pulse | 3:37 | 3:12 |\n| 15 | Counting 4/4 and 3/4 | 3:40 | 3:35 |\n| 16 | Singing with a backing track | 3:04 | 2:54 |\n| 17 | Phrasing and where to breathe | 3:18 | 3:16 |\n| 18 | Choose a song your voice can win | 3:17 | 3:13 |\n| 19 | Layer a song | 3:55 | 3:37 |\n| 20 | Dynamics and feeling | 3:01 | 3:04 |\n| 21 | Record yourself like a coach | 2:55 | 2:55 |\n| 22 | The 15-minute daily routine | 2:46 | 2:59 |\n| 23 | Vocal health for beginners | 3:08 | 3:13 |\n| 24 | Beginner mistakes clinic | 2:46 | 2:44 |\n| 25 | Your final performance task | 2:54 | 3:00 |\n| 26 | Recap and your next level | 3:00 | 3:04 |\n\n## What the package contains\n\n- A student workbook with one page per lesson, 26 pages, numbered to the episodes.\n- Six module quizzes.\n- A final assessment with a published rubric, so you know what is being marked before you record anything.\n- A completion certificate, issued by the academy on your recorded scores.\n\n## What you need\n\n- A phone, tablet or laptop that records audio or video. Your own recordings are the main feedback in this course.\n- A backing track for the song work. Any track you can play will do, and the course shows you how to pick one that fits your range.\n- 15 minutes a day.\n- No instrument, no software and no microphone.\n\n## Sample lesson\n\nWatch a lesson before you decide: {{SAMPLE}}, with one quiz and its answer key.\n\n## Where it stands\n\nCourse 001 is filmed and finished in both editions. It is not published yet, so there is nothing to buy on this page. When it opens, the early-access list hears first: {{EARLY_ACCESS_FORM}}'},
   'ar': {"title": 'الكورس ٠٠١ · الغنا من الصفر | أكاديمية موها فوكال', "h1": 'الكورس ٠٠١ · الغنا من الصفر', "meta": 'المستوى الأول في أكاديمية موها فوكال: ٢٦ حلقة غنا للمبتدئين في ٦ وحدات، بنسخة إنجليزي وبنسخة عربي، مع كتاب شغل وامتحانات وتقييم نهائي.',
          "state": 'الكورس ٠٠١ متصوّر وخلص ومش منشور؛ الكورس ٠٠٢ مكتوب ومتراجع على الطول ومش متصوّر؛ شهادة الإتمام بتطلع من الأكاديمية على الدرجات المسجّلة، ومفيش اعتماد خارجي.',
-         "body": '## الكورس ده إيه\n\nالكورس ٠٠١ هو المستوى الأول في أكاديمية موها فوكال: ٢٦ حلقة على ٦ وحدات، مستوى مبتدئ. الحلقات قصيرة، من ٢:٤٦ لـ ٥:٢٠ حسب النسخة، فالدرس يخلص في وقت قصير ويتكرر من غير ما ياخد الليلة كلها.\n\nالكورس ماشي على خط واحد: الغنا إيه، والصوت بيتكوّن إزاي، والوقفة والنفس، وإزاي تلاقي نغمة وتثبت عليها، وإزاي تحافظ على الوقت، وبعد كده إزاي تحط ده كله في أغنية واحدة وتسجّلها.\n\n## لمين\n\n- حد عمره ما خد درس غنا وعايز يبدأ من مكان مفهوم.\n- حد بيغني بالفعل، بس محدش راجع معاه الأساسيات بالترتيب.\n- حد عايز روتين ثابت ١٥ دقيقة بدل كذا تمرين مبعثر.\n- مدرّس مبتدئين عايز مرجع يمشي عليه.\n\n## بيفترض إيه\n\nمفيش. مفيش دروس قبل كده، ومش لازم تقرا نوتة، ومش لازم آلة، ومش لازم نظريات. الكورس طالب ١٥ دقيقة كل يوم ومكان تقدر تطلع فيه صوتك.\n\n## الوحدات الستة\n\n| الوحدة | الحلقات | بتغطي إيه |\n| --- | --- | --- |\n| ١ · أول لقاء مع الصوت | ١ لـ ٥ | الغنا إيه، والصوت بيتكوّن إزاي، وأول أصوات (سيس، هم، حركة)، وتلاقي الرينج بتاعك، والكلام الغلط اللي يستاهل تسيبه. |\n| ٢ · الوقفة والنفس | ٦ لـ ٩ | تقف إزاي، وتفك الفك واللسان والرقبة، والنفس من تحت، والغنا على زفير مرتاح. |\n| ٣ · النغمة والسمع | ١٠ لـ ١٣ | تطابق النغمة، وتفرّق بين العالي والواطي وتصلحهم، وسلم الخمس نقط، وتتعلم لحن بالسمع في أربع خطوات. |\n| ٤ · الوقت | ١٤ لـ ١٧ | النبض، والعد في ٤/٤ و ٣/٤، والغنا مع بلاي باك، والجملة وفين تاخد نفس. |\n| ٥ · أغنية بتاعتك | ١٨ لـ ٢١ | تختار أغنية صوتك يكسبها، وتركّبها طبقات، والقوة والإحساس، وتسجّل نفسك زي ما الكوتش بيسمع. |\n| ٦ · العادة | ٢٢ لـ ٢٦ | روتين ١٥ دقيقة كل يوم، وصحة الصوت، وعيادة أخطاء المبتدئين، ومهمة الأداء الأخيرة، والمستوى اللي بعده بيبدأ منين. |\n\n## الحلقات\n\n| # | الحلقة | النسخة الإنجليزية | النسخة العربية |\n| --- | --- | --- | --- |\n| ١ | الغنا هو إيه أصلاً | ٥:٢٠ | ٤:٤٨ |\n| ٢ | الصوت بيتكوّن إزاي | ٤:٤١ | ٤:٤٥ |\n| ٣ | سيس وهم وحركة | ٤:١٨ | ٤:٣١ |\n| ٤ | اعرف الرينج بتاعك | ٤:٥١ | ٤:١٤ |\n| ٥ | كلام غلط عن الغنا | ٤:٠١ | ٣:١٨ |\n| ٦ | الوقفة | ٤:٠٨ | ٣:٣٦ |\n| ٧ | فك الضيق: الفك واللسان والرقبة | ٤:٣٣ | ٤:٠٩ |\n| ٨ | النفس من تحت | ٤:١٠ | ٣:٥٩ |\n| ٩ | غنا على زفير مرتاح | ٣:٥١ | ٣:٣٦ |\n| ١٠ | تطابق النغمة | ٣:١٩ | ٣:٢٨ |\n| ١١ | عالي وواطي وإزاي تصلحهم | ٤:٠٠ | ٣:٤٧ |\n| ١٢ | سلم الخمس نقط | ٣:٣٦ | ٣:٢٠ |\n| ١٣ | اللحن بالسمع في أربع خطوات | ٣:٣٠ | ٣:١٤ |\n| ١٤ | النبض | ٣:٣٧ | ٣:١٢ |\n| ١٥ | العد ٤/٤ و ٣/٤ | ٣:٤٠ | ٣:٣٥ |\n| ١٦ | غنا مع بلاي باك | ٣:٠٤ | ٢:٥٤ |\n| ١٧ | الجملة وفين تاخد نفس | ٣:١٨ | ٣:١٦ |\n| ١٨ | اختار أغنية صوتك يكسبها | ٣:١٧ | ٣:١٣ |\n| ١٩ | ركّب الأغنية طبقات | ٣:٥٥ | ٣:٣٧ |\n| ٢٠ | القوة والإحساس | ٣:٠١ | ٣:٠٤ |\n| ٢١ | سجّل نفسك زي الكوتش | ٢:٥٥ | ٢:٥٥ |\n| ٢٢ | روتين ١٥ دقيقة كل يوم | ٢:٤٦ | ٢:٥٩ |\n| ٢٣ | صحة الصوت للمبتدئين | ٣:٠٨ | ٣:١٣ |\n| ٢٤ | عيادة أخطاء المبتدئين | ٢:٤٦ | ٢:٤٤ |\n| ٢٥ | مهمة الأداء الأخيرة | ٢:٥٤ | ٣:٠٠ |\n| ٢٦ | مراجعة والمستوى اللي بعده | ٣:٠٠ | ٣:٠٤ |\n\n## الباكدج فيها إيه\n\n- كتاب شغل للطالب، صفحة لكل درس، ٢٦ صفحة، مرقّمة على أرقام الحلقات.\n- ٦ امتحانات، واحد بعد كل وحدة.\n- تقييم نهائي بمعايير منشورة، فتعرف بيتقيّم إيه قبل ما تسجّل أي حاجة.\n- شهادة إتمام بتطلع من الأكاديمية على الدرجات المسجّلة.\n\n## محتاج إيه\n\n- موبايل أو تابلت أو لابتوب بيسجّل صوت أو فيديو. تسجيلاتك هي أهم مصدر للتقييم في الكورس ده.\n- بلاي باك لشغل الأغاني. أي تراك تقدر تشغّله يمشي، والكورس بيوريك إزاي تختار واحد على مقاس رينجك.\n- ١٥ دقيقة كل يوم.\n- مفيش آلة، ومفيش برامج، ومفيش مايك.\n\n## درس للتجربة\n\nاتفرج على درس قبل ما تقرر. نفس الدرس موجود هنا بنسختين: {{SAMPLE_EN}} و {{SAMPLE_AR}}\n\n## واقف على إيه\n\nالكورس ٠٠١ متصوّر وخلص بنسختين. لسه مش منشور، فمفيش حاجة تتباع في الصفحة دي. ولما يفتح، قايمة الوصول المبكر بتعرف الأول: {{EARLY_ACCESS_FORM}}'},
+         "body": '## الكورس ده إيه\n\nالكورس ٠٠١ هو المستوى الأول في أكاديمية موها فوكال: ٢٦ حلقة على ٦ وحدات، مستوى مبتدئ. الحلقات قصيرة، من ٢:٤٦ لـ ٥:٢٠ حسب النسخة، فالدرس يخلص في وقت قصير ويتكرر من غير ما ياخد الليلة كلها.\n\nالكورس ماشي على خط واحد: الغنا إيه، والصوت بيتكوّن إزاي، والوقفة والنفس، وإزاي تلاقي نغمة وتثبت عليها، وإزاي تحافظ على الوقت، وبعد كده إزاي تحط ده كله في أغنية واحدة وتسجّلها.\n\n## لمين\n\n- حد عمره ما خد درس غنا وعايز يبدأ من مكان مفهوم.\n- حد بيغني بالفعل، بس محدش راجع معاه الأساسيات بالترتيب.\n- حد عايز روتين ثابت ١٥ دقيقة بدل كذا تمرين مبعثر.\n- مدرّس مبتدئين عايز مرجع يمشي عليه.\n\n## بيفترض إيه\n\nمفيش. مفيش دروس قبل كده، ومش لازم تقرا نوتة، ومش لازم آلة، ومش لازم نظريات. الكورس طالب ١٥ دقيقة كل يوم ومكان تقدر تطلع فيه صوتك.\n\n## الوحدات الستة\n\n| الوحدة | الحلقات | بتغطي إيه |\n| --- | --- | --- |\n| ١ · أول لقاء مع الصوت | ١ لـ ٥ | الغنا إيه، والصوت بيتكوّن إزاي، وأول أصوات (سيس، هم، حركة)، وتلاقي الرينج بتاعك، والكلام الغلط اللي يستاهل تسيبه. |\n| ٢ · الوقفة والنفس | ٦ لـ ٩ | تقف إزاي، وتفك الفك واللسان والرقبة، والنفس من تحت، والغنا على زفير مرتاح. |\n| ٣ · النغمة والسمع | ١٠ لـ ١٣ | تطابق النغمة، وتفرّق بين العالي والواطي وتصلحهم، وسلم الخمس نقط، وتتعلم لحن بالسمع في أربع خطوات. |\n| ٤ · الوقت | ١٤ لـ ١٧ | النبض، والعد في ٤/٤ و ٣/٤، والغنا مع بلاي باك، والجملة وفين تاخد نفس. |\n| ٥ · أغنية بتاعتك | ١٨ لـ ٢١ | تختار أغنية صوتك يكسبها، وتركّبها طبقات، والقوة والإحساس، وتسجّل نفسك زي ما الكوتش بيسمع. |\n| ٦ · العادة | ٢٢ لـ ٢٦ | روتين ١٥ دقيقة كل يوم، وصحة الصوت، وعيادة أخطاء المبتدئين، ومهمة الأداء الأخيرة، والمستوى اللي بعده بيبدأ منين. |\n\n## الحلقات\n\n| # | الحلقة | النسخة الإنجليزية | النسخة العربية |\n| --- | --- | --- | --- |\n| ١ | الغنا هو إيه أصلاً | ٥:٢٠ | ٤:٤٨ |\n| ٢ | الصوت بيتكوّن إزاي | ٤:٤١ | ٤:٤٥ |\n| ٣ | سيس وهم وحركة | ٤:١٨ | ٤:٣١ |\n| ٤ | اعرف الرينج بتاعك | ٤:٥١ | ٤:١٤ |\n| ٥ | كلام غلط عن الغنا | ٤:٠١ | ٣:١٨ |\n| ٦ | الوقفة | ٤:٠٨ | ٣:٣٦ |\n| ٧ | فك الضيق: الفك واللسان والرقبة | ٤:٣٣ | ٤:٠٩ |\n| ٨ | النفس من تحت | ٤:١٠ | ٣:٥٩ |\n| ٩ | غنا على زفير مرتاح | ٣:٥١ | ٣:٣٦ |\n| ١٠ | تطابق النغمة | ٣:١٩ | ٣:٢٨ |\n| ١١ | عالي وواطي وإزاي تصلحهم | ٤:٠٠ | ٣:٤٧ |\n| ١٢ | سلم الخمس نقط | ٣:٣٦ | ٣:٢٠ |\n| ١٣ | اللحن بالسمع في أربع خطوات | ٣:٣٠ | ٣:١٤ |\n| ١٤ | النبض | ٣:٣٧ | ٣:١٢ |\n| ١٥ | العد ٤/٤ و ٣/٤ | ٣:٤٠ | ٣:٣٥ |\n| ١٦ | غنا مع بلاي باك | ٣:٠٤ | ٢:٥٤ |\n| ١٧ | الجملة وفين تاخد نفس | ٣:١٨ | ٣:١٦ |\n| ١٨ | اختار أغنية صوتك يكسبها | ٣:١٧ | ٣:١٣ |\n| ١٩ | ركّب الأغنية طبقات | ٣:٥٥ | ٣:٣٧ |\n| ٢٠ | القوة والإحساس | ٣:٠١ | ٣:٠٤ |\n| ٢١ | سجّل نفسك زي الكوتش | ٢:٥٥ | ٢:٥٥ |\n| ٢٢ | روتين ١٥ دقيقة كل يوم | ٢:٤٦ | ٢:٥٩ |\n| ٢٣ | صحة الصوت للمبتدئين | ٣:٠٨ | ٣:١٣ |\n| ٢٤ | عيادة أخطاء المبتدئين | ٢:٤٦ | ٢:٤٤ |\n| ٢٥ | مهمة الأداء الأخيرة | ٢:٥٤ | ٣:٠٠ |\n| ٢٦ | مراجعة والمستوى اللي بعده | ٣:٠٠ | ٣:٠٤ |\n\n## الباكدج فيها إيه\n\n- كتاب شغل للطالب، صفحة لكل درس، ٢٦ صفحة، مرقّمة على أرقام الحلقات.\n- ٦ امتحانات، واحد بعد كل وحدة.\n- تقييم نهائي بمعايير منشورة، فتعرف بيتقيّم إيه قبل ما تسجّل أي حاجة.\n- شهادة إتمام بتطلع من الأكاديمية على الدرجات المسجّلة.\n\n## محتاج إيه\n\n- موبايل أو تابلت أو لابتوب بيسجّل صوت أو فيديو. تسجيلاتك هي أهم مصدر للتقييم في الكورس ده.\n- بلاي باك لشغل الأغاني. أي تراك تقدر تشغّله يمشي، والكورس بيوريك إزاي تختار واحد على مقاس رينجك.\n- ١٥ دقيقة كل يوم.\n- مفيش آلة، ومفيش برامج، ومفيش مايك.\n\n## درس للتجربة\n\nاتفرج على درس قبل ما تقرر: {{SAMPLE}}، ومعاه اختبار واحد ومفتاح إجابته.\n\n## واقف على إيه\n\nالكورس ٠٠١ متصوّر وخلص بنسختين. لسه مش منشور، فمفيش حاجة تتباع في الصفحة دي. ولما يفتح، قايمة الوصول المبكر بتعرف الأول: {{EARLY_ACCESS_FORM}}'},
  },
  'academy/course-002': {
   'en': {"title": 'Course 002 · Foundational Vocal Technique | Moha Vocal Academy', "h1": 'Course 002 · Foundational Vocal Technique', "meta": 'Level 2 of Moha Vocal Academy: 30 intermediate technique episodes in 8 modules, written and length-checked, with two assessments and a published rubric.',
@@ -41,18 +41,14 @@ ACADEMY = {
 # link, not to the site-wide nav, so navigation on the other 510 pages is untouched.
 HOME_LINK = {"en": 'Moha Vocal Academy: two structured singing levels, one filmed and one written. See exactly what exists today', "ar": 'أكاديمية موها فوكال: مستويين غنا بالترتيب، واحد متصوّر وواحد مكتوب. شوف الموجود النهارده بالظبط'}
 
-SAMPLE_EN = "academy/sample/mva-course-001-sample-en.pdf"
-SAMPLE_AR = "academy/sample/mva-course-001-sample-ar.pdf"
 EARLY_FORM = "https://docs.google.com/forms/d/e/1FAIpQLSeVsgdLKvxxzLT8y2XNj2tAjjTNt1JyHjS2CJfbBtyFq-9ELQ/viewform"
 
 _LINK_LABEL = {
  "en": {"ACADEMY": "the academy", "COURSE_001": "Course 001", "COURSE_002": "Course 002",
-        "SAMPLE_EN": "download the English sample (PDF, 2 pages)",
-        "SAMPLE_AR": "download the Arabic sample (PDF, 2 pages)",
+        "SAMPLE": "see the sample lesson and quiz",
         "EARLY_ACCESS_FORM": "join the early-access list"},
  "ar": {"ACADEMY": "الأكاديمية", "COURSE_001": "كورس 001", "COURSE_002": "كورس 002",
-        "SAMPLE_EN": "حمّل النموذج الإنجليزي (PDF، صفحتان)",
-        "SAMPLE_AR": "حمّل النموذج العربي (PDF، صفحتان)",
+        "SAMPLE": "شوف درس واختبار نموذجي",
         "EARLY_ACCESS_FORM": "انضم لقائمة الوصول المبكر"},
 }
 
@@ -60,8 +56,7 @@ def _tok(name, l):
     if name == "ACADEMY": return url("academy", l)
     if name == "COURSE_001": return url("academy/course-001", l)
     if name == "COURSE_002": return url("academy/course-002", l)
-    if name == "SAMPLE_EN": return BASE + "/" + SAMPLE_EN
-    if name == "SAMPLE_AR": return BASE + "/" + SAMPLE_AR
+    if name == "SAMPLE": return url("academy/sample", l)
     if name == "EARLY_ACCESS_FORM": return EARLY_FORM
     return ""
 
@@ -78,22 +73,20 @@ def _inline(s, l):
         return f'<a href="{href}"{ext}{dl}>{label}</a>'
     return re.sub(r"\{\{([A-Z_0-9]+)\}\}", rep, s)
 
-def _sample_present(name):
-    import os as _os
-    return _os.path.exists(_os.path.join("academy", "sample", name.split("/")[-1]))
-
 def _md_to_html(md, l):
-    out, para, ul, tbl = [], [], [], []
+    out, para, ul, ol, tbl = [], [], [], [], []
 
     def flush_para():
         if para:
-            out.append("<p>" + _inline(" ".join(para), l) + "</p>")
-            para.clear()
+            out.append("<p>" + _inline(" ".join(para), l) + "</p>"); para.clear()
 
     def flush_ul():
         if ul:
-            out.append('<ul class="ac-list">' + "".join("<li>" + _inline(x, l) + "</li>" for x in ul) + "</ul>")
-            ul.clear()
+            out.append('<ul class="ac-list">' + "".join("<li>" + _inline(x, l) + "</li>" for x in ul) + "</ul>"); ul.clear()
+
+    def flush_ol():
+        if ol:
+            out.append('<ol class="ac-ol">' + "".join("<li>" + _inline(x, l) + "</li>" for x in ol) + "</ol>"); ol.clear()
 
     def flush_tbl():
         if tbl:
@@ -105,32 +98,22 @@ def _md_to_html(md, l):
                 out.append('<div class="ac-tbl"><table><thead>' + h + "</thead><tbody>" + b + "</tbody></table></div>")
             tbl.clear()
 
-    # A block that points at a sample PDF is dropped while that PDF is not in the tree,
-    # so the page never links to a file that is not there.
-    for _tok, _path in (("{{SAMPLE_EN}}", SAMPLE_EN), ("{{SAMPLE_AR}}", SAMPLE_AR)):
-        if _tok in md and not _sample_present(_path):
-            _blocks, _keep = md.split("\n\n"), []
-            for _b in _blocks:
-                if _tok in _b:
-                    if _keep and _keep[-1].lstrip().startswith("## "):
-                        _keep.pop()
-                    continue
-                _keep.append(_b)
-            md = "\n\n".join(_keep)
-            print("academy: %s not in the tree, its sample block and heading were left out" % _path)
     for raw in md.splitlines():
         line = raw.rstrip()
         if line.startswith("|"):
-            flush_para(); flush_ul(); tbl.append(line); continue
+            flush_para(); flush_ul(); flush_ol(); tbl.append(line); continue
         flush_tbl()
         if not line.strip():
-            flush_para(); flush_ul(); continue
+            flush_para(); flush_ul(); flush_ol(); continue
         if line.startswith("## "):
-            flush_para(); flush_ul(); out.append("<h2>" + _inline(line[3:].strip(), l) + "</h2>"); continue
+            flush_para(); flush_ul(); flush_ol(); out.append("<h2>" + _inline(line[3:].strip(), l) + "</h2>"); continue
+        m = re.match(r"^(\d+)\.\s+(.*)$", line)
+        if m:
+            flush_para(); flush_ul(); ol.append(m.group(2).strip()); continue
         if line.startswith("- "):
-            flush_para(); ul.append(line[2:].strip()); continue
-        flush_ul(); para.append(line.strip())
-    flush_tbl(); flush_para(); flush_ul()
+            flush_para(); flush_ol(); ul.append(line[2:].strip()); continue
+        flush_ul(); flush_ol(); para.append(line.strip())
+    flush_tbl(); flush_para(); flush_ul(); flush_ol()
     return "".join(out)
 
 def _state_html(txt, l):
@@ -143,6 +126,23 @@ def _body(spec, l):
         return _state_html(spec.get("state", ""), l) + '<p class="ac-state">Content pending.</p>'
     return _state_html(spec.get("state", ""), l) + _md_to_html(body, l)
 
+# 2026-12-28: the sample is a page, not a PDF. It carries one lesson page and one quiz with
+# its answer key, both marked SAMPLE at the top of each part, and it is linked from the two
+# Course 001 pages. One lesson and one quiz is a sample; two of each would be a free chunk.
+ACADEMY["academy/sample"] = {
+ "en": {"title": "Sample lesson and quiz | Moha Vocal Academy",
+        "h1": "Sample: one lesson and one quiz",
+        "meta": "A real lesson page and a real quiz from Course 001, with the answer key: see how the workbook and the quizzes work before the course opens.",
+        "state": "Course 001 filmed and finished, not published; Course 002 written and length-checked, not filmed; completion certificate on recorded scores, no external accreditation.",
+        "body": '**SAMPLE**\n\n## Lesson E01 · What singing really is\n\n10 min · watched on ______\n\nYou can do this by the end — tick each line when you can do it without the video\n\n- sing one note on purpose\n- name the three parts of the instrument\n- describe your own voice without judging it\n\n## The drill\n\nFive minutes today. Hum five comfortable notes. Open three of them to ‘ah’. Stop if anything hurts.\n\n| Session | Date | Rounds done | What I noticed |\n| --- | --- | --- | --- |\n| 1 |  |  |  |\n| 2 |  |  |  |\n| 3 |  |  |  |\n\n## When it goes wrong\n\nWhat this lesson says to do about it, in its own words.\n\nFor pushing: say the word ‘mm-hm’ as if you agree with someone, then sing that. For lifting: put one hand on your chest and keep it still while you hum. For whisper-singing: speak the line first at a comfortable volume, then sing it at the same volume. For aiming too high: sing the note you can already hit, three times, and stop there for today.\n\n| The fix I used | Did it change anything? |\n| --- | --- |\n|  |  |\n\n## Deliverable\n\nThree lines: what it felt like, where you felt it, one thing you noticed.\n\n☐ Done — date: ______\n\n**SAMPLE**\n\n## Quiz 1 · Meet your voice (after E05)\n\n1. Singing is three things in a line: air leaves the lungs, the folds vibrate, and the tract above them shapes the sound. True / False\n2. The mouth makes the sound and the folds only colour it. True / False\n3. The folds ripple faster for a higher note rather than harder. True / False\n4. A long whisper rests the voice. True / False\n5. A hiss trains the air, a hum trains the folds, and a vowel trains the shape. True / False\n6. A note you can force on a good day belongs in your comfortable range. True / False\n7. Your speaking pitch and your comfortable singing range are the same number. True / False\n8. Loudness is air pressure; quality is resonance and coordination. True / False\n9. Some people are born with a finished technique. True / False\n10. In one sentence: why does this course ask you to record yourself instead of trusting how it feels?\n\n## Answer key · quiz 1\n\n1 T · 2 F · 3 T · 4 F · 5 T · 6 F · 7 F · 8 T · 9 F · 10 model: you cannot see or hear your own instrument from the outside, your skull colours what you hear, and the recording is the only mirror that does not flatter you.\n\nThat is one lesson page and one quiz, exactly as they ship. The full package has 26 lesson pages, 6 quizzes and a final assessment.\n\nThe instructor in the videos is AI-generated. It is not Mohamed Nasser and not a human performer. The method, the scripts and the corrections are written by MOHA VOCAL ACADEMY, founded by Mohamed Nasser.'},
+ "ar": {"title": "درس واختبار نموذجي | أكاديمية موها فوكال",
+        "h1": "عيّنة: درس واحد واختبار واحد",
+        "meta": "صفحة درس حقيقية واختبار حقيقي من كورس 001 ومعاه مفتاح الإجابة: شوف الكتاب والاختبارات شكلها إيه قبل ما الكورس يفتح.",
+        "state": "كورس 001 متصوّر وخلص ومش منشور؛ كورس 002 مكتوب ومتراجع على الطول ومش متصوّر؛ شهادة إتمام على الدرجات المسجّلة، ومفيش اعتماد خارجي.",
+        "body": '**عيّنة**\n\n## الدرس E01 · الغنا إيه بالظبط\n\n١٠ دقايق · اتفرجت عليه في ______\n\nلما تخلص الدرس هتقدر — علّم على كل سطر تقدر تعمله من غير الفيديو\n\n- تغني نغمة واحدة بقصد\n- تسمّي التلات أجزاء بتاعة الآلة\n- توصف صوتك من غير ما تحكم عليه\n\n## التمرين\n\nخمس دقايق النهاردة. همهم خمس نغمات مريحة. افتح تلاتة منهم لـ«آه». وقّف لو حاجة وجعتك.\n\n| الحصة | التاريخ | الدورات اللي عملتها | لاحظت إيه |\n| --- | --- | --- | --- |\n| ١ |  |  |  |\n| ٢ |  |  |  |\n| ٣ |  |  |  |\n\n## لو غلطت\n\nالدرس بيقول تعمل إيه، بكلامه.\n\nلو بتزق: قول «ممم-هم» كأنك موافق حد، وبعدين غنّي دي. لو بترفع: حط إيدك على صدرك وخليها ثابتة وانت بتهمهم. لو بتوشوش: اتكلم السطر الأول بصوت عادي، وبعدين غنّيه بنفس الصوت. ولو بتستهدف أعلى من طاقتك: غني النغمة اللي بتوصلها أصلاً، تلات مرات، وقف عندها النهاردة.\n\n| التصليح اللي استخدمته | اتغيّر حاجة؟ |\n| --- | --- |\n|  |  |\n\n## الواجب\n\nتلات سطور: حسيته إزاي، حسيته فين، وحاجة واحدة لاحظتها.\n\n☐ خلصت — التاريخ: ______\n\n**عيّنة**\n\n## اختبار ١ · اعرف صوتك (بعد E05)\n\n1. الغنا تلات حاجات في خط واحد: الهوا بيطلع من الرئة، والطيّات بتهتز، والمجرى اللي فوقهم بيشكّل الصوت. صح / غلط\n2. البق بيعمل الصوت والطيّات بتلوّن بس. صح / غلط\n3. الطيّات بتترعش أسرع لما النغمة تطلع، مش بقوة أكتر. صح / غلط\n4. الوشوشة الطويلة بترّيح الصوت. صح / غلط\n5. السيسة بتمرّن الهوا، والهمهمة بتمرّن الطيّات، والحركة بتمرّن الشكل. صح / غلط\n6. النغمة اللي تقدر تزقها في يوم كويس تبقى جوه مداك المريح. صح / غلط\n7. نغمة كلامك ومداك المريح في الغنا نفس الرقم. صح / غلط\n8. العلو ضغط هوا؛ والجودة رنين وتنسيق. صح / غلط\n9. فيه ناس بتتولد بتقنية جاهزة. صح / غلط\n10. في جملة واحدة: ليه الكورس بيطلب منك تسجّل نفسك بدل ما تثق في إحساسك؟\n\n## مفتاح الإجابة · اختبار ١\n\n١ صح · ٢ غلط · ٣ صح · ٤ غلط · ٥ صح · ٦ غلط · ٧ غلط · ٨ صح · ٩ غلط · ١٠ إجابة نموذجية: لأنك مش شايف ولا سامع آلتك من بره، وعضم راسك بيلوّن اللي بتسمعه، والتسجيل هو المراية الوحيدة اللي مش بتجمّل.\n\nده درس واحد واختبار واحد، زي ما بينزلوا بالظبط. النسخة الكاملة فيها ٢٦ صفحة درس، و٦ اختبارات، واختبار نهائي.\n\nالمدرّس في الفيديوهات افتراضي بالذكاء الاصطناعي. هو مش محمد ناصر ومش إنسان. الطريقة والسكريبتات والتصحيحات من إعداد أكاديمية موها للغناء، تأسيس محمد ناصر.'},
+}
+
+
 # Minimal table and callout styling for the academy pages only (class-scoped).
 # It travels inside the academy pages themselves rather than in the site-wide stylesheet,
 # so not one byte of CSS changes on the other 510 pages.
@@ -151,7 +151,8 @@ _ACADEMY_CSS = """
 .ac-tbl table{border-collapse:collapse;width:100%;font-size:.95em}
 .ac-tbl th,.ac-tbl td{border:1px solid #3a4160;padding:.5em .6em;text-align:start;vertical-align:top}
 .ac-tbl th{background:#1b2237;color:#f3e6bf;font-weight:700}
-.ac-list{margin:.8em 0;padding-inline-start:1.2em}
+.ac-list,.ac-ol{margin:.8em 0;padding-inline-start:1.2em}
+.ac-ol li{margin:.45em 0}
 .ac-list li{margin:.35em 0}
 .ac-state{border-inline-start:4px solid #c9a227;background:#1b2237;color:#f3e6bf;padding:.8em 1em;margin:1em 0;border-radius:6px}
 .ac-home{margin:1.6em 0;font-size:1.05em}
