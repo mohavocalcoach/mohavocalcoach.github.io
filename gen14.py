@@ -143,6 +143,16 @@ ACADEMY["academy/sample"] = {
 }
 
 
+# One state line per language, referenced by every academy page. The sentence appears on
+# all four pages of a language, so it is defined once here rather than typed per page.
+STATE = {
+ "en": ACADEMY["academy/course-001"]["en"]["state"],
+ "ar": ACADEMY["academy/course-001"]["ar"]["state"],
+}
+for _p in ACADEMY.values():
+    _p["en"]["state"] = STATE["en"]
+    _p["ar"]["state"] = STATE["ar"]
+
 # Minimal table and callout styling for the academy pages only (class-scoped).
 # It travels inside the academy pages themselves rather than in the site-wide stylesheet,
 # so not one byte of CSS changes on the other 510 pages.
