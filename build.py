@@ -18,6 +18,13 @@ PATCHES = [
      '    ps=body if isinstance(body,str) else "".join(f"<p>{html.escape(x)}</p>" for x in body)'),
     ('slugs=["index"]+list(P)',
      'exec(open("gen14.py",encoding="utf-8").read())\nslugs=["index"]+list(P)'),
+    # Contact page, 2026-12-29: the "every day, online" claim goes (it is stripped
+    # everywhere else), and the phone number appears in text, next to the WhatsApp button,
+    # so the WhatsApp route is not just an unlabelled button beside an email address.
+    ('"Lessons are available every day, online."],',
+     '"To message or call instead: +20 120 332 3162 (WhatsApp on the same number)."],'),
+    ('"الدروس متاحة كل يوم أونلاين."]),',
+     '"ولو تحب تراسل أو تتصل: +20 120 332 3162 (واتساب على نفس الرقم)."]),'),
 ]
 
 src = io.open("gen.py", encoding="utf-8").read()
