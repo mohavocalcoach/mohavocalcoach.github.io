@@ -153,6 +153,12 @@ for _p in ACADEMY.values():
     _p["en"]["state"] = STATE["en"]
     _p["ar"]["state"] = STATE["ar"]
 
+# 2026-12-29: the sample pages carry the early-access link too. A reader who has just seen
+# a lesson and a quiz is the likeliest person to want the list, and until now the two
+# sample pages were the only academy pages with no way to join it.
+ACADEMY["academy/sample"]["en"]["body"] += "\n\nCourse 001 is not on sale yet. When it opens, the early-access list hears first: {{EARLY_ACCESS_FORM}}."
+ACADEMY["academy/sample"]["ar"]["body"] += "\n\nكورس 001 لسه مش للبيع. ولما يفتح، قايمة الوصول المبكر بتعرف الأول: {{EARLY_ACCESS_FORM}}."
+
 # Minimal table and callout styling for the academy pages only (class-scoped).
 # It travels inside the academy pages themselves rather than in the site-wide stylesheet,
 # so not one byte of CSS changes on the other 510 pages.
