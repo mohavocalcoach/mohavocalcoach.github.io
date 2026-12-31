@@ -30,6 +30,14 @@ PATCHES = [
      '"To message or call instead: +20 120 332 3162 (WhatsApp on the same number)."],'),
     ('"الدروس متاحة كل يوم أونلاين."]),',
      '"ولو تحب تراسل أو تتصل: +20 120 332 3162 (واتساب على نفس الرقم)."]),'),
+    # 2026-12-31: entity relationships for AI search. The Person node already carries alumniOf and
+    # sameAs; it now names what he teaches (knowsAbout) and what he does for a living (hasOccupation,
+    # located in Cairo), and sameAs gains the two YouTube channels so the site, the channels and the
+    # Facebook page resolve to one entity instead of three.
+    ('"sameAs":SAME,"email":EMAIL,"alumniOf"',
+     '"sameAs":SAME,"email":EMAIL,"knowsAbout":["Vocal pedagogy","Singing technique","Arabic singing","Maqam","Oud","Piano","Music theory","Ear training","Speaking voice","Voice over"],"hasOccupation":{"@type":"Occupation","name":"Vocal coach and music teacher","occupationLocation":{"@type":"City","name":"Cairo"}},"alumniOf"'),
+    ('https://findmytutoruae.com/tutors/873"]',
+     'https://findmytutoruae.com/tutors/873","https://www.youtube.com/@TheMusicRoomEG","https://www.youtube.com/@MohaVocalCoach"]'),
 ]
 
 src = io.open("gen.py", encoding="utf-8").read()
