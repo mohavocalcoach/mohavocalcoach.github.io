@@ -18,6 +18,11 @@ PATCHES = [
      '    ps=body if isinstance(body,str) else "".join(f"<p>{html.escape(x)}</p>" for x in body)'),
     ('slugs=["index"]+list(P)',
      'exec(open("gen14.py",encoding="utf-8").read())\nslugs=["index"]+list(P)'),
+    # 2026-12-31: gen15.py runs in the same namespace, right after gen14.py, so its city pages
+    # are in P before the page-writing loop and land in sitemap.xml. It also writes the icons
+    # the crawler keeps probing and extends the contact page.
+    ('exec(open("gen14.py",encoding="utf-8").read())\nslugs=["index"]+list(P)',
+     'exec(open("gen14.py",encoding="utf-8").read())\nexec(open("gen15.py",encoding="utf-8").read())\nslugs=["index"]+list(P)'),
     # Contact page, 2026-12-29: the "every day, online" claim goes (it is stripped
     # everywhere else), and the phone number appears in text, next to the WhatsApp button,
     # so the WhatsApp route is not just an unlabelled button beside an email address.
